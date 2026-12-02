@@ -1,0 +1,81 @@
+# SKI-MO — https://ski-mo.info
+# GitHub Pages compatible. Plugins below are in the github-pages whitelist.
+
+title: SKI-MO
+description: >-
+  Ski mountaineering and ski touring in Iran. Research Damavand, Alam Kuh,
+  Zard Kuh and the Dena mountains, then inquire about an expedition.
+url: "https://ski-mo.info"
+baseurl: ""
+lang: en
+timezone: Asia/Tehran
+
+permalink: pretty
+markdown: kramdown
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  syntax_highlighter_opts:
+    disable: true
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+collections:
+  destinations:
+    output: true
+    permalink: /destinations/:name/
+  expeditions:
+    output: true
+    permalink: /expeditions/:name/
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: en
+  - scope:
+      path: "de"
+    values:
+      lang: de
+  - scope:
+      type: destinations
+    values:
+      layout: destination
+      overlay_header: true
+  - scope:
+      type: expeditions
+    values:
+      layout: expedition
+      overlay_header: true
+  - scope:
+      type: posts
+    values:
+      layout: article
+
+# Logo used by jekyll-seo-tag: KavehRS personal seal (color).
+logo: /assets/images/logo-color.png
+image: /assets/images/destinations/damavand/south-face-2010-1800.webp
+
+# Inquiry form. The endpoint is a public FormSubmit address, not a secret.
+# The first real submission makes FormSubmit email me@kavehrs.com a confirmation
+# link. Messages are delivered only after that link is opened.
+inquiry:
+  endpoint: "https://formsubmit.co/ajax/me@kavehrs.com"
+  provider: formsubmit
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - README.md
+  - scripts
+  - assets/fonts/NEWSREADER-OFL.txt
+  - assets/fonts/SOURCE-SANS-3-OFL.txt
+
+sass:
+  style: compressed

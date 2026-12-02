@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ski-mo.info/sitemap.xml
