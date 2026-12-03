@@ -1,6 +1,6 @@
-# SKI-MO
+# SKIMO
 
-International website for ski mountaineering and ski touring in Iran. The public address this project is built for is [https://ski-mo.info](https://ski-mo.info).
+International website for ski mountaineering and ski touring in Iran. The public address this project is built for is [https://skimo.info](https://skimo.info).
 
 The site introduces four mountain areas — Damavand, Alam Kuh, Zard Kuh, and the Dena crest — and asks interested visitors to send an expedition inquiry. It is not a ski resort, a shop, or a booking engine. Prices, departure dates, guide names, and company registration are omitted until they are real. Where published elevations disagree, the page says so.
 
