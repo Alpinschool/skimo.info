@@ -1,8 +1,8 @@
 name: Deploy Jekyll site to Pages
 
+# Manual only while the site is published with classic branch Pages.
+# Switch Pages Source to GitHub Actions, then re-enable the push trigger.
 on:
-  push:
-    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -23,8 +23,6 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
-        with:
-          enablement: true
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         with:
