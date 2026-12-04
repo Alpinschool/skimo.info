@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Origin robots training Disallows + paginated blog noindex
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 23)
+- **Summary:** Origin `robots.txt` now explicitly Allows search/citation bots and Disallows foundation-model training crawlers (GPTBot, Google-Extended, ClaudeBot, CCBot, Bytespider, Meta-ExternalAgent, Applebot-Extended). Paginated journal pages (`blog_page > 1`) emit `noindex, follow` via `_includes/seo.html` and front matter on `{en,de,fr}/blog/page/2/`.
+- **Reason for change:** Close remaining discoverability gaps after live re-audit of `skimo.info` (thin paginated indexability + training-crawler policy parity with kavehrs.com).
+- **Related implementation paths / commits:** `robots.txt`, `_includes/seo.html`, `{en,de,fr}/blog/page/2/index.md`
+
 ## 2026-12-04 — Wordmark-Only SKIMO Branding, Root Landing & Full-Bleed Hero Redesign, Asset Cache-Busting & CSS Token Fixes
 
 - **Change type:** Both (Strategic branding update and Implementation status update)
