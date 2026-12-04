@@ -1,18 +1,169 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign cfg = site.data.site.config %}
+{% assign op = cfg.operator %}
+{% assign wd = site.data.entities.wikidata %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
 {% assign home_url = "/" | append: current_lang | append: "/" | absolute_url %}
 {% assign logo_url = site.logo | absolute_url %}
+{% assign page_title = page.title | default: site.title %}
+{% assign page_desc = page.description | default: page.summary | default: page.definition | default: site.description | strip_html | strip_newlines | split: " " | join: " " | strip %}
+{% assign sd_mod_date = page.last_modified_at | default: page.updated | default: page.date %}
+
+{% comment %} Resolve primary image and its verified open-license metadata from _data/images.yml {% endcomment %}
 {% assign og_img = page.image | default: site.image %}
 {% assign sd_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% assign img_match = nil %}
 {% if sd_img_id %}
   {% assign img_match = site.data.images | where: "id", sd_img_id | first %}
   {% if img_match %}{% assign og_img = img_match.src %}{% endif %}
 {% endif %}
+{% if img_match == nil and og_img %}
+  {% assign img_match = site.data.images | where: "src", og_img | first %}
+{% endif %}
 {% assign og_img_abs = og_img | absolute_url %}
-{% assign sd_mod_date = page.last_modified_at | default: page.updated | default: page.date %}
+{% assign img_cap_key = "caption_" | append: current_lang %}
+{% assign img_alt_key = "alt_" | append: current_lang %}
 
-{% if page.layout == "landing" or page.is_home %}
+{% comment %} Build Organization.sameAs from non-empty social URLs in _data/site/config.yml only {% endcomment %}
+{% capture org_same_as %}{% assign first_org_sa = true %}{% assign social_keys = "github,mastodon,instagram,youtube,linkedin" | split: "," %}{% for sk in social_keys %}{% assign sv = cfg.social[sk] | default: "" | strip %}{% if sv != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv | jsonify }}{% endif %}{% endfor %}{% if cfg.social.same_as %}{% for sv in cfg.social.same_as %}{% assign sv_clean = sv | default: "" | strip %}{% if sv_clean != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv_clean | jsonify }}{% endif %}{% endfor %}{% endif %}{% endcapture %}
+{% assign org_same_as = org_same_as | strip %}
+
+{% assign org_email = op.email | default: "" | strip %}
+{% if org_email == "" %}{% assign org_email = cfg.contact.email | default: "" | strip %}{% endif %}
+{% assign org_legal_name = op.legal_name | default: "" | strip %}
+{% assign org_street = op.street_address | default: "" | strip %}
+{% assign org_postal = op.postal_code | default: "" | strip %}
+{% assign org_city = op.city | default: "" | strip %}
+{% assign org_country = op.country | default: "" | strip %}
+{% assign has_org_address = false %}
+{% if org_street != "" or org_postal != "" or org_city != "" or org_country != "" %}{% assign has_org_address = true %}{% endif %}
+
+{% comment %} Resolve published translations (EN/DE/FR) for workTranslation / translationOfWork {% endcomment %}
+{% assign alt_en = nil %}
+{% assign alt_de = nil %}
+{% assign alt_fr = nil %}
+{% if page.layout == "landing" or page.translation_id == "home" %}
+  {% assign alt_en = '/en/' | absolute_url %}
+  {% assign alt_de = '/de/' | absolute_url %}
+  {% assign alt_fr = '/fr/' | absolute_url %}
+{% elsif page.translation_id %}
+  {% assign matched_pages = site.pages | where: "translation_id", page.translation_id %}
+  {% assign matched_docs = site.documents | where: "translation_id", page.translation_id %}
+  {% for item in matched_pages %}
+    {% unless item.noindex == true or item.status == "draft" %}
+      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% endunless %}
+  {% endfor %}
+  {% for item in matched_docs %}
+    {% unless item.noindex == true or item.status == "draft" %}
+      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% endunless %}
+  {% endfor %}
+{% endif %}
+
+{% assign translation_of_url = nil %}
+{% assign translation_of_lang = nil %}
+{% if current_lang != "en" and page.layout != "landing" and alt_en and alt_en != canonical_url %}
+  {% assign translation_of_url = alt_en %}
+  {% assign translation_of_lang = "en" %}
+{% endif %}
+{% capture work_translations %}{% assign first_wt = true %}{% if current_lang != "en" and translation_of_url == nil and alt_en and alt_en != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_en | append: "#webpage" | jsonify }}, "url": {{ alt_en | jsonify }}, "inLanguage": "en" }{% endif %}{% if current_lang != "de" and alt_de and alt_de != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_de | append: "#webpage" | jsonify }}, "url": {{ alt_de | jsonify }}, "inLanguage": "de" }{% endif %}{% if current_lang != "fr" and alt_fr and alt_fr != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_fr | append: "#webpage" | jsonify }}, "url": {{ alt_fr | jsonify }}, "inLanguage": "fr" }{% endif %}{% endcapture %}
+{% assign work_translations = work_translations | strip %}
+
+{% comment %} Determine reviewer & lastReviewed from real front matter only {% endcomment %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer and page.reviewer != "" %}
+  {% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}
+{% endif %}
+{% assign last_reviewed_date = page.last_verified | default: page.last_reviewed %}
+{% if last_reviewed_date == nil and reviewer_obj and page.last_modified_at %}
+  {% assign last_reviewed_date = page.last_modified_at %}
+{% endif %}
+
+{% comment %} Determine directory ItemList collection when applicable {% endcomment %}
+{% assign list_items = nil %}
+{% if page.translation_id == "destinations" or page.translation_id == "discovery-engine" %}
+  {% assign list_items = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% elsif page.translation_id == "routes" %}
+  {% assign list_items = site.routes | where: "lang", current_lang | sort: "order" %}
+{% elsif page.translation_id == "equipment" %}
+  {% assign list_items = site.equipment | where: "lang", current_lang | sort: "order" %}
+{% elsif page.translation_id == "competitions" %}
+  {% assign list_items = site.events | where: "lang", current_lang %}
+{% elsif page.translation_id == "research" %}
+  {% assign list_items = site.research | where: "lang", current_lang %}
+{% elsif page.translation_id == "blog-home" %}
+  {% assign list_items = site.posts | where: "lang", current_lang %}
+{% elsif page.translation_id == "learn" %}
+  {% assign list_items = site.guides | where: "lang", current_lang | sort: "order" %}
+{% elsif page.translation_id == "travel" %}
+  {% assign list_items = site.trip_reports | where: "lang", current_lang %}
+{% endif %}
+
+{% comment %} Determine confirmed SportsEvent vs editorial event reference {% endcomment %}
+{% assign is_confirmed_event = false %}
+{% if page.layout == "event" and page.start_date and page.start_date != "" and page.location and page.location != "" %}
+  {% assign is_confirmed_event = true %}
+{% endif %}
+
+{% assign emit_article_node = false %}
+{% if page.layout == "article" or page.layout == "guide" or page.layout == "research" or page.layout == "equipment" %}
+  {% assign emit_article_node = true %}
+{% elsif page.layout == "event" and is_confirmed_event == false %}
+  {% assign emit_article_node = true %}
+{% endif %}
+
+{% assign page_refs = page.references | default: page.sources %}
+{% capture page_cite_json %}{% include schema/citations.json items=page_refs %}{% endcapture %}
+{% assign page_cite_json = page_cite_json | strip %}
+{% capture page_about_json %}{% include schema/about.json page=page lang=current_lang %}{% endcapture %}
+{% assign page_about_json = page_about_json | strip %}
+
+{% comment %} Determine WebPage subtype and mainEntity @id {% endcomment %}
+{% assign webpage_type = "WebPage" %}
+{% if page.layout == "blog" or page.is_collection_page or list_items %}
+  {% assign webpage_type = "CollectionPage" %}
+{% elsif page.translation_id == "about" %}
+  {% assign webpage_type = "AboutPage" %}
+{% elsif page.translation_id == "contact" %}
+  {% assign webpage_type = "ContactPage" %}
+{% elsif page.translation_id == "search" %}
+  {% assign webpage_type = "SearchResultsPage" %}
+{% endif %}
+
+{% assign main_entity_id = nil %}
+{% if page.layout == "article" or page.layout == "guide" or page.layout == "research" or page.layout == "equipment" %}
+  {% assign main_entity_id = canonical_url | append: "#article" %}
+{% elsif page.layout == "destination" %}
+  {% assign main_entity_id = canonical_url | append: "#destination" %}
+{% elsif page.layout == "route" %}
+  {% assign main_entity_id = canonical_url | append: "#route" %}
+{% elsif page.layout == "event" %}
+  {% if is_confirmed_event %}
+    {% assign main_entity_id = canonical_url | append: "#event" %}
+  {% else %}
+    {% assign main_entity_id = canonical_url | append: "#article" %}
+  {% endif %}
+{% elsif page.layout == "glossary" %}
+  {% assign main_entity_id = canonical_url | append: "#term" %}
+{% elsif page.translation_id == "glossary" %}
+  {% assign main_entity_id = canonical_url | append: "#definedtermset" %}
+{% elsif page.translation_id == "map" %}
+  {% assign main_entity_id = canonical_url | append: "#dataset" %}
+{% elsif list_items and list_items.size > 0 %}
+  {% assign main_entity_id = canonical_url | append: "#itemlist" %}
+{% endif %}
+
+{% assign has_breadcrumb = false %}
+{% if page.layout != "landing" and page.is_home != true and page.url != "/404.html" %}
+  {% assign has_breadcrumb = true %}
+{% endif %}
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -20,21 +171,56 @@
     {
       "@type": "Organization",
       "@id": "{{ site.url }}/#organization",
-      "name": {{ site.title | jsonify }},
+      "name": {{ cfg.brand | default: site.title | jsonify }},
+      "alternateName": "skimo.info",
       "url": {{ site.url | jsonify }},
       "description": {{ site.description | jsonify }},
       "logo": {
         "@type": "ImageObject",
-        "url": {{ logo_url | jsonify }}
-      }
+        "@id": "{{ site.url }}/#logo",
+        "url": {{ logo_url | jsonify }},
+        "contentUrl": {{ logo_url | jsonify }}
+      },
+      "publishingPrinciples": "{{ site.url }}/{{ current_lang }}/editorial-policy/"{% if org_legal_name != "" %},
+      "legalName": {{ org_legal_name | jsonify }}{% endif %}{% if org_email != "" %},
+      "email": {{ org_email | jsonify }},
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "editorial",
+        "email": {{ org_email | jsonify }},
+        "url": "{{ site.url }}/{{ current_lang }}/contact/",
+        "availableLanguage": ["en", "de", "fr"]
+      }{% endif %}{% if has_org_address %},
+      "address": {
+        "@type": "PostalAddress"{% if org_street != "" %},
+        "streetAddress": {{ org_street | jsonify }}{% endif %}{% if org_postal != "" %},
+        "postalCode": {{ org_postal | jsonify }}{% endif %}{% if org_city != "" %},
+        "addressLocality": {{ org_city | jsonify }}{% endif %}{% if org_country != "" %},
+        "addressCountry": {{ org_country | jsonify }}{% endif %}
+      }{% endif %}{% if org_same_as != "" %},
+      "sameAs": [{{ org_same_as }}]{% endif %}{% if wd.core_topics and wd.core_topics.size > 0 %},
+      "knowsAbout": [
+        {% for topic in wd.core_topics %}{
+          "@type": "Thing",
+          "name": {{ topic.name[current_lang] | default: topic.name.en | jsonify }},
+          "sameAs": {{ topic.uri | jsonify }}
+        }{% unless forloop.last %},{% endunless %}{% endfor %}
+      ]{% endif %}
     },
     {
       "@type": "WebSite",
       "@id": "{{ site.url }}/#website",
       "name": {{ site.title | jsonify }},
       "url": {{ site.url | jsonify }},
+      "description": {{ site.description | jsonify }},
       "inLanguage": ["en", "de", "fr"],
       "publisher": { "@id": "{{ site.url }}/#organization" },
+      "copyrightHolder": {
+        "@type": "Organization",
+        "name": {{ cfg.copyright_holder | default: site.title | jsonify }}{% if cfg.copyright_url and cfg.copyright_url != "" %},
+        "url": {{ cfg.copyright_url | jsonify }}{% endif %}
+      },
+      "copyrightYear": {{ cfg.copyright_year | default: "2026" | jsonify }},
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
@@ -43,169 +229,277 @@
         },
         "query-input": "required name=search_term_string"
       }
-    }
-  ]
-}
-</script>
-{% endif %}
-
-{% if page.layout != "landing" and page.is_home != true and page.url != "/404.html" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": {{ t.home | jsonify }},
-      "item": {{ home_url | jsonify }}
-    }{% if page.parent_title and page.parent_url %},
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": {{ page.parent_title | jsonify }},
-      "item": {{ page.parent_url | absolute_url | jsonify }}
     },
     {
-      "@type": "ListItem",
-      "position": 3,
-      "name": {{ page.title | jsonify }},
-      "item": {{ canonical_url | jsonify }}
-    }{% else %},
+      "@type": "ImageObject",
+      "@id": {{ canonical_url | append: "#primaryimage" | jsonify }},
+      "url": {{ og_img_abs | jsonify }},
+      "contentUrl": {{ og_img_abs | jsonify }}{% if img_match %}{% if img_match.width %},
+      "width": {{ img_match.width }}{% endif %}{% if img_match.height %},
+      "height": {{ img_match.height }}{% endif %}{% assign img_caption = img_match[img_cap_key] | default: img_match.caption_en | default: img_match[img_alt_key] | default: img_match.alt_en | default: "" | strip %}{% if img_caption != "" %},
+      "caption": {{ img_caption | jsonify }}{% endif %}{% if img_match.photographer and img_match.photographer != "" %},
+      "creator": {
+        "@type": "Person",
+        "name": {{ img_match.photographer | jsonify }}
+      },
+      "creditText": {{ "Photo: " | append: img_match.photographer | append: " (" | append: img_match.license | append: ")" | jsonify }},
+      "copyrightNotice": {{ img_match.photographer | append: " — " | append: img_match.license | jsonify }}{% endif %}{% if img_match.license_url and img_match.license_url != "" %},
+      "license": {{ img_match.license_url | jsonify }}{% endif %}{% if img_match.source_url and img_match.source_url != "" %},
+      "acquireLicensePage": {{ img_match.source_url | jsonify }}{% endif %}{% endif %}
+    },
+    {% if has_breadcrumb %}
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": {{ page.title | jsonify }},
-      "item": {{ canonical_url | jsonify }}
-    }{% endif %}
+      "@type": "BreadcrumbList",
+      "@id": {{ canonical_url | append: "#breadcrumb" | jsonify }},
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": {{ t.home | jsonify }},
+          "item": {{ home_url | jsonify }}
+        }{% if page.parent_title and page.parent_url %},
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ page.parent_title | jsonify }},
+          "item": {{ page.parent_url | absolute_url | jsonify }}
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": {{ page_title | jsonify }},
+          "item": {{ canonical_url | jsonify }}
+        }{% else %},
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": {{ page_title | jsonify }},
+          "item": {{ canonical_url | jsonify }}
+        }{% endif %}
+      ]
+    },
+    {% endif %}
+    {
+      "@type": {{ webpage_type | jsonify }},
+      "@id": {{ canonical_url | append: "#webpage" | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ current_lang | jsonify }},
+      "isPartOf": { "@id": "{{ site.url }}/#website" },
+      "publisher": { "@id": "{{ site.url }}/#organization" },
+      "primaryImageOfPage": { "@id": {{ canonical_url | append: "#primaryimage" | jsonify }} }{% if has_breadcrumb %},
+      "breadcrumb": { "@id": {{ canonical_url | append: "#breadcrumb" | jsonify }} }{% endif %}{% if page.date %},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }}{% endif %}{% if sd_mod_date %},
+      "dateModified": {{ sd_mod_date | date_to_xmlschema | jsonify }}{% endif %}{% if reviewer_obj %},
+      "reviewedBy": {% include schema/contributor.json id=page.reviewer lang=current_lang %}{% endif %}{% if last_reviewed_date %},
+      "lastReviewed": {{ last_reviewed_date | date: "%Y-%m-%d" | jsonify }}{% endif %}{% if translation_of_url %},
+      "translationOfWork": {
+        "@type": "WebPage",
+        "@id": {{ translation_of_url | append: "#webpage" | jsonify }},
+        "url": {{ translation_of_url | jsonify }},
+        "inLanguage": {{ translation_of_lang | jsonify }}
+      }{% endif %}{% if work_translations != "" %},
+      "workTranslation": [{{ work_translations }}]{% endif %}{% if page_cite_json != "" and emit_article_node == false %},
+      "citation": {{ page_cite_json }}{% endif %}{% if page_about_json != "" and page.layout == "route" %},
+      "about": {{ page_about_json }}{% endif %}{% if main_entity_id %},
+      "mainEntity": { "@id": {{ main_entity_id | jsonify }} }{% endif %}
+    }
+    {% if emit_article_node %}
+      {% assign author_id = page.author | default: "skimo-editorial" %}
+      {% assign schema_type = "Article" %}
+      {% if page.collection == "posts" %}
+        {% assign schema_type = "BlogPosting" %}
+      {% elsif page.layout == "research" or page.layout == "equipment" %}
+        {% assign schema_type = "TechArticle" %}
+      {% endif %}
+    ,{
+      "@type": {{ schema_type | jsonify }},
+      "@id": {{ canonical_url | append: "#article" | jsonify }},
+      "headline": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ current_lang | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "mainEntityOfPage": { "@id": {{ canonical_url | append: "#webpage" | jsonify }} },
+      "isPartOf": { "@id": {{ canonical_url | append: "#webpage" | jsonify }} },
+      "image": { "@id": {{ canonical_url | append: "#primaryimage" | jsonify }} }{% if page.content_id %},
+      "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.date %},
+      "datePublished": {{ page.date | date_to_xmlschema | jsonify }}{% endif %}{% if sd_mod_date %},
+      "dateModified": {{ sd_mod_date | date_to_xmlschema | jsonify }}{% endif %},
+      "author": {% include schema/contributor.json id=author_id lang=current_lang %},
+      "publisher": { "@id": "{{ site.url }}/#organization" }{% if page_about_json != "" %},
+      "about": {{ page_about_json }}{% endif %}{% if page_cite_json != "" %},
+      "citation": {{ page_cite_json }}{% endif %}{% if page.tags and page.tags.size > 0 %},
+      "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
+    }
+    {% elsif page.layout == "destination" %}
+      {% assign dest_wd = wd.by_translation_id[page.translation_id] %}
+    ,{
+      "@type": "TouristDestination",
+      "@id": {{ canonical_url | append: "#destination" | jsonify }},
+      "name": {{ page_title | jsonify }}{% if page.local_name and page.local_name != "" %},
+      "alternateName": {{ page.local_name | jsonify }}{% endif %},
+      "description": {{ page_desc | jsonify }},
+      "url": {{ canonical_url | jsonify }}{% if page.content_id %},
+      "identifier": {{ page.content_id | jsonify }}{% endif %},
+      "image": { "@id": {{ canonical_url | append: "#primaryimage" | jsonify }} },
+      "touristType": ["Ski Mountaineers", "Backcountry Skiers", "Alpine Mountaineers"]{% if page.latitude and page.longitude %},
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": {{ page.latitude }},
+        "longitude": {{ page.longitude }}
+      }{% endif %}{% assign dest_range = page.range | default: page.mountain_range | default: "" | strip %}{% if dest_range != "" and page.country and page.country != "" %},
+      "containedInPlace": {
+        "@type": "Place",
+        "name": {{ dest_range | jsonify }},
+        "containedInPlace": {
+          "@type": "Country",
+          "name": {{ page.country | jsonify }}
+        }
+      }{% elsif page.country and page.country != "" %},
+      "containedInPlace": {
+        "@type": "Country",
+        "name": {{ page.country | jsonify }}
+      }{% endif %}{% if dest_wd and dest_wd.uri %},
+      "sameAs": {{ dest_wd.uri | jsonify }}{% endif %}
+    }
+    {% elsif page.layout == "route" %}
+      {% assign parent_dest = nil %}
+      {% if page.related_ids %}
+        {% for rid in page.related_ids %}
+          {% if parent_dest == nil and rid contains "destination-" %}
+            {% assign parent_dest = site.destinations | where: "content_id", rid | first %}
+          {% endif %}
+        {% endfor %}
+      {% endif %}
+      {% capture route_props %}{% assign first_rp = true %}{% if page.elevation and page.elevation != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Elevation", "value": {{ page.elevation | jsonify }} }{% endif %}{% if page.vertical_gain and page.vertical_gain != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Vertical Gain", "value": {{ page.vertical_gain | jsonify }} }{% endif %}{% if page.distance and page.distance != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Distance", "value": {{ page.distance | jsonify }} }{% endif %}{% if page.difficulty and page.difficulty != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Difficulty", "value": {{ page.difficulty | jsonify }} }{% endif %}{% if page.technical_grade and page.technical_grade != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Technical Grade", "value": {{ page.technical_grade | jsonify }} }{% endif %}{% if page.aspect and page.aspect != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Aspect", "value": {{ page.aspect | jsonify }} }{% endif %}{% if page.season and page.season != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Season", "value": {{ page.season | jsonify }} }{% endif %}{% if page.starting_point and page.starting_point != "" %}{% unless first_rp %},{% endunless %}{% assign first_rp = false %}{ "@type": "PropertyValue", "name": "Starting Point", "value": {{ page.starting_point | jsonify }} }{% endif %}{% endcapture %}
+      {% assign route_props = route_props | strip %}
+    ,{
+      "@type": "Place",
+      "@id": {{ canonical_url | append: "#route" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "image": { "@id": {{ canonical_url | append: "#primaryimage" | jsonify }} }{% if page.content_id %},
+      "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.latitude and page.longitude %},
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": {{ page.latitude }},
+        "longitude": {{ page.longitude }}
+      }{% endif %}{% if page.country and page.country != "" %},
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": {{ page.country | jsonify }}{% assign r_range = page.range | default: page.mountain_range | default: "" | strip %}{% if r_range != "" %},
+        "addressRegion": {{ r_range | jsonify }}{% endif %}
+      }{% endif %}{% if parent_dest %}{% assign parent_dest_url = parent_dest.url | replace: "index.html", "" | absolute_url %},
+      "containedInPlace": {
+        "@type": "TouristDestination",
+        "@id": {{ parent_dest_url | append: "#destination" | jsonify }},
+        "name": {{ parent_dest.title | jsonify }},
+        "url": {{ parent_dest_url | jsonify }}
+      }{% elsif page.range and page.range != "" %},
+      "containedInPlace": {
+        "@type": "Place",
+        "name": {{ page.range | jsonify }}
+      }{% endif %}{% if route_props != "" %},
+      "additionalProperty": [{{ route_props }}]{% endif %}{% if page.gpx_verified == true and page.gpx_file and page.gpx_file != "" %},
+      "hasMap": {{ page.gpx_file | absolute_url | jsonify }}{% endif %}
+    }
+    {% elsif page.layout == "event" and is_confirmed_event %}
+      {% assign event_wd = wd.by_translation_id[page.translation_id] %}
+    ,{
+      "@type": "SportsEvent",
+      "@id": {{ canonical_url | append: "#event" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ current_lang | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "sport": "Ski Mountaineering",
+      "startDate": {{ page.start_date | date: "%Y-%m-%d" | jsonify }}{% if page.end_date and page.end_date != "" %},
+      "endDate": {{ page.end_date | date: "%Y-%m-%d" | jsonify }}{% endif %},
+      "eventStatus": "https://schema.org/EventScheduled",
+      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+      "location": {
+        "@type": "Place",
+        "name": {{ page.location | jsonify }}
+      },
+      "image": { "@id": {{ canonical_url | append: "#primaryimage" | jsonify }} }{% if event_wd and event_wd.uri %},
+      "sameAs": {{ event_wd.uri | jsonify }}{% endif %}
+    }
+    {% elsif page.layout == "glossary" %}
+      {% assign gloss_wd = wd.by_translation_id[page.translation_id] %}
+      {% assign seen_alts = "|" | append: page_title | downcase | append: "|" %}
+      {% capture gloss_alts %}{% assign first_ga = true %}{% if current_lang != "en" and page.term_en and page.term_en != "" %}{% assign tok = "|" | append: page.term_en | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_en | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_en | jsonify }}{% endunless %}{% endif %}{% if current_lang != "de" and page.term_de and page.term_de != "" %}{% assign tok = "|" | append: page.term_de | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_de | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_de | jsonify }}{% endunless %}{% endif %}{% if current_lang != "fr" and page.term_fr and page.term_fr != "" %}{% assign tok = "|" | append: page.term_fr | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_fr | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_fr | jsonify }}{% endunless %}{% endif %}{% endcapture %}
+      {% assign gloss_alts = gloss_alts | strip %}
+    ,{
+      "@type": "DefinedTerm",
+      "@id": {{ canonical_url | append: "#term" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page.definition | default: page_desc | strip_html | strip_newlines | split: " " | join: " " | strip | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "inDefinedTermSet": { "@id": "{{ site.url }}/{{ current_lang }}/glossary/#definedtermset" }{% if gloss_alts != "" %},
+      "alternateName": [{{ gloss_alts }}]{% endif %}{% if gloss_wd and gloss_wd.uri %},
+      "sameAs": {{ gloss_wd.uri | jsonify }}{% endif %}
+    }
+    {% elsif page.translation_id == "glossary" %}
+      {% assign lang_terms = site.glossary | where: "lang", current_lang | sort: "title" %}
+    ,{
+      "@type": "DefinedTermSet",
+      "@id": {{ canonical_url | append: "#definedtermset" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ current_lang | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "hasDefinedTerm": [
+        {% assign first_dt = true %}{% for term in lang_terms %}{% unless term.status == "draft" %}{% assign term_url = term.url | replace: "index.html", "" | absolute_url %}{% unless first_dt %},{% endunless %}{% assign first_dt = false %}{
+          "@type": "DefinedTerm",
+          "@id": {{ term_url | append: "#term" | jsonify }},
+          "name": {{ term.title | jsonify }},
+          "url": {{ term_url | jsonify }}
+        }{% endunless %}{% endfor %}
+      ]
+    }
+    {% elsif page.translation_id == "map" %}
+    ,{
+      "@type": "Dataset",
+      "@id": {{ canonical_url | append: "#dataset" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "description": {{ page_desc | jsonify }},
+      "inLanguage": {{ current_lang | jsonify }},
+      "url": {{ canonical_url | jsonify }},
+      "isAccessibleForFree": true,
+      "creator": { "@id": "{{ site.url }}/#organization" },
+      "publisher": { "@id": "{{ site.url }}/#organization" },
+      "spatialCoverage": "Global mountain ranges (Alps, Nordic, Caucasus, Pontic, Alborz, Zagros, Tian Shan, Hokkaido, Selkirk, Patagonian Andes, High Atlas, Southern Alps)",
+      "keywords": ["ski mountaineering", "ski touring", "alpine routes", "mountain destinations", "WGS84 coordinates"],
+      "variableMeasured": ["WGS84 latitude", "WGS84 longitude", "elevation", "difficulty", "season", "mountain range"],
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "encodingFormat": "application/json",
+          "contentUrl": "{{ site.url }}/{{ current_lang }}/map-data.json"
+        }
+      ]
+    }
+    {% elsif list_items and list_items.size > 0 %}
+      {% capture il_entries %}{% assign il_pos = 0 %}{% for li in list_items %}{% unless li.status == "draft" %}{% assign il_pos = il_pos | plus: 1 %}{% if il_pos > 1 %},{% endif %}{
+          "@type": "ListItem",
+          "position": {{ il_pos }},
+          "name": {{ li.title | jsonify }},
+          "url": {{ li.url | replace: "index.html", "" | absolute_url | jsonify }}
+        }{% endunless %}{% endfor %}{% endcapture %}
+      {% assign il_entries = il_entries | strip %}
+      {% if il_pos > 0 %}
+    ,{
+      "@type": "ItemList",
+      "@id": {{ canonical_url | append: "#itemlist" | jsonify }},
+      "name": {{ page_title | jsonify }},
+      "numberOfItems": {{ il_pos }},
+      "itemListOrder": "https://schema.org/ItemListUnordered",
+      "itemListElement": [{{ il_entries }}]
+    }
+      {% endif %}
+    {% endif %}
   ]
 }
 </script>
-{% endif %}
-
-{% if page.layout == "article" or page.layout == "guide" or page.layout == "research" %}
-  {% assign author_id = page.author | default: "skimo-editorial" %}
-  {% assign author_obj = site.data.authors.authors | where: "id", author_id | first %}
-  {% assign author_name = author_obj.name | default: "SKIMO Editorial Desk" %}
-  {% assign schema_type = "Article" %}
-  {% if page.collection == "posts" %}{% assign schema_type = "BlogPosting" %}{% endif %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": {{ schema_type | jsonify }},
-  "headline": {{ page.title | jsonify }},
-  "description": {{ page.description | default: page.summary | default: site.description | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
-  "url": {{ canonical_url | jsonify }},
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": {{ canonical_url | jsonify }}
-  },
-  "image": {{ og_img_abs | jsonify }},
-  {% if page.content_id %}"identifier": {{ page.content_id | jsonify }},{% endif %}
-  {% if page.date %}"datePublished": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
-  {% if sd_mod_date %}"dateModified": {{ sd_mod_date | date_to_xmlschema | jsonify }},{% endif %}
-  "author": {
-    "@type": "Organization",
-    "name": {{ author_name | jsonify }},
-    "url": "{{ site.url }}/{{ current_lang }}/blog/author/#{{ author_id }}"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": {{ site.title | jsonify }},
-    "url": {{ site.url | jsonify }},
-    "logo": {
-      "@type": "ImageObject",
-      "url": {{ logo_url | jsonify }}
-    }
-  }
-}
-</script>
-{% elsif page.layout == "destination" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "TouristDestination",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.description | default: page.summary | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
-  "url": {{ canonical_url | jsonify }},
-  "image": {{ og_img_abs | jsonify }}{% if page.latitude and page.longitude %},
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": {{ page.latitude }},
-    "longitude": {{ page.longitude }}
-  }{% endif %}{% if page.country %},
-  "containedInPlace": {
-    "@type": "Country",
-    "name": {{ page.country | jsonify }}
-  }{% endif %}
-}
-</script>
-{% elsif page.layout == "route" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Place",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.description | default: page.summary | jsonify }},
-  "url": {{ canonical_url | jsonify }}{% if page.content_id %},
-  "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.latitude and page.longitude %},
-  "geo": {
-    "@type": "GeoCoordinates",
-    "latitude": {{ page.latitude }},
-    "longitude": {{ page.longitude }}
-  }{% endif %}{% if page.country %},
-  "address": {
-    "@type": "PostalAddress",
-    "addressCountry": {{ page.country | jsonify }},
-    "addressRegion": {{ page.range | default: page.mountain_range | default: "" | jsonify }}
-  }{% endif %}
-}
-</script>
-{% elsif page.layout == "glossary" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "DefinedTerm",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.definition | default: page.description | jsonify }},
-  "inDefinedTermSet": "{{ site.url }}/{{ current_lang }}/glossary/",
-  "url": {{ canonical_url | jsonify }}
-}
-</script>
-{% elsif page.layout == "event" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.description | default: page.summary | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
-  "url": {{ canonical_url | jsonify }}
-}
-</script>
-{% elsif page.layout == "blog" or page.is_collection_page %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.description | default: site.description | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
-  "url": {{ canonical_url | jsonify }}
-}
-</script>
-{% elsif page.layout != "landing" and page.is_home != true and page.url != "/404.html" %}
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": {{ page.title | jsonify }},
-  "description": {{ page.description | default: site.description | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
-  "url": {{ canonical_url | jsonify }}
-}
-</script>
-{% endif %}

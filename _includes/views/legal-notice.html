@@ -1,0 +1,168 @@
+{% assign current_lang = page.lang | default: "de" %}
+{% assign cfg = site.data.site.config %}
+{% assign op = cfg.operator %}
+{% assign contact_email = op.email | default: "" %}
+{% if contact_email == "" %}{% assign contact_email = cfg.contact.email | default: "" %}{% endif %}
+{% assign contact_phone = op.phone | default: "" %}
+{% if contact_phone == "" %}{% assign contact_phone = cfg.contact.phone | default: "" %}{% endif %}
+
+{% assign op_street = op.street_address | default: "" | strip %}
+{% assign op_postal = op.postal_code | default: "" | strip %}
+{% assign op_city = op.city | default: "" | strip %}
+{% assign op_country = op.country | default: "" | strip %}
+{% assign has_operator_identity = false %}
+{% if op.legal_name and op.legal_name != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% if op.responsible_person and op.responsible_person != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% if op_street != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% if op_city != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% if op_country != "" %}{% assign has_operator_identity = true %}{% endif %}
+
+{% if current_lang == "de" %}
+  {% unless has_operator_identity %}
+  <div class="callout">
+    <p class="callout__title">Status der Anbieterkennzeichnung</p>
+    <p>Die vollständigen gesetzlichen Betreiberangaben gemäß § 5 DDG und § 18 Abs. 2 MStV (Rechtsname, ladungsfähige Anschrift und inhaltlich verantwortliche Person) sind derzeit noch nicht in der Plattformkonfiguration hinterlegt und werden veröffentlicht, sobald sie vom Betreiber bestätigt wurden. Platzhalter- oder Fantasieangaben werden nicht veröffentlicht.</p>
+  </div>
+  {% endunless %}
+
+  <h2>Angaben zum Anbieter (§ 5 DDG)</h2>
+  <dl class="fact-grid">
+    <div class="fact-item">
+      <dt class="fact-item__label">Publikation / Domain</dt>
+      <dd class="fact-item__value">{{ cfg.brand }} (<a href="{{ cfg.domain }}">{{ cfg.domain }}</a>)</dd>
+    </div>
+    {% if op.legal_name and op.legal_name != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Betreiber / Rechtsträger</dt>
+      <dd class="fact-item__value">{{ op.legal_name }}{% if op.legal_form and op.legal_form != "" %} ({{ op.legal_form }}){% endif %}</dd>
+    </div>
+    {% endif %}
+    {% if op_street != "" or op_postal != "" or op_city != "" or op_country != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Anschrift</dt>
+      <dd class="fact-item__value">
+        {% if op.street_address and op.street_address != "" %}{{ op.street_address }}<br>{% endif %}
+        {% if op.postal_code and op.postal_code != "" %}{{ op.postal_code }} {% endif %}{% if op.city and op.city != "" %}{{ op.city }}{% endif %}
+        {% if op.country and op.country != "" %}<br>{{ op.country }}{% endif %}
+      </dd>
+    </div>
+    {% endif %}
+    {% if contact_email != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">E-Mail</dt>
+      <dd class="fact-item__value"><a href="mailto:{{ contact_email }}">{{ contact_email }}</a></dd>
+    </div>
+    {% endif %}
+    {% if contact_phone != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Telefon</dt>
+      <dd class="fact-item__value">{{ contact_phone }}</dd>
+    </div>
+    {% endif %}
+    {% if op.registration_number and op.registration_number != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Registereintrag</dt>
+      <dd class="fact-item__value">{{ op.registration_number }}</dd>
+    </div>
+    {% endif %}
+    {% if op.vat_id and op.vat_id != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Umsatzsteuer-ID</dt>
+      <dd class="fact-item__value">{{ op.vat_id }}</dd>
+    </div>
+    {% endif %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Urheberrecht</dt>
+      <dd class="fact-item__value">&copy; {{ cfg.copyright_year }} <a href="{{ cfg.copyright_url }}" rel="noopener">{{ cfg.copyright_holder }}</a></dd>
+    </div>
+  </dl>
+
+  {% if op.responsible_person and op.responsible_person != "" %}
+  <h2>Verantwortlich für journalistisch-redaktionelle Inhalte (§ 18 Abs. 2 MStV)</h2>
+  <p>{{ op.responsible_person }}{% if op.city and op.city != "" %}, {{ op.city }}{% endif %}{% if op.country and op.country != "" %} ({{ op.country }}){% endif %}</p>
+  {% endif %}
+
+  {% if op.hosting_provider and op.hosting_provider != "" %}
+  <h2>Technisches Hosting</h2>
+  <p>Diese statische Website wird über {% if op.hosting_url and op.hosting_url != "" %}<a href="{{ op.hosting_url }}" rel="noopener">{{ op.hosting_provider }}</a>{% else %}{{ op.hosting_provider }}{% endif %} bereitgestellt. Weitere Informationen zu technischen Verbindungsdaten finden Sie in der <a href="{{ '/de/privacy/' | relative_url }}">Datenschutz- &amp; Cookie-Richtlinie</a>.</p>
+  {% endif %}
+
+  <h2>Redaktionelle Unabhängigkeit &amp; Haftungshinweise</h2>
+  <p>SKIMO (<code>https://skimo.info</code>) ist eine unabhängige internationale Informations- und Bildungsplattform für Skibergsteigen und verwandte alpine Winterdisziplinen. Es besteht keine offizielle Verbindung zur International Ski Mountaineering Federation (ISMF) oder zu einem nationalen Verband.</p>
+  <p>Alle Inhalte werden nach bestem Wissen geprüft, ersetzen jedoch weder eine zertifizierte Ausbildung im Gelände noch tagesaktuelle amtliche Lawinenlage- und Wetterberichte. Einzelheiten regeln die <a href="{{ '/de/terms/' | relative_url }}">Nutzungsbedingungen</a>, die <a href="{{ '/de/editorial-policy/' | relative_url }}">Redaktionsrichtlinien</a> sowie die <a href="{{ '/de/photo-credits/' | relative_url }}">Bildnachweise &amp; Lizenzen</a>.</p>
+
+{% elsif current_lang == "fr" %}
+  {% unless has_operator_identity %}
+  <div class="callout">
+    <p class="callout__title">Statut des informations légales de l'éditeur</p>
+    <p>Les coordonnées légales complètes de l'éditeur et du directeur de la publication au titre de l'article 6 III de la loi pour la confiance dans l'économie numérique (LCEN) ne sont pas encore renseignées dans la configuration du site et seront publiées dès confirmation par le propriétaire. Aucune donnée juridique fictive n'est affichée.</p>
+  </div>
+  {% endunless %}
+
+  <h2>Éditeur du site (Art. 6 III LCEN)</h2>
+  <dl class="fact-grid">
+    <div class="fact-item">
+      <dt class="fact-item__label">Publication / Domaine</dt>
+      <dd class="fact-item__value">{{ cfg.brand }} (<a href="{{ cfg.domain }}">{{ cfg.domain }}</a>)</dd>
+    </div>
+    {% if op.legal_name and op.legal_name != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Éditeur / Entité juridique</dt>
+      <dd class="fact-item__value">{{ op.legal_name }}{% if op.legal_form and op.legal_form != "" %} ({{ op.legal_form }}){% endif %}</dd>
+    </div>
+    {% endif %}
+    {% if op.responsible_person and op.responsible_person != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Directeur de la publication</dt>
+      <dd class="fact-item__value">{{ op.responsible_person }}</dd>
+    </div>
+    {% endif %}
+    {% if op_street != "" or op_postal != "" or op_city != "" or op_country != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Adresse postale</dt>
+      <dd class="fact-item__value">
+        {% if op.street_address and op.street_address != "" %}{{ op.street_address }}<br>{% endif %}
+        {% if op.postal_code and op.postal_code != "" %}{{ op.postal_code }} {% endif %}{% if op.city and op.city != "" %}{{ op.city }}{% endif %}
+        {% if op.country and op.country != "" %}<br>{{ op.country }}{% endif %}
+      </dd>
+    </div>
+    {% endif %}
+    {% if contact_email != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Courriel</dt>
+      <dd class="fact-item__value"><a href="mailto:{{ contact_email }}">{{ contact_email }}</a></dd>
+    </div>
+    {% endif %}
+    {% if contact_phone != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Téléphone</dt>
+      <dd class="fact-item__value">{{ contact_phone }}</dd>
+    </div>
+    {% endif %}
+    {% if op.registration_number and op.registration_number != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Immatriculation (RCS / SIREN)</dt>
+      <dd class="fact-item__value">{{ op.registration_number }}</dd>
+    </div>
+    {% endif %}
+    {% if op.vat_id and op.vat_id != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Numéro de TVA intracommunautaire</dt>
+      <dd class="fact-item__value">{{ op.vat_id }}</dd>
+    </div>
+    {% endif %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Propriété intellectuelle</dt>
+      <dd class="fact-item__value">&copy; {{ cfg.copyright_year }} <a href="{{ cfg.copyright_url }}" rel="noopener">{{ cfg.copyright_holder }}</a></dd>
+    </div>
+  </dl>
+
+  {% if op.hosting_provider and op.hosting_provider != "" %}
+  <h2>Hébergement</h2>
+  <p>Ce site statique est hébergé par {% if op.hosting_url and op.hosting_url != "" %}<a href="{{ op.hosting_url }}" rel="noopener">{{ op.hosting_provider }}</a>{% else %}{{ op.hosting_provider }}{% endif %}. Pour en savoir plus sur les journaux techniques et la protection des données personnelles, consultez la <a href="{{ '/fr/privacy/' | relative_url }}">Politique de confidentialité et cookies</a>.</p>
+  {% endif %}
+
+  <h2>Indépendance éditoriale &amp; responsabilité</h2>
+  <p>SKIMO (<code>https://skimo.info</code>) est une plateforme internationale indépendante dédiée au ski-alpinisme et aux disciplines alpines hivernales connexes. Elle n'est affiliée ni à la Fédération internationale de ski-alpinisme (ISMF) ni à aucune fédération nationale.</p>
+  <p>Les ressources publiées ont une vocation strictement pédagogique et ne remplacent jamais une formation encadrée sur le terrain ni les bulletins officiels d'estimation du risque d'avalanche (BERA). Consultez également les <a href="{{ '/fr/terms/' | relative_url }}">Conditions d'utilisation</a>, la <a href="{{ '/fr/editorial-policy/' | relative_url }}">Charte éditoriale</a> et les <a href="{{ '/fr/photo-credits/' | relative_url }}">Crédits photo &amp; licences</a>.</p>
+{% endif %}

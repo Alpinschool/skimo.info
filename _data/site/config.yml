@@ -17,6 +17,8 @@ social:
   youtube: ""
   mastodon: ""
   github: ""
+  linkedin: ""
+  same_as: [] # Optional verified external profile / knowledge-graph URLs (leave empty until live)
 
 # Search engine verification meta tag placeholders (leave empty until verified)
 verification:
@@ -30,8 +32,20 @@ analytics:
   tracking_id: ""
   script_url: ""
 
-# Operator / legal disclosure fields (leave empty until confirmed)
+# Operator / legal disclosure fields for DE Impressum (§ 5 DDG / § 18 Abs. 2 MStV)
+# and FR Mentions légales (Art. 6 III LCEN). Leave empty until confirmed by the owner.
+# Never fabricate legal names, addresses, register numbers, or responsible persons.
 operator:
   legal_name: ""
+  legal_form: ""
   responsible_person: ""
+  street_address: ""
+  postal_code: ""
+  city: ""
   country: ""
+  email: ""
+  phone: ""
+  registration_number: ""
+  vat_id: ""
+  hosting_provider: "GitHub Pages (GitHub, Inc.)"
+  hosting_url: "https://pages.github.com/"

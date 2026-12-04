@@ -1,0 +1,23 @@
+{% assign c_id = include.id | default: "skimo-editorial" %}{% assign c_lang = include.lang | default: "en" %}{% assign c_obj = site.data.authors.authors | where: "id", c_id | first %}{% assign c_name = c_obj.name | default: "SKIMO Editorial Desk" %}{% assign c_url = "/" | append: c_lang | append: "/blog/author/#" | append: c_id | absolute_url %}{% if c_obj and c_obj.type == "person" %}{
+  "@type": "Person",
+  "@id": {{ c_url | jsonify }},
+  "name": {{ c_name | jsonify }},
+  "url": {{ c_url | jsonify }}{% assign c_job = c_obj.job_title[c_lang] | default: c_obj.job_title.en | default: "" | strip %}{% if c_job != "" %},
+  "jobTitle": {{ c_job | jsonify }}{% endif %}{% assign c_cred = c_obj.credentials | default: "" | strip %}{% if c_cred != "" %},
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "name": {{ c_cred | jsonify }}
+  }{% endif %}{% if c_obj.affiliation and c_obj.affiliation.name and c_obj.affiliation.name != "" %},
+  "affiliation": {
+    "@type": "Organization",
+    "name": {{ c_obj.affiliation.name | jsonify }}{% if c_obj.affiliation.url and c_obj.affiliation.url != "" %},
+    "url": {{ c_obj.affiliation.url | jsonify }}{% endif %}
+  }{% endif %}{% if c_obj.same_as and c_obj.same_as.size > 0 %}{% capture c_same_as %}{% assign first_sa = true %}{% for u in c_obj.same_as %}{% assign u_clean = u | default: "" | strip %}{% if u_clean != "" %}{% unless first_sa %},{% endunless %}{% assign first_sa = false %}{{ u_clean | jsonify }}{% endif %}{% endfor %}{% endcapture %}{% assign c_same_as = c_same_as | strip %}{% if c_same_as != "" %},
+  "sameAs": [{{ c_same_as }}]{% endif %}{% endif %}
+}{% else %}{
+  "@type": "Organization",
+  "@id": {{ c_url | jsonify }},
+  "name": {{ c_name | jsonify }},
+  "url": {{ c_url | jsonify }},
+  "parentOrganization": { "@id": "{{ site.url }}/#organization" }
+}{% endif %}

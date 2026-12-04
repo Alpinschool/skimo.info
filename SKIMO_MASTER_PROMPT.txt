@@ -832,6 +832,8 @@ documentation:
 - Expert review guidelines
 - Privacy policy
 - Terms of use
+- Impressum (DE) and Mentions légales (FR) driven conditionally from verified
+  operator configuration (never fabricating legal or operator data)
 - Contact information
 - Cookie policy (where applicable)
 
@@ -862,20 +864,26 @@ conditions, product test results, or commercial partnerships.
 - Clean redirect management (jekyll-redirect-from)
 
 23.2 Schema.org JSON-LD
-Structured data uses accurate, verified properties across appropriate types:
-- Organization
-- WebSite
-- WebPage
-- Article
-- BlogPosting
+Structured data uses a unified @graph with stable @id references and accurate,
+verified properties across appropriate types:
+- Organization (with conditional sameAs/operator fields rendered only when set
+  and verified Wikidata knowsAbout topics)
+- WebSite (with SearchAction)
+- WebPage (and CollectionPage / AboutPage / ContactPage / SearchResultsPage,
+  with reviewedBy/lastReviewed from front matter and workTranslation /
+  translationOfWork between EN/DE/FR editions)
+- ImageObject (with verified photographer credit, license, and source URLs)
+- Article, BlogPosting, and TechArticle (with citation from front matter
+  references and about linked to verified Wikidata IDs only)
 - BreadcrumbList
-- Person (emitted only for verified real individuals)
-- CollectionPage
-- ItemList
-- Event (emitted only when verified event dates and details exist)
-- Place
-- TouristDestination
-- DefinedTerm
+- Person (emitted only for verified real individuals with type: person)
+- ItemList (for collection and hub directories)
+- SportsEvent (emitted only when verified event dates and location exist)
+- Place (routes linked to parent TouristDestination @id with PropertyValue)
+- TouristDestination (with geo, containedInPlace, and verified Wikidata sameAs)
+- DefinedTermSet and DefinedTerm (with cross-language alternateName and
+  verified Wikidata sameAs where an exact match exists)
+- Dataset (for /{lang}/map-data.json geographic datasets)
 
 23.3 GEO / AEO and AI Discoverability
 Content is structured for clarity for both human readers and answer engines:
@@ -1281,33 +1289,52 @@ Status Vocabulary:
 22. Editorial Trust & Governance Pages
     Status: Implemented but not fully verified
     Paths:  {en,de,fr}/{about,editorial-policy,privacy,terms,contact,
-            photo-credits}.md
+            photo-credits}.md, de/impressum.md, fr/mentions-legales.md,
+            _includes/views/legal-notice.html, _data/site/config.yml
     Notes:  Comprehensive governance policies exist in all three languages,
             including editorial independence, fact-checking, corrections,
             sources, author/review guidelines, privacy/cookies, and terms.
-            Operator legal disclosure fields in _data/site/config.yml remain
-            intentionally blank pending owner confirmation.
+            Dedicated DE Impressum (/de/impressum/) and FR Mentions légales
+            (/fr/mentions-legales/) pages are implemented and linked from DE/FR
+            governance footers and About pages, driven conditionally from
+            _data/site/config.yml operator fields. Operator legal disclosure
+            fields remain intentionally blank pending owner confirmation (no
+            fabricated legal data is displayed).
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
     Status: Partially implemented
-    Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
+    Paths:  _includes/seo.html, _includes/structured-data.html,
+            _includes/schema/{contributor,citations,about}.json,
+            _data/entities/wikidata.yml, _data/authors/authors.yml,
+            sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
             landing/home titles (via seo_title support and duplicate-tagline
-            guard), untruncated <=160-char meta descriptions across all 294
-            pages (including glossary definitions), truthful <lastmod> on all
+            guard), untruncated <=160-char meta descriptions across all pages
+            (including glossary definitions), truthful <lastmod> on all
             6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
             noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
             feeds, origin robots.txt (search/citation Allow + training-crawler
             Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
             and multilingual 404 are implemented and verified via production
-            build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
-            BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
-            WebPage. ItemList, Event (for verified dated events), and Person
-            (for verified individuals) are not yet emitted.
+            build. JSON-LD emits a single validated @graph on all 295 content
+            pages with stable @id nodes for Organization (conditional sameAs /
+            operator fields + verified Wikidata knowsAbout), WebSite,
+            ImageObject (open-license credit/license/source metadata),
+            BreadcrumbList, WebPage/CollectionPage/AboutPage/ContactPage/
+            SearchResultsPage (with reviewedBy/lastReviewed from front matter
+            and workTranslation/translationOfWork across EN/DE/FR),
+            Article/BlogPosting/TechArticle (with citation and verified
+            Wikidata about), TouristDestination, Place (routes linked to parent
+            destination @id with PropertyValue specs), SportsEvent (strictly on
+            confirmed dated Milano Cortina 2026 pages), DefinedTermSet and
+            DefinedTerm, ItemList (27 directories), and Dataset (referencing
+            /{lang}/map-data.json). Person schema is supported for type: person
+            entries in _data/authors/authors.yml; no fabricated Person, social
+            sameAs, or legal operator data is emitted pending owner input.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified

@@ -30,6 +30,18 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Global Schema.org @graph, Verified Entity Linking & DE/FR Legal Notice Pages
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 22 (Editorial Trust and Governance), Part A Section 23.2 (Schema.org JSON-LD), Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Upgraded `_includes/structured-data.html` (with modular `_includes/schema/{contributor,citations,about}.json`) to emit a unified `@graph` with stable `@id` references across all 295 content pages: `Organization` (conditional `sameAs`/`legalName`/`address` rendered only when configured, plus live-verified Wikidata `knowsAbout`), `WebSite`, `ImageObject` (open-license photographer credit, license, and source URLs from `_data/images.yml`), `BreadcrumbList`, and `WebPage`/`CollectionPage`/`AboutPage`/`ContactPage`/`SearchResultsPage` with `reviewedBy`/`lastReviewed` from front matter and `workTranslation`/`translationOfWork` across EN/DE/FR.
+  - Implemented `SportsEvent` strictly for confirmed dated events (`milano-cortina-2026` EN/DE/FR), `TechArticle` for research and equipment references, `ItemList` across 27 directory pages, `DefinedTermSet` and `DefinedTerm` (with deduplicated cross-language `alternateName` and verified Wikidata `sameAs`), `Place` routes linked to parent `TouristDestination` `@id` with `PropertyValue` specs, `Dataset` on `{en,de,fr}/map/` referencing `/{lang}/map-data.json`, and `citation`/`about` linked to live-verified Wikidata entities in `_data/entities/wikidata.yml`.
+  - Added `type: organization` / `type: person` support in `_data/authors/authors.yml` and `_includes/author-card.html` (emitting `Person` only for real verified individuals; zero fabricated persons).
+  - Expanded `_data/site/config.yml` with empty `social.linkedin`, `social.same_as`, and `operator.*` disclosure fields, conditional footer profile links, and dedicated `/de/impressum/` and `/fr/mentions-legales/` pages driven by `_includes/views/legal-notice.html` with zero fabricated legal data.
+- **Reason for change:** Complete the `schema-global-graph`, `schema-types`, and `entity-sameas` deliverables of the 12-month SEO/GEO plan while preserving strict editorial truthfulness.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `_includes/schema/{contributor,citations,about}.json`, `_data/entities/wikidata.yml`, `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/author-card.html`, `_includes/footer.html`, `_includes/views/legal-notice.html`, `de/impressum.md`, `fr/mentions-legales.md`, `_data/navigation/{de,fr}.yml`, `{de,fr}/about.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 
 - **Change type:** Implementation status update

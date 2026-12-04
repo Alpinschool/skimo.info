@@ -1,6 +1,16 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign nav = site.data.navigation[current_lang] | default: site.data.navigation.en %}
+{% assign cfg = site.data.site.config %}
+{% assign s_github = cfg.social.github | default: "" | strip %}
+{% assign s_mastodon = cfg.social.mastodon | default: "" | strip %}
+{% assign s_instagram = cfg.social.instagram | default: "" | strip %}
+{% assign s_youtube = cfg.social.youtube | default: "" | strip %}
+{% assign s_linkedin = cfg.social.linkedin | default: "" | strip %}
+{% assign has_social = false %}
+{% if s_github != "" or s_mastodon != "" or s_instagram != "" or s_youtube != "" or s_linkedin != "" %}
+  {% assign has_social = true %}
+{% endif %}
 
 <footer class="site-footer">
   <div class="wrap footer-top">
@@ -14,6 +24,15 @@
           <a href="{{ lang_item.home_url | relative_url }}" lang="{{ lang_item.code }}" hreflang="{{ lang_item.code }}">{{ lang_item.label }}</a>
         {% endfor %}
       </div>
+      {% if has_social %}
+      <div class="footer-langs" aria-label="{{ t.social_profiles_label | default: 'Official profiles' }}">
+        {% if s_github != "" %}<a href="{{ s_github }}" rel="me noopener">GitHub</a>{% endif %}
+        {% if s_mastodon != "" %}<a href="{{ s_mastodon }}" rel="me noopener">Mastodon</a>{% endif %}
+        {% if s_instagram != "" %}<a href="{{ s_instagram }}" rel="me noopener">Instagram</a>{% endif %}
+        {% if s_youtube != "" %}<a href="{{ s_youtube }}" rel="me noopener">YouTube</a>{% endif %}
+        {% if s_linkedin != "" %}<a href="{{ s_linkedin }}" rel="me noopener">LinkedIn</a>{% endif %}
+      </div>
+      {% endif %}
     </div>
 
     <div class="footer-col">
