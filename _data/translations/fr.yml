@@ -141,6 +141,8 @@ glossary_fr: Français
 glossary_pronunciation: Usage & Précisions
 glossary_related_terms: Termes associés
 glossary_related_articles: Lectures complémentaires
+glossary_expert_review_pending: Relecture par un spécialiste externe en attente
+glossary_expert_review_note: Compilé à partir des référentiels reconnus en nivologie et sécurité alpine par le SKIMO Mountain Safety Desk ; programmé pour une relecture par un spécialiste externe indépendant.
 
 # Route metadata labels
 route_country: Pays

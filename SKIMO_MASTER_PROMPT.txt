@@ -1226,13 +1226,21 @@ Status Vocabulary:
             and high-altitude expedition preparation require expansion.
 
 18. Multilingual Technical Glossary
-    Status: Partially implemented
-    Paths:  _glossary/{en,de,fr}/ (12 terms per language),
-            _layouts/glossary.html, _includes/views/glossary-directory.html,
-            {en,de,fr}/glossary.md
-    Notes:  Functional trilingual glossary with DefinedTerm JSON-LD; can be
-            expanded with additional alpine/winter terms, regional terminology
-            notes, contextual examples, and deeper article cross-links.
+    Status: Implemented but not fully verified
+    Paths:  _glossary/{en,de,fr}/ (40 terms per language; 120 entries total),
+            _layouts/glossary.html, _includes/glossary-autolink.html,
+            _includes/views/glossary-directory.html, {en,de,fr}/glossary.md
+    Notes:  Trilingual glossary expanded from 12 to 40 terms per language
+            (+28 new terms covering EAWS avalanche problems/forecasting,
+            avalanche & glacier rescue, bindings/skins/hardware, SAC &
+            Toponeige difficulty scales, and multi-day/winter-room logistics)
+            with cross-language alternateName equivalents, DefinedTerm +
+            DefinedTermSet JSON-LD, build-time Liquid glossary autolinking
+            (capped at 6 links/page, first-mention only) across content
+            layouts, and client-side search matching alternate names. 19
+            avalanche, glacier-rescue, and difficulty-scale entries carry
+            explicit `expert_review_status: pending_external_review` metadata
+            and UI badges awaiting independent external specialist review.
 
 19. Media, Photography & Community Architecture
     Status: Partially implemented
@@ -1257,8 +1265,8 @@ Status Vocabulary:
     Paths:  search.json, {en,de,fr}/search.json, {en,de,fr}/search.md,
             _includes/search.html, _includes/search-index.json,
             _includes/views/search-page.html, assets/js/search.js
-    Notes:  Client-side multi-facet JSON search verified valid (197 entries
-            across languages: 66 EN, 66 DE, 65 FR) supporting content-type,
+    Notes:  Client-side multi-facet JSON search verified valid (281 entries
+            across languages: 94 EN, 94 DE, 93 FR) supporting content-type,
             continent, classification, difficulty, and alpine-activity facets.
 
 21. Newsletter & Contact Forms
@@ -1305,8 +1313,10 @@ Status Vocabulary:
             Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
             and multilingual 404 are implemented and verified via production
             build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
-            BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
-            WebPage. ItemList, Event (for verified dated events), and Person
+            BlogPosting, TouristDestination, Place, DefinedTerm (with
+            alternateName, termCode, and structured inDefinedTermSet),
+            DefinedTermSet (on glossary hubs), CollectionPage, WebPage.
+            ItemList, Event (for verified dated events), and Person
             (for verified individuals) are not yet emitted.
 
 24. Accessibility, Performance & Privacy

@@ -42,7 +42,7 @@ layout: default
       </div>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% if page.references and page.references.size > 0 %}
       <section class="references-box" aria-labelledby="guide-references">
