@@ -84,32 +84,6 @@ candidates:
       de: Steile Karstmassive mit wachsender grenzüberschreitender Skitouren-Dokumentation; Prüfung von Schneesicherheit und Rettungsstruktur.
       fr: Massifs karstiques escarpés à la documentation croissante ; évaluation de la fiabilité de l'enneigement et des secours.
 
-  - id: cand-sabalan-iran
-    name: Mount Sabalan (Savalan)
-    country: Iran
-    continent: caucasus-west-asia
-    mountain_range: Azerbaijan Volcanic Plateau
-    target_classification: lesser_known
-    stage: source_verification
-    local_languages_needed: [fa, az, en]
-    research_notes:
-      en: 4,811 m stratovolcano in northwestern Iran with documented spring ski ascents; verifying winter road clearance, shelter status, and local Ardabil mountaineering records.
-      de: 4.811 m hoher Stratovulkan im Nordwesten Irans mit dokumentierten Frühjahrsskitouren; Prüfung von Winterzufahrt, Schutzhütten und lokalen Quellen aus Ardabil.
-      fr: Stratovolcan de 4 811 m au nord-ouest de l'Iran avec ascensions printanières à ski documentées ; vérification des accès et refuges locaux.
-
-  - id: cand-aragats-armenia
-    name: Mount Aragats
-    country: Armenia
-    continent: caucasus-west-asia
-    mountain_range: Armenian Highlands
-    target_classification: emerging
-    stage: initial_research
-    local_languages_needed: [hy, ru, en]
-    research_notes:
-      en: Four-summit volcanic massif (4,090 m) with growing spring ski touring documentation; verifying Armenian Alpine Federation sources.
-      de: Viertelgipfel-Vulkanmassiv (4.090 m) mit wachsender Frühjahrsskitouren-Dokumentation; Prüfung lokaler Verbandsquellen.
-      fr: Massif volcanique à quatre sommets (4 090 m) offrant un ski de printemps documenté ; vérification auprès des acteurs locaux.
-
   - id: cand-gulmarg-pir-panjal
     name: Pir Panjal & Zanskar Range
     country: India
