@@ -36,7 +36,7 @@ Each entry must include:
 - **Sections affected:** Part A Section 21 (Newsletter), Part B Section 28.1 (Subsystem 21)
 - **Summary:**
   - Consolidated the three language newsletter URLs into one shared hub at `/newsletter/` (with permanent redirects from `/en/newsletter/`, `/de/newsletter/`, and `/fr/newsletter/`), while keeping independent EN/DE/FR subscription segments on the same page.
-  - Added a build-time Federation News Feed covering world federations and institutions related to ski mountaineering and combinable alpine sports (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, ISF, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
+  - Added a build-time Federation News Feed covering world federations and institutions related to ski mountaineering and combinable alpine sports (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
   - Introduced `_data/federation_feeds.yml`, `scripts/fetch-federation-feeds.py`, generated snapshot `_data/generated/federation_news.yml`, presentation partial `_includes/federation-news.html`, and a CI refresh step in `.github/workflows/jekyll.yml` (daily schedule already present).
   - Stores title/link/date only with an explicit independence disclaimer; portal-only cards cover federations without reliable public RSS.
 - **Reason for change:** User request to surface international federation news in the newsletter section and unify the three identical newsletter URLs into `/newsletter/`.

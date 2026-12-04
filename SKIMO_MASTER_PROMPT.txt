@@ -805,7 +805,7 @@ French supporting:
 - A shared public hub at `/newsletter/` with independent EN/DE/FR subscription
   segments plus public federation news headlines for alpine sports and
   institutions commonly practiced alongside Ski Mountaineering (ISMF, UIAA,
-  UIAA Ice Climbing, FIS, World Climbing, ISF, IFMGA/UIAGM, UIMLA, ICAR/IKAR),
+  UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR),
   refreshed at build time from official RSS/Atom feeds or portal links
 
 The chosen third-party provider or backend architecture is documented before
@@ -1274,7 +1274,7 @@ Status Vocabulary:
             the shared `/newsletter/` hub (with redirects from former
             `/en|/de|/fr/newsletter/` URLs), homepage newsletter block, and a
             build-time Federation News Feed (public RSS/Atom title+link+date
-            snapshots for ISMF/UIAA/UIAA Ice/ISF/IFMGA/UIMLA plus portal links
+            snapshots for ISMF/UIAA/UIAA Ice/IFMGA/UIMLA plus portal links
             for FIS/World Climbing/ICAR) are live. Email delivery remains
             blocked only on connecting live provider credentials/endpoints
             (Listmonk, MailerLite, Buttondown, or Brevo) with double opt-in.

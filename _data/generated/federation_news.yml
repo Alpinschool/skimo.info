@@ -1,4 +1,4 @@
-generated_at: '2026-12-04T11:26:40Z'
+generated_at: '2026-12-04T11:31:45Z'
 generator: scripts/fetch-federation-feeds.py
 disclaimer:
   en: Headlines are fetched from public federation feeds for editorial awareness. SKIMO is independent
@@ -8,9 +8,9 @@ disclaimer:
   fr: Les titres proviennent de flux publics des fédérations, à titre d'information éditoriale. SKIMO
     est indépendant et n'est affilié à aucune de ces organisations.
 stats:
-  sources_total: 9
-  sources_with_items: 6
-  items_total: 20
+  sources_total: 8
+  sources_with_items: 5
+  items_total: 17
 merged:
 - source_id: uiaa-ice
   source_name: UIAA Ice Climbing
@@ -92,24 +92,24 @@ merged:
   url: https://uimla.org/news/uimla-general-assembly-2026-high-tatras-slovakia/
   published_at: '2026-11-08T21:38:31+00:00'
   published_display: '2026-11-08'
-- source_id: isf
-  source_name: ISF
-  title: ISF strengthens mountain-sport connections at UIAA General Assembly
-  url: https://www.skyrunning.com/isf-strengthens-mountain-sport-connections-at-uiaa-general-assembly/
-  published_at: '2026-11-04T14:07:55+00:00'
-  published_display: '2026-11-04'
-- source_id: isf
-  source_name: ISF
-  title: 2027 European Skyrunning Championships to be hosted in the Basque Country, Spain
-  url: https://www.skyrunning.com/2027-european-skyrunning-championships-to-be-hosted-in-the-basque-country-spain/
-  published_at: '2026-10-28T15:03:08+00:00'
-  published_display: '2026-10-28'
-- source_id: isf
-  source_name: ISF
-  title: Dumas and Chernova crowned 2026 VK OPEN World Cup Champions
-  url: https://www.skyrunning.com/dumas-and-chernova-crowned-2026-vk-open-world-cup-champions/
-  published_at: '2026-10-17T18:13:58+00:00'
-  published_display: '2026-10-17'
+- source_id: ifmga
+  source_name: IFMGA / UIAGM
+  title: Digital IFMGA Mountain Guide Licenses
+  url: https://www.ifmga.net/professional-mountain-guide/digital-license
+  published_at: '2026-10-09T13:26:03+00:00'
+  published_display: '2026-10-09'
+- source_id: ifmga
+  source_name: IFMGA / UIAGM
+  title: 52. IFMGA Ski Championships 2027 - Oberstdorf
+  url: https://www.ifmga.net/52-bergfuehrer-meisterschaften
+  published_at: '2026-10-09T09:01:18+00:00'
+  published_display: '2026-10-09'
+- source_id: uimla
+  source_name: UIMLA
+  title: Progress toward new UIMLA affiliations
+  url: https://uimla.org/uimla/uimla-international-visits-progress-toward-new-affiliations/
+  published_at: '2025-12-16T18:34:27+00:00'
+  published_display: '2025-12-16'
 sources:
 - id: ismf
   name: ISMF
@@ -243,34 +243,6 @@ sources:
     fr: Aucun flux RSS public publié actuellement ; consulter World Climbing.
   status: portal_only
   items: []
-- id: isf
-  name: ISF
-  full_name:
-    en: International Skyrunning Federation
-    de: International Skyrunning Federation
-    fr: Fédération internationale de skyrunning
-  discipline:
-    en: Skyrunning
-    de: Skyrunning
-    fr: Skyrunning
-  website: https://www.skyrunning.com/
-  news_url: https://www.skyrunning.com/
-  feed: https://www.skyrunning.com/feed/
-  note: {}
-  status: ok
-  items:
-  - title: ISF strengthens mountain-sport connections at UIAA General Assembly
-    url: https://www.skyrunning.com/isf-strengthens-mountain-sport-connections-at-uiaa-general-assembly/
-    published_at: '2026-11-04T14:07:55+00:00'
-    published_display: '2026-11-04'
-  - title: 2027 European Skyrunning Championships to be hosted in the Basque Country, Spain
-    url: https://www.skyrunning.com/2027-european-skyrunning-championships-to-be-hosted-in-the-basque-country-spain/
-    published_at: '2026-10-28T15:03:08+00:00'
-    published_display: '2026-10-28'
-  - title: Dumas and Chernova crowned 2026 VK OPEN World Cup Champions
-    url: https://www.skyrunning.com/dumas-and-chernova-crowned-2026-vk-open-world-cup-champions/
-    published_at: '2026-10-17T18:13:58+00:00'
-    published_display: '2026-10-17'
 - id: ifmga
   name: IFMGA / UIAGM
   full_name:

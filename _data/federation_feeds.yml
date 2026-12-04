@@ -85,20 +85,6 @@ sources:
       de: Derzeit kein öffentlicher RSS-Feed; aktuelle Meldungen über World Climbing.
       fr: Aucun flux RSS public publié actuellement ; consulter World Climbing.
 
-  - id: isf
-    name: ISF
-    full_name:
-      en: International Skyrunning Federation
-      de: International Skyrunning Federation
-      fr: Fédération internationale de skyrunning
-    discipline:
-      en: Skyrunning
-      de: Skyrunning
-      fr: Skyrunning
-    website: https://www.skyrunning.com/
-    feed: https://www.skyrunning.com/feed/
-    max_items: 3
-
   - id: ifmga
     name: IFMGA / UIAGM
     full_name:

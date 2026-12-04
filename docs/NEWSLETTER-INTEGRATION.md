@@ -66,7 +66,7 @@ Each form sends standard `multipart/form-data` (or HTML form POST when `provider
 
 ## Federation News Feeds on Newsletter Pages
 
-The shared `/newsletter/` hub also displays a curated **Federation News Feed** for alpine sports and institutions commonly practiced alongside ski mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, ISF, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
+The shared `/newsletter/` hub also displays a curated **Federation News Feed** for alpine sports and institutions commonly practiced alongside ski mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
 
 Architecture:
 
