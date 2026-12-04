@@ -5,19 +5,25 @@ title: Mount Damavand
 country: Iran
 region: Northern Iran (Mazandaran)
 range: Central Alborz
-elevation: "ca. 5,609 – 5,671 m (varies by survey)"
+elevation: ca. 5,609 – 5,671 m (varies by survey)
 season: April – May (Spring ski mountaineering)
 difficulty: Advanced (High Altitude)
 huts: Bargah-e Sevom shelter (~4,200 m on South Route; verify winter/spring status locally)
 access: Road access via Haraz Road from Tehran to Polour / Rineh (winter snow closures common)
-hero_image_id: damavand-south-slopes
+hero_image_id: damavand-winter-cone
 gallery_image_ids:
-  - damavand-south-slopes
-  - damavand-summit-crater
-  - damavand-haraz-valley
+- damavand-winter-cone
+- damavand-polour
+- damavand-mazandaran-winter
 summary: Asia's highest stratovolcano and the highest summit in the Middle East—offering vast spring ski-mountaineering slopes shaped by altitude, fierce summit winds, and sulfur vents.
-description: "Structured ski mountaineering destination profile for Mount Damavand (Central Alborz, Iran): altitude, elevation survey range, seasonal window, access, and high-altitude risks."
-last_modified_at: 2026-03-24
+description: 'Structured ski mountaineering destination profile for Mount Damavand (Central Alborz, Iran): altitude, elevation survey range, seasonal window, access, and high-altitude risks.'
+last_modified_at: '2026-12-04'
+order: 10
+continent: Asia
+classification: regional
+classification_label: Regional
+verification_status: Editorial Desk Reviewed
+last_reviewed: '2026-12-04'
 ---
 
 ## Geographic Overview &amp; Elevation Note

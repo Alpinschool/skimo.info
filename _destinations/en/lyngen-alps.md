@@ -5,14 +5,21 @@ title: Lyngen Alps (Lyngsalpene)
 country: Norway
 region: Northern Scandinavia
 range: Lyngen Alps (Troms)
-elevation: "Up to 1,834 m (Jiehkkevárri)"
+elevation: Up to 1,834 m (Jiehkkevárri)
 season: March – May
 difficulty: Intermediate to Advanced
 huts: Valley lodges and coastal cabins (few high-alpine staffed huts)
 access: Flight to Tromsø followed by coastal road and fjord ferries (Breivikeidet–Svensby)
 summary: Arctic sea-to-summit ski mountaineering rising directly above Norwegian fjords, shaped by maritime snowpacks, polar light, and steep coastal couloirs.
-description: "Destination profile for the Lyngen Alps in Arctic Norway: fjord-to-summit ski touring, Varsom avalanche bulletins, spring daylight, and maritime snowpacks."
-last_modified_at: 2026-03-22
+description: 'Destination profile for the Lyngen Alps in Arctic Norway: fjord-to-summit ski touring, Varsom avalanche bulletins, spring daylight, and maritime snowpacks.'
+last_modified_at: '2026-12-04'
+order: 3
+continent: Europe
+classification: regional
+classification_label: Regional
+verification_status: Editorial Desk Reviewed
+last_reviewed: '2026-12-04'
+hero_image_id: lyngen-alps-fjord
 ---
 
 ## Geographic Character

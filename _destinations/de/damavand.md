@@ -5,19 +5,25 @@ title: Damavand
 country: Iran
 region: Nordiran (Mazandaran)
 range: Zentral-Elburs
-elevation: "ca. 5.609 – 5.671 m (je nach Vermessung)"
+elevation: ca. 5.609 – 5.671 m (je nach Vermessung)
 season: April – Mai (Frühjahrs-Skibergsteigen)
 difficulty: Anspruchsvoll (Höhenbergsteigen)
 huts: Schutzunterkunft Bargah-e Sevom (~4.200 m Südroute; aktuellen Zustand vor Ort prüfen)
 access: Haraz-Straße ab Teheran Richtung Polour / Rineh (winterliche Schneesperren häufig)
-hero_image_id: damavand-south-slopes
+hero_image_id: damavand-winter-cone
 gallery_image_ids:
-  - damavand-south-slopes
-  - damavand-summit-crater
-  - damavand-haraz-valley
+- damavand-winter-cone
+- damavand-polour
+- damavand-mazandaran-winter
 summary: Höchster Vulkan Asiens und höchster Gipfel des Nahen Ostens — weitläufige Frühjahrshänge mit ausgeprägten Höhen-, Wind- und Schwefelgas-Anforderungen.
-description: "Strukturiertes Gebietsprofil Damavand (Elburs, Iran): Höhenangaben, Frühjahrssaison, Zugang und spezifische Risiken im Höhenskibergsteigen."
-last_modified_at: 2026-03-24
+description: 'Strukturiertes Gebietsprofil Damavand (Elburs, Iran): Höhenangaben, Frühjahrssaison, Zugang und spezifische Risiken im Höhenskibergsteigen.'
+last_modified_at: '2026-12-04'
+order: 10
+continent: Asien
+classification: regional
+classification_label: Regional
+verification_status: Redaktionell geprüft
+last_reviewed: '2026-12-04'
 ---
 
 ## Geografie &amp; Hinweis zur Gipfelhöhe

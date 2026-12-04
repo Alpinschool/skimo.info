@@ -5,14 +5,21 @@ title: Ötztal & Stubai Alps
 country: Austria / Italy
 region: Eastern Alps
 range: Ötztal & Stubai Alps
-elevation: "Up to 3,768 m (Wildspitze)"
+elevation: Up to 3,768 m (Wildspitze)
 season: February – May
 difficulty: Beginner to Advanced
 huts: Breslauer Hütte, Vernagthütte, Taschachhaus, Amberger Hütte, Franz-Senn-Hütte (confirm opening dates)
 access: Rail via Innsbruck/Ötztal-Bahnhof with regional valley buses into Vent, Obergurgl, and Neustift
 summary: Extensive glaciated high-alpine valleys and an exceptional network of staffed Austrian Alpine Club refuges tailored to classic spring ski mountaineering and multi-day hut circuits.
-description: "Ski mountaineering guide to the Ötztal and Stubai Alps: Wildspitze, spring firn seasons, ÖAV/DAV hut network, public transit access, and safety."
-last_modified_at: 2026-03-22
+description: 'Ski mountaineering guide to the Ötztal and Stubai Alps: Wildspitze, spring firn seasons, ÖAV/DAV hut network, public transit access, and safety.'
+last_modified_at: '2026-12-04'
+order: 2
+continent: Europe
+classification: established
+classification_label: Established
+verification_status: Editorial Desk Reviewed
+last_reviewed: '2026-12-04'
+hero_image_id: oetztal-wildspitze
 ---
 
 ## Geographic Character

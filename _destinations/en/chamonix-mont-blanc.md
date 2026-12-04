@@ -5,14 +5,21 @@ title: Chamonix & Mont Blanc Massif
 country: France / Italy / Switzerland
 region: Western Alps
 range: Mont Blanc Massif
-elevation: "Up to 4,805 m (Mont Blanc)"
+elevation: Up to 4,805 m (Mont Blanc)
 season: January – May
 difficulty: Intermediate to Extreme
 huts: Refuge des Cosmiques, Refuge d'Argentière, Refuge du Couvercle, Rifugio Torino (confirm seasonal staffing)
 access: Rail and motorway access via Chamonix-Mont-Blanc (France) or Courmayeur (Italy)
 summary: Iconic glaciated granite range combining high-alpine lift-assisted approaches, classic glacier tours, steep couloirs, and the western start of the Chamonix–Zermatt Haute Route.
-description: "Structured ski mountaineering destination profile for Chamonix and the Mont Blanc Massif: glaciers, seasonal windows, huts, logistics, and alpine hazards."
-last_modified_at: 2026-03-22
+description: 'Structured ski mountaineering destination profile for Chamonix and the Mont Blanc Massif: glaciers, seasonal windows, huts, logistics, and alpine hazards.'
+last_modified_at: '2026-12-04'
+order: 1
+continent: Europe
+classification: established
+classification_label: Established
+verification_status: Editorial Desk Reviewed
+last_reviewed: '2026-12-04'
+hero_image_id: chamonix-mont-blanc-winter
 ---
 
 ## Geographic Character

@@ -5,18 +5,26 @@ title: Zard-Kuh Massif
 country: Iran
 region: Western Iran (Chaharmahal & Bakhtiari)
 range: Central Zagros
-elevation: "ca. 4,221 m (Kolonchin)"
+elevation: ca. 4,221 m (Kolonchin)
 season: March – April
 difficulty: Intermediate to Advanced
 huts: Valley towns (Chelgerd / Kuhrang); minimal high-altitude winter refuge infrastructure
 access: Road via Shahrekord to Chelgerd (Kuhrang district); winter roads subject to heavy snowfall
-hero_image_id: zard-kuh-panoramic
+hero_image_id: zard-kuh-range
 gallery_image_ids:
-  - zard-kuh-panoramic
-  - zard-kuh-spring-snow
+- zard-kuh-range
+- zard-kuh-from-summit
+- zard-kuh-crest
+- bazoft-snow
 summary: High-snowfall sub-range of the Central Zagros offering expansive spring touring valleys, long limestone ridges above 4,000 m, and deep winter snow accumulation.
-description: "Ski mountaineering destination profile for Zard-Kuh in the Central Zagros Mountains of Iran: elevation, snowfall, seasonal window, access, and planning notes."
-last_modified_at: 2026-03-24
+description: 'Ski mountaineering destination profile for Zard-Kuh in the Central Zagros Mountains of Iran: elevation, snowfall, seasonal window, access, and planning notes.'
+last_modified_at: '2026-12-04'
+order: 12
+continent: Asia
+classification: lesser-known
+classification_label: Lesser-Known
+verification_status: Editorial Desk Reviewed
+last_reviewed: '2026-12-04'
 ---
 
 ## Geographic Overview
