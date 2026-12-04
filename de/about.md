@@ -1,29 +1,31 @@
 ---
 layout: page
 lang: de
-ref: about
-title: Über das Projekt
-lede: Eine Website, um eine kleine Zahl iranischer Berge als Skibergsteigen-Ziele zu lesen und danach eine Reise anzufragen.
-description: Wofür SKI-MO da ist — Skibergsteigen und Skitouren im Iran — und was das Projekt über Bergführer, Genehmigungen oder eine Firma nicht behauptet.
+section: about
+translation_id: about
+title: Über SKIMO
+eyebrow: Vertrauen, Autorität & Redaktionelle Governance
+lede: Eine unabhängige internationale Wissens-, Bildungs-, Forschungs- und Publikationsplattform für Skibergsteigen auf Englisch, Deutsch und Französisch.
 permalink: /de/about/
+description: "Über SKIMO (skimo.info): Mission, Vision, dreisprachige redaktionelle Unabhängigkeit und Qualitätsstandards im Skibergsteigen."
 ---
 
-SKI-MO soll internationalen Skibergsteigern helfen, eine kleine Zahl iranischer Berge genau genug zu verstehen, um zu entscheiden, ob eine Reise das Planen wert ist. Der geografische Rahmen ist der Iran: der Alborz mit Damavand und Alam Kuh, der Zagros mit Zard Kuh und dem Dena-Kamm. Die Arbeit der Website ist Recherche, nüchterne Beschreibung und eine Anfrage. Sie ist kein Skigebiet, kein Laden und keine Nachrichtenredaktion.
+## Mission
 
-## Was das Projekt nicht erfindet
+SKIMO verfolgt das Ziel, eine verlässliche, unabhängige digitale Referenz für das Skibergsteigen aufzubauen. Anders als kommerzielle Skigebietsportale oder werbefinanzierte Produktblogs stehen strukturierte Ausbildung, evidenzbasierte Sicherheit im Gebirge, objektive Materialkunde, sachliche Gebiets- und Routendokumentation sowie sport- und schneewissenschaftliche Einordnung im Mittelpunkt.
 
-Höhen werden mit den Quellen zitiert, die voneinander abweichen. Routengrade, Abfahrtslängen, Preise, Abreisedaten und Bergführerqualifikationen fehlen, bis sie wirklich sind. Auf dieser Seite stehen keine Handelsregisternummer, keine Partnerschaft und keine Zertifizierung, weil nichts davon zur Veröffentlichung vorliegt. Wenn diese Angaben existieren, können sie in der Konfiguration ergänzt werden. Bis dahin ist das Fehlen die genaue Aussage.
+## Vision
 
-## Wie mit den Bergen umgegangen wird
+Winterliche Hochgebirgsräume sind technisch anspruchsvoll und unterliegen spürbaren klimatischen Veränderungen. Unsere Vision ist eine frei zugängliche dreisprachige Wissensarchitektur (Englisch, Deutsch, Französisch), in der Einsteiger fundierte Grundlagen erlernen und erfahrene Skibergsteiger Gebietsprofile, Forschungszusammenfassungen und Fachbegriffe ohne kommerzielle Verzerrung nachschlagen können.
 
-Skibergsteigen ist Reisen in ungesichertem Schnee, mit den Folgen, die das hat. Die Seiten sagen, wenn eine Fotografie kein Winter ist und wenn sie keine Skilinie ist. Platzhalter markieren die Bilder, die noch fehlen, und sie sind als Platzhalter beschriftet.
+## Mehrsprachige Unabhängigkeit
 
-Verantwortliches Reisen, soweit diese Website es wirklich vertritt, ist gewöhnlich: keinen Schneelagebericht veröffentlichen, den man nicht hat, ein geschütztes Tal nicht als offen behandeln, weil eine Website dazu schwieg, hinaustragen, was man hineinträgt, und eine Gruppe nicht bergan drängen, wenn das Wetter schon geantwortet hat. Das Prinzip, nichts zurückzulassen, ist die Grundlage, keine Marke.
+Englisch (`/en/`), Deutsch (`/de/`) und Französisch (`/fr/`) arbeiten als drei eigenständige Redaktionsumgebungen mit jeweils eigenem Journal, eigenen Kategorien und eigenem Veröffentlichungsplan. Artikel können über eine gemeinsame `translation_id` verknüpft werden, wenn echte muttersprachliche Fassungen vorliegen — maschinell übersetzte Platzhalter werden nicht veröffentlicht.
 
-## Sprachen
+## Richtlinien &amp; Rechtliches
 
-Englisch ist die Ausgangssprache. Deutsch ist die zweite, geschrieben für Leserinnen und Leser, die in den Alpen Ski fahren und die Wörter dieser Praxis benutzen: Skitouren, Skibergsteigen, Skihochtouren. Französisch und Niederländisch sind in der Struktur vorgesehen und nicht veröffentlicht.
-
-## Ein Gespräch, keine Kasse
-
-Wenn eine Reise das Reden wert ist, ist die [Anfrage](/de/contact/#inquiry) der Ort. Die Nachricht geht per E-Mail an die Adresse auf der Kontaktseite. Die Website behält keine eigene Kopie.
+- [Redaktions-, Faktenprüfungs-, Korrektur- &amp; Quellenrichtlinie]({{ '/de/editorial-policy/' | relative_url }})
+- [Datenschutz- &amp; Cookie-Richtlinie]({{ '/de/privacy/' | relative_url }})
+- [Nutzungsbedingungen &amp; Rechtlicher Hinweis]({{ '/de/terms/' | relative_url }})
+- [Bildnachweise &amp; Lizenzen]({{ '/de/photo-credits/' | relative_url }})
+- [Kontakt zu SKIMO]({{ '/de/contact/' | relative_url }})

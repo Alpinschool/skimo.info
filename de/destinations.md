@@ -1,24 +1,15 @@
 ---
 layout: page
 lang: de
-ref: destinations
-title: Ziele
-lede: Vier Gebirgsräume im Iran, die diese Website zu beschreiben bereit ist. Jeder hat eine eigene Seite, eigene Fotografien und eigene Grenzen.
-description: Ziele fürs Skibergsteigen im Iran — Damavand, Alam Kuh, Zard Kuh und das Dena-Gebirge — mit Höhen nur dort, wo die Quellen genannt werden können.
-image: /assets/images/destinations/damavand/south-face-polour-1800.webp
-hero_image: damavand-polour
-overlay_header: true
+section: destinations
+translation_id: destinations
+title: Gebiete & Gebirgsregionen
+eyebrow: Bereich E · Alpen, Skandinavien & Iranisches Hochgebirge
+lede: Strukturierte Gebietsprofile für internationale Skibergsteiger-Regionen — mit transparenten Angaben zu Geografie, Höhenlage, Saisonfenstern, Zugang, Hütteninfrastruktur und Risiken.
 permalink: /de/destinations/
-wide: true
+is_collection_page: true
+show_safety_notice: true
+description: "Internationale Skibergsteiger-Gebiete: Alpenregionen, Lyngenalpen und Hochgebirge im Iran (Damavand, Alam-Kuh, Zard-Kuh, Dena) mit strukturierten Profilen."
 ---
 
-Der Alborz und der Zagros sind die beiden Systeme. Darin beginnt diese Website mit vier Zielen, nach denen internationale Skibergsteiger fragen: Damavand, Alam Kuh, Zard Kuh und Dena. Andere Gebirge gibt es. Sie kommen dazu, wenn etwas Genaues zu sagen ist, nicht um eine Speisekarte zu verlängern.
-
-Höhen stehen nur mit dem Widerspruch daneben. Zugangshinweise nennen Korridore, keine Fahrzeiten. Nichts davon ist ein Schneelagebericht.
-
-{% assign featured = site.destinations | where: "lang", page.lang | where: "featured", true | sort: "order" %}
-<ol class="dest-list">
-{% for destination in featured %}
-  {% include destination-card.html destination=destination index=forloop.index0 lang=page.lang %}
-{% endfor %}
-</ol>
+{% include views/destinations-directory.html %}
