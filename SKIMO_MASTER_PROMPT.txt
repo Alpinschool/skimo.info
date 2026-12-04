@@ -1039,9 +1039,10 @@ Status Vocabulary:
            and production Jekyll build. SKIMO_MASTER_PROMPT.txt is excluded via
            _config.yml exclude[] and verified absent from _site/. Production
            build (JEKYLL_ENV=production bundle exec jekyll build
-           --strict_front_matter) passes with zero errors across 304 HTML
+           --strict_front_matter) passes with zero errors across 396 HTML
            pages, 10 XML files, and 8 JSON files; editorial validator passes
-           with 0 errors across 197 content items in 9 collections.
+           with 0 errors across 287 content items in 9 collections (including
+           strict canonical `translation_id` validation on `known_routes`).
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
@@ -1101,19 +1102,31 @@ Status Vocabulary:
            _includes/views/destinations-directory.html,
            _data/discovery/{continents,classifications,categories,backlog,
            featured_rotation}.yml, {en,de,fr}/destinations.md
-   Notes:  Expanded to 17 verified destination profiles per language (51 files
+   Notes:  Expanded to 41 verified destination profiles per language (123 files
            across EN, DE, FR) spanning all 6 continents and 8 macro-regions:
-           Europe (Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
-           Julian Alps, Pirin Mountains), Caucasus & West Asia (Svaneti,
-           Kaçkar Mountains, plus Damavand, Alam Kuh, Zard Kuh, Dena),
-           Central & South Asia (Terskey Ala-Too / Tian Shan), East Asia
-           (Daisetsuzan / Central Hokkaido), North America (Selkirk Mountains /
-           Rogers Pass), South America (Patagonian Andes / Bariloche), Africa
-           (High Atlas / Toubkal), and Oceania (Southern Alps / Aoraki). All 17
-           profiles carry verified WGS84 coordinates, Leaflet minimaps, 6-tier
-           classification, structured field notes, references, alpine_activities,
-           and reciprocal EN/DE/FR hreflang; 14 of 17 carry verified WebP
-           photographs (with clean topo-card fallback for the remaining 3).
+           Europe (5: Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
+           Julian Alps, Pirin Mountains), Caucasus & West Asia (20 across 8
+           countries: Georgia [Svaneti, Kazbegi/Kazbek, Bakhmaro], Russia
+           [Elbrus/Baksan, Krasnaya Polyana/Aibga], Armenia [Aragats],
+           Azerbaijan [Shahdag], Turkey [Kaçkar, Aladağlar, Ararat & Süphan,
+           Erciyes, Palandöken], Iran [Damavand, Alam Kuh, Zard Kuh, Dena,
+           Sabalan, Central Alborz/Dizin-Shemshak], Lebanon [Mount Lebanon /
+           Cedars–Qurnat as Sawda'], Iraq [Halgurd / Kurdistan]), Central &
+           South Asia (11 across 8 countries: Kazakhstan [Ile-Alatau/Almaty,
+           Ridder/Kazakh Altai], Kyrgyzstan [Terskey Ala-Too, Suusamyr Valley],
+           Uzbekistan [Chimgan & Beldersay], Tajikistan [Pamir/Murghob & Vanj],
+           Mongolia [Tavan Bogd/Khüiten], Pakistan [Karakoram/Shimshal &
+           Naltar], India [Gulmarg/Pir Panjal, Manali/Lahaul], Nepal [Mera
+           Peak/Hinku Valley]), East Asia (1: Daisetsuzan/Central Hokkaido),
+           North America (1: Selkirk Mountains/Rogers Pass), South America (1:
+           Patagonian Andes/Bariloche), Africa (1: High Atlas/Toubkal), and
+           Oceania (1: Southern Alps/Aoraki). All 41 profiles carry verified
+           WGS84 coordinates, Leaflet minimaps, 6-tier classification,
+           structured field notes, references, alpine_activities, and
+           reciprocal EN/DE/FR hreflang; 14 of 41 carry verified WebP
+           photographs (with clean topo-card fallback for the remaining 27).
+           Fixed Damavand DE/FR `known_routes` links to canonical
+           `route-damavand-south`.
 
 7. Global Ski Mountaineering Discovery Engine ("Discover Beyond the Famous Peaks")
    Status: Implemented and verified
@@ -1125,8 +1138,10 @@ Status Vocabulary:
            docs/DESTINATION-DISCOVERY.md
    Notes:  Permanent trilingual Discovery Engine hubs, curated homepage
            rotation showcase, 6-tier classification taxonomy, discovery
-           categories, 8-stage international research backlog, and multi-facet
-           destination directory filters are live and verified.
+           categories, 8-stage international research backlog (4 candidates
+           promoted to verified destinations: Sabalan, Aragats, Tavan Bogd,
+           Gulmarg/Pir Panjal; 6 candidates remain in backlog.yml), and
+           multi-facet destination directory filters are live and verified.
 
 8. Wider Alpine & Winter Mountaineering Scope ("The Wider Alpine World" & "Where Disciplines Meet")
    Status: Implemented and verified
@@ -1145,10 +1160,13 @@ Status Vocabulary:
    Status: Partially implemented
    Paths:  _routes/{en,de,fr}/, _layouts/route.html,
            _includes/views/routes-directory.html, {en,de,fr}/routes.md
-   Notes:  Expanded to 7 verified routes per language (21 files: Chamonix–
+   Notes:  Expanded to 13 verified routes per language (39 files: Chamonix–
            Zermatt Haute Route, Mont Buet via Bérard, Wildspitze via
            Mitterkarjoch, Damavand South Reference, Chamonix Cosmiques Arête
-           Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley),
+           Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley,
+           plus 6 Caucasus/West/South Asia routes: Kazbek Gergeti Glacier,
+           Elbrus South Reference, Aragats North Summit, Mount Süphan East
+           Flank, Mount Apharwat Ridge/Gulmarg, and Mera Peak North Glacier),
            with verified WGS84 coordinates, Leaflet minimaps, content_ids,
            destination cross-links, alpine_activities, verification dates, and
            filters. Expandable to additional global routes and verified GPX.
@@ -1157,12 +1175,17 @@ Status Vocabulary:
     Status: Implemented and verified
     Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
             _includes/views/global-map.html, _includes/map-data.json,
-            assets/js/map.js, assets/vendor/leaflet/
+            assets/js/map.js, assets/js/main.js, assets/vendor/leaflet/
     Notes:  Self-hosted Leaflet with OpenStreetMap and OpenTopoMap layers,
-            localized controls, continent/classification/type filters,
-            accessible list fallback, and per-page destination/route minimaps.
-            Verified 24 coordinate-checked map entries (17 destinations + 7
-            routes) per language in /{en,de,fr}/map-data.json.
+            localized controls, continent/classification/type/country/
+            difficulty filters, accessible list fallback, and per-page
+            destination/route minimaps. Verified 54 coordinate-checked map
+            entries (41 destinations + 13 routes) per language in
+            /{en,de,fr}/map-data.json (25 in Caucasus & West Asia, 13 in
+            Central & South Asia). Hardened country/difficulty filter matching
+            in assets/js/map.js and assets/js/main.js to exact/slash-token
+            semantics, added draft guards in _includes/views/global-map.html,
+            and updated global map ledes/subtitles across EN/DE/FR.
 
 11. Learning Center
     Status: Partially implemented
