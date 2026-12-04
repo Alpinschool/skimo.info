@@ -49,7 +49,6 @@
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 0.65rem;
   text-decoration: none;
   color: var(--ink);
   flex-shrink: 0;
@@ -59,17 +58,11 @@
   color: var(--glacier);
 }
 
-.brand-logo {
-  width: 34px;
-  height: 34px;
-  object-fit: contain;
-}
-
 .brand-wordmark {
   font-family: var(--serif);
-  font-size: 1.45rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
   line-height: 1;
 }
 
@@ -268,15 +261,8 @@
   .header-bar {
     gap: 0.45rem;
   }
-  .brand-link {
-    gap: 0.4rem;
-  }
-  .brand-logo {
-    width: 28px;
-    height: 28px;
-  }
   .brand-wordmark {
-    font-size: 1.18rem;
+    font-size: 1.28rem;
   }
   .header-tools {
     gap: 0.28rem;
@@ -397,21 +383,15 @@
 .footer-brand {
   display: flex;
   align-items: center;
-  gap: 0.7rem;
   margin-bottom: 0.9rem;
   color: #ffffff;
 }
 
-.footer-brand img {
-  width: 38px;
-  height: 38px;
-}
-
 .footer-brand span {
   font-family: var(--serif);
-  font-size: 1.45rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
+  font-size: 1.55rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
 }
 
 .footer-desc {
