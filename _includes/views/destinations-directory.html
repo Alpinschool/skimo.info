@@ -2,6 +2,14 @@
 {% assign t = site.data.translations[current_lang] %}
 {% assign items = site.destinations | where: "lang", current_lang | sort: "order" %}
 
+<div class="callout callout--answer" style="margin-top:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+  <div>
+    <p class="callout__title">{{ t.section_map }}</p>
+    <p>{{ t.map_subtitle }}</p>
+  </div>
+  <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/map/?type=destination' | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+</div>
+
 <div data-filter-root>
   <div class="filter-bar">
     <div class="filter-field">
@@ -20,15 +28,15 @@
       </select>
     </div>
     <div class="filter-field">
-      <label for="dest-region">{{ t.route_range }}</label>
-      <select id="dest-region" data-filter-key="region">
+      <label for="dest-range">{{ t.route_range }}</label>
+      <select id="dest-range" data-filter-key="range">
         <option value="all">{{ t.filter_all }}</option>
-        {% assign seen_regions = "" | split: "," %}
+        {% assign seen_ranges = "" | split: "," %}
         {% for d in items %}
-          {% if d.region_group %}
-            {% unless seen_regions contains d.region_group %}
-              {% assign seen_regions = seen_regions | push: d.region_group %}
-              <option value="{{ d.region_group | downcase }}">{{ d.region_group }}</option>
+          {% if d.range %}
+            {% unless seen_ranges contains d.range %}
+              {% assign seen_ranges = seen_ranges | push: d.range %}
+              <option value="{{ d.range | downcase }}">{{ d.range }}</option>
             {% endunless %}
           {% endif %}
         {% endfor %}
@@ -43,13 +51,14 @@
 
   <div class="grid grid--3">
     {% for d in items %}
+    {% assign img_id = d.card_image | default: d.hero_image_id %}
     <article class="card" data-filter-item
       data-country="{{ d.country | downcase | escape }}"
-      data-region="{{ d.region_group | downcase | escape }}"
-      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.country | escape }} {{ d.summary | escape }}">
-      {% if d.card_image %}
+      data-range="{{ d.range | downcase | escape }}"
+      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.region | escape }} {{ d.country | escape }} {{ d.summary | escape }}">
+      {% if img_id %}
         <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          {% include picture.html id=d.card_image sizes="(min-width: 960px) 33vw, 100vw" %}
+          {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
         </a>
       {% else %}
         <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -66,6 +75,9 @@
         <p class="card__excerpt">{{ d.summary }}</p>
         <div class="card__footer">
           <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+          {% if d.latitude and d.longitude %}
+            <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: d.content_id | relative_url }}" style="font-size:0.8rem;color:var(--muted);">{{ t.section_map }}</a>
+          {% endif %}
         </div>
       </div>
     </article>

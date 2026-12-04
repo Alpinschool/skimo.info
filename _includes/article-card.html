@@ -1,13 +1,15 @@
 {% assign post = include.post %}
 {% assign current_lang = post.lang | default: page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
-{% assign cat_obj = site.data.categories[current_lang] | where: "slug", post.category_slug | first %}
-{% assign cat_name = cat_obj.name | default: post.category_name | default: post.category_slug %}
+{% assign cat_slug = post.category_slug | default: post.category %}
+{% assign cat_obj = site.data.categories[current_lang] | where: "slug", cat_slug | first %}
+{% assign cat_name = cat_obj.name | default: post.category_name | default: cat_slug %}
+{% assign img_id = post.card_image | default: post.hero_image_id %}
 
-<article class="card" data-filter-item data-pill="{{ post.category_slug | default: 'all' }}" data-search="{{ post.title | escape }} {{ post.summary | escape }} {{ post.tags | join: ' ' | escape }}">
-  {% if post.card_image %}
+<article class="card" data-filter-item data-pill="{{ cat_slug | default: 'all' }}" data-search="{{ post.title | escape }} {{ post.summary | default: post.subtitle | escape }} {{ post.tags | join: ' ' | escape }}">
+  {% if img_id %}
     <a class="card__media" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
-      {% include picture.html id=post.card_image sizes="(min-width: 960px) 33vw, (min-width: 640px) 50vw, 100vw" %}
+      {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, (min-width: 640px) 50vw, 100vw" %}
     </a>
   {% else %}
     <a class="card__media card__media--topo" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -18,7 +20,7 @@
   <div class="card__body">
     <div class="card__meta">
       {% if cat_name %}
-        <a class="badge" href="{{ '/' | append: current_lang | append: '/blog/category/#' | append: post.category_slug | relative_url }}">{{ cat_name }}</a>
+        <a class="badge" href="{{ '/' | append: current_lang | append: '/blog/category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
       {% endif %}
       {% if post.date %}{% include local-date.html date=post.date lang=current_lang %}{% endif %}
       <span>&middot;</span>
@@ -27,7 +29,7 @@
     <h3 class="card__title">
       <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
     </h3>
-    <p class="card__excerpt">{{ post.summary | default: post.description | strip_html | truncate: 155 }}</p>
+    <p class="card__excerpt">{{ post.summary | default: post.subtitle | default: post.description | strip_html | truncate: 155 }}</p>
     <div class="card__footer">
       <a href="{{ post.url | relative_url }}">{{ t.read_article }} &rarr;</a>
     </div>

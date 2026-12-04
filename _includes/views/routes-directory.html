@@ -2,9 +2,17 @@
 {% assign t = site.data.translations[current_lang] %}
 {% assign items = site.routes | where: "lang", current_lang | sort: "order" %}
 
-<div class="callout callout--safety">
+<div class="callout callout--safety" style="margin-top:0;">
   <p class="callout__title">{{ t.route_disclaimer_title }}</p>
   <p>{{ t.route_disclaimer_body }}</p>
+</div>
+
+<div class="callout callout--answer" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+  <div>
+    <p class="callout__title">{{ t.section_map }}</p>
+    <p>{{ t.map_subtitle }}</p>
+  </div>
+  <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/map/?type=route' | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
 </div>
 
 <div data-filter-root>
@@ -25,18 +33,30 @@
       </select>
     </div>
     <div class="filter-field">
-      <label for="route-diff">{{ t.filter_difficulty }}</label>
-      <select id="route-diff" data-filter-key="difficulty">
+      <label for="route-range">{{ t.route_range }}</label>
+      <select id="route-range" data-filter-key="range">
         <option value="all">{{ t.filter_all }}</option>
-        {% assign seen_d = "" | split: "," %}
+        {% assign seen_r = "" | split: "," %}
         {% for r in items %}
-          {% if r.difficulty %}
-            {% unless seen_d contains r.difficulty %}
-              {% assign seen_d = seen_d | push: r.difficulty %}
-              <option value="{{ r.difficulty | downcase }}">{{ r.difficulty }}</option>
+          {% assign r_range = r.range | default: r.mountain_range %}
+          {% if r_range %}
+            {% unless seen_r contains r_range %}
+              {% assign seen_r = seen_r | push: r_range %}
+              <option value="{{ r_range | downcase }}">{{ r_range }}</option>
             {% endunless %}
           {% endif %}
         {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="route-diff">{{ t.filter_difficulty }}</label>
+      <select id="route-diff" data-filter-key="difficulty">
+        <option value="all">{{ t.filter_all }}</option>
+        <option value="beginner">{{ t.meta_difficulty_beginner }}</option>
+        <option value="intermediate">{{ t.meta_difficulty_intermediate }}</option>
+        <option value="intermediate-advanced">{{ t.meta_difficulty_intermediate_advanced }}</option>
+        <option value="advanced">{{ t.meta_difficulty_advanced }}</option>
+        <option value="extreme">{{ t.meta_difficulty_extreme }}</option>
       </select>
     </div>
     <div class="filter-field">
@@ -48,25 +68,31 @@
 
   <div class="grid grid--2">
     {% for r in items %}
+    {% assign r_range = r.range | default: r.mountain_range %}
+    {% assign r_season = r.season | default: r.recommended_season %}
     <article class="card" data-filter-item
       data-country="{{ r.country | downcase | escape }}"
-      data-difficulty="{{ r.difficulty | downcase | escape }}"
-      data-search="{{ r.title | escape }} {{ r.mountain_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
+      data-range="{{ r_range | downcase | escape }}"
+      data-difficulty="{{ r.difficulty_level | default: r.difficulty | downcase | escape }}"
+      data-search="{{ r.title | escape }} {{ r_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
       <div class="card__body">
         <div class="card__meta">
           <span class="badge">{{ r.country }}</span>
           <span class="badge badge--orange">{{ r.difficulty }}</span>
-          <span>{{ r.mountain_range }}</span>
+          <span>{{ r_range }}</span>
         </div>
         <h3 class="card__title"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
         <p class="card__excerpt">{{ r.summary }}</p>
         <div class="fact-grid" style="margin: 0.75rem 0 1rem;">
           <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ r.elevation }}</span></div>
           <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ r.vertical_gain }}</span></div>
-          <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r.recommended_season }}</span></div>
+          <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r_season }}</span></div>
         </div>
         <div class="card__footer">
           <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+          {% if r.latitude and r.longitude %}
+            <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: r.content_id | relative_url }}" style="font-size:0.8rem;color:var(--muted);">{{ t.section_map }}</a>
+          {% endif %}
         </div>
       </div>
     </article>

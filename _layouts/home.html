@@ -5,7 +5,10 @@ layout: default
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
-{% assign lang_guides = site.guides | where: "lang", current_lang | sort: "order" %}
+{% assign lang_guides = site.guides | where: "lang", current_lang %}
+{% assign lang_research = site.research | where: "lang", current_lang %}
+{% assign lang_equip = site.equipment | where: "lang", current_lang %}
+{% assign editor_pool = lang_posts | concat: lang_guides | concat: lang_research | concat: lang_equip | where: "editor_pick", true %}
 {% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
 
 <section class="home-hero">
@@ -16,6 +19,7 @@ layout: default
       <p class="lede">{{ page.hero_lede }}</p>
       <div class="home-hero__actions">
         <a class="btn btn--accent" href="{{ '/' | append: current_lang | append: '/discover/' | relative_url }}">{{ page.cta_primary }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
         <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary }}</a>
         <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.blog_title }}</a>
       </div>
@@ -46,22 +50,29 @@ layout: default
         {% include article-card.html post=post %}
       {% endfor %}
     </div>
-    <p style="margin-top: 1.5rem;">
+    <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
       <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.all_articles }} &rarr;</a>
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/search/' | relative_url }}">{{ t.search }} &rarr;</a>
     </p>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">{{ t.section_destinations }}</p>
-    <h2>{{ page.destinations_heading | default: t.section_destinations }}</h2>
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.5rem;">
+      <div>
+        <p class="eyebrow">{{ t.section_destinations }} &middot; {{ t.section_map }}</p>
+        <h2 style="margin-bottom:0;">{{ page.destinations_heading | default: t.section_destinations }}</h2>
+      </div>
+      <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+    </div>
     <div class="grid grid--4">
       {% for dest in lang_dests limit: 4 %}
+      {% assign d_img = dest.card_image | default: dest.hero_image_id %}
       <article class="card">
-        {% if dest.card_image %}
+        {% if d_img %}
           <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
-            {% include picture.html id=dest.card_image sizes="(min-width: 960px) 25vw, 50vw" %}
+            {% include picture.html id=d_img sizes="(min-width: 960px) 25vw, 50vw" %}
           </a>
         {% else %}
           <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -78,17 +89,55 @@ layout: default
       </article>
       {% endfor %}
     </div>
-    <p style="margin-top: 1.5rem;">
+    <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
       <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} &rarr;</a>
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a>
     </p>
   </div>
 </section>
 
+{% if editor_pool.size > 0 %}
 <section class="section section--alt">
   <div class="wrap">
-    <div class="callout callout--safety">
-      <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
-      <p>{{ t.safety_disclaimer_body }}</p>
+    <p class="eyebrow">{{ t.editor_picks }}</p>
+    <h2>{{ t.search_featured_heading }}</h2>
+    <div class="grid grid--3">
+      {% for item in editor_pool limit: 3 %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+            {% if item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
+          </div>
+          <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p class="card__excerpt">{{ item.summary | default: item.subtitle | default: item.description | strip_html | truncate: 135 }}</p>
+          <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="section">
+  <div class="wrap">
+    <div class="grid grid--2" style="align-items: start;">
+      <div class="callout callout--safety" style="margin: 0;">
+        <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+        <p>{{ t.safety_disclaimer_body }}</p>
+        <p style="margin-top: 0.9rem;"><a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/community/' | relative_url }}">{{ t.section_community }} &rarr;</a></p>
+      </div>
+      <div class="card">
+        <div class="card__body">
+          <div class="card__meta"><span class="badge">{{ t.newsletter_segment_badge }}</span><span class="badge badge--neutral">Double Opt-In</span></div>
+          <h2 style="margin-top:0.25rem;">{{ t.newsletter_heading }}</h2>
+          <p>{{ t.newsletter_page_lede }}</p>
+          <div style="margin-top:0.75rem;">
+            <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/newsletter/' | relative_url }}">{{ t.section_newsletter }} &rarr;</a>
+          </div>
+        </div>
+      </div>
     </div>
   </div>
 </section>

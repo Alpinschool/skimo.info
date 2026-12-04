@@ -37,23 +37,25 @@ layout: default
   {% include search.html %}
 
   {% if cur_page == 1 and featured_post %}
+    {% assign f_img = featured_post.card_image | default: featured_post.hero_image_id %}
+    {% assign f_cat_slug = featured_post.category_slug | default: featured_post.category %}
     <p class="eyebrow">{{ t.featured_article }}</p>
     <article class="featured-post">
       <div class="featured-post__media">
-        {% if featured_post.card_image %}
-          {% include picture.html id=featured_post.card_image loading="eager" sizes="(min-width: 820px) 50vw, 100vw" %}
+        {% if f_img %}
+          {% include picture.html id=f_img loading="eager" sizes="(min-width: 820px) 50vw, 100vw" %}
         {% endif %}
       </div>
       <div class="featured-post__body">
         <div class="card__meta">
-          {% assign fcat = categories | where: "slug", featured_post.category_slug | first %}
+          {% assign fcat = categories | where: "slug", f_cat_slug | first %}
           {% if fcat %}<span class="badge">{{ fcat.name }}</span>{% endif %}
           {% include local-date.html date=featured_post.date lang=current_lang %}
           <span>&middot;</span>
           {% include reading-time.html content=featured_post.content lang=current_lang %}
         </div>
         <h2><a href="{{ featured_post.url | relative_url }}" style="text-decoration:none;color:inherit;">{{ featured_post.title }}</a></h2>
-        <p>{{ featured_post.summary | default: featured_post.description }}</p>
+        <p>{{ featured_post.summary | default: featured_post.subtitle | default: featured_post.description }}</p>
         <div>
           <a class="btn btn--primary" href="{{ featured_post.url | relative_url }}">{{ t.read_article }} &rarr;</a>
         </div>

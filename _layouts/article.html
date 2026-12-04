@@ -3,8 +3,9 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
-{% assign cat_obj = site.data.categories[current_lang] | where: "slug", page.category_slug | first %}
-{% assign cat_name = cat_obj.name | default: page.category_name | default: page.category_slug %}
+{% assign cat_slug = page.category_slug | default: page.category %}
+{% assign cat_obj = site.data.categories[current_lang] | where: "slug", cat_slug | first %}
+{% assign cat_name = cat_obj.name | default: page.category_name | default: cat_slug %}
 {% assign author_id = page.author | default: "skimo-editorial" %}
 {% assign author_obj = site.data.authors.authors | where: "id", author_id | first %}
 {% assign reviewer_obj = nil %}
@@ -12,10 +13,13 @@ layout: default
   {% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}
 {% endif %}
 {% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+{% assign img_id = page.card_image | default: page.hero_image_id %}
 {% assign img_obj = nil %}
-{% if page.card_image %}
-  {% assign img_obj = site.data.images | where: "id", page.card_image | first %}
+{% if img_id %}
+  {% assign img_obj = site.data.images | where: "id", img_id | first %}
 {% endif %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign show_safety = page.safety_notice | default: page.show_safety_notice %}
 
 {% comment %} Compute language-scoped previous & next posts {% endcomment %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
@@ -40,9 +44,12 @@ layout: default
     <div class="wrap">
       <div class="card__meta">
         {% if cat_name %}
-          <a class="badge" href="{{ base_blog | append: 'category/#' | append: page.category_slug | relative_url }}">{{ cat_name }}</a>
+          <a class="badge" href="{{ base_blog | append: 'category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
         {% endif %}
         <span class="badge badge--neutral">{{ current_lang | upcase }}</span>
+        {% if page.status and page.status != "published" %}
+          <span class="badge badge--orange">{{ page.status | upcase }}</span>
+        {% endif %}
       </div>
       <h1>{{ page.title }}</h1>
       {% if page.subtitle or page.summary %}
@@ -59,10 +66,13 @@ layout: default
         {% if page.date %}
           <span><strong>{{ t.published_on }}:</strong> {% include local-date.html date=page.date lang=current_lang %}</span>
         {% endif %}
-        {% if page.updated %}
-          <span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=page.updated lang=current_lang %}</span>
+        {% if mod_date %}
+          <span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>
         {% endif %}
         <span>{% include reading-time.html content=content lang=current_lang %}</span>
+        {% if page.content_id %}
+          <span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>
+        {% endif %}
       </div>
 
       {% include translation-bar.html %}
@@ -73,7 +83,7 @@ layout: default
     <div class="article-prose" data-toc-content>
       {% if img_obj %}
       <figure class="editorial-figure">
-        {% include picture.html id=page.card_image loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
+        {% include picture.html id=img_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
         <figcaption>
           <span>{% if current_lang == "de" %}{{ img_obj.caption_de }}{% elsif current_lang == "fr" %}{{ img_obj.caption_fr }}{% else %}{{ img_obj.caption_en }}{% endif %}</span>
           <span>{{ t.photo_by }} {{ img_obj.photographer }} (<a href="{{ img_obj.license_url }}" rel="noopener">{{ img_obj.license }}</a>)</span>
@@ -88,7 +98,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.safety_notice %}
+      {% if show_safety %}
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
         <p>{{ t.safety_disclaimer_body }}</p>
@@ -97,11 +107,12 @@ layout: default
 
       {{ content }}
 
-      {% if page.references and page.references.size > 0 %}
+      {% assign refs = page.references | default: page.sources %}
+      {% if refs and refs.size > 0 %}
       <section class="references-box" aria-labelledby="references-heading">
         <h2 id="references-heading">{{ t.references_heading }}</h2>
         <ol>
-          {% for ref in page.references %}
+          {% for ref in refs %}
             <li>
               {% if ref.url %}<a href="{{ ref.url }}" rel="noopener">{{ ref.title }}</a>{% else %}{{ ref.title }}{% endif %}{% if ref.note %} — {{ ref.note }}{% endif %}
             </li>
@@ -158,6 +169,7 @@ layout: default
         <p class="callout__title">{{ t.blog_title }}</p>
         <p style="font-size:0.88rem;">{{ t.editorial_sample_notice }}</p>
         <p style="margin-top:0.65rem;"><a href="{{ base_blog | relative_url }}">{{ t.all_articles }} &rarr;</a></p>
+        <p style="margin-top:0.35rem;"><a href="{{ '/' | append: current_lang | append: '/newsletter/' | relative_url }}">{{ t.section_newsletter }} &rarr;</a></p>
       </div>
     </aside>
   </div>
