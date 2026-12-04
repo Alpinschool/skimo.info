@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 23 (23.1 Technical SEO Standards, 23.3 GEO / AEO and AI Discoverability), Part B Section 28.1 (Subsystem 23)
+- **Summary:**
+  - Updated Part A Section 23.1 and Section 23.3 to codify the owner-approved open-access crawler policy allowing search engine crawlers, AI search/citation bots, user-triggered AI agents, and foundation-model/dataset crawlers.
+  - Updated origin `robots.txt` to explicitly `Allow: /` across search and AI crawlers/agents (`Googlebot`, `Bingbot`, `Applebot`, `DuckDuckBot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`, `DuckAssistBot`, `MistralAI-User`, `Meta-ExternalFetcher`, `YouBot`, `Google-Extended`, `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Applebot-Extended`, `CCBot`, `Amazonbot`, `Meta-ExternalAgent`, `cohere-ai`, `Bytespider`, `AI2Bot`) alongside `User-agent: *` and `Sitemap: https://skimo.info/sitemap.xml`.
+  - Aligned `llms.txt` with a dedicated Crawler & AI Access Policy section and `robots.txt` reference, and documented Cloudflare dashboard verification requirements (Managed `robots.txt`, Block AI bots / AI Crawl Control) in `docs/DEPLOYMENT.md` and Part B Subsystem 23.
+- **Reason for change:** Owner decision (Kaveh Rezaei) on the SEO/GEO AI crawler policy to apply all proposals and open access for all search and AI bots.
+- **Related implementation paths / commits:** `robots.txt`, `llms.txt`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 
 - **Change type:** Implementation status update

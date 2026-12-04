@@ -30,12 +30,20 @@ No fake verification tokens, analytics IDs, or inactive third-party endpoints ar
 - **Privacy-Friendly Analytics:** Set `analytics.provider` (`plausible` or `umami`) and `analytics.domain` in `_data/site/config.yml`, and update `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` before enabling.
 - **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.endpoint` / `newsletter.provider`, read directly by `_includes/views/contact-form.html`) and update privacy disclosures prior to activation.
 
-## 4. Pre-Release QA Checklist
+## 4. Crawler Policy & Cloudflare Edge Alignment
+
+Origin `robots.txt` openly allows all search engine crawlers, AI search/citation bots, user-triggered AI agents, and foundation-model crawlers (aligned with `llms.txt` and `SKIMO_MASTER_PROMPT.txt` Section 23). Because edge-level CDN controls cannot be modified from this repository, the site owner must verify in the **Cloudflare dashboard** that edge settings do not conflict with origin `robots.txt`:
+
+- **Managed `robots.txt`:** Keep disabled (or aligned) so Cloudflare does not prepend `Disallow` rules over the repository's `robots.txt`.
+- **Block AI bots / AI Crawl Control & Bot Fight Mode:** Ensure verified search and AI crawlers/agents are allowed rather than blocked or challenged.
+
+## 5. Pre-Release QA Checklist
 
 Run a production build and verify:
 - Zero Liquid errors or strict front-matter failures.
 - Valid XML across `sitemap.xml`, `sitemap-*.xml`, and `/{en,de,fr}/blog/feed.xml`.
 - Valid JSON across `/search.json`, `/{en,de,fr}/search.json`, and all `<script type="application/ld+json">` blocks.
+- Consistent `robots.txt` (open search & AI crawler access + `Sitemap:` directive) and `llms.txt`.
 - All canonical URLs resolve under `https://skimo.info` and self-reference per language.
 - Every `hreflang` link points to an existing built page.
 - Zero broken internal links or missing local image assets.

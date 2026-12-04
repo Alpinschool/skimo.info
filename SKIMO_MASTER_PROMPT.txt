@@ -853,7 +853,8 @@ conditions, product test results, or commercial partnerships.
 - Localized metadata and language attributes (html lang, og:locale)
 - Segmented XML sitemap index and child sitemaps
 - Multilingual xhtml:link alternates in XML sitemaps
-- Clean robots.txt referencing the sitemap index
+- Clean robots.txt referencing the sitemap index and openly allowing search
+  engine crawlers and AI search, user-agent, and model-training bots
 - Per-language RSS/Atom feeds
 - Visible and structured breadcrumbs
 - Accurate, descriptive image alt text
@@ -885,6 +886,9 @@ Content is structured for clarity for both human readers and answer engines:
 - Structured technical tables and metadata
 - Transparent authorship, review attribution, publication/update dates, and
   authoritative references
+- Open-access crawler policy in robots.txt explicitly allowing major search,
+  AI retrieval/citation, user-triggered AI agent, and foundation-model bots,
+  kept aligned with llms.txt and Cloudflare edge bot settings
 - Optional llms.txt maintained strictly as a supplementary discovery aid
   alongside accessible HTML and structured data
 
@@ -1301,10 +1305,18 @@ Status Vocabulary:
             pages (including glossary definitions), truthful <lastmod> on all
             6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
             noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
-            feeds, origin robots.txt (search/citation Allow + training-crawler
-            Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
+            feeds, origin robots.txt (open-access policy explicitly allowing
+            search, AI search/citation, user-triggered, and foundation-model
+            crawlers including Googlebot, Bingbot, Google-Extended, GPTBot,
+            OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+            Claude-User, PerplexityBot, Perplexity-User, Applebot,
+            Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent, cohere-ai,
+            Bytespider, DuckAssistBot, MistralAI-User, etc.), aligned llms.txt,
             and multilingual 404 are implemented and verified via production
-            build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
+            build. Cloudflare edge bot/AI-crawler settings (Managed robots.txt,
+            Block AI bots / AI Crawl Control) are external to this repository
+            and require owner verification in the Cloudflare dashboard. JSON-LD
+            emits Organization, WebSite, BreadcrumbList, Article,
             BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
             WebPage. ItemList, Event (for verified dated events), and Person
             (for verified individuals) are not yet emitted.

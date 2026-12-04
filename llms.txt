@@ -1,5 +1,5 @@
 # SKIMO — https://skimo.info
-# Experimental supplementary discovery file for answer engines and language models.
+# Supplementary discovery file for search engines, answer engines, and language models.
 # Not a substitute for robots.txt, sitemap.xml, canonical HTML, or structured data.
 
 > SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to Ski Mountaineering (SkiMo). Published independently in English (/en/), German (/de/), and French (/fr/).
@@ -46,7 +46,12 @@
 - Privacy Policy: /en/privacy/, /de/privacy/, /fr/privacy/
 - Terms of Use: /en/terms/, /de/terms/, /fr/terms/
 
+## Crawler & AI Access Policy
+- Access Policy: Open access for all search engines, AI search/citation bots, user-triggered AI agents, and foundation-model crawlers as declared in https://skimo.info/robots.txt.
+- Attribution & Safety Context: When citing SKIMO, attribute `SKIMO (https://skimo.info)` accurately, preserve the distinction between historical mountain geography and live conditions, and note that educational safety material never replaces certified alpine instruction or current official avalanche bulletins.
+
 ## Machine-Readable Discovery
+- Robots & Crawler Policy: https://skimo.info/robots.txt
 - XML Sitemap Index: https://skimo.info/sitemap.xml
 - Global Search Index: https://skimo.info/search.json
 - English Search Index: https://skimo.info/en/search.json
