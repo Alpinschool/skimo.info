@@ -18,7 +18,6 @@ tags:
 - disciplines
 featured: true
 editor_pick: true
-hero_image_id: damavand-mazandaran-winter
 direct_answer: Ski mountaineering (SkiMo) is the mountain discipline of climbing unmaintained snow-covered terrain on skis with climbing skins—and on foot with crampons, ice axe, and rope when terrain steepens or crosses glaciers—in order to ski down the descent.
 related_ids:
 - article-en-ski-mountaineering-vs-ski-touring

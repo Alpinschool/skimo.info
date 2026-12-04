@@ -18,7 +18,6 @@ tags:
 - disciplines
 featured: true
 editor_pick: true
-hero_image_id: damavand-mazandaran-winter
 direct_answer: Le ski-alpinisme (SkiMo) est la discipline de montagne consistant à gravir des terrains enneigés non aménagés à skis munis de peaux de phoque — et à pied avec crampons, piolet et corde sur glacier ou arête — pour en redescendre à skis.
 related_ids:
 - article-fr-ski-alpinisme-et-ski-de-randonnee-differences

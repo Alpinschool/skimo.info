@@ -18,7 +18,6 @@ tags:
 - disziplinen
 featured: true
 editor_pick: true
-hero_image_id: damavand-mazandaran-winter
 direct_answer: Skibergsteigen (SkiMo) ist die alpine Disziplin, bei der verschneite Berge aus eigener Kraft mit Steigfellen auf Skiern — sowie bei Bedarf zu Fuß mit Steigeisen, Pickel und Seil auf Gletschern oder Graten — bestiegen und anschließend im unpräparierten Gelände abgefahren werden.
 related_ids:
 - article-de-skibergsteigen-und-skitourengehen-unterschiede

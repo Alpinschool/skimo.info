@@ -1,0 +1,52 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_dests = site.destinations | where: "lang", current_lang %}
+{% assign lang_routes = site.routes | where: "lang", current_lang %}
+{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
+
+<div class="hero-global-card" role="region" aria-label="{{ t.discovery_home_eyebrow }}">
+  <svg class="hero-global-card__topo" viewBox="0 0 540 310" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="skimoRidgeGrad" x1="0" y1="0" x2="540" y2="310" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
+        <stop offset="100%" stop-color="#f97316" stop-opacity="0.16"/>
+      </linearGradient>
+    </defs>
+    <path d="M-10 250 C 70 215, 130 165, 200 185 C 270 205, 340 120, 420 140 C 480 155, 515 110, 560 95 L 560 320 L -10 320 Z" fill="url(#skimoRidgeGrad)"/>
+    <path d="M-10 220 C 65 185, 125 130, 195 152 C 265 174, 335 88, 415 110 C 475 126, 510 78, 560 65" stroke="rgba(255,255,255,0.22)" stroke-width="1.3"/>
+    <path d="M-10 190 C 60 158, 120 105, 190 128 C 260 150, 330 62, 410 86 C 470 104, 510 58, 560 44" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+    <path d="M-10 278 C 80 248, 145 208, 215 224 C 285 240, 355 168, 435 184 C 490 195, 520 155, 560 142" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+    <circle cx="112" cy="176" r="4.5" fill="#38bdf8"/>
+    <circle cx="218" cy="148" r="4.5" fill="#f97316"/>
+    <circle cx="312" cy="116" r="4.5" fill="#38bdf8"/>
+    <circle cx="394" cy="134" r="4.5" fill="#f97316"/>
+    <circle cx="468" cy="96" r="4.5" fill="#38bdf8"/>
+    <line x1="112" y1="176" x2="218" y2="148" stroke="rgba(255,255,255,0.25)" stroke-dasharray="3 4"/>
+    <line x1="218" y1="148" x2="312" y2="116" stroke="rgba(255,255,255,0.25)" stroke-dasharray="3 4"/>
+    <line x1="312" y1="116" x2="394" y2="134" stroke="rgba(255,255,255,0.25)" stroke-dasharray="3 4"/>
+    <line x1="394" y1="134" x2="468" y2="96" stroke="rgba(255,255,255,0.25)" stroke-dasharray="3 4"/>
+  </svg>
+  <div class="hero-global-card__content">
+    <p class="hero-global-card__eyebrow">{{ t.discovery_home_eyebrow }}</p>
+    <div class="hero-global-card__stats">
+      <div>
+        <strong class="tabular">{{ lang_dests.size }}</strong>
+        <span>{{ t.section_destinations }}</span>
+      </div>
+      <div>
+        <strong class="tabular">6</strong>
+        <span>{{ t.discovery_hero_stat_continents }}</span>
+      </div>
+      <div>
+        <strong class="tabular">{{ lang_routes.size }}</strong>
+        <span>{{ t.section_routes }}</span>
+      </div>
+    </div>
+    <p class="hero-global-card__note">{{ t.discovery_hero_stat_neutral }}</p>
+    <div class="hero-global-card__links">
+      <a class="btn btn--accent btn--sm" href="{{ discovery_url | relative_url }}">{{ t.section_discovery_engine }} &rarr;</a>
+      <a class="btn btn--ghost-light btn--sm" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+    </div>
+  </div>
+</div>
