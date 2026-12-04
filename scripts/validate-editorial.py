@@ -109,6 +109,23 @@ def main() -> int:
     seen_ids = {}
     records = []
 
+    # Blog category taxonomy (used for /blog/category/#<slug> fragment targets)
+    category_slugs_by_lang: dict[str, set[str]] = {lang: set() for lang in VALID_LANGS}
+    for lang in VALID_LANGS:
+        cat_path = ROOT / "_data" / "categories" / f"{lang}.yml"
+        if not cat_path.exists():
+            errors.append(f"_data/categories/{lang}.yml: missing category taxonomy")
+            continue
+        try:
+            cat_data = yaml.safe_load(cat_path.read_text(encoding="utf-8")) or []
+        except Exception as exc:
+            errors.append(f"_data/categories/{lang}.yml: YAML_ERROR: {exc}")
+            continue
+        if isinstance(cat_data, list):
+            for item in cat_data:
+                if isinstance(item, dict) and item.get("slug"):
+                    category_slugs_by_lang[lang].add(str(item["slug"]))
+
     # 1. Validate all published collections
     for coll in COLLECTIONS:
         coll_dir = ROOT / coll
@@ -155,6 +172,17 @@ def main() -> int:
 
             if not fm.get("last_modified_at"):
                 errors.append(f"{rel}: missing last_modified_at")
+
+            if coll == "_posts" and lang in VALID_LANGS:
+                cat_slug = fm.get("category_slug") or fm.get("category")
+                allowed = category_slugs_by_lang.get(lang) or set()
+                if not cat_slug:
+                    errors.append(f"{rel}: blog post missing category / category_slug")
+                elif allowed and cat_slug not in allowed:
+                    errors.append(
+                        f"{rel}: category '{cat_slug}' is not a valid slug in "
+                        f"_data/categories/{lang}.yml (would break /{lang}/blog/category/#{cat_slug})"
+                    )
 
             if author not in valid_authors:
                 errors.append(f"{rel}: unknown author '{author}'")
@@ -275,7 +303,7 @@ def main() -> int:
                 errors.append(f"{rel}: draft must have status 'draft' or 'review'")
 
     # 4. Scan repository text files for forbidden domain strings
-    skip_dirs = {".git", "_site", "vendor", ".bundle", "node_modules"}
+    skip_dirs = {".git", "_site", "vendor", ".bundle", "node_modules", "__pycache__"}
     skip_policy_docs = {
         "SKIMO_MASTER_PROMPT.txt",
         "docs/MASTER_PROMPT_CHANGELOG.md",
@@ -288,7 +316,18 @@ def main() -> int:
             continue
         if path.relative_to(ROOT).as_posix() in skip_policy_docs:
             continue
-        if path.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".ico", ".woff2", ".pdf"}:
+        if path.suffix.lower() in {
+            ".jpg",
+            ".jpeg",
+            ".png",
+            ".webp",
+            ".gif",
+            ".ico",
+            ".woff2",
+            ".pdf",
+            ".pyc",
+            ".pyo",
+        }:
             continue
         try:
             content = path.read_text(encoding="utf-8", errors="ignore").lower()

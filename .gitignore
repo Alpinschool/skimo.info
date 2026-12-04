@@ -6,3 +6,6 @@ _site
 .bundle
 *.gem
 .DS_Store
+
+__pycache__/
+*.py[cod]

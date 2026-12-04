@@ -946,6 +946,10 @@ Engineering standards:
   data files (_data/), and SCSS design tokens (_sass/_tokens.scss).
 - Maintainable, accessible, strictly validated builds
   (JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter).
+- Local-first validation is the primary development and quality-control
+  mechanism (scripts/validate_project.py, reusing scripts/validate-editorial.py).
+  GitHub Actions remains an optional remote verification and deployment
+  mechanism; routine content editing must not depend on Actions.
 
 
 --------------------------------------------------------------------------------
@@ -973,10 +977,22 @@ Engineering standards:
 
 27.1 Build and Deployment Process
 - Deployed via GitHub Pages using .github/workflows/jekyll.yml (GitHub Actions
-  Pages workflow on push to main and manual workflow_dispatch) with
-  JEKYLL_ENV=production.
-- Documentation for local preview, production build validation, DNS/HTTPS
-  configuration, and integration activation is maintained in docs/DEPLOYMENT.md.
+  Pages workflow on push to main, pull_request validation without deploy,
+  hourly schedule for federation feed / future-dated content refresh, and
+  manual workflow_dispatch) with JEKYLL_ENV=production.
+- Local-first quality gate: python scripts/validate_project.py (standard) and
+  python scripts/validate_project.py --full (extended). Documentation for
+  local preview, validation modes, production builds, DNS/HTTPS, GitHub Free
+  considerations, and integration activation is maintained in
+  docs/DEPLOYMENT.md and docs/LOCAL-DEVELOPMENT.md.
+- Optional local git safety review via scripts/git_safety_check.py (manual or
+  optional pre-commit hook; never blocks ordinary commits unexpectedly; never
+  auto-commits or auto-pushes).
+- GitHub Free compatibility principle: while the repository remains public,
+  standard GitHub-hosted Actions and GitHub Pages are usable without paid
+  runners or paid Pages plans. No paid CI provider is mandatory. If the
+  repository becomes private, Actions minute limits apply and local validation
+  plus workflow_dispatch should be preferred over high-frequency schedules.
 
 27.2 Quality Assurance Scope
 Pre-release and post-change verification covers all 18 operational areas:
@@ -1030,18 +1046,27 @@ Status Vocabulary:
 28.1 Subsystem Status Matrix
 
 1. Core Jekyll & GitHub Pages Architecture
-   Status: Implemented and verified
+   Status: Implemented but not fully verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
            .github/workflows/jekyll.yml, scripts/validate-editorial.py,
-           docs/DEPLOYMENT.md
-   Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
-           Pages workflow runs editorial validation (scripts/validate-editorial.py)
-           and production Jekyll build. SKIMO_MASTER_PROMPT.txt is excluded via
-           _config.yml exclude[] and verified absent from _site/. Production
-           build (JEKYLL_ENV=production bundle exec jekyll build
-           --strict_front_matter) passes with zero errors across 304 HTML
-           pages, 10 XML files, and 8 JSON files; editorial validator passes
-           with 0 errors across 197 content items in 9 collections.
+           scripts/validate_project.py, scripts/git_safety_check.py,
+           scripts/test_validate_project.py, docs/DEPLOYMENT.md,
+           docs/LOCAL-DEVELOPMENT.md
+   Notes:  Uses github-pages gem and jekyll-redirect-from only. Local-first
+           validation orchestrator (scripts/validate_project.py), optional
+           working-tree safety script (scripts/git_safety_check.py),
+           regression tests (scripts/test_validate_project.py), and
+           docs/LOCAL-DEVELOPMENT.md are committed and locally exercised.
+           Status remains Implemented but not fully verified until a clean
+           clone and a remote GitHub Actions run confirm the suite. Existing
+           Pages workflow remains optional remote verification + deploy
+           (editorial validate, federation feed refresh in CI only,
+           production Jekyll build; PR builds do not deploy). Least-privilege
+           permissions grant pages/id-token write only off pull_request;
+           production deploy concurrency preserved. Hourly schedule remains
+           cron "0 * * * *". SKIMO_MASTER_PROMPT.txt is excluded via
+           _config.yml exclude[]. Editorial validator covers 197 content
+           items across 9 collections.
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified

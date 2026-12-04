@@ -1,3 +1,20 @@
+# SKIMO — GitHub Pages build & deploy
+#
+# Local-first policy:
+#   Primary quality gate for day-to-day work is:
+#     python scripts/validate_project.py
+#     python scripts/validate_project.py --full
+#   This workflow remains the optional remote verification + production
+#   deployment mechanism. Routine content editing must not depend on it.
+#
+# GitHub Free / public repository notes:
+#   This repository is public. Standard GitHub-hosted Actions minutes for
+#   public repositories are not billed like private-repo Actions usage.
+#   Keep runners on ubuntu-latest (no paid/larger runners).
+#   The hourly schedule refreshes federation headlines on /feed/ and publishes
+#   any future-dated content (future: false) within about one hour. Prefer
+#   workflow_dispatch for ad-hoc rebuilds when schedule frequency is reduced.
+#
 name: Build and Deploy SKIMO to GitHub Pages
 
 on:
@@ -11,37 +28,53 @@ on:
     - cron: "0 * * * *"
   workflow_dispatch:
 
+# Least privilege at workflow level; jobs grant what they need.
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
-  cancel-in-progress: false
+  # Preserve in-flight production deploys; cancel superseded PR validation runs.
+  group: pages-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'production' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Deployment-grade permissions only when this job will upload a Pages artifact.
+      # Pull requests validate without publishing and must not receive write tokens.
+      pages: ${{ github.event_name != 'pull_request' && 'write' || 'none' }}
+      id-token: ${{ github.event_name != 'pull_request' && 'write' || 'none' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
       - name: Install PyYAML for editorial validation
         run: python3 -m pip install --quiet pyyaml
+
       - name: Run SKIMO Editorial & Metadata Validation
+        # Remote safety net — full local suite is scripts/validate_project.py
         run: python3 scripts/validate-editorial.py
+
       - name: Refresh federation news feeds
-        # Public RSS/Atom snapshots for the newsletter pages. Non-fatal on
+        # Public RSS/Atom snapshots for the newsletter/feed hub. Non-fatal on
         # individual source failures; committed fallback YAML keeps builds green.
+        # Note: local `scripts/validate_project.py` does not refresh feeds; CI does.
         run: python3 scripts/fetch-federation-feeds.py
         continue-on-error: true
+
       - name: Setup Pages
         id: pages
+        # Only needed for production artifact/deploy path (not PR validation).
+        if: github.event_name != 'pull_request'
         uses: actions/configure-pages@v5
+
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
         env:
@@ -49,7 +82,9 @@ jobs:
         with:
           source: ./
           destination: ./_site
+
       - name: Upload artifact
+        # Deploy artifacts are production-only; PRs validate build without publishing.
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
 
@@ -60,6 +95,9 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      pages: write
+      id-token: write
     steps:
       - name: Deploy to GitHub Pages
         id: deployment

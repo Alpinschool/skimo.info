@@ -9,7 +9,7 @@ description: Eigenständiger deutschsprachiger Fachartikel zur Planung von Skito
 date: 2026-01-14
 last_modified_at: 2026-02-27
 author: alpine-geography-desk
-category: reisen
+category: ziele
 tags:
 - alpen
 - huetten

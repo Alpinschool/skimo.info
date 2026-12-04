@@ -11,7 +11,7 @@ date: 2026-01-25
 last_modified_at: 2026-03-08
 author: alpine-geography-desk
 reviewer: safety-review-desk
-category: gebiete
+category: ziele
 tags:
 - iran
 - elburs

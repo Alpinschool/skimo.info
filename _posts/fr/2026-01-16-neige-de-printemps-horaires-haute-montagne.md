@@ -10,7 +10,7 @@ date: 2026-01-16
 last_modified_at: 2026-02-28
 author: science-desk
 reviewer: safety-review-desk
-category: sciences
+category: entrainement-science
 tags:
 - neige-de-printemps
 - regel-nocturne
