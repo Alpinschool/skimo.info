@@ -6,7 +6,7 @@ status: published
 translation_id: dest-terskey-ala-too
 title: Terskey Ala-Too (Jyrgalan & Karakol, Tian Shan)
 local_name: Тескей Ала-Тоо / Жыргалаң
-description: 'Profil ski-alpinisme du Terskey Ala-Too (Kirghizistan) : neige continentale du Tian Shan à Jyrgalan et Karakol, guides UIAGM/KMGA et gestion des couches fragiles.'
+description: "Profil ski-alpinisme du Terskey Ala-Too (Kirghizistan) : neige du Tian Shan à Jyrgalan et Karakol, guides UIAGM/KMGA et gestion des couches fragiles."
 summary: Vallées continentales froides du Tian Shan à l'est du lac Issyk-Koul, offrant des départs à 2 300 m depuis Jyrgalan, de vastes combes et des guides locaux membres de l'UIAGM.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

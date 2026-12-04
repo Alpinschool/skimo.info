@@ -6,7 +6,7 @@ status: published
 translation_id: article-essential-equipment
 title: Essential Ski Mountaineering Equipment
 subtitle: A structured, system-based overview of the gear every ski mountaineer needs—without fabricated weights or commercial hype.
-description: 'Complete system guide to essential ski mountaineering gear: touring skis, pin bindings, boots, climbing skins, avalanche rescue kit, alpine hardware, and layering.'
+description: "Complete guide to essential ski mountaineering gear: touring skis, pin bindings, boots, skins, avalanche rescue kit, alpine hardware, and layering."
 date: 2026-02-25
 last_modified_at: 2026-03-19
 author: skimo-editorial

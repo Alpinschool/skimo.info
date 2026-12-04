@@ -6,6 +6,7 @@ section: home
 translation_id: home
 title: SKIMO — Plateforme internationale de ski-alpinisme
 permalink: /fr/
+last_modified_at: 2026-12-04
 eyebrow: Plateforme internationale de ski-alpinisme · Édition française
 hero_title: Découvrez le monde du ski-alpinisme
 hero_lede: >-
@@ -18,9 +19,8 @@ cta_secondary: Sécurité en montagne
 hero_image: alpine-skimo-hero
 destinations_heading: Massifs & destinations à explorer
 description: >-
-  Découvrez le monde du ski-alpinisme sur SKIMO : grands massifs et destinations
-  méconnues sur six continents, itinéraires, sécurité avalanche, équipement,
-  science et journal francophone indépendant.
+  Le ski-alpinisme mondial sur SKIMO : massifs sur six continents, itinéraires,
+  sécurité avalanche, équipement, science et journal francophone indépendant.
 ---
 
 <section aria-labelledby="pillars-heading-fr">

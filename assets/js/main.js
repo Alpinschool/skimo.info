@@ -123,14 +123,29 @@
   // 6. Photography Lightbox
   var lightbox = document.querySelector("[data-lightbox]");
   if (lightbox && typeof lightbox.showModal === "function") {
-    var lbImg = lightbox.querySelector("[data-lightbox-img]");
+    var lbMedia = lightbox.querySelector("[data-lightbox-media]");
     var lbCap = lightbox.querySelector("[data-lightbox-caption]");
     var lbClose = lightbox.querySelector("[data-lightbox-close]");
     document.querySelectorAll("[data-lightbox-src]").forEach(function (trigger) {
       trigger.addEventListener("click", function () {
-        if (lbImg) {
+        if (lbMedia) {
+          var lbImg = lbMedia.querySelector("img");
+          if (!lbImg) {
+            lbImg = document.createElement("img");
+            lbImg.decoding = "async";
+            lbMedia.appendChild(lbImg);
+          }
           lbImg.src = trigger.getAttribute("data-lightbox-src");
           lbImg.alt = trigger.getAttribute("data-lightbox-alt") || "";
+          var w = trigger.getAttribute("data-lightbox-width");
+          var h = trigger.getAttribute("data-lightbox-height");
+          if (w && h) {
+            lbImg.setAttribute("width", w);
+            lbImg.setAttribute("height", h);
+          } else {
+            lbImg.removeAttribute("width");
+            lbImg.removeAttribute("height");
+          }
         }
         if (lbCap) {
           lbCap.textContent = trigger.getAttribute("data-lightbox-caption") || "";
@@ -143,12 +158,17 @@
         lightbox.close();
       });
     }
-    if (lbImg) {
-      lightbox.addEventListener("close", function () {
-        lbImg.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E";
+    lightbox.addEventListener("close", function () {
+      if (!lbMedia) return;
+      var lbImg = lbMedia.querySelector("img");
+      if (lbImg) {
+        lbImg.removeAttribute("src");
         lbImg.alt = "";
-      });
-    }
+        lbImg.removeAttribute("width");
+        lbImg.removeAttribute("height");
+      }
+      if (lbCap) lbCap.textContent = "";
+    });
   }
 
   // 7. Generic multi-facet client-side filtering (Destinations, Discovery Engine, Routes, Equipment, Glossary)

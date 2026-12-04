@@ -6,7 +6,7 @@ status: published
 translation_id: article-what-is-skimo
 title: What Is Ski Mountaineering?
 subtitle: Definition, alpine roots, core skills, and how modern SkiMo connects mountaineering with winter descent.
-description: A clear, evidence-based introduction to Ski Mountaineering (SkiMo)—covering what it is, where it originated, required skills, and how it differs from resort skiing.
+description: "Clear, evidence-based introduction to Ski Mountaineering (SkiMo): what it is, origins, core skills, and how it differs from resort skiing."
 date: 2026-03-10
 last_modified_at: 2026-03-28
 author: skimo-editorial

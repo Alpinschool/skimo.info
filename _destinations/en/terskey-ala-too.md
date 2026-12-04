@@ -6,7 +6,7 @@ status: published
 translation_id: dest-terskey-ala-too
 title: Terskey Ala-Too (Jyrgalan & Karakol, Tian Shan)
 local_name: Тескей Ала-Тоо / Жыргалаң
-description: 'Ski mountaineering profile for Kyrgyzstan''s Terskey Ala-Too (Jyrgalan & Karakol): continental Tian Shan snowpack, KMGA/IFMGA guides, yurt camps, and persistent-slab safety.'
+description: "Ski mountaineering profile for Kyrgyzstan's Terskey Ala-Too (Jyrgalan & Karakol): Tian Shan snowpack, KMGA/IFMGA guides, yurt camps, and avalanche safety."
 summary: Cold, dry continental Tian Shan valleys east of Lake Issyk-Kul combining accessible 2,300 m village starts in Jyrgalan with open alpine bowls and KMGA/IFMGA-trained local guides.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

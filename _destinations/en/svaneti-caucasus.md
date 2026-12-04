@@ -6,7 +6,7 @@ status: published
 translation_id: dest-svaneti-caucasus
 title: Svaneti & Greater Caucasus (Mestia – Ushguli)
 local_name: სვანეთი (Svaneti)
-description: 'Ski mountaineering profile for Upper Svaneti, Georgia: Greater Caucasus terrain around Mestia, Mazeri, and Ushguli, GMGA/IFMGA guiding, snowpack character, and safety context.'
+description: "Ski mountaineering profile for Upper Svaneti, Georgia: Greater Caucasus terrain around Mestia, Mazeri, and Ushguli, GMGA/IFMGA guiding, and safety context."
 summary: High-relief Greater Caucasus valleys anchored by Mestia and Ushguli, combining deep Black Sea snowpacks, gladed birch bowls, and dramatic 4,000–5,000 m glaciated skylines.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

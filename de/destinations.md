@@ -9,7 +9,7 @@ lede: Strukturierte Gebietsprofile auf sechs Kontinenten — von klassischen Alp
 permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Weltweite Skibergsteiger-Gebiete in Europa, Nord- und Südamerika, Asien, Kaukasus, Afrika und Ozeanien — von etablierten Alpenzentren bis zu wenig bekannten Gebirgen."
+description: "Weltweite Skibergsteiger-Gebiete in Europa, Amerika, Asien, Kaukasus, Afrika und Ozeanien — von etablierten Alpenzentren bis zu wenig bekannten Gebirgen."
 ---
 
 {% include views/destinations-directory.html %}

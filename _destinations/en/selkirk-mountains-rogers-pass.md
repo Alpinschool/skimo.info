@@ -6,7 +6,7 @@ status: published
 translation_id: dest-selkirk-rogers-pass
 title: Selkirk Mountains — Rogers Pass
 local_name: Rogers Pass / Glacier National Park of Canada
-description: 'Ski mountaineering profile for Rogers Pass and the Selkirk Mountains, Canada: interior snowpack, Parks Canada Winter Permit System, ACC huts, and Avalanche Canada bulletins.'
+description: "Ski mountaineering profile for Rogers Pass and the Selkirk Mountains, Canada: interior snowpack, Parks Canada Winter Permits, ACC huts, and avalanche info."
 summary: North America's benchmark interior-snowpack ski mountaineering corridor in British Columbia, pairing deep Columbia Mountain storms, glaciated alpine terrain, and mandatory Parks Canada winter permits.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

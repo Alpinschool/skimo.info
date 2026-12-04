@@ -12,6 +12,7 @@ term_en: Couloir
 term_de: Couloir / Steilrinne
 term_fr: Couloir
 definition: A steep, narrow snow- or ice-filled gully bounded by rock walls on a mountainside, often climbed on foot in crampons and descended on skis in steep ski mountaineering.
+description: "Couloir in ski mountaineering: a steep, narrow snow- or ice-filled gully framed by rock walls, often climbed in crampons and descended on skis."
 usage_notes: Borrowed from French ("corridor"). Couloirs frequently concentrate wind-drifted snow, slough, and rockfall, magnifying terrain-trap consequences.
 related_terms:
 - bootpack

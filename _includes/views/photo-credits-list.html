@@ -20,6 +20,8 @@
       <button type="button" class="gallery-btn"
         data-lightbox-src="{{ img.src | relative_url }}"
         data-lightbox-alt="{{ alt | escape }}"
+        data-lightbox-width="{{ img.width }}"
+        data-lightbox-height="{{ img.height }}"
         data-lightbox-caption="{{ cap | escape }} — {{ t.photo_by }} {{ img.photographer }} ({{ img.license }})">
         {% include picture.html id=img.id sizes="(min-width: 900px) 340px, 100vw" %}
       </button>

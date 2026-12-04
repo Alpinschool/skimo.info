@@ -7,7 +7,7 @@ title: Communauté, contributions & architecture d'évolution
 eyebrow: Écosystème éditorial ouvert & ressources pédagogiques
 lede: Comment les pratiquants, chercheurs et professionnels de la montagne contribuent à SKIMO — avec notre architecture transparente pour les futurs annuaires, cours et fiches imprimables.
 permalink: /fr/community/
-description: Voies de contribution à SKIMO, liste de contrôle imprimable avant sortie et architecture évolutive pour les guides certifiés, clubs, entretiens d'experts, fabricants et parcours pédagogiques.
+description: "Contributions à SKIMO, liste de contrôle imprimable avant sortie et feuille de route pour guides certifiés, clubs, entretiens, fabricants et formations."
 ---
 
 <p>SKIMO repose sur une architecture statique durable fondée sur des standards ouverts. Plutôt que de simuler des comptes utilisateurs, des réservations ou des annuaires non vérifiés, chaque module d'extension suit des schémas de métadonnées documentés, une relecture éditoriale et une vérification rigoureuse des sources.</p>

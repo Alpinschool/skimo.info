@@ -6,7 +6,7 @@ status: published
 translation_id: article-iran-skimo-geography
 title: 'Skibergsteigen im Iran: Eine geografische Übersicht'
 subtitle: Kontinentale Schneedecken, Höhenlagen zwischen 4.000 und 5.600 Metern im Elburs- und Zagrosgebirge sowie realistische Planungsfaktoren.
-description: 'Sachliche geografische Einordnung von Skibergsteiger-Regionen im Iran: Elburs (Damavand, Alam-Kuh) und Zagros (Zard-Kuh, Dena) mit Hinweisen zu Saison und Sicherheit.'
+description: "Geografische Einordnung von Skibergsteiger-Regionen im Iran: Elburs (Damavand, Alam-Kuh) und Zagros (Zard-Kuh, Dena) mit Saison- und Sicherheitshinweisen."
 date: 2026-01-25
 last_modified_at: 2026-03-08
 author: alpine-geography-desk

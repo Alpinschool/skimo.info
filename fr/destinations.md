@@ -9,7 +9,7 @@ lede: Fiches géographiques structurées sur six continents — associant pôles
 permalink: /fr/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Destinations mondiales de ski-alpinisme en Europe, Amérique du Nord et du Sud, Asie, Caucase, Afrique et Océanie — des grands massifs établis aux chaînes méconnues."
+description: "Destinations mondiales de ski-alpinisme en Europe, Amériques, Asie, Caucase, Afrique et Océanie — des grands massifs établis aux chaînes méconnues."
 ---
 
 {% include views/destinations-directory.html %}

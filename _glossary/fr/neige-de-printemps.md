@@ -12,6 +12,7 @@ term_en: Corn snow / Spring firn
 term_de: Firn (Frühjahrsfirn)
 term_fr: Neige de printemps / Moquette
 definition: Neige granuleuse à gros grains ronds issue de cycles répétés de fonte diurne et de regel nocturne par ciel clair, offrant une glisse régulière lorsque seuls les premiers centimètres se ramollissent sur un fond portant.
+description: "Neige de printemps (névé/firn) : neige à gros grains issue de cycles fonte-regel, idéale à skier lorsque la surface se ramollit sur fond portant."
 usage_notes: Souvent surnommée « moquette » par les skieurs francophones lors de la fenêtre optimale de transformation matinale.
 related_terms:
 - couteaux

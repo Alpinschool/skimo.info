@@ -12,6 +12,7 @@ term_en: Climbing skins
 term_de: Steigfelle
 term_fr: Peaux de phoque
 definition: Haftende Textilstreifen unter der Skisohle, deren gerichteter Flor (Mohair, Nylon oder Mix) das Vorgleiten bergauf erlaubt und das Zurückrutschen verhindert.
+description: "Steigfelle für Tourenski: haftende Textilstreifen aus Mohair, Nylon oder Mix, die bergauf Vorgleiten erlauben und Zurückrutschen verhindern."
 usage_notes: Historisch aus Seehundfell gefertigt; moderne Felle bestehen aus Mohair- und/oder Nylonfasern mit Schmelz- oder Hybridkleber.
 related_terms:
 - harscheisen

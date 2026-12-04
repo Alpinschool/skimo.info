@@ -4,7 +4,7 @@
     <loc>{{ loc }}</loc>
     {% assign lastmod_val = item.last_modified_at | default: item.updated | default: item.date %}
     {% if lastmod_val %}<lastmod>{{ lastmod_val | date: "%Y-%m-%d" }}</lastmod>{% endif %}
-    {% if item.layout == "landing" %}
+    {% if item.layout == "landing" or item.translation_id == "home" %}
     <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}" />
     <xhtml:link rel="alternate" hreflang="fr" href="{{ '/fr/' | absolute_url }}" />
@@ -14,14 +14,18 @@
       {% assign m_docs = site.documents | where: "translation_id", item.translation_id %}
       {% assign url_en = nil %}{% assign url_de = nil %}{% assign url_fr = nil %}
       {% for m in m_pages %}
-        {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% unless m.noindex == true or m.sitemap == false or m.status == "draft" %}
+          {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+          {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+          {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% endunless %}
       {% endfor %}
       {% for m in m_docs %}
-        {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% unless m.noindex == true or m.sitemap == false or m.status == "draft" %}
+          {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+          {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+          {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% endunless %}
       {% endfor %}
       {% if url_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ url_en }}" />{% endif %}
       {% if url_de %}<xhtml:link rel="alternate" hreflang="de" href="{{ url_de }}" />{% endif %}

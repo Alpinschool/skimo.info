@@ -6,7 +6,7 @@ status: published
 translation_id: article-how-to-start
 title: How to Start Ski Mountaineering
 subtitle: A step-by-step progression from solid off-piste skiing and avalanche training to your first alpine ski mountaineering objectives.
-description: 'Practical roadmap for starting ski mountaineering safely: prerequisite skiing skills, certified courses, renting gear first, fitness preparation, and beginner terrain choices.'
+description: "Practical roadmap to start ski mountaineering safely: prerequisite skiing skills, certified courses, gear rental, fitness, and beginner terrain choices."
 date: 2026-02-10
 last_modified_at: 2026-03-14
 author: skimo-editorial

@@ -8,7 +8,7 @@ eyebrow: Section C · Technical Hardware & Systems
 lede: Objective reference profiles for touring skis, pin bindings, boots, skins, avalanche rescue equipment, alpine hardware, clothing systems, and maintenance — without fabricated product ratings or prices.
 permalink: /en/equipment/
 is_collection_page: true
-description: "Comprehensive ski mountaineering equipment reference: touring skis, bindings, boots, climbing skins, avalanche transceiver, probe, shovel, ice axes, crampons, and comparison guides."
+description: "Ski mountaineering equipment reference: touring skis, pin bindings, boots, skins, avalanche transceiver, probe, shovel, ice axes, crampons, and guides."
 ---
 
 <div class="callout callout--answer">

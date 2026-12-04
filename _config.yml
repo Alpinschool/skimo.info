@@ -60,6 +60,11 @@ defaults:
       lang: en
       layout: page
   - scope:
+      path: ""
+      type: pages
+    values:
+      last_modified_at: 2026-12-04
+  - scope:
       path: "en"
     values:
       lang: en

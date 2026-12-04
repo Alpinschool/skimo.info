@@ -9,7 +9,7 @@ lede: Explorez les destinations de ski-alpinisme vérifiées et les itinéraires
 permalink: /fr/map/
 needs_map_js: true
 is_collection_page: true
-description: "Carte mondiale interactive de ski-alpinisme avec Leaflet et OpenStreetMap : destinations, itinéraires historiques, filtres par pays, massif et difficulté, coordonnées WGS84 vérifiées et support GPX."
+description: "Carte mondiale interactive de ski-alpinisme avec Leaflet et OpenStreetMap : destinations, itinéraires, filtres pays et difficulté, coordonnées WGS84 et GPX."
 ---
 
 {% include views/global-map.html %}

@@ -22,6 +22,7 @@ title: 'Where Disciplines Meet: Combining Ski Mountaineering, Glacier Travel & M
 eyebrow: The Wider Alpine World · Interdisciplinary Practice
 lede: How complex winter and spring mountain objectives transition stage-by-stage between ski travel, roped glacier movement, technical snow or mixed climbing, and anchored ski descents—without blurring disciplinary boundaries.
 summary: Stage-by-stage guide to interdisciplinary alpine objectives combining Ski Mountaineering with Glacier Travel, Technical Snow Climbing, Mixed Climbing, and Alpine Rock approaches.
+description: "Stage-by-stage guide to interdisciplinary alpine objectives combining ski mountaineering, glacier travel, technical snow, mixed climbing, and alpine rock."
 direct_answer: An interdisciplinary mountain objective does not turn mixed climbing or glacier travel into Ski Mountaineering. Instead, each stage applies its own technical discipline, safety margins, and certified equipment standards.
 safety_notice: true
 permalink: /en/guides/where-disciplines-meet-skimo-mixed-glacier/

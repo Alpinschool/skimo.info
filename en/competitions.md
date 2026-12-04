@@ -8,7 +8,7 @@ eyebrow: Section I · Race Formats, Rules & Olympic Context
 lede: Overview of international ski mountaineering competition formats, ISMF regulatory context, classic alpine team races, and the sport's Olympic debut at Milano Cortina 2026.
 permalink: /en/competitions/
 is_collection_page: true
-description: "Competitive ski mountaineering guide: Sprint, Individual, Vertical, Relay, Mixed Relay, ISMF rule frameworks, classic alpine races, and Milano Cortina 2026 Olympic context."
+description: "Competitive ski mountaineering guide: Sprint, Individual, Vertical, Relay, Mixed Relay, ISMF rules, classic alpine races, and Milano Cortina 2026."
 ---
 
 <div class="callout">

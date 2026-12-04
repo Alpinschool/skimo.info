@@ -11,7 +11,7 @@ redirect_from:
   - /destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Explore ski mountaineering destinations worldwide across Europe, North America, South America, Asia, Caucasus, Africa, and Oceania—from established alpine centers to emerging and lesser-known ranges."
+description: "Explore ski mountaineering destinations across Europe, the Americas, Asia, Caucasus, Africa, and Oceania—from alpine hubs to lesser-known ranges."
 ---
 
 {% include views/destinations-directory.html %}

@@ -6,7 +6,7 @@ status: published
 translation_id: dest-hokkaido-daisetsuzan
 title: Daisetsuzan & Central Hokkaido
 local_name: 大雪山 / 旭岳 (Asahidake)
-description: "Ski mountaineering profile for Daisetsuzan National Park and Mount Asahidake (Hokkaido, Japan): Siberian cold-air powder, volcanic alpine terrain, whiteout navigation, and spring touring."
+description: "Ski mountaineering profile for Daisetsuzan and Mount Asahidake (Hokkaido, Japan): Siberian powder, volcanic alpine terrain, whiteout navigation, and spring."
 summary: Subarctic volcanic massif in central Hokkaido renowned for sustained Siberian-fed winter powder, birch glades, active fumaroles, and long spring ski tours.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

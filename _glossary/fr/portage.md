@@ -12,6 +12,7 @@ term_en: Bootpack
 term_de: Tragepassage / Stapfen
 term_fr: Portage (à pied)
 definition: Progression à pied dans une pente raide, une arête étroite ou un couloir avec les skis fixés sur le sac à dos (en diagonal ou latéral), souvent avec crampons et piolet.
+description: "Portage en ski-alpinisme : montée à pied en pente raide, arête ou couloir avec les skis fixés sur le sac à dos, souvent avec crampons et piolet."
 usage_notes: Courant tant en ski-alpinisme alpin que dans les courses officielles de compétition (section obligatoire en Sprint et Individuel).
 related_terms:
 - transition

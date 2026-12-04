@@ -21,6 +21,7 @@ title: Systèmes de corde pour le ski-alpinisme, rappels techniques et bases du 
 eyebrow: Cadre partagé de sécurité · Techniques de corde et secours
 lede: Distinction rigoureuse entre cordes dynamiques EN 892 et cordelettes statiques ultra-légères de glacier/rappel, ancrages sur neige, glace et rocher, et frontière entre lecture théorique et formation terrain.
 summary: Synthèse technique sur les normes de cordes, principes d'assurage et de rappel, ancrages neige/glace/rocher et sensibilisation au secours en crevasse entre ski-alpinisme et alpinisme.
+description: "Synthèse sur les normes de cordes, assurage et rappel alpins, ancrages neige/glace/rocher et secours en crevasse entre ski-alpinisme et alpinisme."
 direct_answer: 'Le choix de la corde dépend strictement du risque de chute : une corde dynamique EN 892 est impérative dès qu''une escalade en tête est envisageable ; les cordelettes statiques ultra-légères se limitent aux rappels contrôlés et à certains usages glaciaires spécifiques.'
 safety_notice: true
 permalink: /fr/guides/rope-systems-alpine-travel-rescue-awareness/

@@ -9,7 +9,7 @@ lede: Explore verified ski mountaineering destinations and historical route corr
 permalink: /en/map/
 needs_map_js: true
 is_collection_page: true
-description: Interactive global ski mountaineering map built with Leaflet and OpenStreetMap featuring verified destination and route markers, country and mountain-range filters, difficulty filters, GPS coordinates, and GPX support.
+description: "Interactive global ski mountaineering map built with Leaflet and OpenStreetMap: verified destination and route markers, filters, WGS84 coordinates, and GPX."
 ---
 
 {% include views/global-map.html %}
