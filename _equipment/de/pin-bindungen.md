@@ -4,8 +4,8 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-pin-bindings
-title: Pin-Bindungen (Tech-Bindungen)
-description: 'Technischer Überblick über Pin-Bindungen beim Skibergsteigen: Vorderbacken, Sicherheitsauslösung, Stopper vs. Fangriemen und Wartung.'
+title: Skitourenbindung & Pin-Bindungen (Tech)
+description: 'Technischer Überblick über Skitouren- und Pin-Bindungen für Skitourengehen und Skibergsteigen: Vorderbacken, Auslösung, Stopper und Wartung.'
 summary: Aufbau moderner Pin-Bindungen, Unterschiede zwischen Renn-, Touren- und Hybridmodellen sowie sicherheitsrelevante Auslösehinweise.
 date: 2026-03-20
 last_modified_at: 2026-03-28

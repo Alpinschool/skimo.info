@@ -5,7 +5,7 @@ content_type: equipment
 status: published
 translation_id: equip-alpine-hardware-clothing
 title: Pickel, Steigeisen, Helm, Rucksack & Bekleidung
-description: Überblick über Pickel, Steigeisen, doppelt zertifizierte Helme, Tourenrucksäcke und atmungsaktive Schichtbekleidung beim Skibergsteigen.
+description: Überblick über Pickel, Steigeisen, doppelt zertifizierte Helme, Skitourenrucksäcke und Schichtbekleidung für Skitouren und Skibergsteigen.
 summary: Alpines Sicherheitsmaterial für Steilgelände und Gletscher kombiniert mit funktionalem Tourenrucksack und atmungsaktivem Schichtsystem.
 date: 2026-03-20
 last_modified_at: 2026-03-28

@@ -4,8 +4,8 @@ lang: fr
 content_type: equipment
 status: published
 translation_id: equip-skins-crampons-poles
-title: Peaux de phoque, couteaux & bâtons
-description: Guide technique sur les peaux de phoque, les couteaux à neige et les bâtons de ski-alpinisme.
+title: Peaux de phoque, couteaux & bâtons de ski de rando
+description: Guide technique sur les peaux de phoque, couteaux à neige et bâtons de ski de randonnée et ski-alpinisme — mohair, mixte et entretien.
 summary: Choix entre mohair et mixte, entretien de la colle, mise en place précoce des couteaux et critères de sélection des bâtons.
 date: 2026-03-20
 last_modified_at: 2026-03-28

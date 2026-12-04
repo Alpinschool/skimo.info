@@ -4,8 +4,8 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-touring-skis
-title: Touren- & Skibergsteiger-Ski
-description: 'Sachlicher Leitfaden zu Tourenskiern: Mittelbreiten, Kernaufbau, Kantengriff auf hartem Firn und Pflege.'
+title: Tourenski & Skibergsteiger-Ski
+description: 'Leitfaden zu Tourenski für Skitouren und Skibergsteigen: Mittelbreiten, Kernaufbau, Kantengriff auf hartem Firn und Pflege.'
 summary: Konstruktionskriterien wie Mittelbreite, Torsionssteifigkeit, Rocker-Profil und Fellaufnahme im Spannungsfeld aus Aufstieg und Abfahrt.
 date: 2026-03-20
 last_modified_at: 2026-03-28

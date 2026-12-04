@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-wildspitze
 title: Wildspitze über Breslauer Hütte & Mitterkarjoch
-description: 'Historisches Routenprofil Wildspitze (3.768 m) in den Ötztaler Alpen: Höhenmeter, Gletscheranforderungen, Saison und Sicherheit.'
+seo_title: Skitour Wildspitze über Breslauer Hütte & Mitterkarjoch | SKIMO
+description: 'Skitour & Skihochtour (Skibergsteigen) auf die Wildspitze (3.768 m, Ötztaler Alpen): Höhenmeter, Gletscher, Saison und Sicherheit.'
 summary: Klassische vergletscherte Frühjahrsskihochtour auf den höchsten Gipfel Tirols ab Vent, häufig mit Übernachtung auf der Breslauer Hütte.
 date: 2026-03-20
 last_modified_at: 2026-03-28

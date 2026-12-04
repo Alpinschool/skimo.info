@@ -4,8 +4,8 @@ lang: fr
 content_type: equipment
 status: published
 translation_id: equip-pin-bindings
-title: Fixations à inserts (Low Tech)
-description: 'Aperçu technique des fixations à inserts : butées avant, déclenchement de sécurité, stop-skis vs leashs et entretien.'
+title: Fixations ski de randonnée (à inserts / Low Tech)
+description: 'Fixations de ski de randonnée (ski de rando) et ski-alpinisme à inserts : butées avant, déclenchement, stop-skis vs leashs et entretien.'
 summary: Fonctionnement des fixations à inserts, distinction entre modèles course, randonnée et hybrides, et précautions de déclenchement.
 date: 2026-03-20
 last_modified_at: 2026-03-28

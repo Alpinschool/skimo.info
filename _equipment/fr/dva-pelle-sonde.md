@@ -4,8 +4,8 @@ lang: fr
 content_type: equipment
 status: published
 translation_id: equip-avalanche-rescue-trio
-title: DVA, pelle métallique & sonde
-description: 'Présentation technique du triptyque obligatoire de secours en avalanche : DVA numérique 457 kHz à 3 antennes, pelle métallique et sonde.'
+title: DVA (ARVA), pelle métallique & sonde
+description: 'Trilogie de sécurité avalanche pour le ski de randonnée et le ski-alpinisme : DVA/ARVA numérique 457 kHz à 3 antennes, pelle métallique et sonde.'
 summary: 'Standards indispensables du secours autonome en montagne : exigences matérielles, contrôle des piles, interférences électroniques et exercices pratiques.'
 date: 2026-03-20
 last_modified_at: 2026-03-28

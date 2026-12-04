@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-lyngen-alps
 title: Lyngenalpen (Lyngsalpene)
-description: 'Gebietsprofil Lyngenalpen in Nordnorwegen: Fjord-zu-Gipfel-Touren, Varsom-Lawinenbericht, Saison und maritim-arktisches Klima.'
+seo_title: Skitouren Lyngenalpen (Norwegen) | SKIMO
+description: 'Skitouren & Skibergsteigen in den Lyngenalpen (Nordnorwegen): Fjord-zu-Gipfel-Touren, Varsom-Lawinenbericht, Saison und arktisches Klima.'
 summary: Arktisches Skibergsteigen direkt vom Fjord bis zum Gipfel — geprägt von maritimem Schnee, langem arktischem Tageslicht und steilen Küstenrinnen.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

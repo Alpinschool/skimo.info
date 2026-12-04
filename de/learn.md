@@ -3,12 +3,12 @@ layout: page
 lang: de
 section: learn
 translation_id: learn
-title: Lernzentrum
+title: Skitouren lernen — Lernzentrum
 eyebrow: Bereich B · Technik, Progression & Bewegung im Gebirge
-lede: "Strukturierte Bildungsleitfäden vom ersten Aufstieg bis zur sicheren Bewegung im hochalpinen Gelände: Spurwahl, Spitzkehren, Wechsel, Abfahrtstechnik, Routenplanung und Orientierung."
+lede: "Strukturierte Bildungsleitfäden vom ersten Skitouren-Aufstieg bis zum hochalpinen Skibergsteigen: Spurwahl, Spitzkehren, Wechsel, Abfahrtstechnik, Routenplanung und Orientierung."
 permalink: /de/learn/
 show_safety_notice: true
-description: "Lernzentrum für Skibergsteigen: Einsteigerleitfäden, Aufstiegs- und Abfahrtstechnik, Wechsel, Routenwahl, Orientierung und technischer Aufbau."
+description: "Lernzentrum für Skitouren und Skibergsteigen: Einsteigerleitfäden, Aufstiegs- und Abfahrtstechnik, Spitzkehren, Wechsel, Routenwahl und Orientierung."
 ---
 
 <div class="callout callout--answer">

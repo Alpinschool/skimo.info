@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-selkirk-rogers-pass
 title: Monts Selkirk — Rogers Pass
+seo_title: Ski de randonnée Rogers Pass — Monts Selkirk | SKIMO
 local_name: Col Rogers / Parc national des Glaciers du Canada
-description: 'Profil ski-alpinisme des monts Selkirk / Rogers Pass (Canada) : neige intérieure, permis hivernal Parcs Canada, refuges ACC et bulletins Avalanche Canada.'
+description: 'Ski de randonnée & ski-alpinisme à Rogers Pass (monts Selkirk, Canada) : permis Parcs Canada, refuges ACC, neige intérieure et Avalanche Canada.'
 summary: Référence nord-américaine du ski-alpinisme en Colombie-Britannique, alliant fort enneigement intérieur, glaciers alpins et système quotidien de permis hivernaux de Parcs Canada.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

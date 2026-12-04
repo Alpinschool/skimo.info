@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-high-atlas-toubkal
 title: Hoher Atlas — Toubkal-Massiv
+seo_title: Skitouren Hoher Atlas & Toubkal (Marokko) | SKIMO
 local_name: جبل توبقال / Adrar n Tubqal
-description: 'Gebietsprofil Hoher Atlas / Toubkal (Marokko): dokumentiertes Skibergsteigen in Nordafrika, Schneejahr-Variabilität, CAF-Hütten, Führerpflicht und Sicherheit.'
+description: 'Skitouren & Skibergsteigen im Hohen Atlas / Toubkal (Marokko): Schneelage, CAF-Hütten, Führerpflicht, Saison und Sicherheit in Nordafrika.'
 summary: Nordafrikas höchstes Gebirgsmassiv (4.167 m) mit historisch dokumentiertem Winter- und Frühjahrsskibergsteigen ab bewirtschafteten Hütten auf 3.207 m — bei stark variabler Schneelage.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

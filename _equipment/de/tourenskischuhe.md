@@ -5,7 +5,7 @@ content_type: equipment
 status: published
 translation_id: equip-touring-boots
 title: Tourenskischuhe
-description: 'Technische Referenz für Tourenskischuhe: Gehmodus-Bewegungsfreiheit, Sohlennormen, Innenschuhpflege und Steigeisen-Kompatibilität.'
+description: 'Tourenskischuhe für Skitouren und Skibergsteigen: Gehmodus-Bewegungsfreiheit, Sohlennormen, Innenschuhpflege und Steigeisen-Kompatibilität.'
 summary: Das Zusammenspiel aus Schaftrotation, Schalensteifigkeit, Profilsohle, Steigeisen-Passform und thermoverformbarem Innenschuh.
 date: 2026-03-20
 last_modified_at: 2026-03-28

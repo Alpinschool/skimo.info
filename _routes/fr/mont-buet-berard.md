@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-mont-buet
 title: Mont Buet par le Vallon de Bérard
-description: 'Fiche historique du Mont Buet (3 096 m) par le Vallon de Bérard : dénivelé, accès ferroviaire, saison et vigilance avalanche.'
+seo_title: Ski de randonnée Mont Buet par le Vallon de Bérard | SKIMO
+description: 'Ski de randonnée & ski-alpinisme au Mont Buet (3 096 m) par le Vallon de Bérard : dénivelé, accès ferroviaire, saison et vigilance avalanche.'
 summary: Sommet non glaciaire de 3 000 m accessible directement en train face au massif du Mont-Blanc.
 date: 2026-03-20
 last_modified_at: 2026-03-28

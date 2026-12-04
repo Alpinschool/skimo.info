@@ -4,8 +4,8 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-skins-crampons-poles
-title: Steigfelle, Harscheisen & Stöcke
-description: Technischer Überblick über Steigfelle, Harscheisen und Stöcke für das Skibergsteigen.
+title: Steigfelle, Harscheisen & Skitourenstöcke
+description: Technischer Überblick über Steigfelle, Harscheisen und Stöcke für Skitouren und Skibergsteigen — Mohair, Mixfell, Pflege und Einsatz auf Firn.
 summary: Mohair vs. Mixfell, Kleberpflege, frühzeitiger Einsatz von Harscheisen auf gefrorenem Firn und Anforderungen an Tourenstöcke.
 date: 2026-03-20
 last_modified_at: 2026-03-28

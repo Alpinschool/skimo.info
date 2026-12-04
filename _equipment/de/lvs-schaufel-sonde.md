@@ -5,7 +5,7 @@ content_type: equipment
 status: published
 translation_id: equip-avalanche-rescue-trio
 title: LVS-Gerät, Lawinenschaufel & Sonde
-description: 'Übersicht zur obligatorischen Lawinen-Notfallausrüstung: digitales 3-Antennen-457-kHz-LVS, Metallschaufel und Sonde.'
+description: 'Lawinen-Notfallausrüstung für Skitouren und Skibergsteigen: digitales 3-Antennen-457-kHz-LVS, Metallschaufel, Sonde und Kameradenrettung.'
 summary: Verbindliche Standards der Kameradenrettung — technische Anforderungen, Batteriekontrolle, Störquellenabstand und regelmäßiges Üben.
 date: 2026-03-20
 last_modified_at: 2026-03-28

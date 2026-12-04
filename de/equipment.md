@@ -3,12 +3,12 @@ layout: page
 lang: de
 section: equipment
 translation_id: equipment
-title: Ausrüstung & Materialkunde
+title: Skitourenausrüstung & Materialkunde
 eyebrow: Bereich C · Systeme, Vergleich & Pflege
-lede: Objektive Übersicht über Tourenski, Bindungen, Schuhe, Steigfelle, Stöcke, Pickel, Steigeisen, Helme, Rucksäcke, Bekleidungssysteme und Notfallausrüstung — ohne erfundene Bewertungen oder Preise.
+lede: Objektive Übersicht über Tourenski, Bindungen, Schuhe, Steigfelle, Stöcke, Pickel, Steigeisen, Helme, Rucksäcke, Bekleidung und Notfallausrüstung für Skitouren und Skibergsteigen — ohne erfundene Bewertungen.
 permalink: /de/equipment/
 is_collection_page: true
-description: "Strukturierte Ausrüstungsreferenz für Skibergsteigen: Tourenski, Pin-Bindungen, Schuhe, Felle, LVS, Sonde, Schaufel, Eisgeräte, Helme, Bekleidung und Wartung."
+description: "Ausrüstungsreferenz für Skitouren und Skibergsteigen: Tourenski, Pin-Bindungen, Schuhe, Steigfelle, LVS, Sonde, Schaufel, Pickel, Helm und Pflege."
 ---
 
 <div class="callout callout--answer">

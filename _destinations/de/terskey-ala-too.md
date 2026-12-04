@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-terskey-ala-too
 title: Terskej-Alatau (Dschyrgalan & Karakol, Tienschan)
+seo_title: Skitouren Kirgisistan — Terskej-Alatau & Karakol | SKIMO
 local_name: Тескей Ала-Тоо / Жыргалаң
-description: 'Gebietsprofil Terskej-Alatau (Kirgisistan): kontinentale Tienschan-Schneedecke um Dschyrgalan und Karakol, KMGA/IVBV-Bergführer und Altschnee-Sicherheit.'
+description: 'Skitouren & Skibergsteigen im Terskej-Alatau (Kirgisistan): Tienschan-Schneedecke um Dschyrgalan und Karakol, KMGA/IVBV-Führer und Sicherheit.'
 summary: Kalt-kontinentale Tienschan-Täler östlich des Yssyk-Köl mit Talstarts auf 2.300 m in Dschyrgalan, weiten Hochkaren und IVBV-ausgebildeten kirgisischen Bergführern.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

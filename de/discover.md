@@ -3,16 +3,16 @@ layout: page
 lang: de
 section: discover
 translation_id: discover
-title: Skibergsteigen entdecken
+title: Skitourengehen & Skibergsteigen entdecken
 eyebrow: Bereich A · Grundlagen, Disziplinen & Ethik
-lede: Was Skibergsteigen (SkiMo) ausmacht, wie sich der Sport aus alpiner Fortbewegung entwickelt hat, wie er sich vom klassischen Skitourengehen abgrenzt und welche Werte am Berg gelten.
+lede: Was Skitourengehen und Skibergsteigen (SkiMo) ausmacht, wie sich beide aus alpiner Fortbewegung entwickelt haben, worin die Unterschiede liegen und welche Werte am Berg gelten.
 permalink: /de/discover/
-description: Was ist Skibergsteigen? Geschichte, Abgrenzung zum Skitourengehen, Alpine Touring, Freeride, Wettkampf-SkiMo, Disziplinen und alpine Ethik.
+description: "Skitouren, Skitourengehen und Skibergsteigen im Überblick: Geschichte, Unterschiede, Alpine Touring, Freeride, Wettkampf-SkiMo und alpine Ethik."
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Kurzantwort</p>
-  <p><strong>Skibergsteigen (SkiMo)</strong> verbindet den Aufstieg mit Steigfellen auf Skiern und alpines Bergsteigen (Steigeisen, Pickel, Seiltechnik auf Gletschern oder Graten) mit der Abfahrt im unpräparierten Gelände. Es umfasst klassische Skihochtouren, Steilwandfahren und den internationalen Wettkampfsport.</p>
+  <p><strong>Skitourengehen</strong> bezeichnet den selbstständigen Aufstieg auf Skiern mit Steigfellen und die Abfahrt im freien Gelände. <strong>Skibergsteigen (SkiMo)</strong> erweitert dies um alpines Bergsteigen mit Steigeisen, Pickel und Seil auf Gletschern, Graten und steilen Rinnen sowie den internationalen Wettkampfsport.</p>
 </div>
 
 ## Disziplinen &amp; Spielarten

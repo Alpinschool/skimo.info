@@ -3,16 +3,16 @@ layout: page
 lang: fr
 section: discover
 translation_id: discover
-title: Découvrir le ski-alpinisme
+title: Découvrir le ski de randonnée & le ski-alpinisme
 eyebrow: Section A · Fondamentaux, Disciplines & Éthique
-lede: Définition du ski-alpinisme (SkiMo), évolution historique, distinctions avec le ski de randonnée et le freeride, disciplines sportives et éthique en montagne.
+lede: Définition du ski de randonnée (ski de rando) et du ski-alpinisme (SkiMo), évolution historique, distinctions avec le freeride, disciplines sportives et éthique en montagne.
 permalink: /fr/discover/
-description: Qu'est-ce que le ski-alpinisme ? Histoire, différences avec le ski de randonnée, l'Alpine Touring, le freeride, la compétition, et éthique alpine.
+description: "Ski de randonnée, ski de rando et ski-alpinisme : histoire, différences, Alpine Touring, freeride, compétition SkiMo et éthique alpine."
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Réponse directe</p>
-  <p>Le <strong>ski-alpinisme (SkiMo)</strong> associe la montée à skis équipés de peaux de phoque et la progression d'alpinisme (crampons, piolet, encordement sur glacier ou arête) à la descente en terrain non damé. Il regroupe le ski de haute montagne, la pente raide et la compétition internationale.</p>
+  <p>Le <strong>ski de randonnée</strong> (ou <strong>ski de rando</strong>) désigne la montée autonome à skis équipés de peaux de phoque et la descente en terrain non damé. Le <strong>ski-alpinisme (SkiMo)</strong> y associe les techniques d'alpinisme (crampons, piolet, encordement sur glacier ou arête) ainsi que la compétition internationale.</p>
 </div>
 
 ## Disciplines &amp; pratiques

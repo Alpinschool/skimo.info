@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-wildspitze
 title: Wildspitze par la Breslauer Hütte & le Mitterkarjoch
-description: 'Fiche d''itinéraire historique pour la Wildspitze (3 768 m) dans l''Ötztal : dénivelé, glacier, saison et sécurité.'
+seo_title: Ski de randonnée Wildspitze par le Mitterkarjoch | SKIMO
+description: "Ski de randonnée & ski-alpinisme à la Wildspitze (3 768 m, Ötztal) : dénivelé, Breslauer Hütte, glacier, saison printanière et sécurité."
 summary: Grande classique glaciaire de printemps vers le point culminant du Tyrol au départ de Vent, souvent découpée avec une nuit à la Breslauer Hütte.
 date: 2026-03-20
 last_modified_at: 2026-03-28

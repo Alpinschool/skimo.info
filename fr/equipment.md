@@ -3,12 +3,12 @@ layout: page
 lang: fr
 section: equipment
 translation_id: equipment
-title: Matériel & Équipement
+title: Matériel de ski de randonnée & équipement
 eyebrow: Section C · Systèmes, Comparatifs & Entretien
-lede: Référence structurée sur les skis de randonnée, fixations, chaussures, peaux, bâtons, piolets, crampons, casques, sacs, couches vestimentaires et trilogie de sécurité — sans fiches ni prix inventés.
+lede: "Référence structurée pour le ski de randonnée (ski de rando) et le ski-alpinisme : skis, fixations, chaussures, peaux, bâtons, piolets, crampons, casques, sacs et trilogie DVA/ARVA."
 permalink: /fr/equipment/
 is_collection_page: true
-description: "Référence matériel pour le ski-alpinisme : skis, fixations à inserts, chaussures, peaux, DVA, sonde, pelle, matériel glaciaire, casques, vêtements et entretien."
+description: "Guide du matériel de ski de randonnée et ski-alpinisme : skis, fixations, chaussures, peaux, DVA/ARVA, sonde, pelle, matériel glaciaire et entretien."
 ---
 
 <div class="callout callout--answer">

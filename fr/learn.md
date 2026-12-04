@@ -3,12 +3,12 @@ layout: page
 lang: fr
 section: learn
 translation_id: learn
-title: Centre de formation
+title: Apprendre le ski de randonnée — Centre de formation
 eyebrow: Section B · Technique, Progression & Déplacement en montagne
-lede: "Guides structurés de la première sortie jusqu'aux courses alpines techniques : économie de trace, conversions, transitions, ski toutes neiges, choix d'itinéraire et orientation."
+lede: "Guides structurés de la première sortie en ski de randonnée jusqu'au ski-alpinisme technique : économie de trace, conversions, transitions, ski toutes neiges et orientation."
 permalink: /fr/learn/
 show_safety_notice: true
-description: "Centre de formation au ski-alpinisme : guides débutants, montée, descente, transitions, choix d'itinéraire, orientation et progression alpine."
+description: "Apprendre le ski de randonnée et le ski-alpinisme : guides débutants, conversions, transitions, montée, descente, choix d'itinéraire et orientation."
 ---
 
 <div class="callout callout--answer">

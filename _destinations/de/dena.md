@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-dena
 title: Dena-Massiv
-description: 'Gebietsprofil Dena-Massiv (Zagros, Iran): Qash-Mastan, Frühjahrstouren, Zugang über Sisakht und Nassschnee-Zeitmanagement.'
+seo_title: Skitouren Dena-Massiv (Zagros, Iran) | SKIMO
+description: 'Skitouren & Skibergsteigen im Dena-Massiv (Zagros, Iran): Qash-Mastan, Frühjahrstouren, Zugang über Sisakht und Nassschnee-Zeitmanagement.'
 summary: Rund 80 km langer Kalkstein-Gebirgskamm mit Dutzenden Viertausendern, intensiver Frühjahrssonne und markantem Relief über trockenen Tälern.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

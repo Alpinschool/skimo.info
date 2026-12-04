@@ -4,8 +4,8 @@ lang: fr
 content_type: equipment
 status: published
 translation_id: equip-touring-boots
-title: Chaussures de ski-alpinisme
-description: 'Référence technique sur les chaussures de ski-alpinisme : débattement en marche, normes de semelles, entretien et cramponnage.'
+title: Chaussures de ski de randonnée & ski-alpinisme
+description: 'Guide des chaussures de ski de randonnée (ski de rando) et ski-alpinisme : débattement en marche, normes de semelles, entretien et cramponnage.'
 summary: Équilibre entre débattement de collier, rigidité de coque, semelle crantée, compatibilité crampons et confort du chausson.
 date: 2026-03-20
 last_modified_at: 2026-03-28

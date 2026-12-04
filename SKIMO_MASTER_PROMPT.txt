@@ -411,6 +411,25 @@ Every language edition independently supports:
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default.
 
+6.4 Localized Terminology and Discipline Accuracy Policy
+- In the German (/de/) and French (/fr/) editions, broad discovery hubs,
+  general learning/safety/equipment/travel/destination/route hubs, and key
+  beginner, safety, equipment, geography, destination, and ski route pages use
+  "Skitour" / "Skitouren" / "Skitourengehen" (DE) and "ski de randonnée" /
+  "ski de rando" (FR, plus "raid à ski" for hut-to-hut traverses and "DVA/ARVA"
+  for transceivers) as primary phrases in titles and meta descriptions.
+- "Skibergsteigen" (DE) and "ski-alpinisme" (FR) are retained as secondary
+  mentions in descriptions, ledes, or body text, and remain primary on
+  competition/ISMF pages, explicit "What is SkiMo?" and discipline-comparison
+  pages, Wider Alpine World / Where Disciplines Meet hubs, and technical
+  glacier, rope, or mixed-climbing items so the distinction between ski
+  mountaineering and ski touring remains technically accurate.
+- English (/en/) preserves its established balance between "ski mountaineering
+  (SkiMo)" and "ski touring".
+- Terminology adjustments never alter existing URLs or permalinks; collection
+  items (destinations, ski routes) may use front-matter seo_title to keep card
+  and map labels concise while surfacing primary localized terms in <title>.
+
 
 --------------------------------------------------------------------------------
 7. INDEPENDENT EDITORIAL BLOGS
@@ -1062,6 +1081,13 @@ Status Vocabulary:
    Notes:  All three editions have independent homepages, hubs, navigation,
            categories, search JSON, Atom feeds, and reciprocal hreflang /
            translation_id switcher logic with safe section/home fallback.
+           DE and FR hubs, shared translation strings, key articles/guides/
+           equipment, all 17 DE/FR destinations, and DE/FR ski routes apply the
+           owner-approved localized terminology policy (primary Skitour/
+           Skitouren/Skitourengehen in DE and ski de randonnée/ski de rando in
+           FR; secondary Skibergsteigen/ski-alpinisme retained and kept primary
+           on competition, glacier/rope/mixed, and discipline-explainer pages)
+           without changing URLs or permalinks.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1296,10 +1322,12 @@ Status Vocabulary:
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
-            landing/home titles (via seo_title support and duplicate-tagline
-            guard), untruncated <=160-char meta descriptions across all 294
-            pages (including glossary definitions), truthful <lastmod> on all
-            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
+            distinct concise landing/home and DE/FR collection titles (via
+            seo_title support, duplicate-tagline guard, and localized DE/FR
+            Skitouren / ski de randonnée primary metadata with secondary
+            Skibergsteigen / ski-alpinisme discipline mentions), untruncated
+            <=160-char meta descriptions across all built HTML pages (including
+            glossary definitions), truthful <lastmod> on all 6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
             noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
             feeds, origin robots.txt (search/citation Allow + training-crawler
             Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
