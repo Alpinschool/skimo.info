@@ -7,7 +7,7 @@ layout: default
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.event_category | default: t.section_competitions }}</p>
+      <p class="eyebrow">{{ page.event_category | default: page.format | default: t.section_competitions }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       {% include translation-bar.html %}
@@ -18,7 +18,7 @@ layout: default
     <div class="article-prose" data-toc-content>
       <div class="callout">
         <p class="callout__title">{{ t.section_competitions }}</p>
-        <p>{{ t.ismf_disclaimer }}</p>
+        <p>{{ page.official_note | default: t.ismf_disclaimer }}</p>
       </div>
 
       {% if page.facts and page.facts.size > 0 %}
@@ -29,6 +29,12 @@ layout: default
           <span class="fact-item__value">{{ fact.value }}</span>
         </div>
         {% endfor %}
+      </div>
+      {% elsif page.event_period or page.location or page.format %}
+      <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        {% if page.event_period %}<div class="fact-item"><span class="fact-item__label">{{ t.event_period }}</span><span class="fact-item__value">{{ page.event_period }}</span></div>{% endif %}
+        {% if page.location %}<div class="fact-item"><span class="fact-item__label">{{ t.event_location }}</span><span class="fact-item__value">{{ page.location }}</span></div>{% endif %}
+        {% if page.format %}<div class="fact-item"><span class="fact-item__label">{{ t.event_format }}</span><span class="fact-item__value">{{ page.format }}</span></div>{% endif %}
       </div>
       {% endif %}
 

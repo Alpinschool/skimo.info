@@ -7,7 +7,7 @@
   <article class="card">
     <div class="card__body">
       <div class="card__meta">
-        <span class="badge">{{ item.research_field }}</span>
+        <span class="badge">{{ item.research_field | default: item.topic_label | default: t.section_research }}</span>
         {% include reading-time.html content=item.content lang=current_lang %}
       </div>
       <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>

@@ -7,7 +7,7 @@ layout: default
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.equipment_category | default: t.section_equipment }}</p>
+      <p class="eyebrow">{{ page.equipment_category | default: page.category_label | default: t.section_equipment }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       {% include translation-bar.html %}
@@ -31,6 +31,13 @@ layout: default
           <span class="fact-item__value">{{ sp.value }}</span>
         </div>
         {% endfor %}
+      </div>
+      {% elsif page.typical_weight_class or page.use_case or page.compatibility or page.maintenance %}
+      <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        {% if page.typical_weight_class %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_weight }}</span><span class="fact-item__value">{{ page.typical_weight_class }}</span></div>{% endif %}
+        {% if page.use_case %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_use_case }}</span><span class="fact-item__value">{{ page.use_case }}</span></div>{% endif %}
+        {% if page.compatibility %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_compatibility }}</span><span class="fact-item__value">{{ page.compatibility }}</span></div>{% endif %}
+        {% if page.maintenance %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_maintenance }}</span><span class="fact-item__value">{{ page.maintenance }}</span></div>{% endif %}
       </div>
       {% endif %}
 

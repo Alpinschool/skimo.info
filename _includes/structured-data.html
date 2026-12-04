@@ -4,11 +4,13 @@
 {% assign home_url = "/" | append: current_lang | append: "/" | absolute_url %}
 {% assign logo_url = site.logo | absolute_url %}
 {% assign og_img = page.image | default: site.image %}
-{% if page.card_image %}
-  {% assign img_match = site.data.images | where: "id", page.card_image | first %}
+{% assign og_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% if og_img_id and og_img_id != "" %}
+  {% assign img_match = site.data.images | where: "id", og_img_id | first %}
   {% if img_match %}{% assign og_img = img_match.src %}{% endif %}
 {% endif %}
 {% assign og_img_abs = og_img | absolute_url %}
+{% assign mod_time = page.updated | default: page.last_modified_at %}
 
 {% if page.layout == "landing" or page.is_home %}
 <script type="application/ld+json">
@@ -102,7 +104,7 @@
   },
   "image": {{ og_img_abs | jsonify }},
   {% if page.date %}"datePublished": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
-  {% if page.updated %}"dateModified": {{ page.updated | date_to_xmlschema | jsonify }},{% elsif page.date %}"dateModified": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
+  {% if mod_time %}"dateModified": {{ mod_time | date_to_xmlschema | jsonify }},{% elsif page.date %}"dateModified": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
   "author": {
     "@type": "Organization",
     "name": {{ author_name | jsonify }},
@@ -151,7 +153,7 @@
   "address": {
     "@type": "PostalAddress",
     "addressCountry": {{ page.country | jsonify }},
-    "addressRegion": {{ page.mountain_range | default: "" | jsonify }}
+    "addressRegion": {{ page.mountain_range | default: page.range | default: "" | jsonify }}
   }{% endif %}
 }
 </script>

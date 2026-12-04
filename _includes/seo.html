@@ -12,11 +12,13 @@
 {% assign meta_desc = page.description | default: page.summary | default: site.description | strip_html | strip_newlines | truncate: 160 %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
 {% assign og_img_path = page.image | default: site.image %}
-{% if page.card_image %}
-  {% assign img_match = site.data.images | where: "id", page.card_image | first %}
+{% assign og_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% if og_img_id and og_img_id != "" %}
+  {% assign img_match = site.data.images | where: "id", og_img_id | first %}
   {% if img_match %}{% assign og_img_path = img_match.src %}{% endif %}
 {% endif %}
 {% assign og_img_url = og_img_path | absolute_url %}
+{% assign mod_time = page.updated | default: page.last_modified_at %}
 
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ meta_desc | escape }}">
@@ -76,7 +78,7 @@
 {% if page.layout == "article" or page.layout == "guide" or page.layout == "research" %}
 <meta property="og:type" content="article">
 {% if page.date %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
-{% if page.updated %}<meta property="article:modified_time" content="{{ page.updated | date_to_xmlschema }}">{% endif %}
+{% if mod_time %}<meta property="article:modified_time" content="{{ mod_time | date_to_xmlschema }}">{% endif %}
 {% else %}
 <meta property="og:type" content="website">
 {% endif %}

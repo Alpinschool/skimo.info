@@ -4,15 +4,16 @@ layout: default
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign author_id = page.author | default: "science-desk" %}
+{% assign mod_date = page.updated | default: page.last_modified_at %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.research_field | default: t.section_research }}</p>
+      <p class="eyebrow">{{ page.research_field | default: page.topic_label | default: t.section_research }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       <div class="page-header__meta">
-        {% if page.updated %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=page.updated lang=current_lang %}</span>{% endif %}
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         <span>{% include reading-time.html content=content lang=current_lang %}</span>
       </div>
       {% include translation-bar.html %}

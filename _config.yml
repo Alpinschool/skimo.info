@@ -1,14 +1,14 @@
 # SKIMO — https://skimo.info
-# International Multilingual Ski Mountaineering Platform (EN / DE / FR)
+# International Multilingual Ski Mountaineering & Alpine Winter Platform (EN / DE / FR)
 # GitHub Pages compatible configuration.
 
 title: SKIMO
-tagline: International Ski Mountaineering Knowledge, Education & Research Platform
+tagline: International Ski Mountaineering & Alpine Winter Reference Platform
 description: >-
-  SKIMO is an independent international platform dedicated to ski mountaineering:
-  educational guides, mountain safety, equipment reference, destinations, routes,
-  sports science, competition coverage, and multilingual editorial journals in
-  English, German, and French.
+  SKIMO is an independent international platform with Ski Mountaineering at its core,
+  embracing the wider world of alpine and winter mountain disciplines: educational
+  guides, mountain safety, equipment reference, global destinations, routes, sports
+  science, competitions, and independent editorial journals in English, German, and French.
 url: "https://skimo.info"
 baseurl: ""
 lang: en
@@ -306,7 +306,7 @@ defaults:
       permalink: /fr/glossary/:name/
 
 logo: /assets/images/logo-color.png
-image: /assets/images/destinations/damavand/south-face-2010-1800.webp
+image: /assets/images/hero/alpine-skimo-france-1800.webp
 
 # Contact & newsletter integration points.
 # Leave endpoints empty unless a verified external form/newsletter backend is connected.
@@ -325,6 +325,7 @@ exclude:
   - vendor
   - node_modules
   - README.md
+  - SKIMO_MASTER_PROMPT.txt
   - docs
   - scripts
   - _config_dev.yml

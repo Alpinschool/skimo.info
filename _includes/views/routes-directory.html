@@ -48,22 +48,24 @@
 
   <div class="grid grid--2">
     {% for r in items %}
+      {% assign r_range = r.mountain_range | default: r.range %}
+      {% assign r_season = r.recommended_season | default: r.season %}
     <article class="card" data-filter-item
       data-country="{{ r.country | downcase | escape }}"
       data-difficulty="{{ r.difficulty | downcase | escape }}"
-      data-search="{{ r.title | escape }} {{ r.mountain_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
+      data-search="{{ r.title | escape }} {{ r_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
       <div class="card__body">
         <div class="card__meta">
           <span class="badge">{{ r.country }}</span>
           <span class="badge badge--orange">{{ r.difficulty }}</span>
-          <span>{{ r.mountain_range }}</span>
+          <span>{{ r_range }}</span>
         </div>
         <h3 class="card__title"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
         <p class="card__excerpt">{{ r.summary }}</p>
         <div class="fact-grid" style="margin: 0.75rem 0 1rem;">
           <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ r.elevation }}</span></div>
           <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ r.vertical_gain }}</span></div>
-          <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r.recommended_season }}</span></div>
+          <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r_season }}</span></div>
         </div>
         <div class="card__footer">
           <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>

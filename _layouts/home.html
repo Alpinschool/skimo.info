@@ -5,24 +5,34 @@ layout: default
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
-{% assign lang_guides = site.guides | where: "lang", current_lang | sort: "order" %}
-{% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
+{% assign hero_id = page.hero_image | default: page.hero_image_id %}
+{% assign hero_img = site.data.images | where: "id", hero_id | first %}
+{% assign eyebrow_text = page.eyebrow | default: page.hero_eyebrow %}
+{% assign primary_label = page.cta_primary | default: page.hero_cta_primary_label %}
+{% assign secondary_label = page.cta_secondary | default: page.hero_cta_secondary_label %}
+{% if current_lang == "de" %}
+  {% assign meet_url = "/de/wo-sich-disziplinen-begegnen/" %}
+{% elsif current_lang == "fr" %}
+  {% assign meet_url = "/fr/a-la-croisee-des-disciplines/" %}
+{% else %}
+  {% assign meet_url = "/en/where-disciplines-meet/" %}
+{% endif %}
 
 <section class="home-hero">
   <div class="wrap home-hero__grid">
     <div>
-      <p class="eyebrow">{{ page.eyebrow }}</p>
+      {% if eyebrow_text %}<p class="eyebrow">{{ eyebrow_text }}</p>{% endif %}
       <h1>{{ page.hero_title }}</h1>
       <p class="lede">{{ page.hero_lede }}</p>
       <div class="home-hero__actions">
-        <a class="btn btn--accent" href="{{ '/' | append: current_lang | append: '/discover/' | relative_url }}">{{ page.cta_primary }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary }}</a>
+        <a class="btn btn--accent" href="{{ '/' | append: current_lang | append: '/discover/' | relative_url }}">{{ primary_label }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ secondary_label }}</a>
         <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.blog_title }}</a>
       </div>
     </div>
     {% if hero_img %}
     <figure class="home-hero__figure">
-      {% include picture.html id=page.hero_image loading="eager" fetchpriority="high" sizes="(min-width: 900px) 42vw, 100vw" %}
+      {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="(min-width: 900px) 42vw, 100vw" %}
       <figcaption>
         {% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}
         &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
@@ -35,6 +45,10 @@ layout: default
 <div class="wrap section">
   {% include search.html %}
   {{ content }}
+  <div class="callout callout--answer" style="margin-top: 2rem;">
+    <p class="callout__title">{{ t.where_disciplines_meet }}</p>
+    <p>{{ t.where_disciplines_meet_lede }} <a href="{{ meet_url | relative_url }}"><strong>{{ t.where_disciplines_meet }} &rarr;</strong></a></p>
+  </div>
 </div>
 
 <section class="section section--alt">
@@ -54,14 +68,45 @@ layout: default
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">{{ t.section_destinations }}</p>
-    <h2>{{ page.destinations_heading | default: t.section_destinations }}</h2>
+    <p class="eyebrow">{{ t.discover_beyond_eyebrow }}</p>
+    <h2>{{ page.destinations_heading | default: t.discover_beyond_heading }}</h2>
+    <p style="max-width: 68ch; margin-bottom: 1.5rem;">{{ t.discover_beyond_lede }}</p>
     <div class="grid grid--4">
-      {% for dest in lang_dests limit: 4 %}
+      {% assign shown = 0 %}
+      {% for dest in lang_dests %}
+        {% if dest.featured_discovery and shown < 4 %}
+          {% assign dimg = dest.card_image | default: dest.hero_image_id | default: dest.hero_image %}
+          {% assign shown = shown | plus: 1 %}
       <article class="card">
-        {% if dest.card_image %}
+        {% if dimg %}
           <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
-            {% include picture.html id=dest.card_image sizes="(min-width: 960px) 25vw, 50vw" %}
+            {% include picture.html id=dimg sizes="(min-width: 960px) 25vw, 50vw" %}
+          </a>
+        {% else %}
+          <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+            <span class="card__media-tag">{{ dest.country }}</span>
+            <span class="card__media-title">{{ dest.title }}</span>
+          </a>
+        {% endif %}
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge">{{ dest.country }}</span>
+            {% if dest.classification_label %}<span class="badge badge--neutral">{{ dest.classification_label }}</span>{% endif %}
+          </div>
+          <h3 class="card__title"><a href="{{ dest.url | relative_url }}">{{ dest.title }}</a></h3>
+          <p class="card__excerpt">{{ dest.summary | truncate: 115 }}</p>
+          <div class="card__footer"><a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
+        {% endif %}
+      {% endfor %}
+      {% if shown == 0 %}
+        {% for dest in lang_dests limit: 4 %}
+          {% assign dimg = dest.card_image | default: dest.hero_image_id | default: dest.hero_image %}
+      <article class="card">
+        {% if dimg %}
+          <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+            {% include picture.html id=dimg sizes="(min-width: 960px) 25vw, 50vw" %}
           </a>
         {% else %}
           <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -76,7 +121,8 @@ layout: default
           <div class="card__footer"><a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
         </div>
       </article>
-      {% endfor %}
+        {% endfor %}
+      {% endif %}
     </div>
     <p style="margin-top: 1.5rem;">
       <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} &rarr;</a>

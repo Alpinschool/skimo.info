@@ -1,21 +1,23 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
-{% assign same_cat = lang_posts | where: "category_slug", page.category_slug %}
+{% assign page_cat = page.category_slug | default: page.category %}
 {% assign count = 0 %}
 
 <section class="section" aria-labelledby="related-heading">
   <h2 id="related-heading">{{ t.related_heading }}</h2>
   <div class="grid grid--3">
-    {% for item in same_cat %}
-      {% if item.url != page.url and count < 3 %}
+    {% for item in lang_posts %}
+      {% assign item_cat = item.category_slug | default: item.category %}
+      {% if item.url != page.url and item_cat == page_cat and count < 3 %}
         {% include article-card.html post=item %}
         {% assign count = count | plus: 1 %}
       {% endif %}
     {% endfor %}
     {% if count < 3 %}
       {% for item in lang_posts %}
-        {% if item.url != page.url and item.category_slug != page.category_slug and count < 3 %}
+        {% assign item_cat = item.category_slug | default: item.category %}
+        {% if item.url != page.url and item_cat != page_cat and count < 3 %}
           {% include article-card.html post=item %}
           {% assign count = count | plus: 1 %}
         {% endif %}

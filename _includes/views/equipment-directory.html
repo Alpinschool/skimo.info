@@ -10,10 +10,12 @@
         <option value="all">{{ t.filter_all }}</option>
         {% assign seen_eq = "" | split: "," %}
         {% for item in items %}
-          {% if item.equipment_group %}
-            {% unless seen_eq contains item.equipment_group %}
-              {% assign seen_eq = seen_eq | push: item.equipment_group %}
-              <option value="{{ item.equipment_group | downcase }}">{{ item.equipment_category }}</option>
+          {% assign eq_grp = item.equipment_group | default: item.category %}
+          {% assign eq_lbl = item.equipment_category | default: item.category_label | default: eq_grp %}
+          {% if eq_grp %}
+            {% unless seen_eq contains eq_grp %}
+              {% assign seen_eq = seen_eq | push: eq_grp %}
+              <option value="{{ eq_grp | downcase }}">{{ eq_lbl }}</option>
             {% endunless %}
           {% endif %}
         {% endfor %}
@@ -28,11 +30,13 @@
 
   <div class="grid grid--3">
     {% for item in items %}
+      {% assign eq_grp = item.equipment_group | default: item.category %}
+      {% assign eq_lbl = item.equipment_category | default: item.category_label | default: eq_grp %}
     <article class="card" data-filter-item
-      data-cat="{{ item.equipment_group | downcase | escape }}"
-      data-search="{{ item.title | escape }} {{ item.equipment_category | escape }} {{ item.summary | escape }}">
+      data-cat="{{ eq_grp | downcase | escape }}"
+      data-search="{{ item.title | escape }} {{ eq_lbl | escape }} {{ item.summary | escape }}">
       <div class="card__body">
-        <div class="card__meta"><span class="badge">{{ item.equipment_category }}</span></div>
+        <div class="card__meta"><span class="badge">{{ eq_lbl }}</span></div>
         <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
         <p class="card__excerpt">{{ item.summary }}</p>
         <div class="card__footer">

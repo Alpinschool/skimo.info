@@ -3,8 +3,9 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
-{% assign cat_obj = site.data.categories[current_lang] | where: "slug", page.category_slug | first %}
-{% assign cat_name = cat_obj.name | default: page.category_name | default: page.category_slug %}
+{% assign cat_slug = page.category_slug | default: page.category %}
+{% assign cat_obj = site.data.categories[current_lang] | where: "slug", cat_slug | first %}
+{% assign cat_name = cat_obj.name | default: page.category_name | default: cat_slug %}
 {% assign author_id = page.author | default: "skimo-editorial" %}
 {% assign author_obj = site.data.authors.authors | where: "id", author_id | first %}
 {% assign reviewer_obj = nil %}
@@ -12,10 +13,13 @@ layout: default
   {% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}
 {% endif %}
 {% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+{% assign img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
 {% assign img_obj = nil %}
-{% if page.card_image %}
-  {% assign img_obj = site.data.images | where: "id", page.card_image | first %}
+{% if img_id and img_id != "" %}
+  {% assign img_obj = site.data.images | where: "id", img_id | first %}
 {% endif %}
+{% assign mod_date = page.updated | default: page.last_modified_at %}
+{% assign has_safety = page.safety_notice | default: page.show_safety_notice %}
 
 {% comment %} Compute language-scoped previous & next posts {% endcomment %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
@@ -39,8 +43,8 @@ layout: default
   <header class="page-header">
     <div class="wrap">
       <div class="card__meta">
-        {% if cat_name %}
-          <a class="badge" href="{{ base_blog | append: 'category/#' | append: page.category_slug | relative_url }}">{{ cat_name }}</a>
+        {% if cat_name and cat_slug %}
+          <a class="badge" href="{{ base_blog | append: 'category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
         {% endif %}
         <span class="badge badge--neutral">{{ current_lang | upcase }}</span>
       </div>
@@ -59,8 +63,8 @@ layout: default
         {% if page.date %}
           <span><strong>{{ t.published_on }}:</strong> {% include local-date.html date=page.date lang=current_lang %}</span>
         {% endif %}
-        {% if page.updated %}
-          <span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=page.updated lang=current_lang %}</span>
+        {% if mod_date %}
+          <span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>
         {% endif %}
         <span>{% include reading-time.html content=content lang=current_lang %}</span>
       </div>
@@ -73,7 +77,7 @@ layout: default
     <div class="article-prose" data-toc-content>
       {% if img_obj %}
       <figure class="editorial-figure">
-        {% include picture.html id=page.card_image loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
+        {% include picture.html id=img_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
         <figcaption>
           <span>{% if current_lang == "de" %}{{ img_obj.caption_de }}{% elsif current_lang == "fr" %}{{ img_obj.caption_fr }}{% else %}{{ img_obj.caption_en }}{% endif %}</span>
           <span>{{ t.photo_by }} {{ img_obj.photographer }} (<a href="{{ img_obj.license_url }}" rel="noopener">{{ img_obj.license }}</a>)</span>
@@ -88,7 +92,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.safety_notice %}
+      {% if has_safety %}
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
         <p>{{ t.safety_disclaimer_body }}</p>

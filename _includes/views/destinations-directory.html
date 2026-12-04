@@ -5,6 +5,21 @@
 <div data-filter-root>
   <div class="filter-bar">
     <div class="filter-field">
+      <label for="dest-continent">{{ t.filter_continent }}</label>
+      <select id="dest-continent" data-filter-key="continent">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_continents = "" | split: "," %}
+        {% for d in items %}
+          {% if d.continent %}
+            {% unless seen_continents contains d.continent %}
+              {% assign seen_continents = seen_continents | push: d.continent %}
+              <option value="{{ d.continent | downcase }}">{{ d.continent }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
       <label for="dest-country">{{ t.filter_country }}</label>
       <select id="dest-country" data-filter-key="country">
         <option value="all">{{ t.filter_all }}</option>
@@ -20,15 +35,32 @@
       </select>
     </div>
     <div class="filter-field">
+      <label for="dest-classification">{{ t.filter_classification }}</label>
+      <select id="dest-classification" data-filter-key="classification">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_classes = "" | split: "," %}
+        {% for d in items %}
+          {% assign cls_lbl = d.classification_label | default: d.classification %}
+          {% if cls_lbl %}
+            {% unless seen_classes contains cls_lbl %}
+              {% assign seen_classes = seen_classes | push: cls_lbl %}
+              <option value="{{ cls_lbl | downcase }}">{{ cls_lbl }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
       <label for="dest-region">{{ t.route_range }}</label>
       <select id="dest-region" data-filter-key="region">
         <option value="all">{{ t.filter_all }}</option>
         {% assign seen_regions = "" | split: "," %}
         {% for d in items %}
-          {% if d.region_group %}
-            {% unless seen_regions contains d.region_group %}
-              {% assign seen_regions = seen_regions | push: d.region_group %}
-              <option value="{{ d.region_group | downcase }}">{{ d.region_group }}</option>
+          {% assign reg_val = d.region_group | default: d.region | default: d.range %}
+          {% if reg_val %}
+            {% unless seen_regions contains reg_val %}
+              {% assign seen_regions = seen_regions | push: reg_val %}
+              <option value="{{ reg_val | downcase }}">{{ reg_val }}</option>
             {% endunless %}
           {% endif %}
         {% endfor %}
@@ -43,13 +75,18 @@
 
   <div class="grid grid--3">
     {% for d in items %}
+      {% assign dimg = d.card_image | default: d.hero_image_id | default: d.hero_image %}
+      {% assign reg_val = d.region_group | default: d.region | default: d.range %}
+      {% assign cls_lbl = d.classification_label | default: d.classification %}
     <article class="card" data-filter-item
+      data-continent="{{ d.continent | downcase | escape }}"
       data-country="{{ d.country | downcase | escape }}"
-      data-region="{{ d.region_group | downcase | escape }}"
-      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.country | escape }} {{ d.summary | escape }}">
-      {% if d.card_image %}
+      data-classification="{{ cls_lbl | downcase | escape }}"
+      data-region="{{ reg_val | downcase | escape }}"
+      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.country | escape }} {{ d.continent | escape }} {{ cls_lbl | escape }} {{ d.summary | escape }}">
+      {% if dimg and dimg != "" %}
         <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          {% include picture.html id=d.card_image sizes="(min-width: 960px) 33vw, 100vw" %}
+          {% include picture.html id=dimg sizes="(min-width: 960px) 33vw, 100vw" %}
         </a>
       {% else %}
         <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
@@ -60,7 +97,7 @@
       <div class="card__body">
         <div class="card__meta">
           <span class="badge">{{ d.country }}</span>
-          <span>{{ d.range }}</span>
+          {% if cls_lbl %}<span class="badge badge--neutral">{{ cls_lbl }}</span>{% endif %}
         </div>
         <h3 class="card__title"><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
         <p class="card__excerpt">{{ d.summary }}</p>

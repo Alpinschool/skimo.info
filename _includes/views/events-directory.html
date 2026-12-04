@@ -7,8 +7,8 @@
   <article class="card">
     <div class="card__body">
       <div class="card__meta">
-        <span class="badge badge--orange">{{ ev.event_category }}</span>
-        <span>{{ ev.region }}</span>
+        <span class="badge badge--orange">{{ ev.event_category | default: ev.format | default: t.section_competitions }}</span>
+        <span>{{ ev.region | default: ev.location }}</span>
       </div>
       <h3 class="card__title"><a href="{{ ev.url | relative_url }}">{{ ev.title }}</a></h3>
       <p class="card__excerpt">{{ ev.summary }}</p>

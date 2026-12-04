@@ -3,11 +3,15 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign range_val = page.mountain_range | default: page.range %}
+{% assign season_val = page.recommended_season | default: page.season %}
+{% assign nav_val = page.navigation_info | default: page.navigation %}
+{% assign equip_val = page.required_equipment | default: page.equipment %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.country }} &middot; {{ page.mountain_range }}</p>
+      <p class="eyebrow">{{ page.country }}{% if range_val %} &middot; {{ range_val }}{% endif %}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       {% include translation-bar.html %}
@@ -23,7 +27,7 @@ layout: default
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
         <div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>
-        <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ page.mountain_range }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ range_val }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_start }}</span><span class="fact-item__value">{{ page.starting_point }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ page.elevation }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ page.vertical_gain }}</span></div>
@@ -31,7 +35,7 @@ layout: default
         <div class="fact-item"><span class="fact-item__label">{{ t.route_difficulty }}</span><span class="fact-item__value">{{ page.difficulty }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_grade }}</span><span class="fact-item__value">{{ page.technical_grade }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_aspect }}</span><span class="fact-item__value">{{ page.aspect }}</span></div>
-        <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ page.recommended_season }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ season_val }}</span></div>
         <div class="fact-item">
           <span class="fact-item__label">{{ t.route_gpx }}</span>
           <span class="fact-item__value">
@@ -44,18 +48,22 @@ layout: default
         </div>
       </div>
 
-      {% if page.required_equipment and page.required_equipment.size > 0 %}
+      {% if equip_val and equip_val != "" %}
       <h2>{{ t.route_equipment }}</h2>
-      <ul>
-        {% for eq in page.required_equipment %}<li>{{ eq }}</li>{% endfor %}
-      </ul>
+        {% if equip_val.first %}
+        <ul>
+          {% for eq in equip_val %}<li>{{ eq }}</li>{% endfor %}
+        </ul>
+        {% else %}
+        <p>{{ equip_val }}</p>
+        {% endif %}
       {% endif %}
 
       {{ content }}
 
-      {% if page.navigation_info %}
+      {% if nav_val %}
       <h2>{{ t.route_navigation }}</h2>
-      <p>{{ page.navigation_info }}</p>
+      <p>{{ nav_val }}</p>
       {% endif %}
 
       {% if page.safety_notes %}
@@ -68,7 +76,7 @@ layout: default
         <h2>{{ t.route_sources }}</h2>
         <ol>
           {% for src in page.sources %}
-            <li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.title }}</a>{% else %}{{ src.title }}{% endif %}</li>
+            <li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.title }}</a>{% elsif src.title %}{{ src.title }}{% else %}{{ src }}{% endif %}</li>
           {% endfor %}
         </ol>
       </section>

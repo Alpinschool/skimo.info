@@ -21,7 +21,7 @@
       "lang": {{ dlang | jsonify }},
       "type": {{ dtype | jsonify }},
       "type_label": {{ tlabel | jsonify }},
-      "category": {{ doc.category_name | default: doc.equipment_category | default: doc.country | default: "" | jsonify }},
+      "category": {{ doc.category_name | default: doc.category_label | default: doc.topic_label | default: doc.equipment_category | default: doc.category | default: doc.country | default: "" | jsonify }},
       "tags": {{ doc.tags | join: " " | jsonify }},
       "summary": {{ doc.summary | default: doc.definition | default: doc.description | strip_html | strip_newlines | truncate: 220 | jsonify }},
       "content": {{ doc.content | strip_html | strip_newlines | truncate: 600 | jsonify }}
