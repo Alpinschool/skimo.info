@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": "python3 .cursor/hooks/check-master-prompt-sync.py",
+        "timeout": 10
+      }
+    ],
+    "stop": [
+      {
+        "command": "python3 .cursor/hooks/check-master-prompt-sync.py",
+        "timeout": 15,
+        "loop_limit": 2
+      }
+    ]
+  }
+}

@@ -1,0 +1,61 @@
+---
+description: Always maintain the SKIMO master specification when a task changes project architecture, features, design, content models, editorial policies, integrations, SEO, deployment, or other approved project requirements. Review synchronization after relevant development work.
+alwaysApply: true
+---
+
+# SKIMO Master Specification Maintenance Rule
+
+`SKIMO_MASTER_PROMPT.txt` in the repository root is the single authoritative specification and implementation-status reference for SKIMO (`https://skimo.info`).
+
+## Core Responsibilities
+
+1. **Consult before changing:** Before starting any relevant development task, read the applicable sections of `SKIMO_MASTER_PROMPT.txt`.
+2. **Distinguish requirement changes from implementation work:** Determine whether the user's request modifies an approved strategic requirement (Part A) or only implements, fixes, or verifies an existing requirement (Part B).
+3. **Preserve unrelated requirements:** Never delete, weaken, or overwrite unrelated sections of `SKIMO_MASTER_PROMPT.txt`.
+4. **Synchronize after relevant work:** After completing code, configuration, content-model, policy, or deployment changes, inspect the actual files modified and update `SKIMO_MASTER_PROMPT.txt` when warranted.
+5. **Keep Part A and Part B strictly separate:**
+   - **Part A (Strategic Specification):** Approved long-term product requirements only. Never remove an approved requirement simply because it is not yet built. Never add unapproved proposals or speculative ideas as approved requirements.
+   - **Part B (Implementation Status):** Verified actual repository and deployment state using only the canonical statuses:
+     - `Implemented and verified`
+     - `Implemented but not fully verified`
+     - `Partially implemented`
+     - `Planned`
+     - `Blocked by external dependency`
+     - `Deprecated`
+     - `Requires review`
+   - Never mark an incomplete or unverified feature as `Implemented and verified`.
+6. **Maintain coherence:** Update existing sections in place instead of appending contradictory notes at the end of the file. Remove resolved conflict entries from Section 28.2 once fixed.
+7. **Record significant updates in the changelog:** Whenever `SKIMO_MASTER_PROMPT.txt` receives a significant update, prepend an entry to `docs/MASTER_PROMPT_CHANGELOG.md` including date, summary, sections affected, reason for change, related paths/commits, and whether it is a strategic requirement update, an implementation status update, or both.
+8. **Report synchronization status:** At the end of every relevant development task, explicitly report whether `SKIMO_MASTER_PROMPT.txt` was updated (and which sections changed) or reviewed and intentionally left unchanged.
+
+## Applicable Domains
+
+Apply this rule whenever a task touches:
+- Jekyll architecture and configuration (`_config.yml`, `Gemfile`, collections, plugins)
+- Layouts, includes, and templates (`_layouts/`, `_includes/`)
+- Navigation and site structure (`_data/navigation/`, `index.md`, hub pages)
+- Visual design system and design tokens (`_sass/`, `assets/css/`)
+- Homepage architecture and hero imagery (`{en,de,fr}/index.md`, `assets/images/hero/`)
+- Language architecture and localization (`/en/`, `/de/`, `/fr/`, `_data/site/languages.yml`, `_data/translations/`)
+- Content systems, blogs, and metadata models (`_posts/`, `_data/categories/`, `_data/authors/`, `docs/CONTENT-AUTHORING.md`)
+- Destination and route databases (`_destinations/`, `_routes/`)
+- Interactive global map and geographic discovery features
+- Search and filtering (`search.json`, `{en,de,fr}/search.json`, `assets/js/search.js`)
+- Equipment database (`_equipment/`)
+- Education and Learning Center (`_guides/`, `{en,de,fr}/learn.md`)
+- Mountain safety (`{en,de,fr}/safety.md` and safety content/review policies)
+- Training, performance, science, and research (`_research/`, `{en,de,fr}/training.md`, `{en,de,fr}/research.md`)
+- Competitions, events, travel, expeditions, glossary, media, and community (`_events/`, `_trip_reports/`, `_glossary/`, `_data/images.yml`)
+- Related alpine and winter disciplines (`_data/disciplines/`, "Where Disciplines Meet")
+- Editorial policy, governance, and trust pages (`about`, `editorial-policy`, `terms`, `contact`)
+- Metadata, SEO, sitemaps, feeds, structured data, and AI discovery (`_includes/seo.html`, `_includes/structured-data.html`, `sitemap*.xml`, `robots.txt`, `llms.txt`, `404.html`)
+- External integrations (newsletter, contact forms, analytics, verification tokens)
+- Privacy and GDPR compliance (`{en,de,fr}/privacy.md`)
+- Accessibility and performance (WCAG 2.2 AA, responsive media, fonts, JS)
+- Build, deployment, and QA workflows (`.github/workflows/`, `CNAME`, `docs/DEPLOYMENT.md`)
+
+## Change-Classification Rules
+
+- **Update Part A + Part B:** Newly approved major feature, new language edition, new content type/collection, new destination discovery or map capability, new external integration, major design-system or SEO change, security/privacy policy change, new deployment architecture, or approved feature removal.
+- **Update Part B only:** Implementing, advancing, verifying, or fixing an already-approved Part A requirement, or resolving a documented discrepancy in Section 28.2.
+- **Do NOT modify `SKIMO_MASTER_PROMPT.txt`:** Unrelated tasks, minor typo corrections, small isolated CSS fixes, routine blog post additions that do not alter architecture or status, internal refactorings with no behavioral/architectural/status impact, or unapproved feature proposals.
