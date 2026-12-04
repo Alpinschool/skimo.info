@@ -8,7 +8,7 @@ title: Chamonix & Mont-Blanc-Massiv
 description: 'Gebietsprofil Chamonix und Mont-Blanc-Massiv für Skibergsteiger: Gletscher, Saisonfenster, Hütten, Zugang und alpine Gefahren.'
 summary: Hochalpines vergletschertes Granitmassiv mit klassischen Gletschertouren, steilen Couloirs und dem westlichen Ausgangspunkt der Haute Route Chamonix–Zermatt.
 date: 2026-03-20
-last_modified_at: 2026-03-22
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Frankreich / Italien / Schweiz
@@ -34,6 +34,32 @@ order: 1
 related_ids:
 - route-de-haute-route-chamonix-zermatt
 - route-de-mont-buet-berard
+continent: europe
+classification: established
+local_name: Massif du Mont-Blanc / Monte Bianco
+discovery_categories:
+- global-continents
+terrain_characteristics: Stark vergletschertes Granit-Hochgebirge mit steilen Couloirs, weiten Gletscherbecken und seilbahnunterstützten Hochalpin-Zustiegen.
+transportation: Regionalbahn (Mont-Blanc-Express), Autobahn A40 ab Genf (~1 Std. 15 Min.) oder Anreise über Courmayeur/Mont-Blanc-Tunnel.
+accommodation_guiding: Breites Talangebot in Chamonix/Argentière/Courmayeur, bewirtschaftete FFCAM/CAI-Hochhütten im Frühjahr sowie IFMGA/IVBV-Bergführer.
+local_organizations: FFCAM (Club Alpin Français), Compagnie des Guides de Chamonix, CAI Courmayeur, PGHM Chamonix
+environmental_considerations: Naturschutzgebiete (Aiguilles Rouges) mit Wildruhezonen; deutlicher Gletscherrückgang verändert klassische Frühjahrszustiege.
+safety_considerations: Gletscherspalten, Eisabbruch, Triebschnee in großen Höhen und hohe Absturzgefahr in Steilflanken verlangen vollständige Gletscherausrüstung.
+weather_avalanche_resources: Météo-France BERA (Mont-Blanc / Haute-Savoie), AINEVA (Valle d'Aosta), SLF/WSL (Valais)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes:
+- route-de-haute-route-chamonix-zermatt
+- route-mont-buet
+related_destinations:
+- dest-oetztal-stubai
+- dest-julian-alps
+- dest-selkirk-rogers-pass
+references:
+- title: Météo-France — Bulletin d'estimation du risque d'avalanche (BERA)
+  url: https://meteofrance.com/meteo-montagne
+- title: FFCAM — Fédération Française des Clubs Alpins et de Montagne
+  url: https://www.ffcam.fr/
 ---
 
 ## Geografischer Charakter

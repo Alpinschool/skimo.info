@@ -42,6 +42,9 @@ related_ids:
 sources:
 - title: Lawinen.report Tirol & Österreichischer Alpenverein
   url: https://lawinen.report/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Routencharakter

@@ -8,7 +8,7 @@ title: Alam-Kuh & Takht-e-Soleiman-Massiv
 description: 'Gebietsprofil Alam-Kuh und Takht-e-Soleiman-Massiv im iranischen Elburs: vergletschertes Gelände, Zugang und Sicherheit.'
 summary: Hochalpines, vergletschertes Granitmassiv im Elburs mit markanter Nordwand, Gletscherresten und anspruchsvollen Frühjahrszielen rund um Hesarchal.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,29 @@ gallery_image_ids:
 related_ids:
 - destination-de-damavand
 - destination-de-zard-kuh
+continent: caucasus-west-asia
+classification: lesser_known
+local_name: علم‌کوه (Alam-Kūh)
+discovery_categories:
+- beyond-the-alps
+- hidden-destinations
+terrain_characteristics: Schroffes alpines Granitmassiv (4.850 m) mit dem größten Gletscherkomplex des Iran, steilen Rinnen, Moränenbecken (Alamtschal) und hohen Pässen.
+transportation: Anfahrt über die Tschalus-Straße nach Kelardascht und Rudbarak; obere Talstraßen Richtung Vandarbon oft bis ins späte Frühjahr verschneit.
+accommodation_guiding: IMSF-Stützpunkt Vandarbon und Unterkünfte in Kelardascht; Hochlager (Hesarchal, Sarchal) verlangen aktuelle Prüfung des Zugangs.
+local_organizations: Iran Mountaineering and Sport Climbing Federation (IMSF), Kelardasht local mountaineering community
+environmental_considerations: Schutzgebiet Zentral-Alborz mit sensiblen Hochtälern und stark schwindenden Gletschern; konsequenter Naturschutz erforderlich.
+safety_considerations: Hoher alpiner Anspruch, große Frühjahrs-Nassschneelawinen an steilen Talflanken, Gletscherspalten und eingeschränkte Luftrettung.
+weather_avalanche_resources: IRIMO synoptic forecasts, local IMSF Kelardasht center reports (no daily EAWS-style avalanche bulletin)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-damavand
+- dest-kackar-mountains
+- dest-svaneti-caucasus
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
 ---
 
 ## Geografische Einordnung

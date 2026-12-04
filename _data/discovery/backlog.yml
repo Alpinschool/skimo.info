@@ -1,0 +1,176 @@
+# SKIMO Global Destination Discovery — Internal Editorial Research Backlog
+# IMPORTANT: Candidates listed here are NOT confirmed destinations and must never
+# be published as confirmed destination profiles until they complete stages 1–7.
+
+pipeline_stages:
+  - id: 1
+    key: candidate_identified
+    en: Candidate identified
+    de: Kandidat identifiziert
+    fr: Candidat identifié
+  - id: 2
+    key: initial_research
+    en: Initial research
+    de: Vorrecherche
+    fr: Recherche initiale
+  - id: 3
+    key: source_verification
+    en: Source verification
+    de: Quellenprüfung
+    fr: Vérification des sources
+  - id: 4
+    key: geographic_technical_review
+    en: Geographic & technical review
+    de: Geografische & fachliche Prüfung
+    fr: Relecture géographique et technique
+  - id: 5
+    key: editorial_drafting
+    en: Editorial drafting
+    de: Redaktioneller Entwurf
+    fr: Rédaction éditoriale
+  - id: 6
+    key: review_approval
+    en: Review & approval
+    de: Fachprüfung & Freigabe
+    fr: Relecture et validation
+  - id: 7
+    key: publication
+    en: Publication
+    de: Veröffentlichung
+    fr: Publication
+  - id: 8
+    key: periodic_review
+    en: Periodic content review
+    de: Regelmäßige Überprüfung
+    fr: Révision périodique
+
+candidates:
+  - id: cand-rila-bulgaria
+    name: Rila Mountains (Musala & Malyovitsa)
+    country: Bulgaria
+    continent: europe
+    mountain_range: Rila Mountains
+    target_classification: lesser_known
+    stage: source_verification
+    local_languages_needed: [bg, en, de]
+    research_notes:
+      en: Documented winter huts and classic alpine ski mountaineering lines around Malyovitsa and Musala; verifying Bulgarian Mountain Rescue Service (PSS) winter bulletin coverage.
+      de: Dokumentierte Winterhütten und klassische Skitouren um Maljowiza und Musala; Prüfung der bulgarischen Bergrettungs- und Lawinenquellen (PSS).
+      fr: Refuges hivernaux et itinéraires alpins documentés autour de Malyovitsa et Musala ; vérification des bulletins nivologiques bulgares (PSS).
+
+  - id: cand-fagaras-romania
+    name: Făgăraș Mountains (Bâlea Lac)
+    country: Romania
+    continent: europe
+    mountain_range: Southern Carpathians
+    target_classification: lesser_known
+    stage: source_verification
+    local_languages_needed: [ro, en]
+    research_notes:
+      en: Active Romanian ski mountaineering and Salvamont snow-bulletin reporting around Bâlea Lac; verifying multi-season access and refuge constraints.
+      de: Aktive rumänische Skibergsteiger-Szene und Salvamont-Lawinenberichte rund um Bâlea Lac; Prüfung der Winterzugänge und Hütten.
+      fr: Pratique roumaine documentée et bulletins avalanche Salvamont autour de Bâlea Lac ; vérification des accès hivernaux.
+
+  - id: cand-prokletije-balkans
+    name: Prokletije / Accursed Mountains
+    country: Montenegro / Albania / Kosovo
+    continent: europe
+    mountain_range: Dinaric Alps
+    target_classification: emerging
+    stage: initial_research
+    local_languages_needed: [sr, sq, en, de]
+    research_notes:
+      en: Steep karst massifs with growing cross-border ski touring documentation; evaluating reliable snowpack and avalanche rescue infrastructure.
+      de: Steile Karstmassive mit wachsender grenzüberschreitender Skitouren-Dokumentation; Prüfung von Schneesicherheit und Rettungsstruktur.
+      fr: Massifs karstiques escarpés à la documentation croissante ; évaluation de la fiabilité de l'enneigement et des secours.
+
+  - id: cand-sabalan-iran
+    name: Mount Sabalan (Savalan)
+    country: Iran
+    continent: caucasus-west-asia
+    mountain_range: Azerbaijan Volcanic Plateau
+    target_classification: lesser_known
+    stage: source_verification
+    local_languages_needed: [fa, az, en]
+    research_notes:
+      en: 4,811 m stratovolcano in northwestern Iran with documented spring ski ascents; verifying winter road clearance, shelter status, and local Ardabil mountaineering records.
+      de: 4.811 m hoher Stratovulkan im Nordwesten Irans mit dokumentierten Frühjahrsskitouren; Prüfung von Winterzufahrt, Schutzhütten und lokalen Quellen aus Ardabil.
+      fr: Stratovolcan de 4 811 m au nord-ouest de l'Iran avec ascensions printanières à ski documentées ; vérification des accès et refuges locaux.
+
+  - id: cand-aragats-armenia
+    name: Mount Aragats
+    country: Armenia
+    continent: caucasus-west-asia
+    mountain_range: Armenian Highlands
+    target_classification: emerging
+    stage: initial_research
+    local_languages_needed: [hy, ru, en]
+    research_notes:
+      en: Four-summit volcanic massif (4,090 m) with growing spring ski touring documentation; verifying Armenian Alpine Federation sources.
+      de: Viertelgipfel-Vulkanmassiv (4.090 m) mit wachsender Frühjahrsskitouren-Dokumentation; Prüfung lokaler Verbandsquellen.
+      fr: Massif volcanique à quatre sommets (4 090 m) offrant un ski de printemps documenté ; vérification auprès des acteurs locaux.
+
+  - id: cand-gulmarg-pir-panjal
+    name: Pir Panjal & Zanskar Range
+    country: India
+    continent: central-south-asia
+    mountain_range: Western Himalaya
+    target_classification: emerging
+    stage: geographic_technical_review
+    local_languages_needed: [en, hi]
+    research_notes:
+      en: Deep maritime-influenced Himalayan snowfall in Pir Panjal vs. continental dry snow in Ladakh/Zanskar; verifying access permits and public avalanche advisories.
+      de: Schneereicher Pir Panjal im Kontrast zum trockenen Zanskar/Ladakh; Prüfung von Genehmigungen und Lawinenlageberichten.
+      fr: Fort enneigement du Pir Panjal contrastant avec le Zanskar continental ; vérification des permis et bulletins nivologiques.
+
+  - id: cand-tavan-bogd-altai
+    name: Tavan Bogd (Altai Mountains)
+    country: Mongolia
+    continent: central-south-asia
+    mountain_range: Altai Mountains
+    target_classification: remote_expedition
+    stage: initial_research
+    local_languages_needed: [mn, ru, en]
+    research_notes:
+      en: Glaciated expedition peaks along the Mongolia–China–Russia tri-point; assessing spring window, border permits, and documented ski descents.
+      de: Vergletscherte Expeditionsgipfel im Dreiländereck Mongolei–China–Russland; Prüfung von Frühjahrsfenster, Grenzgenehmigungen und Befahrungsberichten.
+      fr: Sommets glaciaires d'expédition aux confins Mongolie–Chine–Russie ; vérification des permis frontaliers et fenêtres printanières.
+
+  - id: cand-cordillera-blanca-peru
+    name: Cordillera Blanca
+    country: Peru
+    continent: south-america
+    mountain_range: Tropical Andes
+    target_classification: remote_expedition
+    stage: initial_research
+    local_languages_needed: [es, en, fr]
+    research_notes:
+      en: High-altitude glacial peaks (5,000–6,700 m) with selective ski mountaineering descents; documenting penitentes, tropical glacier shrinkage, and AGMP guide standards.
+      de: Hochalpine Gletschergipfel (5.000–6.700 m) mit ausgewählten Skibefahrungen; Dokumentation von Büßerschnee, Gletscherrückgang und AGMP-Standards.
+      fr: Sommets glaciaires de très haute altitude (5 000–6 700 m) avec descentes sélectives ; analyse des pénitents et des standards AGMP.
+
+  - id: cand-drakensberg-southern-africa
+    name: Drakensberg / Maluti Highlands
+    country: South Africa / Lesotho
+    continent: africa
+    mountain_range: Drakensberg
+    target_classification: research_area
+    stage: candidate_identified
+    local_languages_needed: [en]
+    research_notes:
+      en: Research area only — episodic winter snowfalls allow occasional snow travel, not reliable multi-month ski mountaineering; requires strict factual scoping before any publication.
+      de: Reines Forschungsgebiet — episodische Winterschneefälle ermöglichen nur gelegentliche Schneebegehungen, kein verlässliches Skitourengebiet; strenge Faktenprüfung erforderlich.
+      fr: Zone de recherche uniquement — chutes de neige hivernales épisodiques ne constituant pas une saison de ski-alpinisme fiable ; cadrage factuel strict requis.
+
+  - id: cand-australian-alps
+    name: Main Range (Kosciuszko / Australian Alps)
+    country: Australia
+    continent: oceania
+    mountain_range: Australian Alps
+    target_classification: regional
+    stage: source_verification
+    local_languages_needed: [en]
+    research_notes:
+      en: Documented winter/spring backcountry ski touring across the Kosciuszko Main Range; verifying National Parks winter safety & snow-reporting sources.
+      de: Dokumentiertes Backcountry-Skitourengehen in der Kosciuszko Main Range; Prüfung nationaler Park- und Wetterquellen.
+      fr: Pratique documentée du ski de randonnée sur la Main Range (Kosciuszko) ; vérification des bulletins et recommandations du parc national.

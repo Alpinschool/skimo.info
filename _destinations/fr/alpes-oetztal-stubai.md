@@ -32,6 +32,31 @@ tags:
 order: 2
 related_ids:
 - route-fr-wildspitze-mitterkarjoch
+continent: europe
+classification: established
+local_name: Ötztaler & Stubaier Alpen
+discovery_categories:
+- global-continents
+terrain_characteristics: Vastes massifs glaciaires jusqu'à 3 768 m (Wildspitze) offrant de longues descentes de névé printanier, un réseau dense de refuges et des raids glaciaires sur plusieurs jours.
+transportation: Accès ferroviaire via Ötztal-Bahnhof (ÖBB) ou Innsbruck Hauptbahnhof puis bus régionaux (VVT) vers Vent, Obergurgl, Sölden et la vallée de Stubai.
+accommodation_guiding: Réseau complet de refuges gardés ÖAV/DAV (Breslauer Hütte, Vernagthütte, Amberger Hütte, Franz-Senn-Hütte) et guides de haute montagne certifiés UIAGM/IVBV.
+local_organizations: Österreichischer Alpenverein (ÖAV), Deutscher Alpenverein (DAV), Bergrettung Tirol.
+environmental_considerations: Respecter les zones de tranquillité de la faune (Wildruhezonen), les zones de régénération forestière et la réduction des déchets en refuge.
+safety_considerations: Les glaciers crevassés imposent l'encordement et la maîtrise du secours en crevasse ; les combes ventées exigent une lecture rigoureuse du bulletin avalanche quotidien.
+weather_avalanche_resources: Lawinenwarndienst Tirol (avalanche.report / Euregio), météo alpine GeoSphere Austria.
+verification_status: verified
+last_verified: '2026-04-06'
+known_routes:
+- route-wildspitze
+related_destinations:
+- dest-chamonix-mont-blanc
+- dest-lyngen-alps
+- dest-julian-alps
+references:
+- title: Avalanche.report — Euregio Tyrol / Tyrol du Sud / Trentin
+  url: https://avalanche.report/
+- title: Österreichischer Alpenverein (ÖAV)
+  url: https://www.alpenverein.at/
 ---
 
 ## Caractère géographique

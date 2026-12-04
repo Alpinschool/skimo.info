@@ -43,6 +43,10 @@ related_ids:
 sources:
 - title: SKIMO Gebietsprofil Damavand
   url: https://skimo.info/de/destinations/damavand/
+continent: caucasus-west-asia
+discovery_categories:
+- beyond-the-alps
+- lesser-known-routes
 ---
 
 ## Historischer Überblick

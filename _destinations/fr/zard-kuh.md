@@ -8,7 +8,7 @@ title: Massif du Zard-Kuh
 description: 'Fiche destination ski-alpinisme Zard-Kuh dans le Zagros iranien : enneigement, saison printanière et autonomie logistique.'
 summary: Chaînon très enneigé du Zagros central offrant de larges vallées printanières et des crêtes calcaires au-dessus de 4 000 m.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,30 @@ gallery_image_ids:
 related_ids:
 - destination-fr-dena
 - destination-fr-damavand
+continent: caucasus-west-asia
+classification: remote_expedition
+local_name: زردکوه بختیاری (Zard-Kūh)
+discovery_categories:
+- beyond-the-alps
+- remote-expeditions
+- hidden-destinations
+terrain_characteristics: Longue chaîne calcaire culminant à 4 221 m (Kolunjin) dans le Zagros central, marquée par d'abondantes chutes hivernales, combes ouvertes et couloirs karstiques.
+transportation: Accès routier depuis Shahrekord ou Ispahan jusqu'à Chelgerd (Kuhrang) ; les accès vers Bazoft sont souvent coupés par la neige en hiver.
+accommodation_guiding: Hébergements simples à Chelgerd/Kuhrang ; aucun réseau de refuges gardés en altitude — autonomie complète requise.
+local_organizations: Chaharmahal and Bakhtiari Mountaineering Board (IMSF), local Zagros touring groups
+environmental_considerations: Château d'eau essentiel des bassins du Karoun et du Zayandeh et territoire pastoral bakhtiari ; respecter les communautés locales et les sources.
+safety_considerations: Fortes accumulations neigeuses, plaques à vent sur les crêtes karstiques, secours très éloignés et absence de bulletin avalanche public.
+weather_avalanche_resources: IRIMO provincial forecasts, synoptic mountain models (no public avalanche forecast service)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-dena
+- dest-high-atlas-toubkal
+- dest-terskey-ala-too
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
 ---
 
 ## Aperçu géographique

@@ -8,7 +8,7 @@ title: Damavand
 description: 'Strukturiertes Gebietsprofil Damavand (Elburs, Iran): Höhenangaben, Frühjahrssaison, Zugang und spezifische Risiken im Höhenskibergsteigen.'
 summary: Höchster Vulkan Asiens und höchster Gipfel des Nahen Ostens — weitläufige Frühjahrshänge mit ausgeprägten Höhen-, Wind- und Schwefelgas-Anforderungen.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -40,6 +40,32 @@ related_ids:
 - route-de-damavand-suedflanke-referenz
 - destination-de-alam-kuh
 - destination-de-zard-kuh
+continent: caucasus-west-asia
+classification: regional
+local_name: دماوند (Damāvand)
+discovery_categories:
+- beyond-the-alps
+- global-continents
+terrain_characteristics: Freistehender, 5.609 m hoher Stratovulkan im Zentral-Alborz mit sehr langen Vulkanflanken, windgepressten Schneegraten und hochalpinen Frühjahrsfirn-Abfahrten.
+transportation: Straßenanfahrt über die Haraz-Straße (Route 77) ab Teheran (~2–3 Std. bis Polur/Rineh); Schneeräumung höherer Zufahrten witterungsabhängig.
+accommodation_guiding: IMSF-Stützpunkt in Polur, Gästehäuser in Rineh/Polur sowie Schutzhütte Bargah-e Sevom (4.250 m); saisonale Öffnung vorab prüfen.
+local_organizations: Iran Mountaineering and Sport Climbing Federation (IMSF), local Alborz ski mountaineering clubs
+environmental_considerations: Nationales Naturdenkmal Damavand; Abfall vollständig mitnehmen, sensible Hochgebirgsvegetation schützen und Schwefeldämpfe im Gipfelbereich beachten.
+safety_considerations: Große Höhe über 5.000 m, extreme Höhenwinde, rasche Wetterstürze, Schwefelgase am Krater sowie kein flächendeckender täglicher Lawinenlagebericht.
+weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain synoptic models (ECMWF/GFS), IMSF seasonal advisories
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes:
+- route-de-damavand-suedflanke-referenz
+related_destinations:
+- dest-alam-kuh
+- dest-svaneti-caucasus
+- dest-kackar-mountains
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
+- title: OpenStreetMap — Mount Damavand Geographic Reference
+  url: https://www.openstreetmap.org/
 ---
 
 ## Geografie &amp; Hinweis zur Gipfelhöhe

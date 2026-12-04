@@ -45,6 +45,9 @@ sources:
   url: https://www.sac-cas.ch/
 - title: WSL SLF & Météo-France Lawinenberichte
   url: https://www.slf.ch/de/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Historischer Überblick

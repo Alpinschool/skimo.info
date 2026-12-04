@@ -42,6 +42,9 @@ related_ids:
 sources:
 - title: Austrian Alpine Club (ÖAV) & Lawinen.report Tyrol
   url: https://lawinen.report/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Historical Route Character

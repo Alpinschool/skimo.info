@@ -8,7 +8,7 @@ title: Alam-Kuh & Massif du Takht-e Soleiman
 description: 'Fiche destination ski-alpinisme Alam-Kuh et massif du Takht-e Soleiman (Elbourz, Iran) : relief glaciaire, accès et sécurité.'
 summary: Massif alpin glaciaire majeur d'Iran doté d'une impressionnante face nord granitique, de glaciers résiduels et d'approches engagées au printemps.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,29 @@ gallery_image_ids:
 related_ids:
 - destination-fr-damavand
 - destination-fr-zard-kuh
+continent: caucasus-west-asia
+classification: lesser_known
+local_name: علم‌کوه (Alam-Kūh)
+discovery_categories:
+- beyond-the-alps
+- hidden-destinations
+terrain_characteristics: Massif granitique alpin (4 850 m) abritant le plus vaste ensemble glaciaire d'Iran, couloirs raides, cirques morainiques (Alam Chal) et hauts cols.
+transportation: Accès routier par la route de Chalous jusqu'à Kelardasht et Roudbarak ; les pistes vers Vandarbon restent souvent enneigées jusqu'au printemps avancé.
+accommodation_guiding: Centre IMSF de Vandarbon et hébergements à Kelardasht ; vérifier l'accessibilité hivernale/printanière des abris d'altitude (Hesarchal, Sarchal).
+local_organizations: Iran Mountaineering and Sport Climbing Federation (IMSF), Kelardasht local mountaineering community
+environmental_considerations: Aire protégée de l'Elbourz central aux vallées fragiles et glaciers en recul ; pratique sans trace indispensable.
+safety_considerations: Engagement alpin élevé, avalanches de neige humide au printemps dans les vallons encaissés, crevasses et secours héliportés limités.
+weather_avalanche_resources: IRIMO synoptic forecasts, local IMSF Kelardasht center reports (no daily EAWS-style avalanche bulletin)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-damavand
+- dest-kackar-mountains
+- dest-svaneti-caucasus
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
 ---
 
 ## Aperçu géographique

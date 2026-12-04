@@ -8,7 +8,7 @@ title: Chamonix & Massif du Mont-Blanc
 description: 'Fiche destination ski-alpinisme Chamonix et Mont-Blanc : glaciers, fenêtres saisonnières, refuges, accès et dangers alpins.'
 summary: Massif granitique glaciaire emblématique réunissant grandes courses sur glacier, couloirs raides et départ occidental de la Haute Route Chamonix–Zermatt.
 date: 2026-03-20
-last_modified_at: 2026-03-22
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: France / Italie / Suisse
@@ -34,6 +34,32 @@ order: 1
 related_ids:
 - route-fr-haute-route-chamonix-zermatt
 - route-fr-mont-buet-berard
+continent: europe
+classification: established
+local_name: Massif du Mont-Blanc / Monte Bianco
+discovery_categories:
+- global-continents
+terrain_characteristics: Massif granitique fortement englacé combinant couloirs raides, vastes bassins glaciaires et approches d'altitude par remontées.
+transportation: Train régional (Mont-Blanc Express), autoroute A40 depuis Genève (~1 h 15) ou accès italien par Courmayeur et le tunnel du Mont-Blanc.
+accommodation_guiding: Nombreux hébergements en vallée (Chamonix, Argentière, Courmayeur), refuges gardés FFCAM/CAI au printemps et compagnies de guides UIAGM.
+local_organizations: FFCAM (Club Alpin Français), Compagnie des Guides de Chamonix, CAI Courmayeur, PGHM Chamonix
+environmental_considerations: Réserves naturelles (Aiguilles Rouges) avec zones de quiétude faunistique et retrait glaciaire rapide modifiant les itinéraires classiques.
+safety_considerations: Crevasses, chutes de séracs, plaques à vent d'altitude et exposition majeure en pente raide imposent équipement glaciaire complet et autonomie alpine.
+weather_avalanche_resources: Météo-France BERA (Mont-Blanc / Haute-Savoie), AINEVA (Valle d'Aosta), SLF/WSL (Valais)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes:
+- route-fr-haute-route-chamonix-zermatt
+- route-mont-buet
+related_destinations:
+- dest-oetztal-stubai
+- dest-julian-alps
+- dest-selkirk-rogers-pass
+references:
+- title: Météo-France — Bulletin d'estimation du risque d'avalanche (BERA)
+  url: https://meteofrance.com/meteo-montagne
+- title: FFCAM — Fédération Française des Clubs Alpins et de Montagne
+  url: https://www.ffcam.fr/
 ---
 
 ## Caractère géographique

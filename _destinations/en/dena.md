@@ -8,7 +8,7 @@ title: Dena Massif
 description: 'Ski mountaineering destination profile for the Dena Massif (Zagros Mountains, Iran): Qash-Mastan peak, seasonal snow windows, access via Sisakht, and hazards.'
 summary: A dramatic 80 km limestone massif featuring dozens of summits above 4,000 m, stark seasonal snowlines, and expansive spring ski-mountaineering corridors.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,29 @@ related_ids:
 - destination-en-zard-kuh
 - destination-en-damavand
 - article-en-introduction-to-avalanche-safety
+continent: caucasus-west-asia
+classification: emerging
+local_name: دنا (Denā)
+discovery_categories:
+- beyond-the-alps
+- emerging-destinations
+terrain_characteristics: 80 km NW–SE limestone spine in the Zagros featuring more than forty summits above 4,000 m (Qash-Mastan 4,409 m), long approach valleys, and high corn-snow faces.
+transportation: Road access via Shiraz, Isfahan, or Yasuj to Sisakht and Khafr; regional flights operate to Yasuj and Shiraz.
+accommodation_guiding: Local guesthouses in Sisakht and Khafr village; basic unstaffed mountain shelters on selected approaches—verify condition locally.
+local_organizations: Kohgiluyeh & Boyer-Ahmad and Isfahan Mountaineering Boards (IMSF)
+environmental_considerations: UNESCO Dena Biosphere Reserve protecting Zagros oak forests and endemic alpine flora; stay on established approach trails and respect protected core zones.
+safety_considerations: Long approach distances, steep karst gullies prone to spring wet slides, strong ridge winds, and self-reliant rescue planning due to no public avalanche forecast.
+weather_avalanche_resources: IRIMO forecasts, synoptic alpine weather models (no dedicated public avalanche bulletin)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-zard-kuh
+- dest-high-atlas-toubkal
+- dest-kackar-mountains
+references:
+- title: UNESCO — Dena Biosphere Reserve
+  url: https://www.unesco.org/en/mab/dena
 ---
 
 ## Geographic Overview

@@ -8,7 +8,7 @@ title: Zard-Kuh-Massiv
 description: 'Gebietsprofil Zard-Kuh im iranischen Zagrosgebirge: Höhenlage, Schneereichtum, Frühjahrssaison und eigenständige Logistik.'
 summary: Schneereiche Gebirgsgruppe im Zentral-Zagros mit weiten Frühjahrstälern, langen Viertausender-Kämmen und tiefem Winter-Schneereservoir.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,30 @@ gallery_image_ids:
 related_ids:
 - destination-de-dena
 - destination-de-damavand
+continent: caucasus-west-asia
+classification: remote_expedition
+local_name: زردکوه بختیاری (Zard-Kūh)
+discovery_categories:
+- beyond-the-alps
+- remote-expeditions
+- hidden-destinations
+terrain_characteristics: Langer Kalkstein-Gebirgszug bis 4.221 m (Kolunjin) im Zentral-Zagros mit schneereichen Mittelmeerstürmen, weiten Karen und Karstrinnen.
+transportation: Straßenanfahrt ab Schahrekord oder Isfahan nach Tschelgerd (Kuhrang); abgelegene Zufahrten Richtung Bazoft im Winter oft schneegesperrt.
+accommodation_guiding: Einfache Unterkünfte in Tschelgerd/Kuhrang; kein bewirtschaftetes Hochhüttennetz — eigenständige Planung oder Winterbiwak erforderlich.
+local_organizations: Chaharmahal and Bakhtiari Mountaineering Board (IMSF), local Zagros touring groups
+environmental_considerations: Wichtiges Quellgebiet für Karun und Zayandeh-Fluss sowie traditionelle Weidegebiete der Bachtiaren; rücksichtsvolles Verhalten geboten.
+safety_considerations: Starke Neuschneemengen, Triebschneepakete an offenen Kämmen, sehr lange Rettungswege und kein öffentlicher Lawinenwarndienst.
+weather_avalanche_resources: IRIMO provincial forecasts, synoptic mountain models (no public avalanche forecast service)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-dena
+- dest-high-atlas-toubkal
+- dest-terskey-ala-too
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
 ---
 
 ## Geografische Einordnung

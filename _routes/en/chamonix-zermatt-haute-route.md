@@ -45,6 +45,9 @@ sources:
   url: https://www.sac-cas.ch/
 - title: Météo-France & WSL SLF Avalanche Bulletins
   url: https://www.slf.ch/en/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Historical Corridor Overview

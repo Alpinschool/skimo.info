@@ -8,7 +8,7 @@ title: Zard-Kuh Massif
 description: 'Ski mountaineering destination profile for Zard-Kuh in the Central Zagros Mountains of Iran: elevation, snowfall, seasonal window, access, and planning notes.'
 summary: High-snowfall sub-range of the Central Zagros offering expansive spring touring valleys, long limestone ridges above 4,000 m, and deep winter snow accumulation.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -38,6 +38,30 @@ gallery_image_ids:
 related_ids:
 - destination-en-dena
 - destination-en-damavand
+continent: caucasus-west-asia
+classification: remote_expedition
+local_name: زردکوه بختیاری (Zard-Kūh)
+discovery_categories:
+- beyond-the-alps
+- remote-expeditions
+- hidden-destinations
+terrain_characteristics: Long folded limestone ridge system reaching 4,221 m (Kolunjin) in the Central Zagros with deep winter Mediterranean-storm snowpacks, wide bowls, and karst gullies.
+transportation: Overland road access from Shahrekord or Isfahan to Chelgerd (Kuhrang); remote Bazoft side approaches are frequently closed by heavy winter snowfall.
+accommodation_guiding: Basic guesthouses in Chelgerd / Kuhrang; no staffed alpine hut network on the high crest—self-reliant winter camping or day approaches from valley villages.
+local_organizations: Chaharmahal and Bakhtiari Mountaineering Board (IMSF), local Zagros touring groups
+environmental_considerations: Critical headwater snowpack feeding the Karun and Zayandeh rivers and traditional Bakhtiari pastoral landscapes; respect local communities and water sources.
+safety_considerations: Heavy storm loading, wind-transported slabs on open karst ridges, very remote rescue access, and zero public avalanche bulletin infrastructure.
+weather_avalanche_resources: IRIMO provincial forecasts, synoptic mountain models (no public avalanche forecast service)
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes: []
+related_destinations:
+- dest-dena
+- dest-high-atlas-toubkal
+- dest-terskey-ala-too
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
 ---
 
 ## Geographic Overview

@@ -43,6 +43,9 @@ related_ids:
 sources:
 - title: Météo-France Mountain Weather & BERA Haute-Savoie
   url: https://meteofrance.com/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Historical Route Character

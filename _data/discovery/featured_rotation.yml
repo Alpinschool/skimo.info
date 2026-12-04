@@ -1,0 +1,25 @@
+# Editorial Rotation Configuration for Homepage "Beyond the Famous Peaks" Showcase
+# Maintainable curated rotation balancing continents, mountain ranges, and
+# established vs. regional vs. emerging vs. lesser-known destinations.
+# Update `active_cycle` or items seasonally to rotate homepage discovery without random noise.
+
+active_cycle: "2026-winter-global-01"
+last_reviewed: "2026-12-04"
+
+# Curated cross-continent mix (6 slots: 1 established + 1 regional + 2 emerging + 2 lesser-known/remote)
+featured_translation_ids:
+  - dest-svaneti-caucasus
+  - dest-terskey-ala-too
+  - dest-selkirk-rogers-pass
+  - dest-high-atlas-toubkal
+  - dest-pirin-mountains
+  - dest-southern-alps-aoraki
+
+# Balanced secondary showcase rotation (for future seasonal switch)
+next_cycle_translation_ids:
+  - dest-patagonian-andes-bariloche
+  - dest-kackar-mountains
+  - dest-julian-alps
+  - dest-damavand
+  - dest-lyngen-alps
+  - dest-zard-kuh

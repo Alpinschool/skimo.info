@@ -42,6 +42,9 @@ related_ids:
 sources:
 - title: Bulletin avalanche Tyrol Lawinen.report & ÖAV
   url: https://lawinen.report/
+continent: europe
+discovery_categories:
+- global-continents
 ---
 
 ## Caractère historique

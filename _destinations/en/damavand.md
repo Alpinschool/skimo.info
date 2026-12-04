@@ -8,7 +8,7 @@ title: Mount Damavand
 description: 'Structured ski mountaineering destination profile for Mount Damavand (Central Alborz, Iran): altitude, elevation survey range, seasonal window, access, and high-altitude risks.'
 summary: Asia's highest stratovolcano and the highest summit in the Middle East—offering vast spring ski-mountaineering slopes shaped by altitude, fierce summit winds, and sulfur vents.
 date: 2026-03-20
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-04'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran
@@ -40,6 +40,32 @@ related_ids:
 - route-en-damavand-south-reference
 - destination-en-alam-kuh
 - destination-en-zard-kuh
+continent: caucasus-west-asia
+classification: regional
+local_name: دماوند (Damāvand)
+discovery_categories:
+- beyond-the-alps
+- global-continents
+terrain_characteristics: Isolated 5,609 m dormant stratovolcano in the Central Alborz offering long, sustained non-glaciated volcanic flanks, wind-scoured snow ridges, and high-altitude spring corn lines.
+transportation: Road access via Haraz Road (Route 77) from Tehran (~2–3 h to Polour / Rineh); winter snow clearance on upper access tracks varies.
+accommodation_guiding: IMSF Polour Mountain Federation Center, village guesthouses in Rineh/Polour, and Bargah-e Sevom shelter (4,250 m); verify seasonal shelter availability and local mountain guides.
+local_organizations: Iran Mountaineering and Sport Climbing Federation (IMSF), local Alborz ski mountaineering clubs
+environmental_considerations: Damavand National Natural Monument; pack out all waste, avoid disturbing fragile high-altitude scree and wildlife, and note volcanic fumarole sulfur gases near the summit crater.
+safety_considerations: Extreme altitude (above 5,000 m), severe jet-stream winds, rapid whiteouts, sulfur fumes near the crater, and absence of a continuous Western-style public avalanche bulletin.
+weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain synoptic models (ECMWF/GFS), IMSF seasonal advisories
+verification_status: verified
+last_verified: '2026-12-04'
+known_routes:
+- route-damavand-south
+related_destinations:
+- dest-alam-kuh
+- dest-svaneti-caucasus
+- dest-kackar-mountains
+references:
+- title: Iran Mountaineering and Sport Climbing Federation (IMSF)
+  url: https://msfi.ir/
+- title: OpenStreetMap — Mount Damavand Geographic Reference
+  url: https://www.openstreetmap.org/
 ---
 
 ## Geographic Overview &amp; Elevation Note

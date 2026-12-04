@@ -1,0 +1,62 @@
+# Editorial Discovery Categories for the Global Ski Mountaineering Discovery Engine
+# Categories surface genuinely tagged destinations and routes—never empty SEO pages.
+
+- id: beyond-the-alps
+  title:
+    en: Beyond the Alps
+    de: Jenseits der Alpen
+    fr: Au-delà des Alpes
+  description:
+    en: Documented ski mountaineering regions outside the Western and Eastern European Alps—spanning the Balkans, Caucasus, West & Central Asia, the Americas, North Africa, and Oceania.
+    de: Dokumentierte Skibergsteiger-Regionen außerhalb der klassischen West- und Ostalpen — vom Balkan über Kaukasus, West- und Zentralasien bis nach Amerika, Nordafrika und Ozeanien.
+    fr: Régions de ski-alpinisme documentées hors des Alpes classiques — des Balkans au Caucase, de l'Asie occidentale et centrale aux Amériques, à l'Afrique du Nord et à l'Océanie.
+
+- id: hidden-destinations
+  title:
+    en: Hidden Ski Mountaineering Destinations
+    de: Verborgene Skibergsteiger-Ziele
+    fr: Destinations méconnues de ski-alpinisme
+  description:
+    en: Lesser-known mountain ranges with verified ski mountaineering traditions that rarely receive international coverage.
+    de: Weniger bekannte Gebirgszüge mit belegter Skibergsteiger-Tradition, die in internationalen Medien selten vorkommen.
+    fr: Massifs peu médiatisés disposant pourtant d'une pratique documentée et de caractéristiques alpines remarquables.
+
+- id: emerging-destinations
+  title:
+    en: Emerging SkiMo Destinations
+    de: Aufstrebende SkiMo-Ziele
+    fr: Destinations SkiMo émergentes
+  description:
+    en: Regions where local ski touring culture, alpine club initiatives, and modern route documentation are rapidly developing.
+    de: Regionen, in denen sich lokale Skitourenkultur, Vereinsarbeit und zeitgemäße Routendokumentation dynamisch entwickeln.
+    fr: Territoires où la culture du ski de randonnée, l'encadrement local et la documentation d'itinéraires progressent rapidement.
+
+- id: remote-expeditions
+  title:
+    en: Remote Mountain Adventures
+    de: Abgelegene Gebirgsexpeditionen
+    fr: Aventures en montagne isolée
+  description:
+    en: High-commitment mountain environments requiring expedition logistics, weather patience, and complete self-reliance.
+    de: Anspruchsvolle, abgelegene Hochgebirgsräume, die Expeditionslogistik, Wettergeduld und vollständige Eigenverantwortung erfordern.
+    fr: Massifs isolés exigeant une logistique d'expédition, une grande autonomie et une gestion rigoureuse des conditions.
+
+- id: global-continents
+  title:
+    en: Ski Mountaineering Across Continents
+    de: Skibergsteigen auf allen Kontinenten
+    fr: Le ski-alpinisme sur tous les continents
+  description:
+    en: Comparing maritime, continental, sub-arctic, Andean, North African, and Southern Hemisphere alpine snowpacks worldwide.
+    de: Vergleich maritimer, kontinentaler, subarktischer, andiner, nordafrikanischer und südhemisphärischer Schneedecken weltweit.
+    fr: Comparaison des manteaux neigeux maritimes, continentaux, subarctiques, andins, nord-africains et de l'hémisphère Sud.
+
+- id: lesser-known-routes
+  title:
+    en: Lesser-Known Routes & Regions
+    de: Weniger bekannte Routen & Regionen
+    fr: Itinéraires et massifs méconnus
+  description:
+    en: Reference route records and regional traverses beyond mainstream alpine guidebooks.
+    de: Historische Routendokumentationen und Durchquerungen abseits der bekanntesten Standardführer.
+    fr: Fiches d'itinéraires de référence et traversées en dehors des grands classiques surfréquentés.

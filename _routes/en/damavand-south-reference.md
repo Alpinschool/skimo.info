@@ -43,6 +43,10 @@ related_ids:
 sources:
 - title: SKIMO Mount Damavand Destination Profile
   url: https://skimo.info/en/destinations/damavand/
+continent: caucasus-west-asia
+discovery_categories:
+- beyond-the-alps
+- lesser-known-routes
 ---
 
 ## Historical Corridor Overview
