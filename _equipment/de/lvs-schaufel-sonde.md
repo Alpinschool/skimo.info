@@ -1,15 +1,24 @@
 ---
+content_id: equipment-de-lvs-schaufel-sonde
 lang: de
+content_type: equipment
+status: published
 translation_id: equip-avalanche-rescue-trio
+title: LVS-Gerät, Lawinenschaufel & Sonde
+description: 'Übersicht zur obligatorischen Lawinen-Notfallausrüstung: digitales 3-Antennen-457-kHz-LVS, Metallschaufel und Sonde.'
+summary: Verbindliche Standards der Kameradenrettung — technische Anforderungen, Batteriekontrolle, Störquellenabstand und regelmäßiges Üben.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: notfall
 category_label: Lawinen-Notfallset
-title: LVS-Gerät, Lawinenschaufel & Sonde
-summary: Verbindliche Standards der Kameradenrettung — technische Anforderungen, Batteriekontrolle, Störquellenabstand und regelmäßiges Üben.
-description: "Übersicht zur obligatorischen Lawinen-Notfallausrüstung: digitales 3-Antennen-457-kHz-LVS, Metallschaufel und Sonde."
 use_case: Pflichtausrüstung auf jeder Skitour und Skihochtour
 typical_weight_class: Standard-Sicherheitsset
 compatibility: International einheitliche LVS-Frequenz 457 kHz
 maintenance: Batteriestand vor jeder Tour prüfen; Spannseil der Sonde und Schaufelarretierung kontrollieren
+tags:
+- equipment
+- notfall
 ---
 
 ## Technische Mindestanforderungen

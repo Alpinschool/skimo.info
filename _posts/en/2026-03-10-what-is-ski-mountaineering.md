@@ -1,5 +1,8 @@
 ---
+content_id: article-en-what-is-ski-mountaineering
 lang: en
+content_type: article
+status: published
 translation_id: article-what-is-skimo
 title: What Is Ski Mountaineering?
 subtitle: Definition, alpine roots, core skills, and how modern SkiMo connects mountaineering with winter descent.
@@ -9,21 +12,24 @@ last_modified_at: 2026-03-28
 author: skimo-editorial
 category: fundamentals
 tags:
-  - skimo
-  - fundamentals
-  - alpine-travel
-  - disciplines
+- skimo
+- fundamentals
+- alpine-travel
+- disciplines
 featured: true
 editor_pick: true
-hero_image_id: hero-damavand
-direct_answer: "Ski mountaineering (SkiMo) is the mountain discipline of climbing unmaintained snow-covered terrain on skis with climbing skins—and on foot with crampons, ice axe, and rope when terrain steepens or crosses glaciers—in order to ski down the descent."
+direct_answer: Ski mountaineering (SkiMo) is the mountain discipline of climbing unmaintained snow-covered terrain on skis with climbing skins—and on foot with crampons, ice axe, and rope when terrain steepens or crosses glaciers—in order to ski down the descent.
+related_ids:
+- article-en-ski-mountaineering-vs-ski-touring
+- article-en-how-to-start-ski-mountaineering
 references:
-  - title: "EAWS — European Avalanche Warning Services (Public Standards & Glossary)"
-    url: "https://www.avalanches.org/"
-    note: "Standard European avalanche terminology and danger scale."
-  - title: "UIAA — International Climbing and Mountaineering Federation (Training Standards)"
-    url: "https://www.theuiaa.org/"
-    note: "International mountaineering safety and training references."
+- title: EAWS — European Avalanche Warning Services (Public Standards & Glossary)
+  url: https://www.avalanches.org/
+  note: Standard European avalanche terminology and danger scale.
+- title: UIAA — International Climbing and Mountaineering Federation (Training Standards)
+  url: https://www.theuiaa.org/
+  note: International mountaineering safety and training references.
+hero_image_id: alpine-skimo-hero
 ---
 
 Ski mountaineering sits at the intersection of backcountry skiing and alpine climbing. Unlike alpine resort skiing, where lifts handle vertical gain and ski patrol manages avalanche hazard and groomed runs, ski mountaineers supply their own locomotion uphill, manage snowpack and weather risk independently, and navigate complex winter mountain terrain.

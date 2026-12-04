@@ -1,28 +1,31 @@
 ---
+content_id: article-fr-bases-de-la-securite-avalanche
 lang: fr
+content_type: article
+status: published
 translation_id: article-avalanche-safety
 title: Les bases de la sécurité avalanche en ski-alpinisme
 subtitle: Comprendre la formation des plaques, les cinq situations avalancheuses typiques, le choix de terrain et les principes du secours en autonomie.
-description: "Introduction rigoureuse à la sécurité avalanche : avalanches de plaque, échelle EAWS, tactique de terrain, signaux d'alerte et secours DVA."
+description: 'Introduction rigoureuse à la sécurité avalanche : avalanches de plaque, échelle EAWS, tactique de terrain, signaux d''alerte et secours DVA.'
 date: 2026-02-20
 last_modified_at: 2026-03-25
 author: skimo-editorial
 reviewer: safety-review-desk
 category: securite
 tags:
-  - avalanches
-  - nivologie
-  - gestion-du-risque
-  - dva
+- avalanches
+- nivologie
+- gestion-du-risque
+- dva
 editor_pick: true
-direct_answer: "La sécurité avalanche repose sur quatre démarches continues : analyser le bulletin régional avant chaque sortie, adapter le terrain au degré de risque et au problème avalancheux du jour, appliquer une tactique de groupe rigoureuse et s'entraîner régulièrement au secours autonome avec DVA, pelle métallique et sonde."
+direct_answer: 'La sécurité avalanche repose sur quatre démarches continues : analyser le bulletin régional avant chaque sortie, adapter le terrain au degré de risque et au problème avalancheux du jour, appliquer une tactique de groupe rigoureuse et s''entraîner régulièrement au secours autonome avec DVA, pelle métallique et sonde.'
 references:
-  - title: "EAWS — Échelle européenne de risque d'avalanche et situations typiques"
-    url: "https://www.avalanches.org/"
-    note: "Standard européen d'évaluation du danger d'avalanche."
-  - title: "WSL Institut pour l'étude de la neige et des avalanches SLF"
-    url: "https://www.slf.ch/fr/"
-    note: "Ressources scientifiques sur le manteau neigeux et les avalanches."
+- title: EAWS — Échelle européenne de risque d'avalanche et situations typiques
+  url: https://www.avalanches.org/
+  note: Standard européen d'évaluation du danger d'avalanche.
+- title: WSL Institut pour l'étude de la neige et des avalanches SLF
+  url: https://www.slf.ch/fr/
+  note: Ressources scientifiques sur le manteau neigeux et les avalanches.
 ---
 
 <div class="callout">

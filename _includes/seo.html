@@ -12,15 +12,16 @@
 {% assign meta_desc = page.description | default: page.summary | default: site.description | strip_html | strip_newlines | truncate: 160 %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
 {% assign og_img_path = page.image | default: site.image %}
-{% if page.card_image %}
-  {% assign img_match = site.data.images | where: "id", page.card_image | first %}
+{% assign seo_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% if seo_img_id %}
+  {% assign img_match = site.data.images | where: "id", seo_img_id | first %}
   {% if img_match %}{% assign og_img_path = img_match.src %}{% endif %}
 {% endif %}
 {% assign og_img_url = og_img_path | absolute_url %}
 
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ meta_desc | escape }}">
-{% if page.noindex or page.url == "/404.html" %}
+{% if page.noindex or page.status == "draft" or page.url == "/404.html" %}
 <meta name="robots" content="noindex, follow">
 {% else %}
 <meta name="robots" content="index, follow, max-image-preview:large">

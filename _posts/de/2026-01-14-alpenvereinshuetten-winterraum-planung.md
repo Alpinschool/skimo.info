@@ -1,6 +1,9 @@
 ---
+content_id: article-de-alpenvereinshuetten-winterraum-planung
 lang: de
-title: "Alpenvereinshütten & Winterräume: Praktische Planung für Mehrtagestouren"
+content_type: article
+status: published
+title: 'Alpenvereinshütten & Winterräume: Praktische Planung für Mehrtagestouren'
 subtitle: Reservierungsregeln, AV-Schlüssel, Wasser- und Brennstoffplanung sowie verantwortungsvolles Verhalten in unbewirtschafteten Winterräumen.
 description: Eigenständiger deutschsprachiger Fachartikel zur Planung von Skitouren mit Alpenvereinshütten und Winterräumen im Alpenraum.
 date: 2026-01-14
@@ -8,15 +11,15 @@ last_modified_at: 2026-02-27
 author: alpine-geography-desk
 category: reisen
 tags:
-  - alpen
-  - huetten
-  - winterraum
-  - mehrtagestour
-direct_answer: "Für sichere Hüttentouren im Winter und Frühjahr müssen Bewirtschaftungszeiten, Reservierungspflichten, AV-Schlüsselzugänge für Winterräume, Brennmaterial, Schneeschmelz-Reserven und eindeutige Notfall-Abstiegsvarianten vor Tourbeginn verbindlich geklärt werden."
+- alpen
+- huetten
+- winterraum
+- mehrtagestour
+direct_answer: Für sichere Hüttentouren im Winter und Frühjahr müssen Bewirtschaftungszeiten, Reservierungspflichten, AV-Schlüsselzugänge für Winterräume, Brennmaterial, Schneeschmelz-Reserven und eindeutige Notfall-Abstiegsvarianten vor Tourbeginn verbindlich geklärt werden.
 references:
-  - title: "SKIMO Bereich Reisen & Expeditionen"
-    url: "https://skimo.info/de/travel/"
-    note: "Überblick über Hüttenlogistik und verantwortungsvollen Wintertourismus."
+- title: SKIMO Bereich Reisen & Expeditionen
+  url: https://skimo.info/de/travel/
+  note: Überblick über Hüttenlogistik und verantwortungsvollen Wintertourismus.
 ---
 
 *Hinweis: Dieser Beitrag erscheint eigenständig im deutschsprachigen SKIMO Journal zur Unterstützung der Tourenplanung im Alpenraum.*

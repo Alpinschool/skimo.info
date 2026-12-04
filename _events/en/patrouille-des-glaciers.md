@@ -1,13 +1,25 @@
 ---
+content_id: event-en-patrouille-des-glaciers
 lang: en
+content_type: event
+status: published
 translation_id: event-patrouille-des-glaciers
 title: Patrouille des Glaciers (PdG)
-format: High-Alpine 3-Person Team Race (Biennial)
-location: Zermatt / Arolla to Verbier, Valais, Switzerland
-event_period: Biennial in April (Confirm official Swiss organizer schedule)
-official_note: Independent editorial reference — no affiliation with the Swiss Armed Forces or PdG organizers.
+description: 'Reference overview of the Patrouille des Glaciers (PdG) in Valais, Switzerland: Zermatt–Verbier glacier course, 3-person team rules, and alpine heritage.'
 summary: Historic Swiss high-alpine glacier patrol race connecting Zermatt and Arolla to Verbier across glaciated cols in three-person roped teams.
-description: "Reference overview of the Patrouille des Glaciers (PdG) in Valais, Switzerland: Zermatt–Verbier glacier course, 3-person team rules, and alpine heritage."
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
+format: High-Alpine 3-Person Team Race (Biennial)
+event_period: Biennial in April (Confirm official Swiss organizer schedule)
+location: Zermatt / Arolla to Verbier, Valais, Switzerland
+official_note: Independent editorial reference — no affiliation with the Swiss Armed Forces or PdG organizers.
+tags:
+- competitions
+- events
+related_ids:
+- event-en-pierra-menta
+- route-en-chamonix-zermatt-haute-route
 ---
 
 ## Race Character

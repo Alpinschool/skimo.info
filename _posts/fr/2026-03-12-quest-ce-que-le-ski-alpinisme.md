@@ -1,29 +1,35 @@
 ---
+content_id: article-fr-quest-ce-que-le-ski-alpinisme
 lang: fr
+content_type: article
+status: published
 translation_id: article-what-is-skimo
-title: "Qu'est-ce que le ski-alpinisme ?"
+title: Qu'est-ce que le ski-alpinisme ?
 subtitle: Définition, origines alpines, compétences essentielles et manière dont le SkiMo unit l'alpinisme hivernal et la descente à skis.
-description: "Introduction claire et documentée au ski-alpinisme (SkiMo) : définition, fonctionnement d'une course, compétences clés et différence avec le ski de station."
+description: 'Introduction claire et documentée au ski-alpinisme (SkiMo) : définition, fonctionnement d''une course, compétences clés et différence avec le ski de station.'
 date: 2026-03-12
 last_modified_at: 2026-03-28
 author: skimo-editorial
 category: fondamentaux
 tags:
-  - ski-alpinisme
-  - fondamentaux
-  - haute-montagne
-  - disciplines
+- ski-alpinisme
+- fondamentaux
+- haute-montagne
+- disciplines
 featured: true
 editor_pick: true
-hero_image_id: hero-damavand
-direct_answer: "Le ski-alpinisme (SkiMo) est la discipline de montagne consistant à gravir des terrains enneigés non aménagés à skis munis de peaux de phoque — et à pied avec crampons, piolet et corde sur glacier ou arête — pour en redescendre à skis."
+direct_answer: Le ski-alpinisme (SkiMo) est la discipline de montagne consistant à gravir des terrains enneigés non aménagés à skis munis de peaux de phoque — et à pied avec crampons, piolet et corde sur glacier ou arête — pour en redescendre à skis.
+related_ids:
+- article-fr-ski-alpinisme-et-ski-de-randonnee-differences
+- article-fr-comment-debuter-le-ski-alpinisme
 references:
-  - title: "EAWS — European Avalanche Warning Services (Standards & Glossaire)"
-    url: "https://www.avalanches.org/"
-    note: "Échelle européenne de risque d'avalanche et terminologie de référence."
-  - title: "UIAA — Union Internationale des Associations d'Alpinisme"
-    url: "https://www.theuiaa.org/"
-    note: "Référentiels internationaux de sécurité et de formation en alpinisme."
+- title: EAWS — European Avalanche Warning Services (Standards & Glossaire)
+  url: https://www.avalanches.org/
+  note: Échelle européenne de risque d'avalanche et terminologie de référence.
+- title: UIAA — Union Internationale des Associations d'Alpinisme
+  url: https://www.theuiaa.org/
+  note: Référentiels internationaux de sécurité et de formation en alpinisme.
+hero_image_id: alpine-skimo-hero
 ---
 
 Le ski-alpinisme se situe à la croisée du ski hors-piste et de l'alpinisme hivernal. Contrairement au ski en station, où les remontées mécaniques assurent le dénivelé et les pisteurs sécurisent les pistes damées, le ski-alpiniste produit lui-même son effort de montée, évalue la stabilité du manteau neigeux et gère son itinéraire en autonomie.

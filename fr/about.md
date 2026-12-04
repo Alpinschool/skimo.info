@@ -5,14 +5,14 @@ section: about
 translation_id: about
 title: À propos de SKIMO
 eyebrow: Confiance, Autorité & Gouvernance éditoriale
-lede: Une plateforme internationale indépendante de connaissances, d'éducation, de recherche et d'édition consacrée au ski-alpinisme en anglais, allemand et français.
+lede: Une plateforme internationale indépendante centrée sur le ski-alpinisme et ouverte aux disciplines alpines et hivernales en anglais, allemand et français.
 permalink: /fr/about/
-description: "À propos de SKIMO (skimo.info) : mission, vision, indépendance éditoriale trilingue et engagement pour une information rigoureuse."
+description: "À propos de SKIMO (skimo.info) : mission, vision, ouverture aux disciplines alpines hivernales, découverte géographique mondiale et indépendance éditoriale trilingue."
 ---
 
 ## Mission
 
-SKIMO a pour mission de construire une référence numérique internationale et indépendante consacrée au ski-alpinisme. Loin des annuaires commerciaux de stations ou des sites d'affiliation matériel, SKIMO privilégie la pédagogie structurée, la sécurité en montagne fondée sur les faits, la culture matérielle objective, la documentation géographique honnête et les sciences de la neige et de l'endurance.
+SKIMO a pour mission de construire une référence numérique internationale et indépendante centrée sur le ski-alpinisme tout en embrassant les disciplines alpines et hivernales connexes — alpinisme classique et hivernal, escalade mixte, progression glaciaire, neige raide, glace, arêtes alpines et sécurité en montagne. Loin des annuaires commerciaux de stations ou des sites d'affiliation matériel, SKIMO privilégie la pédagogie structurée, la sécurité en montagne fondée sur les faits, la culture matérielle objective, une découverte géographique mondiale équilibrée (des grands pôles alpins aux massifs émergents et méconnus) et les sciences de la neige et de l'endurance.
 
 ## Vision
 

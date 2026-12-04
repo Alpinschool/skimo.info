@@ -17,6 +17,8 @@ description: Was ist Skibergsteigen? Geschichte, Abgrenzung zum Skitourengehen, 
 
 ## Disziplinen &amp; Spielarten
 
+SKIMO stellt das Skibergsteigen in den Mittelpunkt und öffnet den Blick für angrenzende alpine und winterliche Bergsportdisziplinen — denn in der Hochgebirgspraxis greifen Skizustieg, Gletscherbegehung, Mixed-Gelände, Steilschnee und technische Grate nahtlos ineinander. Praxisnahe Schnittstellen zeigt der Bereich [Wo sich Disziplinen begegnen]({{ '/de/wo-sich-disziplinen-begegnen/' | relative_url }}).
+
 {% include views/disciplines-grid.html %}
 
 ## Geschichte und Entwicklung

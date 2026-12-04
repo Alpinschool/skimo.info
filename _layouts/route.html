@@ -3,13 +3,32 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign r_range = page.range | default: page.mountain_range %}
+{% assign r_season = page.season | default: page.recommended_season %}
+{% assign r_nav = page.navigation | default: page.navigation_info %}
+{% assign r_equip = page.required_equipment | default: page.equipment %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
+{% assign aw = site.data.disciplines.alpine_world %}
+{% assign act_id = page.primary_activity | default: "ski-mountaineering" %}
+{% assign act_obj = aw.disciplines | where: "id", act_id | first %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.country }} &middot; {{ page.mountain_range }}</p>
+      <p class="eyebrow">{{ page.country }}{% if r_range %} &middot; {{ r_range }}{% endif %}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      <div class="page-header__meta">
+        {% if act_obj %}
+          <span><strong>{{ t.route_activity_label }}:</strong> <span class="badge {{ act_obj.badge_style }}">{{ act_obj.name[current_lang] | default: act_obj.name.en }}</span></span>
+        {% endif %}
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
+        {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
+        {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
+      </div>
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>
@@ -22,8 +41,9 @@ layout: default
       </div>
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        {% if act_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.route_activity_label }}</span><span class="fact-item__value">{{ act_obj.name[current_lang] | default: act_obj.name.en }}</span></div>{% endif %}
         <div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>
-        <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ page.mountain_range }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ r_range }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_start }}</span><span class="fact-item__value">{{ page.starting_point }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ page.elevation }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ page.vertical_gain }}</span></div>
@@ -31,12 +51,18 @@ layout: default
         <div class="fact-item"><span class="fact-item__label">{{ t.route_difficulty }}</span><span class="fact-item__value">{{ page.difficulty }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_grade }}</span><span class="fact-item__value">{{ page.technical_grade }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_aspect }}</span><span class="fact-item__value">{{ page.aspect }}</span></div>
-        <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ page.recommended_season }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r_season }}</span></div>
+        {% if page.latitude and page.longitude %}
+        <div class="fact-item">
+          <span class="fact-item__label">{{ t.map_coordinates }}</span>
+          <span class="fact-item__value tabular">{% include format-coords.html lat=page.latitude lng=page.longitude %}</span>
+        </div>
+        {% endif %}
         <div class="fact-item">
           <span class="fact-item__label">{{ t.route_gpx }}</span>
           <span class="fact-item__value">
-            {% if page.gpx_file and page.gpx_file != "" %}
-              <a href="{{ page.gpx_file | relative_url }}" download>{{ t.gpx_download }}</a>
+            {% if page.gpx_verified == true and page.gpx_file and page.gpx_file != "" %}
+              <a class="btn btn--outline btn--sm" href="{{ page.gpx_file | relative_url }}" download>{{ t.gpx_download }}</a>
             {% else %}
               {{ t.no_gpx }}
             {% endif %}
@@ -44,18 +70,43 @@ layout: default
         </div>
       </div>
 
-      {% if page.required_equipment and page.required_equipment.size > 0 %}
+      {% if page.latitude and page.longitude %}
+      <section class="minimap-section" aria-labelledby="route-map-heading">
+        <div class="minimap-header">
+          <h2 id="route-map-heading">{{ t.map_minimap_heading }}</h2>
+          <a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+        </div>
+        <div class="minimap-canvas"
+          data-skimo-minimap
+          data-lat="{{ page.latitude }}"
+          data-lng="{{ page.longitude }}"
+          data-title="{{ page.title | escape }}"
+          data-type="route"
+          data-coord-label="{{ page.coordinates_label | default: '' | escape }}"
+          data-osm-url="{{ site.map.osm_tile_url }}"
+          data-topo-url="{{ site.map.topo_tile_url }}"></div>
+        <p class="map-attribution-bar">
+          {{ page.coordinates_label }}{% if page.coordinates_source %} &middot; {{ t.map_coordinates_source }}: {{ page.coordinates_source }}{% endif %}. {{ t.map_attribution_note }}
+        </p>
+      </section>
+      {% endif %}
+
+      {% if r_equip %}
       <h2>{{ t.route_equipment }}</h2>
-      <ul>
-        {% for eq in page.required_equipment %}<li>{{ eq }}</li>{% endfor %}
-      </ul>
+      {% if r_equip.first %}
+        <ul>
+          {% for eq in r_equip %}<li>{{ eq }}</li>{% endfor %}
+        </ul>
+      {% else %}
+        <p>{{ r_equip }}</p>
+      {% endif %}
       {% endif %}
 
       {{ content }}
 
-      {% if page.navigation_info %}
+      {% if r_nav %}
       <h2>{{ t.route_navigation }}</h2>
-      <p>{{ page.navigation_info }}</p>
+      <p>{{ r_nav }}</p>
       {% endif %}
 
       {% if page.safety_notes %}
@@ -80,7 +131,12 @@ layout: default
       <div class="callout">
         <p class="callout__title">{{ t.section_routes }}</p>
         <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">&larr; {{ t.section_routes }}</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
       </div>
     </aside>
   </div>
 </article>
+
+<div class="wrap">
+  {% include related-content.html %}
+</div>

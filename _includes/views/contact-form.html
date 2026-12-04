@@ -47,20 +47,10 @@
 
   <section class="card">
     <div class="card__body">
-      <h2>{{ t.newsletter_heading }}</h2>
-      <p>{{ t.newsletter_intro }}</p>
-      <form class="form-stack" method="post" action="{{ site.newsletter.endpoint | default: '#' }}" data-static-form data-configured="{{ news_configured }}" data-error-msg="{{ t.form_error_required | escape }}" data-unconfigured-msg="{{ t.newsletter_unconfigured | escape }}" novalidate>
-        <div class="form-field">
-          <label for="n-email">{{ t.newsletter_email_label }} *</label>
-          <input id="n-email" name="email" type="email" required autocomplete="email">
-        </div>
-        <label class="form-checkbox">
-          <input type="checkbox" name="consent" required>
-          <span>{{ t.newsletter_consent }}</span>
-        </label>
-        <p class="form-status" data-form-status hidden aria-live="polite"></p>
-        <div><button type="submit" class="btn btn--outline">{{ t.newsletter_button }}</button></div>
-      </form>
+      {% include newsletter-form.html compact=true id_prefix="nl-contact" %}
+      <p style="margin-top: 1rem; font-size: 0.88rem;">
+        <a href="{{ '/' | append: current_lang | append: '/newsletter/' | relative_url }}">{{ t.newsletter_unsubscribe_title }} &rarr;</a>
+      </p>
     </div>
   </section>
 </div>

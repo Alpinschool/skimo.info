@@ -260,6 +260,36 @@
 }
 
 @media (max-width: 520px) {
+  .wrap,
+  .wrap-wide,
+  .wrap-narrow {
+    width: calc(100% - 1.5rem);
+  }
+  .header-bar {
+    gap: 0.45rem;
+  }
+  .brand-link {
+    gap: 0.4rem;
+  }
+  .brand-logo {
+    width: 28px;
+    height: 28px;
+  }
+  .brand-wordmark {
+    font-size: 1.18rem;
+  }
+  .header-tools {
+    gap: 0.28rem;
+  }
+  .header-tools .icon-btn {
+    padding: 0.3rem 0.45rem;
+    font-size: 0.8rem;
+  }
+  .header-tools .lang-switcher a,
+  .header-tools .lang-switcher span {
+    padding: 0.3rem 0.4rem;
+    font-size: 0.74rem;
+  }
   .header-tools .search-label,
   .header-tools .theme-label {
     display: none;

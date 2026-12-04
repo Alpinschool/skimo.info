@@ -1,9 +1,44 @@
 {% assign current_lang = page.lang | default: "en" %}
-{% assign t = site.data.translations[current_lang] %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign items = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
+{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
+
+<div class="callout callout--answer" style="margin-top:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+  <div>
+    <p class="callout__title">{{ t.discovery_nav_title }} &middot; {{ t.section_map }}</p>
+    <p>{{ t.discovery_home_lede }}</p>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+    <a class="btn btn--primary" href="{{ discovery_url | relative_url }}">{{ t.discovery_nav_title }} &rarr;</a>
+    <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/map/?type=destination' | relative_url }}">{{ t.map_view_on_map }}</a>
+  </div>
+</div>
 
 <div data-filter-root>
   <div class="filter-bar">
+    <div class="filter-field">
+      <label for="dest-continent">{{ t.filter_continent }}</label>
+      <select id="dest-continent" data-filter-key="continent">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cont in continents %}
+          <option value="{{ cont.id }}">{{ cont.label[current_lang] | default: cont.label.en }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="dest-classification">{{ t.filter_classification }}</label>
+      <select id="dest-classification" data-filter-key="classification">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cls in classifications %}
+          <option value="{{ cls.id }}">{{ cls.label[current_lang] | default: cls.label.en }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
     <div class="filter-field">
       <label for="dest-country">{{ t.filter_country }}</label>
       <select id="dest-country" data-filter-key="country">
@@ -19,53 +54,77 @@
         {% endfor %}
       </select>
     </div>
+
     <div class="filter-field">
-      <label for="dest-region">{{ t.route_range }}</label>
-      <select id="dest-region" data-filter-key="region">
+      <label for="dest-range">{{ t.route_range }}</label>
+      <select id="dest-range" data-filter-key="range">
         <option value="all">{{ t.filter_all }}</option>
-        {% assign seen_regions = "" | split: "," %}
+        {% assign seen_ranges = "" | split: "," %}
         {% for d in items %}
-          {% if d.region_group %}
-            {% unless seen_regions contains d.region_group %}
-              {% assign seen_regions = seen_regions | push: d.region_group %}
-              <option value="{{ d.region_group | downcase }}">{{ d.region_group }}</option>
+          {% if d.range %}
+            {% unless seen_ranges contains d.range %}
+              {% assign seen_ranges = seen_ranges | push: d.range %}
+              <option value="{{ d.range | downcase }}">{{ d.range }}</option>
             {% endunless %}
           {% endif %}
         {% endfor %}
       </select>
     </div>
+
+    <div class="filter-field">
+      <label for="dest-routes">{{ t.filter_routes_available }}</label>
+      <select id="dest-routes" data-filter-key="hasroutes">
+        <option value="all">{{ t.filter_all }}</option>
+        <option value="yes">{{ t.filter_routes_yes }}</option>
+      </select>
+    </div>
+
     <div class="filter-field">
       <label for="dest-search">{{ t.search }}</label>
       <input id="dest-search" type="search" data-filter-text placeholder="{{ t.filter_search }}">
     </div>
+
     <button type="button" class="btn btn--outline btn--sm" data-filter-reset>{{ t.reset_filters }}</button>
   </div>
 
+  <p style="font-size:0.85rem;color:var(--muted);margin-bottom:1.1rem;">{{ t.discovery_classification_note }}</p>
+
   <div class="grid grid--3">
     {% for d in items %}
+    {% assign img_id = d.card_image | default: d.hero_image_id %}
+    {% assign cls_obj = classifications | where: "id", d.classification | first %}
+    {% assign cont_obj = continents | where: "id", d.continent | first %}
+    {% assign has_routes = "no" %}
+    {% if d.known_routes and d.known_routes.size > 0 %}{% assign has_routes = "yes" %}{% endif %}
     <article class="card" data-filter-item
+      data-continent="{{ d.continent | downcase | escape }}"
+      data-classification="{{ d.classification | downcase | escape }}"
       data-country="{{ d.country | downcase | escape }}"
-      data-region="{{ d.region_group | downcase | escape }}"
-      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.country | escape }} {{ d.summary | escape }}">
-      {% if d.card_image %}
+      data-range="{{ d.range | downcase | escape }}"
+      data-hasroutes="{{ has_routes }}"
+      data-search="{{ d.title | escape }} {{ d.local_name | escape }} {{ d.range | escape }} {{ d.region | escape }} {{ d.country | escape }} {{ d.season | escape }} {{ d.difficulty | escape }} {{ d.summary | escape }}">
+      {% if img_id %}
         <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          {% include picture.html id=d.card_image sizes="(min-width: 960px) 33vw, 100vw" %}
+          {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
         </a>
       {% else %}
         <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
-          <span class="card__media-tag">{{ d.country }} &middot; {{ d.range }}</span>
+          <span class="card__media-tag">{{ cont_obj.label[current_lang] | default: d.continent }} &middot; {{ d.country }}</span>
           <span class="card__media-title">{{ d.title }}</span>
         </a>
       {% endif %}
       <div class="card__body">
         <div class="card__meta">
-          <span class="badge">{{ d.country }}</span>
-          <span>{{ d.range }}</span>
+          {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
+          <span>{{ d.country }}</span>
         </div>
         <h3 class="card__title"><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
         <p class="card__excerpt">{{ d.summary }}</p>
         <div class="card__footer">
           <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+          {% if d.latitude and d.longitude %}
+            <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: d.content_id | relative_url }}" style="font-size:0.8rem;color:var(--muted);">{{ t.section_map }}</a>
+          {% endif %}
         </div>
       </div>
     </article>

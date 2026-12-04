@@ -1,16 +1,25 @@
 ---
+content_id: glossary-en-kick-turn
 lang: en
+content_type: glossary
+status: published
 translation_id: gloss-kick-turn
 title: Kick Turn
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 term_en: Kick turn
 term_de: Spitzkehre
 term_fr: Conversion
 definition: A stationary uphill direction-change maneuver on steep snow in which the skier pivots the uphill ski 180° onto a new climbing line, transfers weight, and swings the downhill ski around into parallel alignment.
 usage_notes: Fundamental uphill skill on terrain steeper than ~20° where sweeping switchbacks are impractical or unsafe.
 related_terms:
-  - climbing-skins
-  - bootpack
-  - ski-crampons
+- climbing-skins
+- bootpack
+- ski-crampons
+tags:
+- glossary
+- terminology
 ---
 
 Practicing clean kick turns on moderate slopes prevents exhaustion and loss of balance on exposed alpine traverses. Learn the mechanics in [Uphill Skinning, Kick Turns & Transitions]({{ '/en/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}).

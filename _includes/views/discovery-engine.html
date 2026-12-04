@@ -1,0 +1,200 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% assign lang_routes = site.routes | where: "lang", current_lang | sort: "order" %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
+{% assign disc_cats = site.data.discovery.categories %}
+{% assign backlog = site.data.discovery.backlog %}
+
+<div class="callout callout--answer" style="margin-top:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
+  <div>
+    <p class="callout__title">{{ t.discovery_home_eyebrow }}</p>
+    <p>{{ t.discovery_classification_note }}</p>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+    <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }} &rarr;</a>
+    <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+  </div>
+</div>
+
+<section class="section" style="padding-top:1.25rem;" aria-labelledby="disc-categories-heading">
+  <h2 id="disc-categories-heading">{{ t.discovery_categories_heading }}</h2>
+
+  <div data-filter-root>
+    <div class="filter-pills" role="group" aria-label="{{ t.discovery_categories_heading }}" style="margin-bottom:1.25rem;">
+      <button type="button" class="filter-pill" data-filter-pill-key="dcat" data-filter-pill-value="all" aria-pressed="true">{{ t.filter_all }}</button>
+      {% for cat in disc_cats %}
+        <button type="button" class="filter-pill" data-filter-pill-key="dcat" data-filter-pill-value="{{ cat.id }}" aria-pressed="false">{{ cat.title[current_lang] | default: cat.title.en }}</button>
+      {% endfor %}
+    </div>
+
+    <div class="grid grid--3" style="margin-bottom:2rem;">
+      {% for cat in disc_cats %}
+      {% assign cat_dests = lang_dests | where_exp: "d", "d.discovery_categories contains cat.id" %}
+      {% assign cat_routes = lang_routes | where_exp: "r", "r.discovery_categories contains cat.id" %}
+      {% assign cat_total = cat_dests.size | plus: cat_routes.size %}
+      {% if cat_total > 0 %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta"><span class="badge badge--neutral tabular">{{ cat_total }}</span></div>
+          <h3 class="card__title">{{ cat.title[current_lang] | default: cat.title.en }}</h3>
+          <p class="card__excerpt">{{ cat.description[current_lang] | default: cat.description.en }}</p>
+        </div>
+      </article>
+      {% endif %}
+      {% endfor %}
+    </div>
+
+    <div class="grid grid--3">
+      {% for d in lang_dests %}
+        {% assign cls_obj = classifications | where: "id", d.classification | first %}
+        {% assign cont_obj = continents | where: "id", d.continent | first %}
+        {% assign d_cats = d.discovery_categories | join: " " %}
+        {% assign img_id = d.card_image | default: d.hero_image_id %}
+        <article class="card" data-filter-item
+          data-dcat="{{ d_cats | downcase | escape }}"
+          data-search="{{ d.title | escape }} {{ d.country | escape }} {{ d.range | escape }} {{ d.summary | escape }}">
+          {% if img_id %}
+            <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+              {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
+            </a>
+          {% else %}
+            <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+              <span class="card__media-tag">{{ cont_obj.label[current_lang] | default: d.continent }} &middot; {{ d.country }}</span>
+              <span class="card__media-title">{{ d.title }}</span>
+            </a>
+          {% endif %}
+          <div class="card__body">
+            <div class="card__meta">
+              {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
+              <span>{{ d.country }}</span>
+            </div>
+            <h3 class="card__title"><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
+            <p class="card__excerpt">{{ d.summary | truncate: 135 }}</p>
+            <div class="card__footer">
+              <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+              {% if d.latitude and d.longitude %}
+                <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: d.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+              {% endif %}
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+
+      {% for r in lang_routes %}
+        {% if r.discovery_categories contains "lesser-known-routes" or r.discovery_categories contains "beyond-the-alps" %}
+        {% assign r_cats = r.discovery_categories | join: " " %}
+        <article class="card" data-filter-item
+          data-dcat="{{ r_cats | downcase | escape }}"
+          data-search="{{ r.title | escape }} {{ r.country | escape }} {{ r.range | escape }} {{ r.summary | escape }}">
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge badge--orange">{{ t.map_legend_route }}</span>
+              <span>{{ r.country }}</span>
+            </div>
+            <h3 class="card__title"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
+            <p class="card__excerpt">{{ r.summary | truncate: 135 }}</p>
+            <div class="card__footer">
+              <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+              {% if r.latitude and r.longitude %}
+                <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: r.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+              {% endif %}
+            </div>
+          </div>
+        </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+    <p class="callout" data-filter-empty hidden>{{ t.search_no_results }}</p>
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="disc-continents-heading">
+  <h2 id="disc-continents-heading">{{ t.discovery_continents_heading }}</h2>
+  <div class="grid grid--3">
+    {% for cont in continents %}
+      {% assign c_dests = lang_dests | where: "continent", cont.id %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge tabular">{{ c_dests.size }} {{ t.section_destinations }}</span>
+          </div>
+          <h3 class="card__title">{{ cont.label[current_lang] | default: cont.label.en }}</h3>
+          <p class="card__excerpt">{{ cont.ranges_summary[current_lang] | default: cont.ranges_summary.en }}</p>
+          <div class="card__footer">
+            <a href="{{ '/' | append: current_lang | append: '/destinations/?continent=' | append: cont.id | relative_url }}">{{ t.section_destinations }} &rarr;</a>
+            <a href="{{ '/' | append: current_lang | append: '/map/?continent=' | append: cont.id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+          </div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="disc-classifications-heading">
+  <h2 id="disc-classifications-heading">{{ t.discovery_classifications_heading }}</h2>
+  <p style="max-width:72ch;color:var(--ink-soft);margin-bottom:1.25rem;">{{ t.discovery_classification_note }}</p>
+  <div class="grid grid--3">
+    {% for cls in classifications %}
+      {% assign cls_dests = lang_dests | where: "classification", cls.id %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge {{ cls.badge_style }}">{{ cls.label[current_lang] | default: cls.label.en }}</span>
+            <span class="tabular">{{ cls_dests.size }}</span>
+          </div>
+          <h3 class="card__title">{{ cls.full_title[current_lang] | default: cls.full_title.en }}</h3>
+          <p class="card__excerpt">{{ cls.description[current_lang] | default: cls.description.en }}</p>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="disc-backlog-heading">
+  <h2 id="disc-backlog-heading">{{ t.discovery_backlog_heading }}</h2>
+  <div class="callout callout--safety" style="margin-top:0.5rem;">
+    <p class="callout__title">{{ t.discovery_pipeline_heading }}</p>
+    <p>{{ t.discovery_backlog_notice }}</p>
+  </div>
+
+  <ol class="pipeline-strip">
+    {% for stage in backlog.pipeline_stages %}
+      <li><span class="pipeline-strip__num">{{ stage.id }}</span> <span>{{ stage[current_lang] | default: stage.en }}</span></li>
+    {% endfor %}
+  </ol>
+
+  <div class="table-wrap" style="margin-top:1.25rem;">
+    <table>
+      <thead>
+        <tr>
+          <th>{{ t.section_destinations }}</th>
+          <th>{{ t.route_country }}</th>
+          <th>{{ t.route_range }}</th>
+          <th>{{ t.dest_classification }}</th>
+          <th>{{ t.meta_status }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for cand in backlog.candidates %}
+          {% assign st_obj = backlog.pipeline_stages | where: "key", cand.stage | first %}
+          {% assign target_cls = classifications | where: "id", cand.target_classification | first %}
+          <tr>
+            <td><strong>{{ cand.name }}</strong><br><small style="color:var(--muted);">{{ cand.research_notes[current_lang] | default: cand.research_notes.en }}</small></td>
+            <td>{{ cand.country }}</td>
+            <td>{{ cand.mountain_range }}</td>
+            <td>{% if target_cls %}<span class="badge {{ target_cls.badge_style }}">{{ target_cls.label[current_lang] | default: target_cls.label.en }}</span>{% endif %}</td>
+            <td><span class="badge badge--muted">{{ st_obj[current_lang] | default: cand.stage }}</span></td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>

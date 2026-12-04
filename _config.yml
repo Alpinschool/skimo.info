@@ -1,18 +1,19 @@
 # SKIMO — https://skimo.info
-# International Multilingual Ski Mountaineering Platform (EN / DE / FR)
+# International Multilingual Ski Mountaineering & Alpine Winter Platform (EN / DE / FR)
 # GitHub Pages compatible configuration.
 
 title: SKIMO
-tagline: International Ski Mountaineering Knowledge, Education & Research Platform
+tagline: International Ski Mountaineering & Alpine Winter Reference Platform
 description: >-
-  SKIMO is an independent international platform dedicated to ski mountaineering:
-  educational guides, mountain safety, equipment reference, destinations, routes,
-  sports science, competition coverage, and multilingual editorial journals in
-  English, German, and French.
+  SKIMO is an independent international platform with Ski Mountaineering at its core,
+  embracing the wider world of alpine and winter mountain disciplines: educational
+  guides, mountain safety, equipment reference, global destinations, routes, sports
+  science, competitions, and independent editorial journals in English, German, and French.
 url: "https://skimo.info"
 baseurl: ""
 lang: en
 timezone: UTC
+future: false
 
 permalink: pretty
 markdown: kramdown
@@ -79,6 +80,8 @@ defaults:
       lang: en
       layout: article
       section: blog
+      content_type: article
+      status: published
       permalink: /en/blog/:title/
   - scope:
       path: "_posts/de"
@@ -87,6 +90,8 @@ defaults:
       lang: de
       layout: article
       section: blog
+      content_type: article
+      status: published
       permalink: /de/blog/:title/
   - scope:
       path: "_posts/fr"
@@ -95,6 +100,8 @@ defaults:
       lang: fr
       layout: article
       section: blog
+      content_type: article
+      status: published
       permalink: /fr/blog/:title/
 
   # Educational guides
@@ -105,6 +112,8 @@ defaults:
       lang: en
       layout: guide
       section: learn
+      content_type: guide
+      status: published
       permalink: /en/guides/:name/
   - scope:
       path: "_guides/de"
@@ -113,6 +122,8 @@ defaults:
       lang: de
       layout: guide
       section: learn
+      content_type: guide
+      status: published
       permalink: /de/guides/:name/
   - scope:
       path: "_guides/fr"
@@ -121,6 +132,8 @@ defaults:
       lang: fr
       layout: guide
       section: learn
+      content_type: guide
+      status: published
       permalink: /fr/guides/:name/
 
   # Destinations
@@ -131,6 +144,9 @@ defaults:
       lang: en
       layout: destination
       section: destinations
+      content_type: destination
+      status: published
+      needs_map_js: true
       permalink: /en/destinations/:name/
   - scope:
       path: "_destinations/de"
@@ -139,6 +155,9 @@ defaults:
       lang: de
       layout: destination
       section: destinations
+      content_type: destination
+      status: published
+      needs_map_js: true
       permalink: /de/destinations/:name/
   - scope:
       path: "_destinations/fr"
@@ -147,6 +166,9 @@ defaults:
       lang: fr
       layout: destination
       section: destinations
+      content_type: destination
+      status: published
+      needs_map_js: true
       permalink: /fr/destinations/:name/
 
   # Routes
@@ -157,6 +179,9 @@ defaults:
       lang: en
       layout: route
       section: routes
+      content_type: route
+      status: published
+      needs_map_js: true
       permalink: /en/routes/:name/
   - scope:
       path: "_routes/de"
@@ -165,6 +190,9 @@ defaults:
       lang: de
       layout: route
       section: routes
+      content_type: route
+      status: published
+      needs_map_js: true
       permalink: /de/routes/:name/
   - scope:
       path: "_routes/fr"
@@ -173,6 +201,9 @@ defaults:
       lang: fr
       layout: route
       section: routes
+      content_type: route
+      status: published
+      needs_map_js: true
       permalink: /fr/routes/:name/
 
   # Equipment
@@ -183,6 +214,8 @@ defaults:
       lang: en
       layout: equipment
       section: equipment
+      content_type: equipment
+      status: published
       permalink: /en/equipment/:name/
   - scope:
       path: "_equipment/de"
@@ -191,6 +224,8 @@ defaults:
       lang: de
       layout: equipment
       section: equipment
+      content_type: equipment
+      status: published
       permalink: /de/equipment/:name/
   - scope:
       path: "_equipment/fr"
@@ -199,6 +234,8 @@ defaults:
       lang: fr
       layout: equipment
       section: equipment
+      content_type: equipment
+      status: published
       permalink: /fr/equipment/:name/
 
   # Research
@@ -209,6 +246,8 @@ defaults:
       lang: en
       layout: research
       section: research
+      content_type: research
+      status: published
       permalink: /en/research/:name/
   - scope:
       path: "_research/de"
@@ -217,6 +256,8 @@ defaults:
       lang: de
       layout: research
       section: research
+      content_type: research
+      status: published
       permalink: /de/research/:name/
   - scope:
       path: "_research/fr"
@@ -225,6 +266,8 @@ defaults:
       lang: fr
       layout: research
       section: research
+      content_type: research
+      status: published
       permalink: /fr/research/:name/
 
   # Trip Reports
@@ -235,6 +278,8 @@ defaults:
       lang: en
       layout: article
       section: travel
+      content_type: trip_report
+      status: published
       permalink: /en/trip-reports/:name/
   - scope:
       path: "_trip_reports/de"
@@ -243,6 +288,8 @@ defaults:
       lang: de
       layout: article
       section: travel
+      content_type: trip_report
+      status: published
       permalink: /de/trip-reports/:name/
   - scope:
       path: "_trip_reports/fr"
@@ -251,6 +298,8 @@ defaults:
       lang: fr
       layout: article
       section: travel
+      content_type: trip_report
+      status: published
       permalink: /fr/trip-reports/:name/
 
   # Events
@@ -261,6 +310,8 @@ defaults:
       lang: en
       layout: event
       section: competitions
+      content_type: event
+      status: published
       permalink: /en/events/:name/
   - scope:
       path: "_events/de"
@@ -269,6 +320,8 @@ defaults:
       lang: de
       layout: event
       section: competitions
+      content_type: event
+      status: published
       permalink: /de/events/:name/
   - scope:
       path: "_events/fr"
@@ -277,6 +330,8 @@ defaults:
       lang: fr
       layout: event
       section: competitions
+      content_type: event
+      status: published
       permalink: /fr/events/:name/
 
   # Glossary
@@ -287,6 +342,8 @@ defaults:
       lang: en
       layout: glossary
       section: glossary
+      content_type: glossary
+      status: published
       permalink: /en/glossary/:name/
   - scope:
       path: "_glossary/de"
@@ -295,6 +352,8 @@ defaults:
       lang: de
       layout: glossary
       section: glossary
+      content_type: glossary
+      status: published
       permalink: /de/glossary/:name/
   - scope:
       path: "_glossary/fr"
@@ -303,21 +362,43 @@ defaults:
       lang: fr
       layout: glossary
       section: glossary
+      content_type: glossary
+      status: published
       permalink: /fr/glossary/:name/
 
 logo: /assets/images/logo-color.png
-image: /assets/images/destinations/damavand/south-face-2010-1800.webp
+image: /assets/images/hero/alpine-skimo-france-1800.webp
 
-# Contact & newsletter integration points.
-# Leave endpoints empty unless a verified external form/newsletter backend is connected.
-# The site never pretends to store or transmit personal data when unconfigured.
+# Contact & multilingual newsletter integration points.
+# Leave endpoints empty unless a verified external backend/provider is connected.
+# The site never stores subscriber data in static files or exposes personal data client-side.
+# See docs/NEWSLETTER-INTEGRATION.md for Listmonk, MailerLite, Buttondown, and Brevo setup.
 contact_form:
   endpoint: ""
   provider: ""
 
 newsletter:
-  endpoint: ""
-  provider: ""
+  provider: ""                 # e.g. "listmonk", "mailerlite", "buttondown", "brevo"
+  double_opt_in: true
+  unsubscribe_url: ""          # Provider-hosted self-service unsubscribe portal URL
+  manage_preferences_url: ""   # Provider-hosted preference management URL
+  segments:
+    en:
+      endpoint: ""
+      list_id: ""
+    de:
+      endpoint: ""
+      list_id: ""
+    fr:
+      endpoint: ""
+      list_id: ""
+
+# Interactive Map defaults (Leaflet + OpenStreetMap / OpenTopoMap)
+map:
+  default_center: [44.0, 22.0]
+  default_zoom: 4
+  osm_tile_url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+  topo_tile_url: "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png"
 
 exclude:
   - Gemfile
@@ -325,9 +406,11 @@ exclude:
   - vendor
   - node_modules
   - README.md
+  - SKIMO_MASTER_PROMPT.txt
   - docs
   - scripts
   - _config_dev.yml
+  - assets/gpx/README.md
   - assets/fonts/NOTICE.txt
   - assets/fonts/NEWSREADER-OFL.txt
   - assets/fonts/SOURCE-SANS-3-OFL.txt

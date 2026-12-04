@@ -1,0 +1,140 @@
+# SKIMO Future Expansion Architecture Registry
+# Structured metadata and Jekyll collection blueprints for future platform modules.
+# Honest status: modules listed as "planned" document open standards and schemas
+# without fabricating user accounts, bookings, payments, or unverified profiles.
+
+modules:
+  - id: community-contributions
+    status: active
+    collection: _posts / _guides / _trip_reports
+    schema_type: CreativeWork
+    title:
+      en: Community Editorial Contributions
+      de: Redaktionelle Community-Beiträge
+      fr: Contributions éditoriales communautaires
+    summary:
+      en: Open Git-based pull request and email submission workflow for articles, route updates, glossary entries, and openly licensed alpine photography.
+      de: Offener Git-Pull-Request- und E-Mail-Einreichungsprozess für Fachartikel, Routenaktualisierungen, Glossareinträge und frei lizenzierte Bergfotografie.
+      fr: Processus ouvert par Pull Request Git ou courriel pour les articles, mises à jour d'itinéraires, entrées du glossaire et photographies alpines sous licence libre.
+    required_fields: [content_id, lang, content_type, status, author, sources]
+    backend_required: false
+
+  - id: contributor-trip-reports
+    status: active
+    collection: _trip_reports
+    schema_type: Article
+    title:
+      en: Contributor Trip & Field Reports
+      de: Touren- & Feldberichte von Mitwirkenden
+      fr: Récits de sortie & comptes rendus de terrain
+    summary:
+      en: Structured historical field reports documenting mountain geography, seasonal logistics, and lessons learned—strictly distinguished from live snow bulletins.
+      de: Strukturierte historische Feldberichte zu Gebirgsgeografie, saisonaler Logistik und Erfahrungen — klar getrennt von tagesaktuellen Lawinenlageberichten.
+      fr: Comptes rendus de terrain structurés documentant la géographie, la logistique saisonnière et les retours d'expérience — distincts des bulletins nivologiques en direct.
+    required_fields: [content_id, lang, date, author, region, season, show_safety_notice]
+    backend_required: false
+
+  - id: downloadable-resources
+    status: active
+    collection: _data/resources / static print guides
+    schema_type: DigitalDocument
+    title:
+      en: Downloadable & Printable Educational Resources
+      de: Druckbare & herunterladbare Lernressourcen
+      fr: Ressources pédagogiques imprimables & téléchargeables
+    summary:
+      en: Print-optimized pre-tour checklists, companion-rescue review sheets, and verified GPX attachments hosted as static assets with open attribution.
+      de: Druckoptimierte Tourenplanungs-Checklisten, Kameradenrettungs-Übersichten und verifizierte GPX-Anhänge als statische Ressourcen mit offener Lizenz.
+      fr: Listes de contrôle imprimables avant sortie, fiches de révision secours en avalanche et traces GPX vérifiées hébergées en ressources statiques.
+    required_fields: [resource_id, lang, title, format, license, version_date]
+    backend_required: false
+
+  - id: expert-interviews
+    status: planned
+    collection: _interviews
+    schema_type: Interview / Article
+    title:
+      en: Expert Interviews
+      de: Experteninterviews
+      fr: Entretiens d'experts
+    summary:
+      en: Long-form Q&A transcripts with snow scientists, mountain guides, endurance physiologists, and athletes, supporting multilingual editions via translation_id.
+      de: Ausführliche Fachgespräche mit Schneeforschenden, Bergführerinnen und Bergführern, Sportphysiologen und Athleten mit optionaler translation_id-Verknüpfung.
+      fr: Entretiens approfondis avec des nivologues, guides de haute montagne, physiologistes et athlètes, avec liaison multilingue optionnelle via translation_id.
+    required_fields: [content_id, lang, interviewee, affiliation_verified, interview_date, transcript_reviewed]
+    backend_required: false
+
+  - id: verified-guides-directory
+    status: planned
+    collection: _instructors
+    schema_type: Person
+    title:
+      en: Verified Guide & Instructor Directory
+      de: Verzeichnis geprüfter Bergführer & Ausbilder
+      fr: Annuaire des guides et moniteurs vérifiés
+    summary:
+      en: Architecture prepared for IFMGA/UIAGM-certified mountain guides and national ski-mountaineering instructors, published strictly after credential verification.
+      de: Architektur für staatlich geprüfte IVBV/UIAGM-Bergführerinnen und -Bergführer sowie Skibergsteigen-Ausbilder — Veröffentlichung ausschließlich nach Qualifikationsprüfung.
+      fr: Architecture conçue pour les guides de haute montagne UIAGM/IFMGA et moniteurs certifiés, publiés uniquement après vérification des diplômes.
+    required_fields: [content_id, name, certification_body, license_verified, operating_regions, languages]
+    backend_required: true
+
+  - id: club-association-directory
+    status: planned
+    collection: _clubs
+    schema_type: SportsOrganization
+    title:
+      en: Club & Association Directory
+      de: Vereins- & Verbandsverzeichnis
+      fr: Annuaire des clubs et associations
+    summary:
+      en: International directory of alpine clubs, ski-mountaineering sections, and non-profit mountain safety training groups filterable by country and region.
+      de: Internationales Verzeichnis von Alpenvereinen, Skitouren-Sektionen und gemeinnützigen Ausbildungsgruppen, filterbar nach Land und Region.
+      fr: Répertoire international de clubs alpins, sections ski-alpinisme et associations de formation sécurité, filtrable par pays et massif.
+    required_fields: [content_id, name, country, region, website, non_affiliation_notice]
+    backend_required: false
+
+  - id: event-submissions
+    status: planned
+    collection: _events
+    schema_type: SportsEvent
+    title:
+      en: Community & Race Event Submissions
+      de: Einreichung von Veranstaltungen & Wettkämpfen
+      fr: Soumission d'événements et compétitions
+    summary:
+      en: Structured intake workflow for mountain safety workshops, regional ski-mountaineering races, and alpine festivals using GitHub issue forms or moderated webhooks.
+      de: Strukturierte Einreichung von Sicherheits-Workshops, regionalen Skimo-Rennen und Bergsport-Veranstaltungen über moderierte GitHub-Formulare oder Webhooks.
+      fr: Procédure structurée de soumission de stages sécurité, courses régionales et rencontres alpines via formulaires GitHub modérés ou webhooks.
+    required_fields: [content_id, lang, title, start_date, end_date, location, organizer_url]
+    backend_required: true
+
+  - id: equipment-manufacturers
+    status: planned
+    collection: _manufacturers
+    schema_type: Organization
+    title:
+      en: Equipment Manufacturer Profiles
+      de: Herstellerprofile für Ausrüstung
+      fr: Profils de fabricants d'équipement
+    summary:
+      en: Factual, non-sponsored reference profiles documenting binding/boot standards (e.g., ISO 9523), technical innovations, and repairability programs.
+      de: Sachliche, ungesponserte Referenzprofile zu Bindungs- und Schuhnormen (z. B. ISO 9523), technischen Entwicklungen und Reparaturprogrammen.
+      fr: Fiches de référence factuelles et non sponsorisées sur les normes chaussures/fixations (ex. ISO 9523), innovations techniques et réparabilité.
+    required_fields: [content_id, name, headquarters_country, equipment_categories, disclosure_policy]
+    backend_required: false
+
+  - id: educational-courses
+    status: planned
+    collection: _courses
+    schema_type: Course
+    title:
+      en: Structured Educational Courses & Curricula
+      de: Strukturierte Lernpfade & Kursmodule
+      fr: Parcours pédagogiques & modules de formation
+    summary:
+      en: Sequenced self-study theory curricula (fundamentals, snow science, glacier systems, endurance physiology) clearly separated from hands-on certified field instruction.
+      de: Aufbauende theoretische Selbstlernmodule (Grundlagen, Schneekunde, Gletschersysteme, Physiologie) — klar abgegrenzt von praktischen Kursen im Gelände.
+      fr: Parcours théoriques progressifs (fondamentaux, nivologie, glacier, physiologie) clairement distincts de la formation pratique encadrée en montagne.
+    required_fields: [content_id, lang, title, level, module_ids, learning_outcomes, safety_notice]
+    backend_required: false

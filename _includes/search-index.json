@@ -1,30 +1,89 @@
 [{% assign target_lang = include.lang %}{% assign emitted = false %}
+{% assign cls_list = site.data.discovery.classifications %}
+{% assign cont_list = site.data.discovery.continents %}
+{% assign disc_list = site.data.disciplines.alpine_world.disciplines %}
+{% assign empty_arr = "" | split: "," %}
 {% assign all_docs = site.posts | concat: site.guides | concat: site.equipment | concat: site.destinations | concat: site.routes | concat: site.research | concat: site.events | concat: site.glossary | concat: site.trip_reports %}
 {% for doc in all_docs %}
-  {% if target_lang == "all" or doc.lang == target_lang %}
-    {% assign dlang = doc.lang | default: "en" %}
-    {% assign dt = site.data.translations[dlang] | default: site.data.translations.en %}
-    {% assign dtype = doc.collection | default: "posts" %}
-    {% if dtype == "posts" %}{% assign tlabel = dt.section_blog %}
-    {% elsif dtype == "guides" %}{% assign tlabel = dt.section_learn %}
-    {% elsif dtype == "equipment" %}{% assign tlabel = dt.section_equipment %}
-    {% elsif dtype == "destinations" %}{% assign tlabel = dt.section_destinations %}
-    {% elsif dtype == "routes" %}{% assign tlabel = dt.section_routes %}
-    {% elsif dtype == "research" %}{% assign tlabel = dt.section_research %}
-    {% elsif dtype == "events" %}{% assign tlabel = dt.section_competitions %}
-    {% elsif dtype == "glossary" %}{% assign tlabel = dt.section_glossary %}
-    {% else %}{% assign tlabel = dt.section_travel %}{% endif %}
-    {% if emitted %},{% endif %}{% assign emitted = true %}
-    {
-      "title": {{ doc.title | jsonify }},
-      "url": {{ doc.url | relative_url | jsonify }},
-      "lang": {{ dlang | jsonify }},
-      "type": {{ dtype | jsonify }},
-      "type_label": {{ tlabel | jsonify }},
-      "category": {{ doc.category_name | default: doc.equipment_category | default: doc.country | default: "" | jsonify }},
-      "tags": {{ doc.tags | join: " " | jsonify }},
-      "summary": {{ doc.summary | default: doc.definition | default: doc.description | strip_html | strip_newlines | truncate: 220 | jsonify }},
-      "content": {{ doc.content | strip_html | strip_newlines | truncate: 600 | jsonify }}
-    }
+  {% if doc.status != "draft" %}
+    {% if target_lang == "all" or doc.lang == target_lang %}
+      {% assign dlang = doc.lang | default: "en" %}
+      {% assign dt = site.data.translations[dlang] | default: site.data.translations.en %}
+      {% assign dtype = doc.collection | default: "posts" %}
+      {% if dtype == "posts" %}{% assign tlabel = dt.section_blog %}
+      {% elsif dtype == "guides" %}{% assign tlabel = dt.section_learn %}
+      {% elsif dtype == "equipment" %}{% assign tlabel = dt.section_equipment %}
+      {% elsif dtype == "destinations" %}{% assign tlabel = dt.section_destinations %}
+      {% elsif dtype == "routes" %}{% assign tlabel = dt.section_routes %}
+      {% elsif dtype == "research" %}{% assign tlabel = dt.section_research %}
+      {% elsif dtype == "events" %}{% assign tlabel = dt.section_competitions %}
+      {% elsif dtype == "glossary" %}{% assign tlabel = dt.section_glossary %}
+      {% else %}{% assign tlabel = dt.search_type_trip_reports | default: dt.section_travel %}{% endif %}
+
+      {% assign cat_slug = doc.category_slug | default: doc.category | default: doc.guide_section | default: doc.topic | default: "" %}
+      {% assign cat_obj = site.data.categories[dlang] | where: "slug", cat_slug | first %}
+      {% assign cat_label = cat_obj.name | default: doc.category_label | default: doc.topic_label | default: doc.category_name | default: cat_slug %}
+
+      {% assign eq_type = "" %}
+      {% assign eq_label = "" %}
+      {% if dtype == "equipment" %}
+        {% assign eq_type = doc.category | default: doc.equipment_group | default: "" %}
+        {% assign eq_label = doc.category_label | default: doc.equipment_category | default: eq_type %}
+      {% endif %}
+
+      {% assign diff_level = doc.difficulty_level | default: "" %}
+      {% assign diff_display = doc.difficulty | default: "" %}
+      {% if diff_level != "" %}
+        {% assign diff_tkey = "meta_difficulty_" | append: diff_level | replace: "-", "_" %}
+        {% assign diff_localized = dt[diff_tkey] | default: diff_display %}
+      {% else %}
+        {% assign diff_localized = diff_display %}
+      {% endif %}
+
+      {% assign cls_obj = cls_list | where: "id", doc.classification | first %}
+      {% assign cont_obj = cont_list | where: "id", doc.continent | first %}
+      {% assign pact_obj = disc_list | where: "id", doc.primary_activity | first %}
+
+      {% assign has_gpx = false %}
+      {% if doc.gpx_verified == true and doc.gpx_file and doc.gpx_file != "" %}{% assign has_gpx = true %}{% endif %}
+
+      {% assign pub_date = doc.date | date: "%Y-%m-%d" %}
+      {% assign mod_date = doc.last_modified_at | default: doc.updated | default: doc.date | date: "%Y-%m-%d" %}
+
+      {% if emitted %},{% endif %}{% assign emitted = true %}
+      {
+        "id": {{ doc.content_id | default: doc.slug | jsonify }},
+        "title": {{ doc.title | jsonify }},
+        "url": {{ doc.url | relative_url | jsonify }},
+        "lang": {{ dlang | jsonify }},
+        "type": {{ dtype | jsonify }},
+        "type_label": {{ tlabel | jsonify }},
+        "category": {{ cat_slug | jsonify }},
+        "category_label": {{ cat_label | jsonify }},
+        "tags": {{ doc.tags | default: empty_arr | jsonify }},
+        "disciplines": {{ doc.disciplines | default: doc.alpine_activities | default: empty_arr | jsonify }},
+        "primary_activity": {{ doc.primary_activity | default: "" | jsonify }},
+        "primary_activity_label": {{ pact_obj.name[dlang] | default: pact_obj.name.en | default: "" | jsonify }},
+        "continent": {{ doc.continent | default: "" | jsonify }},
+        "continent_label": {{ cont_obj.label[dlang] | default: doc.continent | default: "" | jsonify }},
+        "classification": {{ doc.classification | default: "" | jsonify }},
+        "classification_label": {{ cls_obj.label[dlang] | default: "" | jsonify }},
+        "discovery_categories": {{ doc.discovery_categories | default: empty_arr | jsonify }},
+        "country": {{ doc.country | default: "" | jsonify }},
+        "mountain_range": {{ doc.range | default: doc.mountain_range | default: "" | jsonify }},
+        "equipment_type": {{ eq_type | jsonify }},
+        "equipment_label": {{ eq_label | jsonify }},
+        "difficulty": {{ diff_display | jsonify }},
+        "difficulty_level": {{ diff_level | jsonify }},
+        "difficulty_label": {{ diff_localized | jsonify }},
+        "date": {{ pub_date | default: "" | jsonify }},
+        "updated": {{ mod_date | default: "" | jsonify }},
+        "featured": {{ doc.featured | default: false | jsonify }},
+        "editor_pick": {{ doc.editor_pick | default: false | jsonify }},
+        "has_gpx": {{ has_gpx | jsonify }},
+        "summary": {{ doc.summary | default: doc.subtitle | default: doc.definition | default: doc.description | strip_html | strip_newlines | truncate: 220 | jsonify }},
+        "content": {{ doc.content | strip_html | strip_newlines | truncate: 550 | jsonify }}
+      }
+    {% endif %}
   {% endif %}
 {% endfor %}]

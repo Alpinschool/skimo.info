@@ -1,15 +1,21 @@
 ---
+content_id: guide-fr-preparer-raid-refuge-en-refuge
 lang: fr
+content_type: guide
+status: published
 translation_id: guide-hut-trip-planning
-guide_section: travel
 title: Préparer un raid à skis de refuge en refuge
-level: Intermédiaire
-summary: "Méthode pratique pour organiser une traversée sur plusieurs jours : dénivelé adapté au groupe, réservation des refuges, poids du sac et journées de marge."
-description: "Guide pratique pour organiser un raid de ski-alpinisme en refuges : logistique, rythme collectif, gestion du poids et échappatoires."
+description: 'Guide pratique pour organiser un raid de ski-alpinisme en refuges : logistique, rythme collectif, gestion du poids et échappatoires.'
+summary: 'Méthode pratique pour organiser une traversée sur plusieurs jours : dénivelé adapté au groupe, réservation des refuges, poids du sac et journées de marge.'
 date: 2026-03-05
 last_modified_at: 2026-03-21
 author: alpine-geography-desk
-direct_answer: "Un raid en refuges réussi adapte le dénivelé quotidien au membre le moins rapide du groupe, confirme les réservations de refuges à l'avance, maîtrise strictement le poids du sac et prévoit des échappatoires vallée sur chaque étape."
+guide_section: travel
+level: Intermédiaire
+tags:
+- guides
+- travel
+direct_answer: Un raid en refuges réussi adapte le dénivelé quotidien au membre le moins rapide du groupe, confirme les réservations de refuges à l'avance, maîtrise strictement le poids du sac et prévoit des échappatoires vallée sur chaque étape.
 ---
 
 ## Étapes clés de préparation

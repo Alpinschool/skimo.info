@@ -28,7 +28,7 @@ No fake verification tokens, analytics IDs, or inactive third-party endpoints ar
 
 - **Search Console / Bing Verification:** Add real verification tokens to `verification.google` / `verification.bing` in `_data/site/config.yml` (`_includes/seo.html` renders the meta tags automatically when non-empty).
 - **Privacy-Friendly Analytics:** Set `analytics.provider` (`plausible` or `umami`) and `analytics.domain` in `_data/site/config.yml`, and update `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` before enabling.
-- **Contact / Newsletter Backend:** Configure a verified form endpoint in `_data/site/config.yml` (`forms.contact_endpoint`, `forms.newsletter_endpoint`) and update privacy disclosures prior to activation.
+- **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.endpoint` / `newsletter.provider`, read directly by `_includes/views/contact-form.html`) and update privacy disclosures prior to activation.
 
 ## 4. Pre-Release QA Checklist
 

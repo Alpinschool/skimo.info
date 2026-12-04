@@ -1,24 +1,30 @@
 ---
+content_id: article-de-einstieg-ins-skibergsteigen
 lang: de
+content_type: article
+status: published
 translation_id: article-how-to-start
 title: Einstieg ins Skibergsteigen
 subtitle: Ein sinnvoller Ausbildungsweg vom sicheren Geländefahren und Lawinenkurs bis zu den ersten eigenen Skihochtouren.
-description: "Strukturierter Leitfaden für den Einstieg ins Skibergsteigen: Voraussetzungen, Kurse, Leihmaterial, Ausdaueraufbau und einfache erste Ziele."
+description: 'Strukturierter Leitfaden für den Einstieg ins Skibergsteigen: Voraussetzungen, Kurse, Leihmaterial, Ausdaueraufbau und einfache erste Ziele.'
 date: 2026-02-11
 last_modified_at: 2026-03-14
 author: skimo-editorial
 reviewer: safety-review-desk
 category: grundlagen
 tags:
-  - einstieg
-  - ausbildung
-  - training
-  - lawinenkunde
-direct_answer: "Der sichere Einstieg ins Skibergsteigen beginnt mit kontrolliertem Parallelschwingen im unpräparierten Schnee, einem zertifizierten Grundlagenkurs zu Lawinenkunde und Skitourengehen, dem Ausleihen von Ausrüstung vor dem Kauf sowie ersten Touren deutlich unter 30° Hangneigung."
+- einstieg
+- ausbildung
+- training
+- lawinenkunde
+direct_answer: Der sichere Einstieg ins Skibergsteigen beginnt mit kontrolliertem Parallelschwingen im unpräparierten Schnee, einem zertifizierten Grundlagenkurs zu Lawinenkunde und Skitourengehen, dem Ausleihen von Ausrüstung vor dem Kauf sowie ersten Touren deutlich unter 30° Hangneigung.
+related_ids:
+- article-de-was-ist-skibergsteigen
+- article-de-wichtigste-ausruestung-skibergsteigen
 references:
-  - title: "Alpenvereins-Ausbildungsstandards (DAV / ÖAV / SAC)"
-    url: "https://www.theuiaa.org/"
-    note: "Anerkannte mehrstufige Ausbildungsmodelle für Skitouren und Skihochtouren."
+- title: Alpenvereins-Ausbildungsstandards (DAV / ÖAV / SAC)
+  url: https://www.theuiaa.org/
+  note: Anerkannte mehrstufige Ausbildungsmodelle für Skitouren und Skihochtouren.
 ---
 
 Ein nachhaltiger Einstieg ins Skibergsteigen gelingt am besten als strukturierte Entwicklung über mehrere Winter — nicht durch den schnellen Kauf besonders leichter Ausrüstung.

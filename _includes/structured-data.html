@@ -4,11 +4,13 @@
 {% assign home_url = "/" | append: current_lang | append: "/" | absolute_url %}
 {% assign logo_url = site.logo | absolute_url %}
 {% assign og_img = page.image | default: site.image %}
-{% if page.card_image %}
-  {% assign img_match = site.data.images | where: "id", page.card_image | first %}
+{% assign sd_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% if sd_img_id %}
+  {% assign img_match = site.data.images | where: "id", sd_img_id | first %}
   {% if img_match %}{% assign og_img = img_match.src %}{% endif %}
 {% endif %}
 {% assign og_img_abs = og_img | absolute_url %}
+{% assign sd_mod_date = page.last_modified_at | default: page.updated | default: page.date %}
 
 {% if page.layout == "landing" or page.is_home %}
 <script type="application/ld+json">
@@ -101,8 +103,9 @@
     "@id": {{ canonical_url | jsonify }}
   },
   "image": {{ og_img_abs | jsonify }},
+  {% if page.content_id %}"identifier": {{ page.content_id | jsonify }},{% endif %}
   {% if page.date %}"datePublished": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
-  {% if page.updated %}"dateModified": {{ page.updated | date_to_xmlschema | jsonify }},{% elsif page.date %}"dateModified": {{ page.date | date_to_xmlschema | jsonify }},{% endif %}
+  {% if sd_mod_date %}"dateModified": {{ sd_mod_date | date_to_xmlschema | jsonify }},{% endif %}
   "author": {
     "@type": "Organization",
     "name": {{ author_name | jsonify }},
@@ -147,11 +150,17 @@
   "@type": "Place",
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: page.summary | jsonify }},
-  "url": {{ canonical_url | jsonify }}{% if page.country %},
+  "url": {{ canonical_url | jsonify }}{% if page.content_id %},
+  "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.latitude and page.longitude %},
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": {{ page.latitude }},
+    "longitude": {{ page.longitude }}
+  }{% endif %}{% if page.country %},
   "address": {
     "@type": "PostalAddress",
     "addressCountry": {{ page.country | jsonify }},
-    "addressRegion": {{ page.mountain_range | default: "" | jsonify }}
+    "addressRegion": {{ page.range | default: page.mountain_range | default: "" | jsonify }}
   }{% endif %}
 }
 </script>

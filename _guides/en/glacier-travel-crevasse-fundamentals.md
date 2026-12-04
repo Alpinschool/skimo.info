@@ -1,17 +1,23 @@
 ---
+content_id: guide-en-glacier-travel-crevasse-fundamentals
 lang: en
+content_type: guide
+status: published
 translation_id: guide-glacier-travel-basics
-guide_section: safety
 title: Glacier Travel & Crevasse Risk Fundamentals
-level: Intermediate to Advanced
+description: 'Fundamental concepts for ski mountaineering on glaciers: snow bridges, roped ski travel, harness setup, and crevasse rescue preparation.'
 summary: Why skiing on glaciated terrain changes hazard dynamics, when to rope up, and why hands-on crevasse rescue training is mandatory.
-description: "Fundamental concepts for ski mountaineering on glaciers: snow bridges, roped ski travel, harness setup, and crevasse rescue preparation."
 date: 2026-03-03
 last_modified_at: 2026-03-24
 author: skimo-editorial
 reviewer: safety-review-desk
+guide_section: safety
+level: Intermediate to Advanced
+tags:
+- guides
+- safety
 show_safety_notice: true
-direct_answer: "Glaciated ski mountaineering introduces concealed crevasse hazards beneath winter snow bridges; teams must assess snowpack coverage, rope up appropriately when bridges are uncertain, wear harnesses from the glacier edge, and maintain practiced crevasse-rescue skills."
+direct_answer: Glaciated ski mountaineering introduces concealed crevasse hazards beneath winter snow bridges; teams must assess snowpack coverage, rope up appropriately when bridges are uncertain, wear harnesses from the glacier edge, and maintain practiced crevasse-rescue skills.
 ---
 
 ## Why Skis Reduce—But Never Eliminate—Crevasse Risk

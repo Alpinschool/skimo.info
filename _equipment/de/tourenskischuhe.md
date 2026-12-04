@@ -1,15 +1,31 @@
 ---
+content_id: equipment-de-tourenskischuhe
 lang: de
+content_type: equipment
+status: published
 translation_id: equip-touring-boots
+title: Tourenskischuhe
+description: 'Technische Referenz für Tourenskischuhe: Gehmodus-Bewegungsfreiheit, Sohlennormen, Innenschuhpflege und Steigeisen-Kompatibilität.'
+summary: Das Zusammenspiel aus Schaftrotation, Schalensteifigkeit, Profilsohle, Steigeisen-Passform und thermoverformbarem Innenschuh.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
-title: Tourenskischuhe
-summary: Das Zusammenspiel aus Schaftrotation, Schalensteifigkeit, Profilsohle, Steigeisen-Passform und thermoverformbarem Innenschuh.
-description: "Technische Referenz für Tourenskischuhe: Gehmodus-Bewegungsfreiheit, Sohlennormen, Innenschuhpflege und Steigeisen-Kompatibilität."
 use_case: Aufstieg, Tragepassagen, Steigeisengelände und Abfahrt
 typical_weight_class: Ultraleicht-Carbon bis 2–4-Schnallen-Allrounder
 compatibility: Insert-Kompatibilität (ISO 9523 / Touring) und Steigeisenbügel vorab prüfen
 maintenance: Innenschuhe nach jeder Tour vollständig trocknen; Inserts auf Verschleiß prüfen
+tags:
+- equipment
+- fortbewegung
+related_ids:
+- equipment-de-pin-bindungen
+- equipment-de-tourenski
+disciplines:
+- ski-mountaineering
+- ski-touring
+- technical-snow-climbing
 ---
 
 ## Warum der Schuh das System bestimmt

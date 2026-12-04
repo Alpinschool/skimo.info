@@ -1,23 +1,78 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
-{% assign lang_posts = site.posts | where: "lang", current_lang %}
-{% assign same_cat = lang_posts | where: "category_slug", page.category_slug %}
+{% assign all_lang_docs = site.posts | concat: site.guides | concat: site.equipment | concat: site.destinations | concat: site.routes | concat: site.research | concat: site.events | concat: site.trip_reports | where: "lang", current_lang %}
+{% assign rendered_urls = "" | split: "," %}
 {% assign count = 0 %}
 
 <section class="section" aria-labelledby="related-heading">
   <h2 id="related-heading">{{ t.related_heading }}</h2>
   <div class="grid grid--3">
-    {% for item in same_cat %}
-      {% if item.url != page.url and count < 3 %}
-        {% include article-card.html post=item %}
-        {% assign count = count | plus: 1 %}
-      {% endif %}
-    {% endfor %}
+    {% comment %} 1. Curated related_ids (exact editorial links across collections in same language) {% endcomment %}
+    {% if page.related_ids and page.related_ids.size > 0 %}
+      {% for rid in page.related_ids %}
+        {% if count < 3 %}
+          {% assign rdoc = all_lang_docs | where: "content_id", rid | first %}
+          {% if rdoc and rdoc.url != page.url and rdoc.status != "draft" %}
+            {% unless rendered_urls contains rdoc.url %}
+              {% assign rendered_urls = rendered_urls | push: rdoc.url %}
+              {% assign count = count | plus: 1 %}
+              <article class="card">
+                <div class="card__body">
+                  <div class="card__meta">
+                    <span class="badge">{{ rdoc.content_type | default: rdoc.collection | replace: "_", " " }}</span>
+                    {% if rdoc.country %}<span>{{ rdoc.country }}</span>{% elsif rdoc.date %}<span>{% include local-date.html date=rdoc.date lang=current_lang %}</span>{% endif %}
+                  </div>
+                  <h3 class="card__title"><a href="{{ rdoc.url | relative_url }}">{{ rdoc.title }}</a></h3>
+                  <p class="card__excerpt">{{ rdoc.summary | default: rdoc.subtitle | default: rdoc.description | strip_html | truncate: 135 }}</p>
+                  <div class="card__footer"><a href="{{ rdoc.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+                </div>
+              </article>
+            {% endunless %}
+          {% endif %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} 2. Same category or country fallback across same language {% endcomment %}
     {% if count < 3 %}
+      {% assign cur_cat = page.category_slug | default: page.category %}
+      {% for item in all_lang_docs %}
+        {% if count < 3 and item.url != page.url and item.status != "draft" %}
+          {% unless rendered_urls contains item.url %}
+            {% assign item_cat = item.category_slug | default: item.category %}
+            {% assign is_match = false %}
+            {% if cur_cat and cur_cat != "" and item_cat == cur_cat %}{% assign is_match = true %}{% endif %}
+            {% if page.country and page.country != "" and item.country == page.country %}{% assign is_match = true %}{% endif %}
+            {% if is_match %}
+              {% assign rendered_urls = rendered_urls | push: item.url %}
+              {% assign count = count | plus: 1 %}
+              <article class="card">
+                <div class="card__body">
+                  <div class="card__meta">
+                    <span class="badge">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+                    {% if item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
+                  </div>
+                  <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+                  <p class="card__excerpt">{{ item.summary | default: item.subtitle | default: item.description | strip_html | truncate: 135 }}</p>
+                  <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+                </div>
+              </article>
+            {% endif %}
+          {% endunless %}
+        {% endif %}
+      {% endfor %}
+    {% endif %}
+
+    {% comment %} 3. Recent articles in the same language fallback {% endcomment %}
+    {% if count < 3 %}
+      {% assign lang_posts = site.posts | where: "lang", current_lang %}
       {% for item in lang_posts %}
-        {% if item.url != page.url and item.category_slug != page.category_slug and count < 3 %}
-          {% include article-card.html post=item %}
-          {% assign count = count | plus: 1 %}
+        {% if count < 3 and item.url != page.url and item.status != "draft" %}
+          {% unless rendered_urls contains item.url %}
+            {% assign rendered_urls = rendered_urls | push: item.url %}
+            {% assign count = count | plus: 1 %}
+            {% include article-card.html post=item %}
+          {% endunless %}
         {% endif %}
       {% endfor %}
     {% endif %}

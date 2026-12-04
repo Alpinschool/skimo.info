@@ -1,17 +1,23 @@
 ---
+content_id: guide-fr-deplacement-glacier-crevasses
 lang: fr
+content_type: guide
+status: published
 translation_id: guide-glacier-travel-basics
-guide_section: safety
 title: Déplacement sur glacier & gestion du risque de crevasse
-level: Intermédiaire à Avancé
+description: 'Fondamentaux du ski-alpinisme glaciaire : ponts de neige, encordement à skis, préparation du baudrier et secours en crevasse.'
 summary: Pourquoi le terrain glaciaire modifie l'analyse du risque, quand s'encorder et pourquoi l'entraînement pratique au secours en crevasse est indispensable.
-description: "Fondamentaux du ski-alpinisme glaciaire : ponts de neige, encordement à skis, préparation du baudrier et secours en crevasse."
 date: 2026-03-03
 last_modified_at: 2026-03-24
 author: skimo-editorial
 reviewer: safety-review-desk
+guide_section: safety
+level: Intermédiaire à Avancé
+tags:
+- guides
+- safety
 show_safety_notice: true
-direct_answer: "Le ski-alpinisme sur glacier expose au risque de crevasses masquées sous des ponts de neige ; la cordée doit évaluer l'enneigement, s'encorder dès que la portance est incertaine, porter le baudrier avant d'entrer sur le glacier et maîtriser le secours en crevasse."
+direct_answer: Le ski-alpinisme sur glacier expose au risque de crevasses masquées sous des ponts de neige ; la cordée doit évaluer l'enneigement, s'encorder dès que la portance est incertaine, porter le baudrier avant d'entrer sur le glacier et maîtriser le secours en crevasse.
 ---
 
 ## Les skis réduisent la pression — mais ne suppriment pas le risque

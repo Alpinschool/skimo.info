@@ -4,17 +4,24 @@ layout: default
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign author_id = page.author | default: "skimo-editorial" %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign show_safety = page.safety_notice | default: page.show_safety_notice %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      {% if page.eyebrow or page.level %}<p class="eyebrow">{{ page.eyebrow | default: page.level }}</p>{% endif %}
       <h1>{{ page.title }}</h1>
-      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+      {% if page.lede or page.summary %}<p class="lede">{{ page.lede | default: page.summary }}</p>{% endif %}
       <div class="page-header__meta">
-        {% if page.updated %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=page.updated lang=current_lang %}</span>{% endif %}
+        {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         <span>{% include reading-time.html content=content lang=current_lang %}</span>
+        {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
       </div>
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>
@@ -28,7 +35,7 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.safety_notice %}
+      {% if show_safety %}
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
         <p>{{ t.safety_disclaimer_body }}</p>
@@ -61,3 +68,7 @@ layout: default
     </aside>
   </div>
 </article>
+
+<div class="wrap">
+  {% include related-content.html %}
+</div>

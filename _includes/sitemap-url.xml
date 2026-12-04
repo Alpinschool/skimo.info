@@ -2,7 +2,8 @@
 {% assign loc = item.url | replace: "index.html", "" | absolute_url %}
   <url>
     <loc>{{ loc }}</loc>
-    {% if item.updated %}<lastmod>{{ item.updated | date: "%Y-%m-%d" }}</lastmod>{% elsif item.date %}<lastmod>{{ item.date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+    {% assign lastmod_val = item.last_modified_at | default: item.updated | default: item.date %}
+    {% if lastmod_val %}<lastmod>{{ lastmod_val | date: "%Y-%m-%d" }}</lastmod>{% endif %}
     {% if item.layout == "landing" %}
     <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
     <xhtml:link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}" />

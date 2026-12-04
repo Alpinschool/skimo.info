@@ -24,7 +24,11 @@ SKIMO (`https://skimo.info`) is published as a static website designed to operat
 
 ## Contact &amp; Newsletter Forms
 
-Because SKIMO is statically hosted without an active form-processing backend at launch, no form on this site silently collects or stores personal data. Correspondence sent directly via email is processed solely to respond to your inquiry or editorial correction.
+Because SKIMO is statically hosted without an active form-processing backend at launch, no form on this site silently collects, stores, or transmits personal data—and subscriber addresses are never saved in static repository files or browser storage. When an external email marketing provider (such as Listmonk, MailerLite, Buttondown, or Brevo) is connected in `_config.yml`, subscriptions operate per language segment (`en`, `de`, `fr`) with mandatory double opt-in, optional topic preferences, and one-click unsubscribe. Correspondence sent directly via email is processed solely to respond to your inquiry or editorial correction.
+
+## Interactive Map Tiles (OpenStreetMap &amp; OpenTopoMap)
+
+On the [Interactive Map]({{ '/en/map/' | relative_url }}) and individual Destination and Route detail pages, the locally hosted Leaflet mapping engine requests map tile images from OpenStreetMap (`tile.openstreetmap.org`) or OpenTopoMap (`opentopomap.org`). As with any external image request, your browser transmits standard technical request headers (including IP address and User-Agent) to the tile server under OpenStreetMap Foundation and OpenTopoMap privacy policies. No map library scripts are loaded from third-party CDNs, and no tracking cookies are set by SKIMO.
 
 ## Static Hosting &amp; Server Logs
 

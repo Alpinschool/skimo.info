@@ -1,15 +1,30 @@
 ---
+content_id: equipment-en-pin-bindings
 lang: en
+content_type: equipment
+status: published
 translation_id: equip-pin-bindings
+title: Pin (Tech) Bindings
+description: 'Technical overview of pin (tech) ski mountaineering bindings: toe pins, heel release mechanisms, ski brakes vs leashes, and maintenance.'
+summary: How pin bindings achieve free-heel uphill efficiency, what distinguishes race, alpine-touring, and hybrid designs, and why release-value checks matter.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Pin (Tech) Bindings
-summary: How pin bindings achieve free-heel uphill efficiency, what distinguishes race, alpine-touring, and hybrid designs, and why release-value checks matter.
-description: "Technical overview of pin (tech) ski mountaineering bindings: toe pins, heel release mechanisms, ski brakes vs leashes, and maintenance."
 use_case: Free-heel ascent & locked-heel alpine descent
 typical_weight_class: Ultralight to Standard Touring
 compatibility: Requires touring boots with certified metal toe & heel inserts
 maintenance: Clear snow/ice from toe pins before stepping in; verify release settings professionally
+tags:
+- equipment
+- locomotion
+related_ids:
+- equipment-en-touring-skis
+- equipment-en-touring-boots
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Categories of Pin Bindings

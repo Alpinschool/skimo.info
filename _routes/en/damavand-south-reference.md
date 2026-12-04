@@ -1,26 +1,57 @@
 ---
+content_id: route-en-damavand-south-reference
 lang: en
+content_type: route
+status: published
 translation_id: route-damavand-south
 title: Mount Damavand — South Flank Reference Corridor
+description: 'Historical route profile for Mount Damavand''s South Flank in Iran''s Central Alborz: altitude staging, seasonality, volcanic gas hazards, and conditions caveats.'
+summary: Historical geographic reference for the classic south-flank spring ski mountaineering ascent of Mount Damavand via Bargah-e Sevom.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: alpine-geography-desk
+reviewer: safety-review-desk
 country: Iran
 range: Central Alborz
 starting_point: Polour / Gusfand Sara (~3,000 m, access snowline dependent)
-elevation: "ca. 5,609 – 5,671 m (survey dependent)"
-vertical_gain: "ca. 2,600+ m staged across multiple acclimatization days (typically from Bargah-e Sevom ~4,200 m)"
-distance: "Multi-day high-altitude ascent (variant and snowline dependent)"
+latitude: 35.8475
+longitude: 52.0542
+coordinates_verified: true
+coordinates_label: Polour south-approach trailhead reference (Mazandaran)
+coordinates_source: OpenStreetMap
+elevation: ca. 5,609 – 5,671 m (survey dependent)
+vertical_gain: ca. 2,600+ m staged across multiple acclimatization days (typically from Bargah-e Sevom ~4,200 m)
+distance: Multi-day high-altitude ascent (variant and snowline dependent)
 difficulty: Advanced (Extreme Altitude)
-technical_grade: "PD / High-Altitude Ski Mountaineering (non-glaciated volcanic cone)"
+difficulty_level: advanced
+technical_grade: PD / High-Altitude Ski Mountaineering (non-glaciated volcanic cone)
 aspect: South
 season: April – May
 equipment: Full touring kit, ski crampons, boot crampons, ice axe, cold-weather high-altitude layering, transceiver, shovel, probe, altitude first-aid & navigation kit
 navigation: Open volcanic slopes can become completely featureless in sudden cloud or storm; disciplined compass/GPS waypoints along the southern ridge are critical
 safety_notes: Severe altitude illness risk above 4,500 m, extreme wind chill, toxic sulfur fumaroles near the upper south slopes/crater, sastrugi hard snow, and absence of a public avalanche forecast.
-gpx_file: ""
-summary: Historical geographic reference for the classic south-flank spring ski mountaineering ascent of Mount Damavand via Bargah-e Sevom.
-description: "Historical route profile for Mount Damavand's South Flank in Iran's Central Alborz: altitude staging, seasonality, volcanic gas hazards, and conditions caveats."
+gpx_file: ''
+gpx_verified: false
+tags:
+- routes
+- advanced
+- iran
+order: 4
+related_ids:
+- destination-en-damavand
+- destination-en-alam-kuh
 sources:
-  - title: "SKIMO Mount Damavand Destination Profile"
-    url: "https://skimo.info/en/destinations/damavand/"
+- title: SKIMO Mount Damavand Destination Profile
+  url: https://skimo.info/en/destinations/damavand/
+continent: caucasus-west-asia
+discovery_categories:
+- beyond-the-alps
+- lesser-known-routes
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
+- winter-mountaineering
 ---
 
 ## Historical Corridor Overview

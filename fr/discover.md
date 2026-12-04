@@ -17,6 +17,8 @@ description: Qu'est-ce que le ski-alpinisme ? Histoire, différences avec le ski
 
 ## Disciplines &amp; pratiques
 
+SKIMO place le ski-alpinisme au cœur de son projet tout en embrassant les disciplines alpines et hivernales connexes : sur le terrain, progression à skis, glacier, terrain mixte, neige raide et arêtes techniques s'enchaînent naturellement. Découvrez ces passerelles concrètes dans [À la croisée des disciplines]({{ '/fr/a-la-croisee-des-disciplines/' | relative_url }}).
+
 {% include views/disciplines-grid.html %}
 
 ## Histoire et évolution

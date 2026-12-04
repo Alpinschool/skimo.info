@@ -3,13 +3,18 @@ layout: page
 lang: de
 section: destinations
 translation_id: destinations
-title: Gebiete & Gebirgsregionen
-eyebrow: Bereich E · Alpen, Skandinavien & Iranisches Hochgebirge
-lede: Strukturierte Gebietsprofile für internationale Skibergsteiger-Regionen — mit transparenten Angaben zu Geografie, Höhenlage, Saisonfenstern, Zugang, Hütteninfrastruktur und Risiken.
+title: Weltweite Gebiete &amp; Gebirgsregionen
+eyebrow: Bereich E · Globale Gebirge & Entdeckungs-Index
+lede: Strukturierte Gebietsprofile auf sechs Kontinenten — von klassischen Alpenzentren bis zu aufstrebenden, regionalen und wenig bekannten Skibergsteiger-Regionen weltweit.
 permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Internationale Skibergsteiger-Gebiete: Alpenregionen, Lyngenalpen und Hochgebirge im Iran (Damavand, Alam-Kuh, Zard-Kuh, Dena) mit strukturierten Profilen."
+description: "Weltweite Skibergsteiger-Gebiete in Europa, Nord- und Südamerika, Asien, Kaukasus, Afrika und Ozeanien — von etablierten Alpenzentren bis zu wenig bekannten Gebirgen."
 ---
+
+<section class="callout callout--answer" style="margin-bottom: 2rem;">
+  <p class="callout__title">Entdecken jenseits der berühmten Gipfel</p>
+  <p>SKIMO dokumentiert Gebirgsregionen weltweit ohne Bevorzugung einzelner Länder oder bekannter Tourismuskorridore. Jedes Gebiet ist transparent nach sechs Stufen eingeordnet — <strong>Etabliert</strong>, <strong>Regional</strong>, <strong>Aufstrebend</strong>, <strong>Wenig bekannt</strong>, <strong>Wenig dokumentiert</strong> oder <strong>Explorativ</strong> — samt Prüfstatus und Aktualisierungsdatum.</p>
+</section>
 
 {% include views/destinations-directory.html %}

@@ -1,0 +1,93 @@
+# Canonical SKIMO Destination Editorial Classifications
+# Classifications describe international recognition and documentation status,
+# NOT technical difficulty or mountain safety.
+
+- id: established
+  badge_style: ""
+  label:
+    en: Established Destination
+    de: Etabliertes Ziel
+    fr: Destination établie
+  full_title:
+    en: Established Ski Mountaineering Destination
+    de: Etabliertes Skibergsteiger-Ziel
+    fr: Destination établie de ski-alpinisme
+  description:
+    en: Internationally recognized ski mountaineering region with extensive route documentation, established alpine infrastructure, and reliable public avalanche services.
+    de: International anerkannte Skibergsteiger-Region mit umfassender Routendokumentation, ausgebauter alpiner Infrastruktur und verlässlichen Lawinenwarndiensten.
+    fr: Massif reconnu à l'international disposant d'une riche documentation d'itinéraires, d'infrastructures alpines établies et de bulletins avalanche réguliers.
+
+- id: regional
+  badge_style: "badge--neutral"
+  label:
+    en: Regional Destination
+    de: Regionalziel
+    fr: Destination régionale
+  full_title:
+    en: Recognized Regional Destination
+    de: Anerkanntes Regionalziel
+    fr: Destination régionale reconnue
+  description:
+    en: Well-known within its country or alpine region with active local ski mountaineering clubs, documented classic lines, and growing international visibility.
+    de: Im eigenen Land oder Gebirgsraum gut bekannt, mit aktiven Alpenvereinen, dokumentierten Klassikern und wachsender internationaler Wahrnehmung.
+    fr: Bien connue à l'échelle nationale ou régionale, avec une pratique locale active, des classiques documentées et une visibilité internationale croissante.
+
+- id: emerging
+  badge_style: "badge--orange"
+  label:
+    en: Emerging Destination
+    de: Aufstrebendes Ziel
+    fr: Destination émergente
+  full_title:
+    en: Emerging SkiMo Destination
+    de: Aufstrebendes Skibergsteiger-Ziel
+    fr: Destination émergente de ski-alpinisme
+  description:
+    en: Mountain region with growing documented ski mountaineering activity, developing local guiding or touring communities, and expanding public route knowledge.
+    de: Gebirgsregion mit zunehmender dokumentierter Skibergsteiger-Aktivität, wachsender lokaler Szene und sich entwickelnder Routendokumentation.
+    fr: Région montagneuse où le ski-alpinisme documenté se développe rapidement avec une communauté locale active et des ressources encore en structuration.
+
+- id: lesser_known
+  badge_style: "badge--teal"
+  label:
+    en: Lesser-Known Destination
+    de: Weniger bekanntes Ziel
+    fr: Destination méconnue
+  full_title:
+    en: Lesser-Known Destination
+    de: Weniger bekanntes Skibergsteiger-Ziel
+    fr: Destination méconnue
+  description:
+    en: Credibly documented ski mountaineering area rarely featured in mainstream international publications, often documented primarily in local-language sources.
+    de: Seriös dokumentiertes Skibergsteiger-Gebiet, das international selten dargestellt wird und oft vorwiegend in lokalsprachigen Quellen beschrieben ist.
+    fr: Massif disposant d'une pratique documentée mais rarement mis en avant dans les médias internationaux, souvent décrit dans des sources locales.
+
+- id: remote_expedition
+  badge_style: "badge--slate"
+  label:
+    en: Remote Expedition Region
+    de: Abgelegene Expeditionsregion
+    fr: Région d'expédition isolée
+  full_title:
+    en: Remote Expedition Region
+    de: Abgelegene Expeditionsregion
+    fr: Région d'expédition isolée
+  description:
+    en: Self-reliant high-mountain environment with limited winter infrastructure, sparse rescue capacity, and expedition-style logistical requirements.
+    de: Abgelegener Hochgebirgsraum mit minimaler Winterinfrastruktur, begrenzter Bergrettung und expeditionsartiger Logistik.
+    fr: Environnement de haute montagne isolé aux infrastructures hivernales limitées, nécessitant une autonomie complète de type expédition.
+
+- id: research_area
+  badge_style: "badge--muted"
+  label:
+    en: Research Area
+    de: Forschungsgebiet
+    fr: Zone de recherche
+  full_title:
+    en: Research & Exploration Area
+    de: Forschungs- & Erkundungsgebiet
+    fr: Zone de recherche et d'exploration
+  description:
+    en: Mountain environment with documented snow cover or isolated touring records requiring further field and local-source verification before full destination status.
+    de: Gebirgsraum mit nachgewiesener Schneelage oder vereinzelten Befahrungen, der vor voller Gebietsaufnahme weitere Quellen- und Feldprüfung erfordert.
+    fr: Massif présentant un potentiel nivologique ou des témoignages ponctuels nécessitant des vérifications complémentaires avant confirmation éditoriale.

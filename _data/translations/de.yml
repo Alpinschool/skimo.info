@@ -1,5 +1,5 @@
-site_tagline: Internationale Wissens-, Bildungs- und Forschungsplattform für Skibergsteigen
-site_footer_desc: Unabhängige internationale Fachplattform für Ausbildung, Bergsicherheit, Ausrüstungsgrundlagen, Gebirgsziele, Routen und Forschung im Skibergsteigen.
+site_tagline: Internationale Referenzplattform für Skibergsteigen & Winteralpinismus
+site_footer_desc: Unabhängige internationale Fachplattform mit Skibergsteigen im Kern und weiter Perspektive auf Winter- und Hochalpinismus, Bergsicherheit, Ausrüstung, weltweite Gebirgsziele, Routen und Forschung.
 skip_to_content: Zum Hauptinhalt springen
 home: Startseite
 menu: Menü
@@ -92,7 +92,9 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: Alle
+filter_continent: Kontinent / Großraum
 filter_country: Land / Region
+filter_classification: Klassifikation
 filter_difficulty: Charakter / Schwierigkeit
 filter_season: Saison
 filter_category: Kategorie
@@ -103,6 +105,34 @@ photo_by: Foto
 photo_license: Lizenz
 enlarge_photo: Fotografie vergrößern
 close_dialog: Schließen
+
+# Discovery engine & wider alpine disciplines
+discover_beyond_eyebrow: Entdecken jenseits der berühmten Gipfel
+discover_beyond_heading: Aufstrebende, regionale & wenig bekannte Gebirgsregionen
+discover_beyond_lede: Ausgewogene internationale Gebietsprofile jenseits klassischer Alpenzentren — für aufstrebende, regionale und selten dokumentierte Gebirge weltweit.
+where_disciplines_meet: Wo sich Disziplinen begegnen
+where_disciplines_meet_lede: Komplexe Hochgebirgstouren wechseln häufig zwischen Zustieg, technischem Aufstieg, Gipfelgrat und Abfahrt die Disziplin. Hier zeigen wir klar, welche Disziplin in welcher Etappe gilt.
+discipline_cat_backcountry: Kernbereich Alpines Skibergsteigen
+discipline_cat_competition: Wettkampf-Skibergsteigen
+discipline_cat_closely_related: Eng verwandte Alpin- & Winterdisziplinen
+discipline_cat_wider_related: Weitere Bergsportdisziplinen
+
+# Destination, equipment & event metadata labels
+dest_elevation: Höhenlage
+dest_season: Übliche Saison
+dest_difficulty: Charakter
+dest_huts: Hütten / Stützpunkte
+dest_access: Zugang
+dest_classification: Klassifikation
+dest_verification: Prüfstatus
+dest_last_reviewed: Zuletzt geprüft
+equip_weight: Gewichtsklasse
+equip_use_case: Einsatzbereich
+equip_compatibility: Kompatibilität
+equip_maintenance: Pflege & Wartung
+event_period: Zeitraum
+event_location: Austragungsort
+event_format: Format
 
 # Glossary
 glossary_en: Englisch (English)
@@ -165,3 +195,169 @@ months:
 # 404
 not_found_title: Seite nicht gefunden
 not_found_body: Die aufgerufene Adresse existiert nicht auf skimo.info. Wählen Sie unten eine Sprachversion oder nutzen Sie die Suche.
+
+# Interactive Global Map
+section_map: Interaktive Karte
+map_title: Globale Ziel- & Routenkarte
+map_subtitle: Erkunden Sie verifizierte Skibergsteigen-Regionen und historische Routenkorridore in den Alpen, Nordeuropa und im Iran.
+map_filter_type: Ebene
+map_type_all: Ziele & Routen
+map_type_destinations: Nur Ziele
+map_type_routes: Nur Routen
+map_filter_range: Gebirgsgruppe
+map_filter_gpx_only: Nur verifizierte GPX
+map_fit_bounds: Sichtbare Marker einpassen
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Höhenlinien)
+map_legend_destination: Gebirgsziel
+map_legend_route: Routenreferenz
+map_coordinates: Verifizierte Koordinaten (WGS84)
+map_coordinates_source: Koordinatenquelle
+map_view_on_map: Auf interaktiver Karte zeigen
+map_open_detail: Vollständiges Profil öffnen
+map_showing_count: Einträge angezeigt
+map_no_results: Keine Ziele oder Routen entsprechen den gewählten Filtern.
+map_attribution_note: Kartenkacheln von OpenStreetMap-Mitwirkenden (ODbL) und OpenTopoMap (CC-BY-SA). Kartenengine Leaflet (BSD-2-Clause).
+map_no_js_notice: Für die interaktive Kartenansicht ist JavaScript erforderlich. Alle verifizierten Orte, Koordinaten und Profillinks stehen in der folgenden Übersicht bereit.
+map_minimap_heading: Geografische Lage
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Newsletter
+newsletter_page_title: Mehrsprachiger SKIMO Redaktions-Newsletter
+newsletter_page_lede: Eigenständige deutsch-, englisch- und französischsprachige Ausgaben mit Themenauswahl, verpflichtendem Double-Opt-in und DSGVO-konformem Datenschutz.
+newsletter_segment_badge: Deutsche Ausgabe (DE)
+newsletter_name_label: Vorname (optional)
+newsletter_topics_heading: Themenpräferenzen (optional)
+newsletter_topic_safety: Bergsicherheit, Lawinen- & Schneekunde
+newsletter_topic_routes: Ziele, Gebirgsgruppen & Routenprofile
+newsletter_topic_equipment: Ausrüstung & Materialkunde
+newsletter_topic_training: Training, Sportwissenschaft & Wettkampf
+newsletter_topic_journal: Höhepunkte aus dem SKIMO Journal
+newsletter_doi_title: Verpflichtendes Double-Opt-in
+newsletter_doi_body: Nach der Anmeldung sendet der Versanddienst einen Bestätigungslink. Ihre Adresse wird erst nach ausdrücklicher Bestätigung in den deutschsprachigen Verteiler aufgenommen.
+newsletter_gdpr_consent: Ich willige ein, den deutschsprachigen SKIMO-Newsletter zu meinen gewählten Themen im Double-Opt-in-Verfahren zu erhalten. Ein Widerruf bzw. eine Abmeldung ist jederzeit möglich.
+newsletter_unsubscribe_title: Abmeldung & Präferenzen verwalten
+newsletter_unsubscribe_body: Jede Ausgabe enthält einen direkten Abmeldelink. Da SKIMO keinerlei Abonnentendaten in statischen Website-Dateien speichert, erfolgt die Abmeldung unmittelbar über den angebundenen Versanddienst oder über unseren Datenschutz-Kontakt.
+newsletter_unsubscribe_btn: Einstellungen verwalten / Abmelden
+newsletter_submitting: Anfrage wird übermittelt...
+newsletter_success_doi: Fast geschafft — bitte prüfen Sie Ihr Postfach und klicken Sie auf den Bestätigungslink für das Double-Opt-in.
+newsletter_error_email: Bitte geben Sie eine gültige E-Mail-Adresse ein.
+newsletter_error_consent: Bitte bestätigen Sie vor der Anmeldung Ihre DSGVO-Einwilligung.
+newsletter_error_network: Die Anmeldung konnte derzeit nicht verarbeitet werden. Bitte versuchen Sie es später erneut oder kontaktieren Sie die Redaktion.
+newsletter_privacy_link: Datenschutz & Cookies
+
+# Advanced Content Discovery
+search_filter_lang: Sprache
+search_lang_current: Deutsch (aktuell)
+search_lang_all: Alle Sprachen (EN / DE / FR)
+search_lang_en: Englisch (EN)
+search_lang_de: Deutsch (DE)
+search_lang_fr: Französisch (FR)
+search_filter_type: Inhaltstyp
+search_filter_category: Kategorie
+search_filter_tag: Schlagwort
+search_filter_country: Land
+search_filter_range: Gebirgsgruppe
+search_filter_equipment: Ausrüstungstyp
+search_filter_difficulty: Schwierigkeit
+search_sort_label: Sortierung
+search_sort_relevance: Relevanz
+search_sort_recent: Neueste zuerst
+search_sort_title: Titel (A–Z)
+search_featured_heading: Redaktionell ausgewählte Inhalte
+search_recent_heading: Zuletzt veröffentlicht & aktualisiert
+search_active_filters: Aktive Filter
+search_clear_all: Alle Filter zurücksetzen
+search_type_trip_reports: Tourenberichte
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Inhalts-ID
+meta_status: Status
+meta_status_published: Veröffentlicht
+meta_status_draft: Entwurf
+meta_status_review: In Prüfung
+meta_status_archived: Archiviert
+meta_content_type: Inhaltstyp
+meta_difficulty_beginner: Einstieg
+meta_difficulty_intermediate: Mittel
+meta_difficulty_intermediate_advanced: Mittel bis Anspruchsvoll
+meta_difficulty_advanced: Anspruchsvoll
+meta_difficulty_extreme: Extrem
+
+# Community & Expansion Hub
+section_community: Community & Ressourcen
+community_planned_badge: Geplantes Modul
+community_active_badge: Aktiver Ablauf
+community_resources_heading: Druckbare & herunterladbare Lernressourcen
+community_checklist_btn: Checkliste drucken
+community_contribute_heading: Beiträge über redaktionelle Prüfung
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Jenseits der bekannten Gipfel
+discovery_nav_title: Jenseits der bekannten Gipfel
+discovery_home_eyebrow: Globale Skibergsteiger-Entdeckungsplattform
+discovery_home_heading: Jenseits der bekannten Gipfel — Entdecken Sie Ihre nächste Gebirgsregion
+discovery_home_title: Jenseits der bekannten Gipfel — Entdecken Sie Ihre nächste Gebirgsregion
+discovery_home_lede: Eine kuratierte, regelmäßig rotierende Auswahl über Kontinente hinweg — sie verbindet etablierte Alpenzentren mit aufstrebenden, weniger bekannten und abgelegenen Gebirgszügen weltweit.
+discovery_home_cta: Jenseits der bekannten Gipfel entdecken
+discovery_explore_cta: Jenseits der bekannten Gipfel entdecken
+discovery_all_destinations_cta: Globales Gebietsverzeichnis öffnen
+discovery_filter_continent: Kontinent / Großraum
+discovery_filter_classification: Klassifikation
+discovery_filter_season: Schneesaison
+discovery_filter_has_routes: Mit dokumentierten SKIMO-Routen
+filter_routes_available: Dokumentierte Routen
+filter_routes_yes: Mit dokumentierten Routen
+discovery_classification_note: Die Klassifikation beschreibt internationale Bekanntheit und Dokumentationsstand — nicht die technische Schwierigkeit oder Lawinensicherheit.
+discovery_categories_heading: Redaktionelle Entdeckungskategorien
+discovery_continents_heading: Nach Kontinent & Gebirgsraum erkunden
+discovery_classifications_heading: Klassifikationssystem für Gebiete
+discovery_backlog_heading: Aktiver Forschungs-Backlog (In Prüfung)
+discovery_backlog_notice: Die unten genannten Gebiete sind interne redaktionelle Forschungskandidaten. Sie gelten erst nach Quellen-, Schnee- und Sicherheitsprüfung als bestätigte Skibergsteiger-Ziele.
+discovery_pipeline_heading: 8-stufiger Redaktions- & Forschungsablauf
+dest_local_name: Lokaler / alternativer Name
+dest_continent: Kontinent / Großraum
+dest_last_verified: Zuletzt geprüft
+dest_terrain: Geländecharakteristik
+dest_transport: Anreise & Verkehr
+dest_accommodation: Unterkunft & Bergführung
+dest_organizations: Lokale Verbände & Vereine
+dest_local_orgs: Lokale Verbände & Vereine
+dest_environment: Umwelt- & Naturschutz
+dest_safety: Sicherheitshinweise
+dest_avalanche_resources: Wetter- & Lawinenquellen
+dest_weather_avalanche: Wetter- & Lawinenquellen
+dest_references: Quellen & Nachweise
+dest_known_routes: Dokumentierte Routen in dieser Region
+dest_similar_heading: Kontextbezogene Gebietsempfehlungen
+dest_recommendations: Kontextbezogene Gebietsempfehlungen
+dest_similar_lede: Entdecken Sie vergleichbares Gelände, benachbarte Gebirgszüge und alternative Skibergsteiger-Regionen weltweit.
+dest_status_verified: Geprüftes Redaktionsprofil
+dest_status_partial: Teilgeprüft — Weitere Recherche läuft
+dest_not_verified_short: Noch nicht unabhängig verifiziert
+discovery_hero_stat_continents: 6 Kontinente abgedeckt
+discovery_hero_stat_languages: 3 unabhängige Ausgaben
+discovery_hero_stat_neutral: Global neutral · Quellenbasiert
+
+# Expanded Editorial Scope: The Wider Alpine World
+section_alpine_world: Die weitere alpine Welt
+alpine_world_eyebrow: Erweitertes Redaktionsspektrum · SkiMo im Zentrum
+alpine_world_home_title: Die weitere alpine Welt — Wo Skibergsteigen auf Alpinismus trifft
+alpine_world_home_lede: Skibergsteigen bleibt das Kernthema von SKIMO. Ergänzend dokumentieren wir eng verwandte Hochtouren-, Gletscher-, Winter-, Eis- und Mixed-Disziplinen, die im Hochgebirge direkt mit dem Skibergsteigen zusammentreffen — stets klar abgegrenzt.
+alpine_world_home_cta: Die weitere alpine Welt entdecken
+alpine_world_principle_title: Redaktionsprinzip — Klare Grenzen, vernetztes Wissen
+alpine_world_principle_body: SKIMO erklärt klassisches Bergsteigen, Mixed- oder Eisklettern nicht pauschal zu Skibergsteigen. Jede Disziplin behält eigene Normen, Ausrüstungsgrenzen und Routenkennzeichnungen, während wir aufzeigen, wo sich Technik, Gelände und Sicherheit berühren.
+where_disciplines_meet_heading: Wo sich Disziplinen treffen
+alpine_tiers_heading: Disziplin-Architektur rund um das Skibergsteigen
+alpine_equip_matrix_heading: Ausrüstungs-Überschneidungen & klare Grenzen der Austauschbarkeit
+alpine_equip_overlap_col: Wo sich Ausrüstung überschneidet
+alpine_equip_boundary_col: Wo Ausrüstung NICHT austauschbar ist
+alpine_equip_family_col: Ausrüstungsgruppe
+alpine_safety_framework_heading: Gemeinsamer Sicherheits- & Wissensrahmen
+alpine_safety_framework_note: Bildungsartikel auf SKIMO bieten quellenbasierte Orientierung — sie ersetzen niemals praxisorientierte Ausbildung durch staatlich geprüfte Bergführer (IVBV/DAV/ÖAV/SAC) oder aktuelle Lawinen- und Wetterberichte.
+alpine_tagged_content_heading: Interdisziplinäre Leitfäden, Ausrüstung & Routen
+route_activity_label: Hauptdisziplin
+filter_activity: Aktivität / Disziplin
+dest_alpine_activities: Weitere alpine Aktivitäten über das Skibergsteigen hinaus
+dest_alpine_activities_note: Die genannten Aktivitäten werden klar von Skibergsteiger-Routen getrennt; eine Kletter- oder Gletscherroute wird niemals als Skibergsteiger-Route bezeichnet.
+related_disciplines_label: Verknüpfte Disziplinen

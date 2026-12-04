@@ -1,13 +1,25 @@
 ---
+content_id: event-de-patrouille-des-glaciers
 lang: de
+content_type: event
+status: published
 translation_id: event-patrouille-des-glaciers
 title: Patrouille des Glaciers (PdG)
-format: Hochalpines Dreier-Teamrennen (alle zwei Jahre)
-location: Zermatt / Arolla nach Verbier, Wallis, Schweiz
-event_period: Alle zwei Jahre im April (offizielle Termine direkt prüfen)
-official_note: Unabhängige redaktionelle Referenz — keine Verbindung zur Schweizer Armee oder dem Veranstalter.
-summary: Legendäres hochalpines Gletscherrennen im Wallis über nächtliche Gletscherpässe von Zermatt bzw. Arolla nach Verbier in Dreier-Seilschaften.
 description: Referenzprofil der Patrouille des Glaciers (PdG) im Schweizer Wallis.
+summary: Legendäres hochalpines Gletscherrennen im Wallis über nächtliche Gletscherpässe von Zermatt bzw. Arolla nach Verbier in Dreier-Seilschaften.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
+format: Hochalpines Dreier-Teamrennen (alle zwei Jahre)
+event_period: Alle zwei Jahre im April (offizielle Termine direkt prüfen)
+location: Zermatt / Arolla nach Verbier, Wallis, Schweiz
+official_note: Unabhängige redaktionelle Referenz — keine Verbindung zur Schweizer Armee oder dem Veranstalter.
+tags:
+- competitions
+- events
+related_ids:
+- event-de-pierra-menta
+- route-de-haute-route-chamonix-zermatt
 ---
 
 ## Renncharakter

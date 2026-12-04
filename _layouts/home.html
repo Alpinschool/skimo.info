@@ -5,8 +5,27 @@ layout: default
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
-{% assign lang_guides = site.guides | where: "lang", current_lang | sort: "order" %}
-{% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
+{% assign lang_guides = site.guides | where: "lang", current_lang %}
+{% assign lang_research = site.research | where: "lang", current_lang %}
+{% assign lang_equip = site.equipment | where: "lang", current_lang %}
+{% assign editor_pool = lang_posts | concat: lang_guides | concat: lang_research | concat: lang_equip | where: "editor_pick", true %}
+{% assign hero_img = nil %}
+{% if page.hero_image %}
+  {% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
+{% endif %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
+{% assign rotation = site.data.discovery.featured_rotation %}
+{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% assign alpine_world_url = "/en/alpine-world/" %}
+{% if current_lang == "de" %}
+  {% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}
+  {% assign alpine_world_url = "/de/alpine-welt/" %}
+{% elsif current_lang == "fr" %}
+  {% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}
+  {% assign alpine_world_url = "/fr/monde-alpin/" %}
+{% endif %}
+{% assign aw = site.data.disciplines.alpine_world %}
 
 <section class="home-hero">
   <div class="wrap home-hero__grid">
@@ -15,9 +34,10 @@ layout: default
       <h1>{{ page.hero_title }}</h1>
       <p class="lede">{{ page.hero_lede }}</p>
       <div class="home-hero__actions">
-        <a class="btn btn--accent" href="{{ '/' | append: current_lang | append: '/discover/' | relative_url }}">{{ page.cta_primary }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.blog_title }}</a>
+        <a class="btn btn--accent" href="{{ page.cta_primary_url | default: discovery_url | relative_url }}">{{ page.cta_primary | default: t.discovery_nav_title }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
       </div>
     </div>
     {% if hero_img %}
@@ -28,6 +48,8 @@ layout: default
         &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
       </figcaption>
     </figure>
+    {% else %}
+      {% include hero-global-visual.html %}
     {% endif %}
   </div>
 </section>
@@ -37,7 +59,65 @@ layout: default
   {{ content }}
 </div>
 
-<section class="section section--alt">
+<section class="section section--alt" aria-labelledby="home-discovery-heading">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
+      <div>
+        <p class="eyebrow">{{ t.discovery_home_eyebrow }}</p>
+        <h2 id="home-discovery-heading" style="margin-bottom:0.35rem;">{{ t.discovery_home_title }}</h2>
+        <p style="max-width:68ch;color:var(--ink-soft);margin:0;">{{ t.discovery_home_lede }}</p>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+        <a class="btn btn--primary" href="{{ discovery_url | relative_url }}">{{ t.discovery_home_cta }} &rarr;</a>
+        <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.map_view_on_map }}</a>
+      </div>
+    </div>
+
+    <div class="grid grid--3">
+      {% for tid in rotation.featured_translation_ids %}
+        {% assign dest = lang_dests | where: "translation_id", tid | first %}
+        {% if dest %}
+          {% assign d_img = dest.card_image | default: dest.hero_image_id %}
+          {% assign cls_obj = classifications | where: "id", dest.classification | first %}
+          {% assign cont_obj = continents | where: "id", dest.continent | first %}
+          <article class="card">
+            {% if d_img %}
+              <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+                {% include picture.html id=d_img sizes="(min-width: 960px) 33vw, 100vw" %}
+              </a>
+            {% else %}
+              <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+                <span class="card__media-tag">{{ cont_obj.label[current_lang] | default: dest.continent }} &middot; {{ dest.country }}</span>
+                <span class="card__media-title">{{ dest.title }}</span>
+              </a>
+            {% endif %}
+            <div class="card__body">
+              <div class="card__meta">
+                {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
+                <span>{{ dest.country }}</span>
+              </div>
+              <h3 class="card__title"><a href="{{ dest.url | relative_url }}">{{ dest.title }}</a></h3>
+              <p class="card__excerpt">{{ dest.summary | truncate: 130 }}</p>
+              <div class="card__footer">
+                <a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+                {% if dest.latitude and dest.longitude %}
+                  <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: dest.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+                {% endif %}
+              </div>
+            </div>
+          </article>
+        {% endif %}
+      {% endfor %}
+    </div>
+
+    <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} ({{ lang_dests.size }}) &rarr;</a>
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a>
+    </p>
+  </div>
+</section>
+
+<section class="section">
   <div class="wrap">
     <p class="eyebrow">{{ t.blog_title }}</p>
     <h2>{{ t.latest_articles }}</h2>
@@ -46,49 +126,101 @@ layout: default
         {% include article-card.html post=post %}
       {% endfor %}
     </div>
-    <p style="margin-top: 1.5rem;">
+    <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
       <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.all_articles }} &rarr;</a>
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/search/' | relative_url }}">{{ t.search }} &rarr;</a>
     </p>
+  </div>
+</section>
+
+{% if editor_pool.size > 0 %}
+<section class="section section--alt">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.editor_picks }}</p>
+    <h2>{{ t.search_featured_heading }}</h2>
+    <div class="grid grid--3">
+      {% for item in editor_pool limit: 3 %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+            {% if item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
+          </div>
+          <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p class="card__excerpt">{{ item.summary | default: item.subtitle | default: item.description | strip_html | truncate: 135 }}</p>
+          <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+{% assign aw_guides = lang_guides | where: "interdisciplinary", true %}
+{% assign aw_equip = lang_equip | where: "interdisciplinary", true %}
+{% assign aw_routes = site.routes | where: "lang", current_lang %}
+{% assign aw_featured = aw_guides | concat: aw_equip %}
+{% for rr in aw_routes %}
+  {% if rr.primary_activity and rr.primary_activity != "ski-mountaineering" %}
+    {% assign aw_featured = aw_featured | push: rr %}
+  {% endif %}
+{% endfor %}
+<section class="section" aria-labelledby="home-alpine-world-heading">
+  <div class="wrap">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
+      <div>
+        <p class="eyebrow">{{ t.alpine_world_home_eyebrow }}</p>
+        <h2 id="home-alpine-world-heading" style="margin-bottom:0.35rem;">{{ t.alpine_world_home_title }}</h2>
+        <p style="max-width:70ch;color:var(--ink-soft);margin:0;">{{ t.alpine_world_home_lede }}</p>
+      </div>
+      <div>
+        <a class="btn btn--outline" href="{{ alpine_world_url | relative_url }}">{{ t.alpine_world_home_cta }} &rarr;</a>
+      </div>
+    </div>
+
+    <div class="grid grid--3">
+      {% for item in aw_featured limit: 3 %}
+        {% assign act_obj = nil %}
+        {% if item.primary_activity %}{% assign act_obj = aw.disciplines | where: "id", item.primary_activity | first %}{% endif %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            {% if act_obj %}
+              <span class="badge {{ act_obj.badge_style }}">{{ act_obj.name[current_lang] | default: act_obj.name.en }}</span>
+            {% else %}
+              <span class="badge badge--teal">{{ t.where_disciplines_meet_title }}</span>
+            {% endif %}
+            <span class="badge badge--neutral">{{ item.collection | replace: "_", " " }}</span>
+          </div>
+          <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p class="card__excerpt">{{ item.summary | default: item.description | strip_html | truncate: 135 }}</p>
+          <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
   </div>
 </section>
 
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">{{ t.section_destinations }}</p>
-    <h2>{{ page.destinations_heading | default: t.section_destinations }}</h2>
-    <div class="grid grid--4">
-      {% for dest in lang_dests limit: 4 %}
-      <article class="card">
-        {% if dest.card_image %}
-          <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
-            {% include picture.html id=dest.card_image sizes="(min-width: 960px) 25vw, 50vw" %}
-          </a>
-        {% else %}
-          <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
-            <span class="card__media-tag">{{ dest.country }}</span>
-            <span class="card__media-title">{{ dest.title }}</span>
-          </a>
-        {% endif %}
+    <div class="grid grid--2" style="align-items: start;">
+      <div class="callout callout--safety" style="margin: 0;">
+        <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+        <p>{{ t.safety_disclaimer_body }}</p>
+        <p style="margin-top: 0.9rem;"><a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/community/' | relative_url }}">{{ t.section_community }} &rarr;</a></p>
+      </div>
+      <div class="card">
         <div class="card__body">
-          <div class="card__meta"><span>{{ dest.range }}</span></div>
-          <h3 class="card__title"><a href="{{ dest.url | relative_url }}">{{ dest.title }}</a></h3>
-          <p class="card__excerpt">{{ dest.summary | truncate: 115 }}</p>
-          <div class="card__footer"><a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+          <div class="card__meta"><span class="badge">{{ t.newsletter_segment_badge }}</span><span class="badge badge--neutral">Double Opt-In</span></div>
+          <h2 style="margin-top:0.25rem;">{{ t.newsletter_heading }}</h2>
+          <p>{{ t.newsletter_page_lede }}</p>
+          <div style="margin-top:0.75rem;">
+            <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/newsletter/' | relative_url }}">{{ t.section_newsletter }} &rarr;</a>
+          </div>
         </div>
-      </article>
-      {% endfor %}
-    </div>
-    <p style="margin-top: 1.5rem;">
-      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} &rarr;</a>
-    </p>
-  </div>
-</section>
-
-<section class="section section--alt">
-  <div class="wrap">
-    <div class="callout callout--safety">
-      <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
-      <p>{{ t.safety_disclaimer_body }}</p>
+      </div>
     </div>
   </div>
 </section>

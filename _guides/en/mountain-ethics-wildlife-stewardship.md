@@ -1,15 +1,28 @@
 ---
+content_id: guide-en-mountain-ethics-wildlife-stewardship
 lang: en
+content_type: guide
+status: published
 translation_id: guide-mountain-ethics
-guide_section: discover
 title: Mountain Ethics & Winter Wildlife Stewardship
-level: All Levels
-summary: Practical principles for protecting alpine wildlife quiet zones, forestry regeneration, fragile huts, and shared winter tracks.
 description: Ethical ski mountaineering practices covering winter wildlife protection, skin-track etiquette, Leave No Trace in snow, and respectful group behavior.
+summary: Practical principles for protecting alpine wildlife quiet zones, forestry regeneration, fragile huts, and shared winter tracks.
 date: 2026-03-01
 last_modified_at: 2026-03-20
 author: skimo-editorial
-direct_answer: "Responsible ski mountaineering minimizes winter disturbance to alpine wildlife, avoids regenerating forest zones, respects established skin tracks and other parties, and leaves zero waste behind—even in deep winter snow."
+guide_section: discover
+level: All Levels
+tags:
+- guides
+- discover
+direct_answer: Responsible ski mountaineering minimizes winter disturbance to alpine wildlife, avoids regenerating forest zones, respects established skin tracks and other parties, and leaves zero waste behind—even in deep winter snow.
+related_ids:
+- research-en-alpine-cryosphere-snowline-trends
+- article-en-what-is-ski-mountaineering
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- alpine-mountaineering
 ---
 
 ## Winter Wildlife Quiet Zones

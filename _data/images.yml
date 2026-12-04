@@ -1,5 +1,214 @@
 # Licensed photographs. Alt text describes what is actually in the frame.
 # src width/height match the larger WebP. src_small is 960 px wide.
+- id: alpine-skimo-hero
+  src: /assets/images/hero/alpine-skimo-france-1800.webp
+  src_small: /assets/images/hero/alpine-skimo-france-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Two ski mountaineers ascending a sunlit alpine snow slope in the French Alps, with jagged glaciated ridges rising behind them under a clear blue sky."
+  alt_de: "Zwei Skibergsteiger beim Aufstieg über einen sonnigen Schneehang in den französischen Alpen, dahinter schroffe vergletscherte Grate unter blauem Himmel."
+  alt_fr: "Deux ski-alpinistes remontant une pente enneigée ensoleillée dans les Alpes françaises, avec des arêtes glaciaires acérées sous un ciel bleu."
+  caption_en: "Ski mountaineers ascending high alpine terrain in the French Alps."
+  caption_de: "Skibergsteiger beim Aufstieg im Hochgebirge der französischen Alpen."
+  caption_fr: "Ski-alpinistes en progression en haute montagne dans les Alpes françaises."
+  photographer: "Thierry Clavel"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_France.jpg"
+  location_en: "French Alps, France"
+  location_de: "Französische Alpen, Frankreich"
+  location_fr: "Alpes françaises, France"
+
+- id: chamonix-mont-blanc-winter
+  src: /assets/images/destinations/chamonix/mont-blanc-winter-1800.webp
+  src_small: /assets/images/destinations/chamonix/mont-blanc-winter-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Winter panorama of the snow-covered Mont Blanc massif seen from Les Saisies in January 2024 under clear skies."
+  alt_de: "Winterpanorama des schneebedeckten Mont-Blanc-Massivs, aufgenommen von Les Saisies im Januar 2024 unter klarem Himmel."
+  alt_fr: "Panorama hivernal du massif du Mont-Blanc enneigé vu depuis Les Saisies en janvier 2024 sous un ciel dégagé."
+  caption_en: "The Mont Blanc massif in winter (January 2024)."
+  caption_de: "Das Mont-Blanc-Massiv im Winter (Januar 2024)."
+  caption_fr: "Le massif du Mont-Blanc en hiver (janvier 2024)."
+  photographer: "Florian Pépellin"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Massif_du_Mont-Blanc_depuis_Les_Saisies_en_hiver_(janvier_2024).JPG"
+  location_en: "Mont Blanc Massif, Western Alps, France"
+  location_de: "Mont-Blanc-Massiv, Westalpen, Frankreich"
+  location_fr: "Massif du Mont-Blanc, Alpes occidentales, France"
+
+- id: oetztal-wildspitze
+  src: /assets/images/destinations/oetztal/wildspitze-panorama-1800.webp
+  src_small: /assets/images/destinations/oetztal/wildspitze-panorama-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Glaciated alpine peaks of the Ötztal Alps including Wildspitze, Hinterer Brochkogel, and Petersenspitze above a broad snowfield."
+  alt_de: "Vergletscherte Gipfel der Ötztaler Alpen mit Wildspitze, Hinterem Brochkogel und Petersenspitze über einer weiten Gletscherfläche."
+  alt_fr: "Sommets glaciaires des Alpes de l'Ötztal — Wildspitze, Hinterer Brochkogel et Petersenspitze — dominant un vaste glacier enneigé."
+  caption_en: "Wildspitze, Hinterer Brochkogel, and Petersenspitze in the Ötztal Alps."
+  caption_de: "Wildspitze, Hinterer Brochkogel und Petersenspitze in den Ötztaler Alpen."
+  caption_fr: "Wildspitze, Hinterer Brochkogel et Petersenspitze dans les Alpes de l'Ötztal."
+  photographer: "Kauk0r"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Wildspitze_Hinterer_Brochkogel_Petersenspitze.JPG"
+  location_en: "Ötztal Alps, Tyrol, Austria"
+  location_de: "Ötztaler Alpen, Tirol, Österreich"
+  location_fr: "Alpes de l'Ötztal, Tyrol, Autriche"
+
+- id: lyngen-alps-fjord
+  src: /assets/images/destinations/lyngen/lyngen-alps-fjord-1800.webp
+  src_small: /assets/images/destinations/lyngen/lyngen-alps-fjord-960.webp
+  width: 1800
+  height: 1192
+  alt_en: "Steep snow-covered peaks of the Lyngen Alps rising directly above dark Arctic fjord waters in northern Norway."
+  alt_de: "Steile, schneebedeckte Gipfel der Lyngenalpen direkt über dem dunklen arktischen Fjord in Nordnorwegen."
+  alt_fr: "Sommets enneigés escarpés des Alpes de Lyngen s'élevant directement au-dessus des eaux sombres d'un fjord arctique en Norvège."
+  caption_en: "The Lyngen Alps rising from sea level in northern Norway."
+  caption_de: "Die Lyngenalpen unmittelbar über dem Meeresspiegel in Nordnorwegen."
+  caption_fr: "Les Alpes de Lyngen dominant directement le fjord en Norvège du Nord."
+  photographer: "Harmish Khambhaita"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lyngen_Alps_(31571701).jpeg"
+  location_en: "Lyngen Alps, Troms, Norway"
+  location_de: "Lyngenalpen, Troms, Norwegen"
+  location_fr: "Alpes de Lyngen, Troms, Norvège"
+
+- id: rogers-pass-selkirks
+  src: /assets/images/destinations/rogers-pass/mt-tupper-selkirks-1800.webp
+  src_small: /assets/images/destinations/rogers-pass/mt-tupper-selkirks-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Rime-covered slopes and rocky ridge of Mount Tupper rising above snow-laden conifers near Rogers Pass in the Selkirk Mountains, British Columbia."
+  alt_de: "Raureifbedeckte Flanken und Felsgrat des Mount Tupper über verschneiten Nadelbäumen am Rogers Pass in den Selkirk Mountains, British Columbia."
+  alt_fr: "Versants givrés et arête rocheuse du mont Tupper dominant les conifères enneigés près du col Rogers dans la chaîne Selkirk, Colombie-Britannique."
+  caption_en: "Mount Tupper near Rogers Pass in the Selkirk Mountains, British Columbia."
+  caption_de: "Mount Tupper am Rogers Pass in den Selkirk Mountains, British Columbia."
+  caption_fr: "Le mont Tupper près de Rogers Pass dans les monts Selkirk, Colombie-Britannique."
+  photographer: "Murray Foubister"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Near_Rogers_Pass_in_the_Selkirk_Mtns_-_rime_on_Mt_Tupper_at_Rogers_Pass_(13843167583).jpg"
+  location_en: "Rogers Pass, Selkirk Mountains, Canada"
+  location_de: "Rogers Pass, Selkirk Mountains, Kanada"
+  location_fr: "Rogers Pass, monts Selkirk, Canada"
+
+- id: svaneti-mount-ushba
+  src: /assets/images/destinations/svaneti/mount-ushba-caucasus-1800.webp
+  src_small: /assets/images/destinations/svaneti/mount-ushba-caucasus-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "The steep glaciated twin summits of Mount Ushba rising above Svaneti in the Greater Caucasus of Georgia."
+  alt_de: "Die steilen vergletscherten Doppelgipfel des Uschba über Swanetien im Großen Kaukasus in Georgien."
+  alt_fr: "Les deux sommets glaciaires escarpés du mont Ouchba dominant la Svanétie dans le Grand Caucase, en Géorgie."
+  caption_en: "Mount Ushba in Svaneti, Greater Caucasus, Georgia."
+  caption_de: "Der Uschba in Swanetien, Großer Kaukasus, Georgien."
+  caption_fr: "Le mont Ouchba en Svanétie, Grand Caucase, Géorgie."
+  photographer: "Alexey Komarov"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Mount_Ushba,_June,_2018-1.jpg"
+  location_en: "Svaneti, Greater Caucasus, Georgia"
+  location_de: "Swanetien, Großer Kaukasus, Georgien"
+  location_fr: "Svanétie, Grand Caucase, Géorgie"
+
+- id: bariloche-cerro-catedral
+  src: /assets/images/destinations/bariloche/cerro-catedral-andes-1800.webp
+  src_small: /assets/images/destinations/bariloche/cerro-catedral-andes-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Granite spires and snow-filled gullies of Torre Principal in the Cerro Catedral range above San Carlos de Bariloche in the Patagonian Andes."
+  alt_de: "Granittürme und schneegefüllte Rinnen der Torre Principal im Cerro-Catedral-Massiv über San Carlos de Bariloche in den patagonischen Anden."
+  alt_fr: "Aiguilles granitiques et couloirs enneigés de la Torre Principal dans le massif du Cerro Catedral au-dessus de Bariloche, Andes patagoniennes."
+  caption_en: "Granite spires and snow gullies of Cerro Catedral near Bariloche, Argentina."
+  caption_de: "Granittürme und Schneerinnen am Cerro Catedral bei Bariloche, Argentinien."
+  caption_fr: "Aiguilles de granite et couloirs enneigés du Cerro Catedral près de Bariloche, Argentine."
+  photographer: "Alejandroravignani"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Cerro_Catedral._Torre_Principal.jpg"
+  location_en: "Bariloche, Patagonian Andes, Argentina"
+  location_de: "Bariloche, Patagonische Anden, Argentinien"
+  location_fr: "Bariloche, Andes patagoniennes, Argentine"
+
+- id: high-atlas-toubkal
+  src: /assets/images/destinations/high-atlas/toubkal-winter-1800.webp
+  src_small: /assets/images/destinations/high-atlas/toubkal-winter-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Snow-covered rocky ridges and steep gullies of the Toubkal massif in Morocco's High Atlas under a winter sky."
+  alt_de: "Schneebedeckte Felsgrate und steile Rinnen des Toubkal-Massivs im Hohen Atlas Marokkos unter Winterhimmel."
+  alt_fr: "Crêtes rocheuses enneigées et couloirs raides du massif du Toubkal dans le Haut Atlas marocain sous un ciel d'hiver."
+  caption_en: "The Toubkal massif in winter, High Atlas, Morocco."
+  caption_de: "Das Toubkal-Massiv im Winter, Hoher Atlas, Marokko."
+  caption_fr: "Le massif du Toubkal en hiver, Haut Atlas, Maroc."
+  photographer: "Anass ERRIHANI"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Mount_Toubkal_in_Winter.jpg"
+  location_en: "Toubkal Massif, High Atlas, Morocco"
+  location_de: "Toubkal-Massiv, Hoher Atlas, Marokko"
+  location_fr: "Massif du Toubkal, Haut Atlas, Maroc"
+
+- id: southern-alps-aoraki
+  src: /assets/images/destinations/southern-alps-nz/aoraki-lake-pukaki-1800.webp
+  src_small: /assets/images/destinations/southern-alps-nz/aoraki-lake-pukaki-960.webp
+  width: 1800
+  height: 1092
+  alt_en: "The snow-covered Southern Alps and Aoraki / Mount Cook rising behind the turquoise glacial waters of Lake Pukaki in New Zealand."
+  alt_de: "Die schneebedeckten Neuseeländischen Alpen und der Aoraki / Mount Cook hinter dem türkisfarbenen Gletschersee Lake Pukaki."
+  alt_fr: "Les Alpes du Sud enneigées et l'Aoraki / Mont Cook s'élevant au-delà des eaux turquoise du lac glaciaire Pukaki en Nouvelle-Zélande."
+  caption_en: "Aoraki / Mount Cook and the Southern Alps seen across Lake Pukaki, New Zealand."
+  caption_de: "Aoraki / Mount Cook und die Neuseeländischen Alpen über dem Lake Pukaki."
+  caption_fr: "L'Aoraki / Mont Cook et les Alpes du Sud vus depuis le lac Pukaki, Nouvelle-Zélande."
+  photographer: "Bernard Spragg. NZ"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lake_Pukaki_and_Mt_Cook_NZ._(36555432290).jpg"
+  location_en: "Aoraki / Southern Alps, New Zealand"
+  location_de: "Aoraki / Neuseeländische Alpen, Neuseeland"
+  location_fr: "Aoraki / Alpes du Sud, Nouvelle-Zélande"
+
+- id: tian-shan-terskey-alatau
+  src: /assets/images/destinations/tian-shan-karakol/terskey-alatau-1800.webp
+  src_small: /assets/images/destinations/tian-shan-karakol/terskey-alatau-960.webp
+  width: 1800
+  height: 1010
+  alt_en: "A wide snow-covered skyline of the Terskey Alatau range in the Tian Shan rising behind Lake Issyk-Kul in Kyrgyzstan."
+  alt_de: "Weite schneebedeckte Gipfelkette des Terskej-Alatau im Tian Shan hinter dem See Yssyk-Köl in Kirgisistan."
+  alt_fr: "Vaste ligne de sommets enneigés du Terskey Alatau dans le Tian Shan dominant le lac Yssyk Koul au Kirghizistan."
+  caption_en: "Terskey Alatau range of the Tian Shan seen across Lake Issyk-Kul, Kyrgyzstan."
+  caption_de: "Terskej-Alatau im Tian Shan über dem Yssyk-Köl, Kirgisistan."
+  caption_fr: "Chaîne du Terskey Alatau dans le Tian Shan vue depuis le lac Yssyk Koul, Kirghizistan."
+  photographer: "Tadeáš Gregor"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Terskey_Alatau_from_Isykkul.jpg"
+  location_en: "Terskey Alatau, Tian Shan, Kyrgyzstan"
+  location_de: "Terskej-Alatau, Tian Shan, Kirgisistan"
+  location_fr: "Terskey Alatau, Tian Shan, Kirghizistan"
+
+- id: hokkaido-asahidake-winter
+  src: /assets/images/destinations/hokkaido-daisetsuzan/asahidake-winter-1800.webp
+  src_small: /assets/images/destinations/hokkaido-daisetsuzan/asahidake-winter-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Snow-laden volcanic slopes of Mount Asahi (Asahidake) in Hokkaido's Daisetsuzan range framed by winter plains and distant forests."
+  alt_de: "Tief verschneite Vulkanhänge des Asahidake im Daisetsuzan-Gebirge auf Hokkaido hinter winterlichen Ebenen und Wäldern."
+  alt_fr: "Versants volcaniques profondément enneigés du mont Asahi (Asahidake) dans le massif de Daisetsuzan à Hokkaido."
+  caption_en: "Mount Asahi (Asahidake) in the Daisetsuzan range, Hokkaido, Japan."
+  caption_de: "Asahidake im Daisetsuzan-Gebirge, Hokkaido, Japan."
+  caption_fr: "Le mont Asahi (Asahidake) dans le massif de Daisetsuzan, Hokkaido, Japon."
+  photographer: "Tzu-hsun, Hsu"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_url: "https://commons.wikimedia.org/wiki/File:Remote_views_of_Mount_Asahi_from_Tsudatami.jpg"
+  location_en: "Daisetsuzan, Hokkaido, Japan"
+  location_de: "Daisetsuzan, Hokkaido, Japan"
+  location_fr: "Daisetsuzan, Hokkaido, Japon"
+
 - id: damavand-winter-cone
   src: /assets/images/destinations/damavand/south-face-2010-1800.webp
   src_small: /assets/images/destinations/damavand/south-face-2010-960.webp

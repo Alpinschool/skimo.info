@@ -1,24 +1,30 @@
 ---
+content_id: article-fr-equipement-essentiel-ski-alpinisme
 lang: fr
+content_type: article
+status: published
 translation_id: article-essential-equipment
-title: "L'équipement essentiel pour le ski-alpinisme"
+title: L'équipement essentiel pour le ski-alpinisme
 subtitle: Approche système du matériel indispensable — skis, fixations, chaussures, sécurité avalanche, équipement glaciaire et vêtements — sans fiches inventées.
-description: "Guide structuré de l'équipement essentiel en ski-alpinisme : locomotion, trilogie DVA-pelle-sonde, matériel alpin, sac et système multicouche."
+description: 'Guide structuré de l''équipement essentiel en ski-alpinisme : locomotion, trilogie DVA-pelle-sonde, matériel alpin, sac et système multicouche.'
 date: 2026-02-27
 last_modified_at: 2026-03-19
 author: skimo-editorial
 reviewer: safety-review-desk
 category: materiel
 tags:
-  - materiel
-  - fixations-inserts
-  - peaux
-  - secours-avalanche
-direct_answer: "L'équipement essentiel de ski-alpinisme s'organise en quatre systèmes complémentaires : la locomotion (skis, fixations à inserts, chaussures, peaux, bâtons), le triptyque avalanche obligatoire (DVA numérique 457 kHz, pelle métallique, sonde), le matériel alpin selon l'objectif (couteaux, crampons, piolet, casque, kit glacier) et l'habillement technique."
+- materiel
+- fixations-inserts
+- peaux
+- secours-avalanche
+direct_answer: 'L''équipement essentiel de ski-alpinisme s''organise en quatre systèmes complémentaires : la locomotion (skis, fixations à inserts, chaussures, peaux, bâtons), le triptyque avalanche obligatoire (DVA numérique 457 kHz, pelle métallique, sonde), le matériel alpin selon l''objectif (couteaux, crampons, piolet, casque, kit glacier) et l''habillement technique.'
+related_ids:
+- equipment-fr-skis-de-randonnee
+- equipment-fr-fixations-a-inserts
 references:
-  - title: "WSL SLF — Recommandations sur le matériel de secours en avalanche"
-    url: "https://www.slf.ch/fr/"
-    note: "Références de l'Institut pour l'étude de la neige et des avalanches."
+- title: WSL SLF — Recommandations sur le matériel de secours en avalanche
+  url: https://www.slf.ch/fr/
+  note: Références de l'Institut pour l'étude de la neige et des avalanches.
 ---
 
 Composer son matériel de ski-alpinisme est une affaire de **cohérence d'ensemble**. Chaque gramme porté aux pieds pèse beaucoup plus dans la dépense énergétique en montée qu'un poids équivalent dans le sac, mais un allègement excessif ne doit jamais nuire à la fiabilité ni à la sécurité.

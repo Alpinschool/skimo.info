@@ -1,26 +1,29 @@
 ---
+content_id: article-de-skibergsteigen-im-iran-geografie
 lang: de
+content_type: article
+status: published
 translation_id: article-iran-skimo-geography
-title: "Skibergsteigen im Iran: Eine geografische Übersicht"
+title: 'Skibergsteigen im Iran: Eine geografische Übersicht'
 subtitle: Kontinentale Schneedecken, Höhenlagen zwischen 4.000 und 5.600 Metern im Elburs- und Zagrosgebirge sowie realistische Planungsfaktoren.
-description: "Sachliche geografische Einordnung von Skibergsteiger-Regionen im Iran: Elburs (Damavand, Alam-Kuh) und Zagros (Zard-Kuh, Dena) mit Hinweisen zu Saison und Sicherheit."
+description: 'Sachliche geografische Einordnung von Skibergsteiger-Regionen im Iran: Elburs (Damavand, Alam-Kuh) und Zagros (Zard-Kuh, Dena) mit Hinweisen zu Saison und Sicherheit.'
 date: 2026-01-25
 last_modified_at: 2026-03-08
 author: alpine-geography-desk
 reviewer: safety-review-desk
 category: gebiete
 tags:
-  - iran
-  - elburs
-  - zagros
-  - damavand
-  - hoehenbergsteigen
-hero_image_id: damavand-south-slopes
-direct_answer: "Der Iran bietet ausgedehntes Hochgebirgsgelände für Frühjahrs-Skibergsteigen in zwei Hauptketten — dem Elburs im Norden (mit Damavand über 5.600 m und Alam-Kuh um 4.850 m) und dem Zagros im Westen und Südwesten (Zard-Kuh und Dena) — geprägt von großen Höhen, kontinentalen Schneedecken und eigenständiger Logistik."
+- iran
+- elburs
+- zagros
+- damavand
+- hoehenbergsteigen
+hero_image_id: damavand-winter-cone
+direct_answer: Der Iran bietet ausgedehntes Hochgebirgsgelände für Frühjahrs-Skibergsteigen in zwei Hauptketten — dem Elburs im Norden (mit Damavand über 5.600 m und Alam-Kuh um 4.850 m) und dem Zagros im Westen und Südwesten (Zard-Kuh und Dena) — geprägt von großen Höhen, kontinentalen Schneedecken und eigenständiger Logistik.
 references:
-  - title: "SKIMO Gebietsverzeichnis"
-    url: "https://skimo.info/de/destinations/"
-    note: "Strukturierte Regionalprofile zu Damavand, Alam-Kuh, Zard-Kuh und Dena."
+- title: SKIMO Gebietsverzeichnis
+  url: https://skimo.info/de/destinations/
+  note: Strukturierte Regionalprofile zu Damavand, Alam-Kuh, Zard-Kuh und Dena.
 ---
 
 Abseits der Alpen und Skandinaviens verfügen die beiden großen Gebirgsketten des Iran — der **Elburs** südlich des Kaspischen Meeres und der **Zagros** im Westen und Südwesten des Landes — über weitläufige Hochgebirgslandschaften für anspruchsvolles Frühjahrs-Skibergsteigen.

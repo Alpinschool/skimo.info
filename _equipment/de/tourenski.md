@@ -1,15 +1,31 @@
 ---
+content_id: equipment-de-tourenski
 lang: de
+content_type: equipment
+status: published
 translation_id: equip-touring-skis
+title: Touren- & Skibergsteiger-Ski
+description: 'Sachlicher Leitfaden zu Tourenskiern: Mittelbreiten, Kernaufbau, Kantengriff auf hartem Firn und Pflege.'
+summary: Konstruktionskriterien wie Mittelbreite, Torsionssteifigkeit, Rocker-Profil und Fellaufnahme im Spannungsfeld aus Aufstieg und Abfahrt.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
-title: Touren- & Skibergsteiger-Ski
-summary: Konstruktionskriterien wie Mittelbreite, Torsionssteifigkeit, Rocker-Profil und Fellaufnahme im Spannungsfeld aus Aufstieg und Abfahrt.
-description: "Sachlicher Leitfaden zu Tourenskiern: Mittelbreiten, Kernaufbau, Kantengriff auf hartem Firn und Pflege."
 use_case: Aufstieg und Abfahrt im freien Gelände
 typical_weight_class: Leicht bis Mittelgewicht
 compatibility: Pin-Bindungen, zugeschnittene Felle, passende Harscheisen
 maintenance: Regelmäßig heiß wachsen; Stahlkanten und Belag nach felsigen Frühjahrspassagen prüfen
+tags:
+- equipment
+- fortbewegung
+related_ids:
+- equipment-de-pin-bindungen
+- equipment-de-tourenskischuhe
+- article-de-wichtigste-ausruestung-skibergsteigen
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Zentrale Konstruktionsmerkmale
