@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Full Reconciliation of PR #2 Platform Expansion with PR #3 / PR #4 Conflict Resolution & Verified Global Photography
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 4, 5, 6, 7, 8, 9, 10, 11, 12, 20, 21)
+- **Summary:**
+  - Reconciled and unified `cursor/skimo-multilingual-platform-3105` (PR #2) with `cursor/resolve-skimo-spec-conflicts-015f` (PR #4 stacked on PR #3), deduplicating all overlapping destinations into **17 unique, coordinate-verified global destinations per language (51 profiles across EN/DE/FR)** across 6 continents and 8 macro-regions (including newly added `east-asia` for Daisetsuzan & Central Hokkaido).
+  - Combined PR #2's interactive Leaflet/OSM global map (`/{en,de,fr}/map/` & `map-data.json` with 24 verified markers per language), permanent Beyond the Famous Peaks discovery hubs, Wider Alpine World hubs, faceted search (197 indexed items), language-segmented newsletter architecture, community hubs, 7 routes, 8 guides, 7 equipment profiles, and `scripts/validate-editorial.py` CI validator with PR #4's 11 verified international WebP photographs (`alpine-skimo-hero` + 10 international destination photos), Hokkaido destination, trilingual Where Disciplines Meet pages, and PR #3's Master Spec maintenance infrastructure.
+  - Verified `python3 scripts/validate-editorial.py` (197 content items, 0 errors), strict `_data/*.yml` unique-key validation, and full production Jekyll build (`JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` — 304 HTML pages, 10 XML files, 8 JSON files, 0 errors).
+- **Reason for change:** Eliminate merge conflicts across open PRs #2, #3, and #4 and establish one unified, production-verified platform state accurately reflected in Part B.
+- **Related implementation paths / commits:** `_config.yml`, `_data/discovery/continents.yml`, `_data/navigation/{en,de,fr}.yml`, `_data/translations/{en,de,fr}.yml`, `_destinations/{en,de,fr}/`, `_posts/{en,de,fr}/`, `{en,de,fr}/index.md`, `scripts/validate-editorial.py`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Resolution of All Four Baseline Audit Conflicts & Discrepancies
 
 - **Change type:** Implementation status update

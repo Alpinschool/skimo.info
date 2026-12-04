@@ -1,5 +1,8 @@
 ---
+content_id: article-en-understanding-ski-mountaineering-disciplines
 lang: en
+content_type: article
+status: published
 translation_id: article-disciplines
 title: Understanding Ski Mountaineering Disciplines
 subtitle: From Olympic Sprint and Mixed Relay courses to multi-day alpine traverses and technical steep skiing.
@@ -9,16 +12,20 @@ last_modified_at: 2026-03-11
 author: skimo-editorial
 category: competitions
 tags:
-  - disciplines
-  - competitions
-  - sprint
-  - vertical
-  - alpine-skimo
-direct_answer: "Ski mountaineering spans both non-competitive mountain disciplines (classic alpine ski mountaineering, ski touring, multi-day traverses, steep skiing) and standardized competitive race formats (Sprint, Individual, Vertical, Relay, Mixed Relay, and Team races)."
+- disciplines
+- competitions
+- sprint
+- vertical
+- alpine-skimo
+direct_answer: Ski mountaineering spans both non-competitive mountain disciplines (classic alpine ski mountaineering, ski touring, multi-day traverses, steep skiing) and standardized competitive race formats (Sprint, Individual, Vertical, Relay, Mixed Relay, and Team races).
+related_ids:
+- event-en-milano-cortina-2026-skimo-debut
+- event-en-pierra-menta
+- article-en-what-is-ski-mountaineering
 references:
-  - title: "SKIMO Competitions Reference Hub"
-    url: "https://skimo.info/en/competitions/"
-    note: "Independent overview of international race formats and Milano Cortina 2026 context."
+- title: SKIMO Competitions Reference Hub
+  url: https://skimo.info/en/competitions/
+  note: Independent overview of international race formats and Milano Cortina 2026 context.
 ---
 
 Whether someone says "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of the sport. Understanding each discipline clarifies equipment choices, training priorities, and safety demands.

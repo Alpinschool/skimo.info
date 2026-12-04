@@ -1,24 +1,30 @@
 ---
+content_id: article-de-wichtigste-ausruestung-skibergsteigen
 lang: de
+content_type: article
+status: published
 translation_id: article-essential-equipment
 title: Die wichtigste Ausrüstung für Skibergsteigen
 subtitle: Systematischer Überblick über Ski, Bindung, Schuhe, Felle, Notfallausrüstung und alpines Zusatzmaterial — ohne erfundene Gewichts- oder Preisangaben.
-description: "Vollständige Systemübersicht der wesentlichen Ausrüstung für das Skibergsteigen: Fortbewegung, LVS-Notfallset, Hochtouren-Hardware und Bekleidung."
+description: 'Vollständige Systemübersicht der wesentlichen Ausrüstung für das Skibergsteigen: Fortbewegung, LVS-Notfallset, Hochtouren-Hardware und Bekleidung.'
 date: 2026-02-26
 last_modified_at: 2026-03-19
 author: skimo-editorial
 reviewer: safety-review-desk
 category: ausruestung
 tags:
-  - ausruestung
-  - pin-bindung
-  - steigfelle
-  - notfallausruestung
-direct_answer: "Die Grundausrüstung beim Skibergsteigen besteht aus vier aufeinander abgestimmten Systemen: Fortbewegung (Tourenski, Pin-Bindung, Tourenschuh, Steigfelle, Stöcke), verbindliche Lawinen-Notfallausrüstung (digitales 457-kHz-LVS, Metallschaufel, Sonde), zielabhängige Hochtouren-Hardware (Harscheisen, Steigeisen, Pickel, Helm, Gurt/Seil) sowie atmungsaktive Bekleidung und Orientierung."
+- ausruestung
+- pin-bindung
+- steigfelle
+- notfallausruestung
+direct_answer: 'Die Grundausrüstung beim Skibergsteigen besteht aus vier aufeinander abgestimmten Systemen: Fortbewegung (Tourenski, Pin-Bindung, Tourenschuh, Steigfelle, Stöcke), verbindliche Lawinen-Notfallausrüstung (digitales 457-kHz-LVS, Metallschaufel, Sonde), zielabhängige Hochtouren-Hardware (Harscheisen, Steigeisen, Pickel, Helm, Gurt/Seil) sowie atmungsaktive Bekleidung und Orientierung.'
+related_ids:
+- equipment-de-tourenski
+- equipment-de-pin-bindungen
 references:
-  - title: "WSL-Institut für Schnee- und Lawinenforschung SLF — Notfallausrüstung"
-    url: "https://www.slf.ch/de/"
-    note: "Wissenschaftlich fundierte Empfehlungen zur Kameradenrettung."
+- title: WSL-Institut für Schnee- und Lawinenforschung SLF — Notfallausrüstung
+  url: https://www.slf.ch/de/
+  note: Wissenschaftlich fundierte Empfehlungen zur Kameradenrettung.
 ---
 
 Gute Skibergsteiger-Ausrüstung entsteht durch **Systembalance**: Gewicht am Fuß kostet im Aufstieg deutlich mehr Energie als Gewicht im Rucksack, gleichzeitig darf übertriebener Leichtbau weder die Auslösezuverlässigkeit noch die Sicherheit im Ernstfall gefährden.

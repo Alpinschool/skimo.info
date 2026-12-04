@@ -1,27 +1,44 @@
 {% assign current_lang = page.lang | default: "en" %}
-{% assign t = site.data.translations[current_lang] %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign lang_guides = site.guides | where: "lang", current_lang %}
+{% assign lang_dests = site.destinations | where: "lang", current_lang %}
+{% assign lang_routes = site.routes | where: "lang", current_lang %}
+{% assign lang_research = site.research | where: "lang", current_lang %}
+{% assign lang_equip = site.equipment | where: "lang", current_lang %}
+{% assign all_lang_docs = lang_posts | concat: lang_guides | concat: lang_dests | concat: lang_routes | concat: lang_research | concat: lang_equip %}
+{% assign featured_docs = all_lang_docs | where: "featured", true %}
+{% assign editor_docs = all_lang_docs | where: "editor_pick", true %}
+{% assign recent_docs = all_lang_docs | sort: "date" | reverse %}
 
 <div data-search-app
+  data-current-lang="{{ current_lang }}"
   data-index-lang="{{ '/' | append: current_lang | append: '/search.json' | relative_url }}"
   data-index-all="{{ '/search.json' | relative_url }}"
   data-no-results="{{ t.search_no_results | escape }}"
   data-count-label="{{ t.search_results_count | escape }}"
-  data-loading-text="{{ t.search_loading | escape }}">
+  data-loading-text="{{ t.search_loading | escape }}"
+  data-all-label="{{ t.filter_all | escape }}">
 
-  <div class="filter-bar">
+  <div class="filter-bar discovery-filters">
     <div class="filter-field" style="flex: 2 1 280px;">
       <label for="skimo-search-q">{{ t.search }}</label>
       <input id="skimo-search-q" type="search" data-search-input placeholder="{{ t.search_placeholder | escape }}">
     </div>
+
     <div class="filter-field">
-      <label for="skimo-search-scope">{{ t.language }}</label>
+      <label for="skimo-search-scope">{{ t.search_filter_lang }}</label>
       <select id="skimo-search-scope" data-search-scope>
-        <option value="lang">{{ t.search_scope_lang }}</option>
-        <option value="all">{{ t.search_scope_all }}</option>
+        <option value="lang">{{ t.search_lang_current }}</option>
+        <option value="all">{{ t.search_lang_all }}</option>
+        <option value="en">{{ t.search_lang_en }}</option>
+        <option value="de">{{ t.search_lang_de }}</option>
+        <option value="fr">{{ t.search_lang_fr }}</option>
       </select>
     </div>
+
     <div class="filter-field">
-      <label for="skimo-search-type">{{ t.filter_category }}</label>
+      <label for="skimo-search-type">{{ t.search_filter_type }}</label>
       <select id="skimo-search-type" data-search-type>
         <option value="all">{{ t.filter_all }}</option>
         <option value="posts">{{ t.section_blog }}</option>
@@ -31,11 +48,127 @@
         <option value="routes">{{ t.section_routes }}</option>
         <option value="research">{{ t.section_research }}</option>
         <option value="events">{{ t.section_competitions }}</option>
+        <option value="trip_reports">{{ t.search_type_trip_reports }}</option>
         <option value="glossary">{{ t.section_glossary }}</option>
       </select>
     </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-category">{{ t.search_filter_category }}</label>
+      <select id="skimo-search-category" data-search-category>
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-tag">{{ t.search_filter_tag }}</label>
+      <select id="skimo-search-tag" data-search-tag>
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-country">{{ t.search_filter_country }}</label>
+      <select id="skimo-search-country" data-search-country>
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-range">{{ t.search_filter_range }}</label>
+      <select id="skimo-search-range" data-search-range>
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-equipment">{{ t.search_filter_equipment }}</label>
+      <select id="skimo-search-equipment" data-search-equipment>
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-difficulty">{{ t.search_filter_difficulty }}</label>
+      <select id="skimo-search-difficulty" data-search-difficulty>
+        <option value="all">{{ t.filter_all }}</option>
+        <option value="beginner">{{ t.meta_difficulty_beginner }}</option>
+        <option value="intermediate">{{ t.meta_difficulty_intermediate }}</option>
+        <option value="intermediate-advanced">{{ t.meta_difficulty_intermediate_advanced }}</option>
+        <option value="advanced">{{ t.meta_difficulty_advanced }}</option>
+        <option value="extreme">{{ t.meta_difficulty_extreme }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="skimo-search-sort">{{ t.search_sort_label }}</label>
+      <select id="skimo-search-sort" data-search-sort>
+        <option value="relevance">{{ t.search_sort_relevance }}</option>
+        <option value="recent">{{ t.search_sort_recent }}</option>
+        <option value="title">{{ t.search_sort_title }}</option>
+      </select>
+    </div>
+
+    <div style="display:flex;align-items:flex-end;">
+      <button type="button" class="btn btn--outline btn--sm" data-search-reset>{{ t.search_clear_all }}</button>
+    </div>
   </div>
 
-  <p aria-live="polite" data-search-status style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem;"></p>
+  <div class="discovery-status-bar">
+    <p aria-live="polite" data-search-status style="font-size:0.9rem;color:var(--muted);margin:0;"></p>
+    <div class="discovery-chips" data-search-chips></div>
+  </div>
+
   <div data-search-results></div>
 </div>
+
+<hr>
+
+<section class="section" style="padding-top: 1rem;" aria-labelledby="discovery-featured-heading">
+  <p class="eyebrow">{{ t.editor_picks }}</p>
+  <h2 id="discovery-featured-heading">{{ t.search_featured_heading }}</h2>
+  <div class="grid grid--3">
+    {% assign shown_ids = "" | split: "," %}
+    {% assign pick_pool = editor_docs | concat: featured_docs %}
+    {% assign pick_count = 0 %}
+    {% for item in pick_pool %}
+      {% unless shown_ids contains item.url %}
+        {% if pick_count < 6 %}
+          {% assign shown_ids = shown_ids | push: item.url %}
+          {% assign pick_count = pick_count | plus: 1 %}
+          <article class="card">
+            <div class="card__body">
+              <div class="card__meta">
+                <span class="badge">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+                {% if item.country %}<span>{{ item.country }}</span>{% elsif item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
+              </div>
+              <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+              <p class="card__excerpt">{{ item.summary | default: item.subtitle | default: item.description | strip_html | truncate: 135 }}</p>
+              <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+            </div>
+          </article>
+        {% endif %}
+      {% endunless %}
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" style="padding-top: 0;" aria-labelledby="discovery-recent-heading">
+  <p class="eyebrow">{{ t.latest_articles }}</p>
+  <h2 id="discovery-recent-heading">{{ t.search_recent_heading }}</h2>
+  <div class="grid grid--3">
+    {% for item in recent_docs limit: 6 %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge badge--neutral">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+            {% if item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
+          </div>
+          <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+          <p class="card__excerpt">{{ item.summary | default: item.subtitle | default: item.description | strip_html | truncate: 130 }}</p>
+          <div class="card__footer"><a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
+    {% endfor %}
+  </div>
+</section>

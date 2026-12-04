@@ -1,0 +1,482 @@
+# SKIMO — Ski Mountaineering & The Wider Alpine World Taxonomy
+# Core principle: Ski Mountaineering remains SKIMO's primary identity.
+# Related mountain disciplines are kept distinct—never redefined as SkiMo—
+# and documented where they intersect with alpine routes, winter ascents,
+# technical skills, equipment, and expeditions.
+
+tiers:
+  - id: primary
+    label:
+      en: Primary Discipline
+      de: Hauptdisziplin
+      fr: Discipline principale
+    description:
+      en: Ski Mountaineering remains SKIMO's central subject—spanning alpine ski mountaineering, steep skiing, touring, expeditions, competition, safety, equipment, and science.
+      de: Skibergsteigen bleibt das Kernthema von SKIMO — von klassischem Skibergsteigen und Steilwandskifahren über Skitouren und Expeditionen bis zu Wettkampf, Sicherheit, Ausrüstung und Forschung.
+      fr: Le ski-alpinisme demeure le cœur éditorial de SKIMO — couvrant le ski-alpinisme classique, la pente raide, la randonnée, les expéditions, la compétition, la sécurité, le matériel et la science.
+  - id: closely_related
+    label:
+      en: Closely Related Disciplines
+      de: Eng verwandte Disziplinen
+      fr: Disciplines étroitement liées
+    description:
+      en: Technical alpine and winter climbing disciplines frequently combined with Ski Mountaineering during high-mountain approaches, summit ridges, glaciated peaks, and winter expeditions.
+      de: Technische alpine und winterliche Bergsportdisziplinen, die auf Hochtouren, Gipfelgraten, vergletscherten Bergen und Winterexpeditionen regelmäßig mit dem Skibergsteigen zusammentreffen.
+      fr: Disciplines alpines et hivernales régulièrement associées au ski-alpinisme lors des approches glaciaires, arêtes sommitales, ascensions techniques et expéditions hivernales.
+  - id: wider_related
+    label:
+      en: Wider Related Mountain Activities
+      de: Weiteres alpines Umfeld
+      fr: Activités alpines connexes
+    description:
+      en: Selectively documented technical mountain activities, navigation methods, and rescue systems that directly inform ski mountaineers operating in complex terrain.
+      de: Gezielt dokumentierte technische Bergaktivitäten, Navigationsmethoden und Rettungssysteme mit direktem Praxisbezug für anspruchsvolles Skibergsteigen.
+      fr: Activités alpines techniques, méthodes de navigation et systèmes de secours documentés de façon sélective pour leur lien direct avec la pratique du ski-alpinisme.
+
+disciplines:
+  # Tier 1 — Primary
+  - id: ski-mountaineering
+    tier: primary
+    badge_style: badge
+    name:
+      en: Ski Mountaineering (SkiMo)
+      de: Skibergsteigen (SkiMo)
+      fr: Ski-alpinisme (SkiMo)
+    summary:
+      en: Self-propelled winter and spring alpine travel combining skinning, bootpacking, crampon/axe mountaineering, steep skiing, expeditions, and ISMF competition.
+      de: Eigenständige alpine Winter- und Frühjahrstouren zwischen Fellaufstieg, Steigeisen-/Pickelpassagen, Steilwandabfahrten, Expeditionen und ISMF-Wettkampf.
+      fr: Progression alpine autonome combinant montée en peaux, crampons/piolet, ski de pente raide, expéditions et compétition ISMF.
+
+  # Tier 2 — Closely Related
+  - id: alpine-mountaineering
+    tier: closely_related
+    badge_style: badge--teal
+    name:
+      en: Alpine Mountaineering
+      de: Hochtouren & Alpinismus
+      fr: Alpinisme
+    summary:
+      en: Multi-terrain high-mountain ascents combining rock, snow, ice, and glacier travel—sharing route-finding, objective-hazard assessment, and rope craft with alpine SkiMo.
+      de: Hochgebirgstouren über Fels, Schnee, Eis und Gletscher — eng verbunden mit dem Skibergsteigen durch Routenfindung, Gefahrenbeurteilung und Seiltechnik.
+      fr: Ascensions en haute montagne mêlant rocher, neige, glace et glacier — partageant lecture du terrain, gestion des dangers objectifs et techniques de corde avec le ski-alpinisme.
+
+  - id: mixed-climbing
+    tier: closely_related
+    badge_style: badge--orange
+    name:
+      en: Mixed Climbing
+      de: Mixed-Klettern
+      fr: Escalade mixte
+    summary:
+      en: Technical climbing over combined rock, frozen turf, and ice using crampons and technical ice tools—commonly encountered on winter ridges and couloir exits.
+      de: Technisches Klettern über Fels, gefrorenen Untergrund und Eis mit Steigeisen und Eisgeräten — typisch für Wintergrate und Rinnenausstiege.
+      fr: Escalade technique combinant rocher et glace avec crampons et piolets techniques — fréquente sur les arêtes hivernales et sorties de couloirs.
+
+  - id: winter-mountaineering
+    tier: closely_related
+    badge_style: badge--slate
+    name:
+      en: Winter Mountaineering
+      de: Winterbergsteigen
+      fr: Alpinisme hivernal
+    summary:
+      en: Ascents in sub-zero temperatures, short daylight windows, and wind-sculpted snowpacks where cold management, bivouac judgment, and avalanche discipline overlap directly with SkiMo.
+      de: Besteigungen bei tiefen Temperaturen, kurzen Tagen und windgeprägter Schneedecke, bei denen Kälteschutz, Biwakplanung und Lawinenkunde direkt mit SkiMo überlappen.
+      fr: Ascensions par grand froid, journées courtes et neige travaillée par le vent, partageant gestion du froid, bivouac et vigilance avalanche avec le ski-alpinisme.
+
+  - id: glacier-travel
+    tier: closely_related
+    badge_style: badge--teal
+    name:
+      en: Glacier Travel
+      de: Gletscherbegehung
+      fr: Progression glaciaire
+    summary:
+      en: Roped and unroped movement across crevassed snowfields and glacier basins, snow-bridge evaluation, and crevasse-rescue preparedness.
+      de: Bewegung über spaltenreiche Gletscherbecken, Beurteilung von Schneebrücken sowie Vorbereitung auf Spaltenbergung.
+      fr: Déplacement sur glaciers crevassés, lecture des ponts de neige et préparation au secours en crevasse.
+
+  - id: snowfield-travel
+    tier: closely_related
+    badge_style: badge--neutral
+    name:
+      en: Snowfield & Firn Travel
+      de: Firn- & Schneefeldbegehung
+      fr: Progression en neige et névé
+    summary:
+      en: Efficient footwork, crampon technique, self-arrest, and slope-stability reading across steep firn slopes and seasonal snowfields.
+      de: Effiziente Gehtechnik, Steigeisenführung, Sturzbremsen mit dem Pickel und Stabilitätsbeurteilung in steilen Firnflanken.
+      fr: Cramponnage, arrêt en glissade au piolet et évaluation des pentes de neige et névés raides.
+
+  - id: ski-touring
+    tier: closely_related
+    badge_style: badge
+    name:
+      en: Ski Touring (Randonnée)
+      de: Skitourengehen
+      fr: Ski de randonnée
+    summary:
+      en: Non-glaciated and moderate alpine ski travel on climbing skins—closely related to Ski Mountaineering yet distinct from technical roped or cramponed alpine objectives.
+      de: Skitouren mit Fellen in gemäßigtem, unvergletschertem Gelände — eng verwandt mit dem Skibergsteigen, aber klar abgegrenzt von technischen Hochtouren.
+      fr: Parcours à ski de randonnée sur terrain modéré et non glaciaire — proche du ski-alpinisme mais distinct des ascensions alpines techniques encordées.
+
+  - id: high-altitude-mountaineering
+    tier: closely_related
+    badge_style: badge--slate
+    name:
+      en: High-Altitude Mountaineering
+      de: Höhenbergsteigen
+      fr: Alpinisme en haute altitude
+    summary:
+      en: Ascents above 4,500–5,000 m where acclimatization physiology, hypoxia, wind chill, and logistical pacing govern both foot ascents and high-altitude ski descents.
+      de: Besteigungen oberhalb von 4.500–5.000 m, bei denen Akklimatisation, Hypoxie, Windchill und Logistik sowohl Fuß- als auch Skiabfahrten bestimmen.
+      fr: Ascensions au-delà de 4 500–5 000 m où acclimatation, hypoxie, refroidissement éolien et logistique conditionnent les objectifs à pied comme à ski.
+
+  - id: technical-snow-climbing
+    tier: closely_related
+    badge_style: badge--teal
+    name:
+      en: Technical Snow Climbing
+      de: Steilschnee- & Firnklettern
+      fr: Escalade technique sur neige
+    summary:
+      en: Front-pointing, dual-tool movement, and snow-anchor protection on 45°–65° couloirs and alpine faces—frequently the ascent method before a steep ski descent.
+      de: Frontalzackentechnik, zwei Eisgeräte und Schneesicherungen in 45°–65° steilen Rinnen und Flanken — oft die Aufstiegsmethode vor Steilwandabfahrten.
+      fr: Progression en pointes avant, double piolet et ancrages neigeux dans des couloirs de 45° à 65° — souvent la méthode d'ascension précédant une descente raide.
+
+  - id: ice-climbing
+    tier: closely_related
+    badge_style: badge--teal
+    name:
+      en: Ice Climbing
+      de: Eisklettern
+      fr: Cascade de glace
+    summary:
+      en: Climbing frozen waterfalls, goulottes, and alpine water-ice pitches using curved ice tools, vertical front-point crampons, and ice screws.
+      de: Klettern an gefrorenen Wasserfällen, Goulottes und alpinen Wassereisseillängen mit technischen Eisgeräten, Steigeisen und Eisschrauben.
+      fr: Escalade de cascades gelées, goulottes et longueurs de glace alpine avec piolets techniques, crampons à pointes avant verticales et broches à glace.
+
+  - id: alpine-rock-climbing
+    tier: closely_related
+    badge_style: badge--orange
+    name:
+      en: Alpine Rock Climbing
+      de: Alpines Felsklettern
+      fr: Escalade alpine en rocher
+    summary:
+      en: Traditional and mixed-protection rock ascents in high-mountain environments—frequently approached on touring skis in spring to reach remote granite or limestone walls.
+      de: Alpin abgesichertes Felsklettern im Hochgebirge — im Frühjahr häufig mit Tourenski angegangen, um abgelegene Granit- oder Kalkwände zu erreichen.
+      fr: Escalade rocheuse en terrain d'aventure en haute montagne — fréquemment approchée à ski de randonnée au printemps vers des parois isolées.
+
+  - id: alpine-expedition-climbing
+    tier: closely_related
+    badge_style: badge--slate
+    name:
+      en: Alpine Expedition Climbing
+      de: Expeditionsbergsteigen
+      fr: Expéditions alpines
+    summary:
+      en: Multi-day and multi-week self-supported objectives in remote mountain ranges combining ski-pulka approaches, base-camp living, and technical climbing.
+      de: Mehrtägige und mehrwöchige autarke Unternehmungen in abgelegenen Gebirgsräumen mit Ski-Pulka-Zustiegen, Basislagern und technischem Bergsteigen.
+      fr: Objectifs autonomes sur plusieurs jours ou semaines dans des massifs isolés combinant approches à ski-pulka, camp de base et alpinisme technique.
+
+  # Tier 3 — Wider Related Mountain Activities
+  - id: multi-pitch-alpine
+    tier: wider_related
+    badge_style: badge--muted
+    name:
+      en: Multi-Pitch Alpine Climbing
+      de: Alpine Mehrseillängen
+      fr: Grandes voies alpines
+    summary:
+      en: Multi-pitch rope management, belay-station construction, and efficient retreat systems applicable to technical alpine objectives and ski-mountaineering rappels.
+      de: Seilmanagement über mehrere Seillängen, Standplatzbau und Rückzugssysteme mit Bezug zu technischen Alpin- und Abseilpassagen beim Skibergsteigen.
+      fr: Gestion de corde en grande voie, construction de relais et réchappe, utiles aux objectifs alpins techniques et aux rappels en ski-alpinisme.
+
+  - id: alpine-big-wall
+    tier: wider_related
+    badge_style: badge--muted
+    name:
+      en: Alpine Big Wall Climbing
+      de: Alpine Big-Wall-Kletterei
+      fr: Big wall en milieu alpin
+    summary:
+      en: High-commitment multi-day walls in cold mountain ranges such as Patagonia, the Karakoram, and the Mont Blanc massif, often accessed across glaciers on skis.
+      de: Mehrtägige Großwände in kalten Hochgebirgen wie Patagonien, Karakorum und Mont-Blanc-Massiv — häufig über Gletscher mit Ski erreicht.
+      fr: Grandes parois engagées sur plusieurs jours en Patagonie, au Karakoram ou dans le massif du Mont-Blanc, souvent approchées à ski sur glacier.
+
+  - id: technical-ridge-climbing
+    tier: wider_related
+    badge_style: badge--orange
+    name:
+      en: Technical Ridge Climbing
+      de: Technische Gratkletterei
+      fr: Courses d'arêtes techniques
+    summary:
+      en: Short-roping, simultaneous climbing, and pitched rock/mixed ridge movement—classic transitions between ski depots and alpine summits.
+      de: Gehen am kurzen Seil, gleichzeitiges Klettern und gesicherte Fels-/Mixed-Grate — klassischer Übergang zwischen Skidepot und Gipfel.
+      fr: Progression corde tendue, encordement court et longueurs d'arête rocheuse ou mixte — transition classique entre dépôt de skis et sommet.
+
+  - id: winter-rock-climbing
+    tier: wider_related
+    badge_style: badge--muted
+    name:
+      en: Winter Rock Climbing
+      de: Winter-Felsklettern
+      fr: Escalade rocheuse hivernale
+    summary:
+      en: Climbing dry or rimed rock faces under winter conditions with gloved handwork, short daylight, and cold-weather belay management.
+      de: Klettern an trockenen oder vereisten Felswänden unter Winterbedingungen mit Handschuhen, kurzen Tagen und Kältemanagement am Stand.
+      fr: Escalade de parois rocheuses en conditions hivernales avec gestion des gants, des journées courtes et du froid aux relais.
+
+  - id: expedition-mountaineering
+    tier: wider_related
+    badge_style: badge--muted
+    name:
+      en: Expedition Mountaineering
+      de: Expeditionsalpinismus
+      fr: Alpinisme d'expédition
+    summary:
+      en: Logistics, cold-weather nutrition, satellite communications, weather windows, and team decision-making in remote glaciated ranges.
+      de: Logistik, Kälteernährung, Satellitenkommunikation, Wetterfenster und Teamentscheidungen in abgelegenen Hochgebirgen.
+      fr: Logistique, nutrition par grand froid, communications satellites, fenêtres météo et gestion d'équipe en massifs isolés.
+
+  - id: mountain-navigation
+    tier: wider_related
+    badge_style: badge--neutral
+    name:
+      en: Mountain Navigation
+      de: Alpine Navigation & Orientierung
+      fr: Navigation en montagne
+    summary:
+      en: Topographic map reading, compass bearings, altimeter cross-checks, and whiteout route-finding across snowfields and glaciers.
+      de: Kartenlesen, Kompasspeilung, Höhenmesser-Abgleich und Orientierung bei Whiteout auf Gletschern und Schneefeldern.
+      fr: Lecture de carte topographique, azimuts à la boussole, altimètre et orientation en jour blanc sur glaciers et névés.
+
+  - id: technical-rescue-safety
+    tier: wider_related
+    badge_style: badge--orange
+    name:
+      en: Technical Rescue & Mountain Safety
+      de: Alpine Rettungstechnik & Sicherheit
+      fr: Secours technique et sécurité en montagne
+    summary:
+      en: Companion avalanche rescue, crevasse haul systems, improvised sleds, emergency shelter, and hypothermia stabilization awareness.
+      de: Kameradenrettung bei Lawinen, Spaltenbergungssysteme, Notbiwak und Erste-Hilfe-Grundlagen bei Unterkühlung.
+      fr: Secours autonome en avalanche, mouflages en crevasse, abri d'urgence et prise en charge initiale de l'hypothermie.
+
+  - id: advanced-equipment-techniques
+    tier: wider_related
+    badge_style: badge--neutral
+    name:
+      en: Advanced Equipment & Rope Techniques
+      de: Erweiterte Ausrüstungs- & Seiltechnik
+      fr: Matériel avancé et techniques de corde
+    summary:
+      en: Understanding UIAA/EN certification limits across ropes, crampons, axes, harnesses, and anchors—especially where lightweight SkiMo gear stops being interchangeable with climbing gear.
+      de: Verständnis von UIAA-/EN-Normen bei Seilen, Steigeisen, Pickeln, Gurten und Sicherungen — insbesondere dort, wo leichte SkiMo-Ausrüstung nicht gegen Kletterausrüstung austauschbar ist.
+      fr: Compréhension des normes UIAA/EN sur les cordes, crampons, piolets, baudriers et ancrages — notamment là où le matériel léger de ski-alpinisme n'est pas interchangeable avec celui d'alpinisme.
+
+where_disciplines_meet:
+  - id: skimo-mixed-climbing
+    disciplines: [ski-mountaineering, mixed-climbing, technical-ridge-climbing]
+    title:
+      en: Ski Mountaineering + Mixed Climbing
+      de: Skibergsteigen + Mixed-Klettern
+      fr: Ski-alpinisme + Escalade mixte
+    stages:
+      en: "Stage 1 (SkiMo): Skin up valley & glacier to the ski depot. Stage 2 (Mixed Climbing): Transition to steel crampons, technical tools, and dynamic rope for rock-and-ice ridge or couloir exit. Stage 3 (SkiMo): Retrieve skis or rappel back into the skiable snow line for descent."
+      de: "Etappe 1 (SkiMo): Fellaufstieg durch Tal und Gletscher bis zum Skidepot. Etappe 2 (Mixed-Klettern): Wechsel auf Stahlsteigeisen, Eisgeräte und dynamisches Seil für Fels-Eis-Grat oder Ausstieg. Etappe 3 (SkiMo): Rückkehr zu den Ski bzw. Abseilen in die befahrbare Linie."
+      fr: "Étape 1 (SkiMo) : Montée en peaux jusqu'au dépôt de skis. Étape 2 (Escalade mixte) : Passage aux crampons acier, piolets techniques et corde dynamique sur l'arête ou la sortie mixte. Étape 3 (SkiMo) : Retour aux skis ou rappel vers la pente skiable."
+
+  - id: skimo-glacier-travel
+    disciplines: [ski-mountaineering, glacier-travel, technical-rescue-safety]
+    title:
+      en: Ski Mountaineering + Glacier Travel
+      de: Skibergsteigen + Gletscherbegehung
+      fr: Ski-alpinisme + Progression glaciaire
+    stages:
+      en: "Stage 1 (Glacier Travel): Roped skinning across crevassed accumulation zones with pre-rigged rescue loops and deliberate spacing. Stage 2 (SkiMo): Unroped or selectively protected ski descent following visual snow-bridge reconnaissance from the ascent."
+      de: "Etappe 1 (Gletscherbegehung): Angeseilter Fellaufstieg über spaltenreiche Nährgebiete mit vorbereiteter Spaltenbergungsausrüstung. Etappe 2 (SkiMo): Bewusste Abfahrtswahl entlang der beim Aufstieg erkundeten Schneebrücken."
+      fr: "Étape 1 (Progression glaciaire) : Montée encordée en peaux dans les zones crevassées avec matériel de secours prêt. Étape 2 (SkiMo) : Descente choisie en fonction de la reconnaissance des ponts de neige effectuée à la montée."
+
+  - id: skimo-technical-snow
+    disciplines: [ski-mountaineering, technical-snow-climbing]
+    title:
+      en: Ski Mountaineering + Technical Snow Climbing
+      de: Skibergsteigen + Steilschneeklettern
+      fr: Ski-alpinisme + Escalade technique sur neige
+    stages:
+      en: "Stage 1 (Technical Snow Climbing): Bootpack and front-point ascent of a 45°–55° couloir with skis on the pack, inspecting snow bonding and ice bulges directly. Stage 2 (SkiMo): Controlled steep ski descent once solar aspect and snow stability align."
+      de: "Etappe 1 (Steilschneeklettern): Aufstieg mit Ski am Rucksack, Steigeisen und Pickel durch eine 45°–55°-Rinne inklusive direkter Schneedecken- und Eiskontrolle. Etappe 2 (SkiMo): Kontrollierte Steilwandabfahrt im passenden Zeitfenster."
+      fr: "Étape 1 (Escalade technique sur neige) : Remontée en crampons et piolet d'un couloir à 45°–55° skis sur le sac, permettant de sonder neige et passages en glace. Étape 2 (SkiMo) : Descente raide contrôlée dans le bon créneau."
+
+  - id: ski-approach-alpine-rock
+    disciplines: [ski-touring, alpine-rock-climbing, multi-pitch-alpine]
+    title:
+      en: Ski Approaches + Alpine Rock Climbing
+      de: Ski-Zustieg + Alpines Felsklettern
+      fr: Approche à ski + Escalade alpine en rocher
+    stages:
+      en: "Stage 1 (Ski Touring / SkiMo): Fast winter or spring approach on skis across valley snowfields to reach high-elevation granite or limestone walls. Stage 2 (Alpine Rock Climbing): Dedicated rock shoes, harness, rack, and dynamic ropes—distinct from ski gear. Stage 3 (Ski Touring): Rapid valley egress on skis."
+      de: "Etappe 1 (Skitour / SkiMo): Zügiger Frühjahrszustieg auf Ski zu hochgelegenen Felswänden. Etappe 2 (Alpines Felsklettern): Eigenständige Kletterausrüstung mit Kletterschuhen, Klemmkeilen/Friends und Dynamikseilen. Etappe 3 (Skitour): Schnelle Talabfahrt auf Ski."
+      fr: "Étape 1 (Ski de randonnée / SkiMo) : Approche rapide sur neige printanière vers les parois d'altitude. Étape 2 (Escalade alpine) : Chaussons, coinceurs et cordes dynamiques — matériel distinct du ski. Étape 3 (Ski) : Descente rapide en vallée."
+
+  - id: winter-expeditions-ice-skimo
+    disciplines: [winter-mountaineering, ice-climbing, ski-mountaineering, alpine-expedition-climbing]
+    title:
+      en: "Winter Expeditions: Ice Climbing & Ski Mountaineering"
+      de: "Winterexpeditionen: Eisklettern & Skibergsteigen"
+      fr: "Expéditions hivernales : Cascade de glace & Ski-alpinisme"
+    stages:
+      en: "Stage 1 (Expedition Ski Travel): Hauling camp gear on skis or pulkas across frozen fjords, valleys, or glacier plateaus. Stage 2 (Ice / Mixed Climbing): Technical climbing with steel front-point crampons, dual tools, and ice screws. Stage 3 (Winter Mountaineering): Cold-weather camp and weather-window management."
+      de: "Etappe 1 (Expeditions-Skizustieg): Materialtransport auf Ski oder per Pulka über Fjorde, Täler oder Gletscherplateaus. Etappe 2 (Eis-/Mixed-Klettern): Technische Seillängen mit Stahlsteigeisen, zwei Eisgeräten und Eisschrauben. Etappe 3 (Winterbergsteigen): Lager- und Wetterfenstermanagement."
+      fr: "Étape 1 (Approche d'expédition à ski) : Acheminement du matériel à ski ou en pulka. Étape 2 (Glace / Mixte) : Longueurs techniques avec crampons acier, piolets et broches. Étape 3 (Alpinisme hivernal) : Gestion du camp par grand froid et des créneaux météo."
+
+  - id: technical-descents-rope-systems
+    disciplines: [ski-mountaineering, advanced-equipment-techniques, technical-rescue-safety]
+    title:
+      en: Technical Descents with Mountaineering Rope Systems
+      de: Technische Abfahrten mit alpinen Seilsystemen
+      fr: Descentes techniques avec systèmes de corde alpins
+    stages:
+      en: "Stage 1 (SkiMo): Skiing steep upper snowfields to a rocky choke, bergschrund, or ice band. Stage 2 (Rope Systems): Constructing verified snow, ice (Abalakov/V-thread), or rock anchors to rappel past unskiable obstacles. Stage 3 (SkiMo): Transitioning cleanly back onto skis below the crux."
+      de: "Etappe 1 (SkiMo): Befahrung steiler Schneeflanken bis zu Engstellen, Bergschrund oder Eisband. Etappe 2 (Seiltechnik): Einrichtung belastbarer Schnee-, Eis- (Sanduhr/Abalakov) oder Felsanker zum Abseilen über unbefahrbare Abschnitte. Etappe 3 (SkiMo): Weiterfahrt unterhalb der Schlüsselstelle."
+      fr: "Étape 1 (SkiMo) : Descente de pentes raides jusqu'à un ressaut rocheux, une rimaye ou un verrou en glace. Étape 2 (Techniques de corde) : Relais sur neige, lunule de glace (Abalakov) ou rocher pour franchir l'obstacle en rappel. Étape 3 (SkiMo) : Reprise de la descente sous le passage clé."
+
+equipment_overlap:
+  - item:
+      en: Ice Axes
+      de: Eispickel & Eisgeräte
+      fr: Piolets & piolets techniques
+    overlap:
+      en: Lightweight straight-shaft axes (EN 13089 Type 1 / B) suffice for classic ski-mountaineering bootpacks and snow self-arrest.
+      de: Leichte Pickel mit geradem Schaft (EN 13089 Typ 1 / B) genügen für klassische SkiMo-Tragepassagen und Sturzbremsen im Schnee.
+      fr: Les piolets légers droits (EN 13089 Type 1 / B) suffisent pour les portages classiques et l'arrêt en neige.
+    boundary:
+      en: NOT interchangeable with technical Type 2 (T) curved steel ice tools required for vertical water ice, steep hard nevé, or mixed climbing.
+      de: NICHT austauschbar gegen technische Typ-2-(T)-Eisgeräte aus Stahl für vertikales Wassereis, Hartschnee oder Mixed-Klettern.
+      fr: NON interchangeables avec des piolets techniques acier Type 2 (T) indispensables en cascade de glace ou escalade mixte.
+
+  - item:
+      en: Crampons
+      de: Steigeisen
+      fr: Crampons
+    overlap:
+      en: Aluminum 10-point crampons save weight on spring firn and glacier skin-track transitions.
+      de: 10-zackige Aluminium-Steigeisen sparen Gewicht auf Frühjahrsfirn und Gletscherübergängen.
+      fr: Les crampons aluminium 10 pointes allègent les ascensions sur névé printanier et glacier.
+    boundary:
+      en: NOT interchangeable with steel 12-point or vertical front-point crampons on blue glacier ice, rocky mixed ground, or ice pitches—aluminum dulls and bends rapidly on rock and hard ice.
+      de: NICHT austauschbar gegen 12-zackige Stahl- oder Vertikalzacken-Steigeisen auf Blankeis, Fels oder Mixed-Passagen — Aluminium verbiegt und stumpft auf Fels und hartem Eis rasch ab.
+      fr: NON interchangeables avec des crampons acier 12 pointes ou monopointes sur glace vive, rocher ou mixte — l'aluminium s'émousse et se déforme rapidement.
+
+  - item:
+      en: SkiMo Boots vs. Mountaineering Boots
+      de: Skitourenstiefel vs. Bergstiefel
+      fr: Chaussures de ski-alpinisme vs. chaussures d'alpinisme
+    overlap:
+      en: Modern touring boots accept semi-automatic or automatic crampons for snow couloirs and moderate ridges up to ~PD/AD snow.
+      de: Moderne Skitourenstiefel nehmen halb- oder vollautomatische Steigeisen für Schneerinnen und gemäßigte Grate (bis ca. PD/AD-Schnee) auf.
+      fr: Les chaussures de ski-alpinisme modernes acceptent les crampons semi-automatiques ou automatiques en neige et couloirs modérés.
+    boundary:
+      en: NOT interchangeable with dedicated B2/B3 mountaineering boots or rock shoes for technical rock/mixed pitches, long dry approaches, or extreme-cold expeditions requiring double high-altitude boots.
+      de: NICHT austauschbar gegen B2-/B3-Bergstiefel oder Kletterschuhe für technische Fels-/Mixed-Seillängen, lange trockene Zustiege oder Kälteexpeditionen mit Doppelstiefeln.
+      fr: NON interchangeables avec des chaussures d'alpinisme B2/B3 ou des chaussons d'escalade sur longueurs rocheuses/mixtes techniques ou expéditions très froides.
+
+  - item:
+      en: Ropes & Harnesses
+      de: Seile & Klettergurte
+      fr: Cordes & baudriers
+    overlap:
+      en: Lightweight alpine harnesses and EN 892 twin/half ropes serve both glaciated SkiMo and alpine climbing.
+      de: Leichte Hochtourengurte und EN-892-Halb-/Zwillingsseile decken vergletschertes SkiMo und Alpinismus ab.
+      fr: Les baudriers légers d'alpinisme et les cordes EN 892 à double/jumelées couvrent le ski-alpinisme glaciaire et l'alpinisme.
+    boundary:
+      en: Hyperstatic/ultralight 6 mm cords (e.g. aramid/HMPE glacier & rappel lines) are strictly NOT certified for lead climbing falls—lead pitches require EN 892 dynamic climbing ropes.
+      de: Ultraleichte statische 6-mm-Leinen (Aramid/HMPE für Gletscher/Abseilen) sind STRIKT NICHT für Vorstiegsstürze zugelassen — Vorstieg erfordert dynamische EN-892-Kletterseile.
+      fr: Les cordelettes hyperstatiques de 6 mm (glacier/rappel) ne sont STRICTEMENT PAS certifiées pour l'escalade en tête — la progression en tête impose une corde dynamique EN 892.
+
+  - item:
+      en: Ice Screws & Technical Protection
+      de: Eisschrauben & technische Sicherungsmittel
+      fr: Broches à glace & protections techniques
+    overlap:
+      en: Compact ice screws (13–17 cm), V-thread hooks, and snow pickets bridge crevasse rescue, steep ski rappels, and alpine ice climbing.
+      de: Kompakte Eisschrauben (13–17 cm), Sanduhr-Werkzeug und Schneeanker verbinden Spaltenbergung, Abseilen beim Skibergsteigen und alpines Eisklettern.
+      fr: Les broches à glace (13–17 cm), crochets à lunule et pieux à neige servent au secours en crevasse, aux rappels à ski et à la glace alpine.
+    boundary:
+      en: Aluminum ice screws have reduced durability in hard cold ice; cams, nuts, and pitons are climbing-specific protection requiring multi-pitch placement training.
+      de: Aluminium-Eisschrauben stoßen in kaltem Hart-Eis an Grenzen; Klemmkeile, Friends und Felshaken sind kletterspezifisch und erfordern fundierte Standplatz- und Legeschulung.
+      fr: Les broches aluminium montrent vite leurs limites en glace froide ; coinceurs, friends et pitons relèvent spécifiquement de l'escalade et exigent une formation dédiée.
+
+  - item:
+      en: Avalanche Safety Equipment
+      de: Lawinen-Notfallausrüstung
+      fr: Matériel de sécurité avalanche (DVA/Pelle/Sonde)
+    overlap:
+      en: Transceiver (457 kHz), metal shovel, and probe are mandatory across SkiMo, Ski Touring, Winter Mountaineering, Ice Climbing approaches, and snowy Mixed routes.
+      de: LVS-Gerät (457 kHz), Metallschaufel und Sonde sind Pflicht bei SkiMo, Skitouren, Winterbergsteigen sowie schneebedeckten Eis- und Mixed-Zustiegen.
+      fr: DVA (457 kHz), pelle métallique et sonde sont indispensables en ski-alpinisme, randonnée, alpinisme hivernal et approches de cascades ou voies mixtes enneigées.
+    boundary:
+      en: Never substitutes for glacier-rescue hardware (pulleys, progress-capture devices, prusiks, screws) when crossing crevassed terrain—glaciated winter routes require BOTH kits.
+      de: Ersetzt niemals Gletscherrettungsmaterial (Rollen, Rücklaufsperren, Prusiks, Schrauben) auf Spaltengletschern — vergletscherte Winterrouten erfordern BEIDE Systeme.
+      fr: Ne remplace jamais le matériel de secours en crevasse (poulies, bloqueurs, prusiks, broches) sur glacier — les courses glaciaires hivernales imposent les DEUX kits.
+
+  - item:
+      en: Navigation & Winter Expedition Clothing
+      de: Navigation & Winter-Expeditionsbekleidung
+      fr: Navigation & vêtements d'expédition hivernale
+    overlap:
+      en: Topographic maps, compass, barometric altimeter, offline GPS, breathable layering, and belay parkas transfer directly across SkiMo and winter mountaineering.
+      de: Topografische Karten, Kompass, Barometer-Höhenmesser, Offline-GPS, atmungsaktive Schichten und Biwak-/Standplatz-Isolationsjacken gelten direkt für SkiMo und Winterbergsteigen.
+      fr: Cartes topographiques, boussole, altimètre barométrique, GPS hors-ligne, système multicouche et doudoune de relais servent directement au ski-alpinisme et à l'alpinisme hivernal.
+    boundary:
+      en: High-output uphill SkiMo shells prioritize vapor permeability over abrasion resistance; technical mixed/ice climbing demands reinforced cuffs, gauntlet gloves, and belay insulation sized for static sub-zero stances.
+      de: Schweißtreibende SkiMo-Aufstiegsschichten priorisieren Dampfdurchlässigkeit; Mixed-/Eisklettern verlangt abriebfeste Verstärkungen, dichte Stulpenhandschuhe und warme Standplatz-Isolation.
+      fr: Les vestes d'effort en ski-alpinisme privilégient la respirabilité ; le mixte et la glace exigent des renforts anti-abrasion, des gants techniques et une isolation adaptée aux relais statiques par grand froid.
+
+shared_safety_pillars:
+  - id: avalanche-snow-assessment
+    title:
+      en: Avalanche Safety & Snow/Terrain Assessment
+      de: Lawinensicherheit & Schnee-/Geländebeurteilung
+      fr: Sécurité avalanche & lecture neige/terrain
+    summary:
+      en: Bulletin interpretation (EAWS/North American scales), slope-angle filtering, weak-layer identification, and companion rescue drills—shared across ski and winter climbing approaches.
+      de: Lagebericht-Auswertung (EAWS), Hangneigungsfilter, Schwachschichterkennung und Kameradenrettung — gültig für Skitouren wie Winterkletterzustiege.
+      fr: Lecture des bulletins (EAWS), filtrage des pentes, identification des couches fragiles et secours autonome — commun au ski et aux approches hivernales.
+    link_path: /safety/
+  - id: glacier-crevasse-awareness
+    title:
+      en: Glacier Hazards & Crevasse Rescue Awareness
+      de: Gletschergefahren & Spaltenbergungsgrundlagen
+      fr: Dangers glaciaires & sensibilisation au secours en crevasse
+    summary:
+      en: Reading snow bridges, roping decisions on skis vs. on foot, anchor mechanics, and haul-system principles—complementing certified field courses.
+      de: Beurteilung von Schneebrücken, Anseilentscheidungen auf Ski vs. zu Fuß, Ankermechanik und Flaschenzug-Grundlagen — ergänzend zu Praxiskursen.
+      fr: Lecture des ponts de neige, choix d'encordement à ski ou à pied, ancrages et mouflages — en complément de stages encadrés sur le terrain.
+    link_paths:
+      en: /guides/glacier-travel-crevasse-fundamentals/
+      de: /guides/gletscherbegehung-spaltenrisiko/
+      fr: /guides/deplacement-glacier-crevasses/
+  - id: ice-mixed-cold-hazards
+    title:
+      en: Ice/Mixed Hazards, Cold Exposure & Weather Forecasting
+      de: Eis-/Mixed-Gefahren, Kälteschutz & Bergwetter
+      fr: Dangers glace/mixte, exposition au froid & météo alpine
+    summary:
+      en: Thermal ice-structure changes, falling rock/ice, wind-chill and hypothermia prevention, synoptic weather reading, and conservative turn-around triggers.
+      de: Temperaturbedingte Eisveränderungen, Stein-/Eisschlag, Hypothermie-Prävention, Bergwetterprognosen und konservative Umkehrentscheidungen.
+      fr: Évolution thermique de la glace, chutes de pierres/glace, prévention de l'hypothermie, prévisions météo alpines et critères de renoncement.
+    link_path: /guides/winter-mountaineering-ice-mixed-hazards/
+  - id: rope-navigation-expedition
+    title:
+      en: Rope Systems, Winter Navigation & Expedition Preparation
+      de: Seilsysteme, Winternavigation & Expeditionsvorbereitung
+      fr: Systèmes de corde, navigation hivernale & préparation d'expédition
+    summary:
+      en: Matching rope standards to terrain, whiteout navigation protocols, emergency communication, and structured technical decision-making.
+      de: Normgerechte Seilwahl, Whiteout-Navigation, Notfallkommunikation und strukturierte Entscheidungsprozesse im Gelände.
+      fr: Adéquation des normes de cordes au terrain, navigation en jour blanc, communication d'urgence et prise de décision structurée.
+    link_path: /guides/rope-systems-alpine-travel-rescue-awareness/

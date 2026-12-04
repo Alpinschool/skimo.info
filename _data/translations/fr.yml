@@ -92,7 +92,7 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: Tous
-filter_continent: Continent
+filter_continent: Continent / Région
 filter_country: Pays / Région
 filter_classification: Classification
 filter_difficulty: Caractère / Difficulté
@@ -111,7 +111,7 @@ discover_beyond_eyebrow: Explorer au-delà des sommets célèbres
 discover_beyond_heading: Massifs émergents, régionaux et méconnus
 discover_beyond_lede: Fiches géographiques internationales équilibrées au-delà des grands pôles alpins, vers des chaînes émergentes, régionales et peu documentées dans le monde.
 where_disciplines_meet: À la croisée des disciplines
-where_disciplines_meet_lede: Comment le ski-alpinisme s'articule naturellement avec l'alpinisme classique, la progression glaciaire, le terrain mixte, les arêtes hivernales et la sécurité en montagne.
+where_disciplines_meet_lede: Les courses d'envergure changent souvent de discipline entre approche, ascension technique, arête sommitale et descente. Nous précisons clairement quelle discipline s'applique à chaque étape.
 discipline_cat_backcountry: Ski-alpinisme de montagne (cœur)
 discipline_cat_competition: Ski-alpinisme de compétition
 discipline_cat_closely_related: Disciplines alpines et hivernales connexes
@@ -121,7 +121,7 @@ discipline_cat_wider_related: Disciplines de montagne élargies
 dest_elevation: Altitude
 dest_season: Saison habituelle
 dest_difficulty: Caractère
-dest_huts: Refuges & hébergement
+dest_huts: Refuges
 dest_access: Accès
 dest_classification: Classification
 dest_verification: Statut de vérification
@@ -195,3 +195,169 @@ months:
 # 404
 not_found_title: Page introuvable
 not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une édition linguistique ci-dessous ou lancez une recherche.
+
+# Interactive Global Map
+section_map: Carte interactive
+map_title: Carte mondiale des destinations et itinéraires
+map_subtitle: Explorez les destinations de ski-alpinisme vérifiées et les grands itinéraires historiques des Alpes, d'Europe du Nord et d'Iran.
+map_filter_type: Couche
+map_type_all: Destinations & Itinéraires
+map_type_destinations: Destinations uniquement
+map_type_routes: Itinéraires uniquement
+map_filter_range: Massif
+map_filter_gpx_only: Traces GPX vérifiées uniquement
+map_fit_bounds: Ajuster aux marqueurs visibles
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Courbes de niveau)
+map_legend_destination: Destination
+map_legend_route: Référence d'itinéraire
+map_coordinates: Coordonnées vérifiées (WGS84)
+map_coordinates_source: Source des coordonnées
+map_view_on_map: Voir sur la carte interactive
+map_open_detail: Ouvrir la fiche complète
+map_showing_count: emplacements affichés
+map_no_results: Aucune destination ni aucun itinéraire ne correspond aux filtres sélectionnés.
+map_attribution_note: Tuiles cartographiques par les contributeurs OpenStreetMap (ODbL) et OpenTopoMap (CC-BY-SA). Moteur cartographique Leaflet (BSD-2-Clause).
+map_no_js_notice: JavaScript est nécessaire pour la carte interactive. L'ensemble des sites vérifiés, coordonnées et liens de fiches reste accessible dans la liste ci-dessous.
+map_minimap_heading: Localisation géographique
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Lettre d'information
+newsletter_page_title: Lettre éditoriale multilingue SKIMO
+newsletter_page_lede: Éditions indépendantes en français, anglais et allemand avec préférences thématiques, double opt-in obligatoire et conformité RGPD.
+newsletter_segment_badge: Édition française (FR)
+newsletter_name_label: Prénom (facultatif)
+newsletter_topics_heading: Préférences thématiques (facultatif)
+newsletter_topic_safety: Sécurité en montagne, avalanches & nivologie
+newsletter_topic_routes: Destinations, massifs & fiches d'itinéraires
+newsletter_topic_equipment: Guides d'équipement & matériel
+newsletter_topic_training: Entraînement, physiologie & compétitions
+newsletter_topic_journal: Sélection du Journal SKIMO
+newsletter_doi_title: Double opt-in obligatoire
+newsletter_doi_body: Après soumission, le prestataire d'envoi vous transmet un lien de confirmation. Votre inscription à l'édition française n'est activée qu'après validation explicite.
+newsletter_gdpr_consent: J'accepte de recevoir la lettre éditoriale SKIMO en français sur mes thèmes sélectionnés via double opt-in. Je peux retirer mon consentement ou me désinscrire à tout moment.
+newsletter_unsubscribe_title: Désinscription & gestion des préférences
+newsletter_unsubscribe_body: Chaque envoi comporte un lien de désinscription en un clic. SKIMO ne stockant aucune donnée d'abonné dans les fichiers statiques du site, la désinscription s'effectue directement auprès du prestataire configuré ou via notre contact confidentialité.
+newsletter_unsubscribe_btn: Gérer mes préférences / Me désinscrire
+newsletter_submitting: Envoi de la demande en cours...
+newsletter_success_doi: Presque terminé — vérifiez votre messagerie et cliquez sur le lien de confirmation pour valider le double opt-in.
+newsletter_error_email: Veuillez saisir une adresse e-mail valide.
+newsletter_error_consent: Veuillez confirmer votre consentement RGPD avant de vous inscrire.
+newsletter_error_network: La demande d'inscription n'a pas pu aboutir. Veuillez réessayer ultérieurement ou contacter la rédaction.
+newsletter_privacy_link: Confidentialité & Cookies
+
+# Advanced Content Discovery
+search_filter_lang: Langue
+search_lang_current: Français (actuel)
+search_lang_all: Toutes les langues (EN / DE / FR)
+search_lang_en: Anglais (EN)
+search_lang_de: Allemand (DE)
+search_lang_fr: Français (FR)
+search_filter_type: Type de contenu
+search_filter_category: Catégorie
+search_filter_tag: Étiquette
+search_filter_country: Pays
+search_filter_range: Massif
+search_filter_equipment: Type d'équipement
+search_filter_difficulty: Difficulté
+search_sort_label: Trier par
+search_sort_relevance: Pertinence
+search_sort_recent: Plus récents
+search_sort_title: Titre (A–Z)
+search_featured_heading: Sélection de la rédaction
+search_recent_heading: Récemment publiés & mis à jour
+search_active_filters: Filtres actifs
+search_clear_all: Effacer tous les filtres
+search_type_trip_reports: Récits de sortie
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Identifiant
+meta_status: Statut
+meta_status_published: Publié
+meta_status_draft: Brouillon
+meta_status_review: En relecture
+meta_status_archived: Archivé
+meta_content_type: Type de contenu
+meta_difficulty_beginner: Débutant
+meta_difficulty_intermediate: Intermédiaire
+meta_difficulty_intermediate_advanced: Intermédiaire à avancé
+meta_difficulty_advanced: Avancé
+meta_difficulty_extreme: Extrême
+
+# Community & Expansion Hub
+section_community: Communauté & Ressources
+community_planned_badge: Module prévu
+community_active_badge: Processus actif
+community_resources_heading: Ressources pédagogiques imprimables & téléchargeables
+community_checklist_btn: Imprimer la liste
+community_contribute_heading: Contribuer via la relecture éditoriale
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Au-delà des sommets célèbres
+discovery_nav_title: Au-delà des sommets célèbres
+discovery_home_eyebrow: Moteur mondial de découverte du ski-alpinisme
+discovery_home_heading: Au-delà des sommets célèbres — Découvrez votre prochain massif
+discovery_home_title: Au-delà des sommets célèbres — Découvrez votre prochain massif
+discovery_home_lede: Une sélection éditoriale tournante à travers les continents, reliant les grands massifs alpins aux régions émergentes, méconnues et isolées du monde entier.
+discovery_home_cta: Explorer au-delà des sommets célèbres
+discovery_explore_cta: Explorer au-delà des sommets célèbres
+discovery_all_destinations_cta: Parcourir l'annuaire mondial des destinations
+discovery_filter_continent: Continent / Région
+discovery_filter_classification: Classification
+discovery_filter_season: Saison d'enneigement
+discovery_filter_has_routes: Itinéraires documentés sur SKIMO
+filter_routes_available: Itinéraires documentés
+filter_routes_yes: Avec itinéraires documentés
+discovery_classification_note: La classification indique la notoriété internationale et le niveau de documentation — jamais la difficulté technique ni la sécurité avalanche.
+discovery_categories_heading: Catégories éditoriales de découverte
+discovery_continents_heading: Explorer par continent et massif
+discovery_classifications_heading: Système de classification des destinations
+discovery_backlog_heading: Carnet de recherche éditoriale (En vérification)
+discovery_backlog_notice: Les massifs ci-dessous sont des candidats internes en cours d'étude. Ils ne sont jamais publiés comme destinations confirmées avant vérification des sources locales, de l'enneigement et de la sécurité.
+discovery_pipeline_heading: Cycle éditorial de découverte en 8 étapes
+dest_local_name: Nom local / alternatif
+dest_continent: Continent / Région
+dest_last_verified: Dernière vérification
+dest_terrain: Caractéristiques du terrain
+dest_transport: Transports & accès
+dest_accommodation: Hébergement & encadrement
+dest_organizations: Clubs & organisations locales
+dest_local_orgs: Clubs & organisations locales
+dest_environment: Enjeux environnementaux
+dest_safety: Sécurité & vigilance
+dest_avalanche_resources: Météo & bulletins avalanche
+dest_weather_avalanche: Météo & bulletins avalanche
+dest_references: Références & sources
+dest_known_routes: Itinéraires documentés dans cette région
+dest_similar_heading: Recommandations contextuelles de destinations
+dest_recommendations: Recommandations contextuelles de destinations
+dest_similar_lede: Découvrez des terrains comparables, des massifs voisins et d'autres régions de ski-alpinisme dans le monde.
+dest_status_verified: Profil éditorial vérifié
+dest_status_partial: Partiellement vérifié — Recherche en cours
+dest_not_verified_short: Non encore vérifié de manière indépendante
+discovery_hero_stat_continents: 6 continents couverts
+discovery_hero_stat_languages: 3 éditions indépendantes
+discovery_hero_stat_neutral: Neutralité géographique · Sources vérifiées
+
+# Expanded Editorial Scope: The Wider Alpine World
+section_alpine_world: Le monde alpin élargi
+alpine_world_eyebrow: Périmètre éditorial élargi · Ski-alpinisme au centre
+alpine_world_home_title: Le monde alpin élargi — Là où le ski-alpinisme rencontre l'alpinisme
+alpine_world_home_lede: Le ski-alpinisme demeure l'identité centrale de SKIMO. Autour de lui, nous documentons l'alpinisme, le glaciaire, le mixte, la glace et l'hivernal là où ces disciplines se croisent en haute montagne — tout en maintenant des distinctions nettes.
+alpine_world_home_cta: Explorer le monde alpin élargi
+alpine_world_principle_title: Principe éditorial — Distinctions claires, savoirs reliés
+alpine_world_principle_body: SKIMO ne redéfinit jamais l'alpinisme, l'escalade mixte ou la cascade de glace comme du ski-alpinisme. Chaque discipline conserve ses normes, limites de matériel et étiquettes d'itinéraires, tout en éclairant leurs interactions sur le terrain.
+where_disciplines_meet_heading: Là où les disciplines se rencontrent
+alpine_tiers_heading: Architecture des disciplines autour du ski-alpinisme
+alpine_equip_matrix_heading: Recoupements matériels & limites d'interchangeabilité
+alpine_equip_overlap_col: Où l'équipement se recoupe
+alpine_equip_boundary_col: Où l'équipement n'est PAS interchangeable
+alpine_equip_family_col: Famille d'équipement
+alpine_safety_framework_heading: Cadre partagé de sécurité et de connaissances
+alpine_safety_framework_note: Les contenus éducatifs de SKIMO fournissent des repères fondés sur des sources reconnues. Ils ne remplacent jamais la formation sur le terrain (guides UIAGM, FFCAM) ni les bulletins avalanche et météo du jour.
+alpine_tagged_content_heading: Guides, équipements et itinéraires interdisciplinaires
+route_activity_label: Activité principale
+filter_activity: Activité / Discipline
+dest_alpine_activities: Autres activités alpines au-delà du ski-alpinisme
+dest_alpine_activities_note: Les activités mentionnées ci-dessous restent distinctes des itinéraires de ski-alpinisme ; une voie d'alpinisme ou de mixte n'est jamais étiquetée comme itinéraire de ski-alpinisme.
+related_disciplines_label: Disciplines associées

@@ -1,24 +1,31 @@
 ---
+content_id: article-de-wettkampfformen-im-skibergsteigen
 lang: de
+content_type: article
+status: published
 translation_id: article-disciplines
 title: Wettkampfformen im Skibergsteigen
 subtitle: Vom olympischen Sprint und Mixed Relay über Vertical und Individual bis zu klassischen hochalpinen Mannschaftsrennen.
-description: "Übersicht über die Disziplinen im Wettkampf-Skibergsteigen: Sprint, Mixed Relay, Vertical, Individual und traditionelle Alpen-Teamrennen."
+description: 'Übersicht über die Disziplinen im Wettkampf-Skibergsteigen: Sprint, Mixed Relay, Vertical, Individual und traditionelle Alpen-Teamrennen.'
 date: 2026-02-03
 last_modified_at: 2026-03-11
 author: skimo-editorial
 category: wettkampf
 tags:
-  - wettkampf
-  - disziplinen
-  - sprint
-  - vertical
-  - olympia
-direct_answer: "Wettkampf-Skibergsteigen gliedert sich international in die Formate Sprint, Mixed Relay, Vertical, Individual und Teamrennen — ergänzt durch nicht-kompetitive hochalpine Spielarten wie Skihochtouren, Mehrtagesdurchquerungen und Steilwandfahren."
+- wettkampf
+- disziplinen
+- sprint
+- vertical
+- olympia
+direct_answer: Wettkampf-Skibergsteigen gliedert sich international in die Formate Sprint, Mixed Relay, Vertical, Individual und Teamrennen — ergänzt durch nicht-kompetitive hochalpine Spielarten wie Skihochtouren, Mehrtagesdurchquerungen und Steilwandfahren.
+related_ids:
+- event-de-milano-cortina-2026-olympia-debuet
+- event-de-pierra-menta
+- article-de-was-ist-skibergsteigen
 references:
-  - title: "SKIMO Wettkampf-Übersicht"
-    url: "https://skimo.info/de/competitions/"
-    note: "Unabhängige Darstellung der Rennformate und des olympischen Kontexts."
+- title: SKIMO Wettkampf-Übersicht
+  url: https://skimo.info/de/competitions/
+  note: Unabhängige Darstellung der Rennformate und des olympischen Kontexts.
 ---
 
 Wer im alpinen Umfeld von „SkiMo“ spricht, meint je nach Kontext ein dreiminütiges Ausscheidungsrennen mit fliegenden Wechseln oder eine mehrtägige Hochgebirgsdurchquerung. Die klare Einordnung der Disziplinen erleichtert das Verständnis für Material, Training und Regelwerk.

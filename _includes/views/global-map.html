@@ -1,0 +1,164 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign map_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% assign map_routes = site.routes | where: "lang", current_lang | sort: "order" %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
+
+<div class="callout callout--safety" style="margin-top: 0;">
+  <p class="callout__title">{{ t.route_disclaimer_title }}</p>
+  <p>{{ t.route_disclaimer_body }}</p>
+</div>
+
+<section class="map-app"
+  data-skimo-map
+  data-map-url="{{ '/' | append: current_lang | append: '/map-data.json' | relative_url }}"
+  data-osm-url="{{ site.map.osm_tile_url }}"
+  data-topo-url="{{ site.map.topo_tile_url }}"
+  data-label-destination="{{ t.map_legend_destination | escape }}"
+  data-label-route="{{ t.map_legend_route | escape }}"
+  data-label-elevation="{{ t.route_elevation | escape }}"
+  data-label-vertical="{{ t.route_vertical | escape }}"
+  data-label-difficulty="{{ t.route_difficulty | escape }}"
+  data-label-season="{{ t.route_season | escape }}"
+  data-label-coords="{{ t.map_coordinates | escape }}"
+  data-label-source="{{ t.map_coordinates_source | escape }}"
+  data-label-open="{{ t.map_open_detail | escape }}"
+  data-label-gpx="{{ t.gpx_download | escape }}"
+  data-label-no-gpx="{{ t.no_gpx | escape }}"
+  data-label-count="{{ t.map_showing_count | escape }}"
+  data-label-empty="{{ t.map_no_results | escape }}"
+  data-label-osm="{{ t.map_layer_osm | escape }}"
+  data-label-topo="{{ t.map_layer_topo | escape }}">
+
+  <div class="filter-bar map-filters" role="region" aria-label="{{ t.map_title }}">
+    <div class="filter-field">
+      <label for="map-filter-type">{{ t.map_filter_type }}</label>
+      <select id="map-filter-type" data-map-filter="type">
+        <option value="all">{{ t.map_type_all }}</option>
+        <option value="destination">{{ t.map_type_destinations }}</option>
+        <option value="route">{{ t.map_type_routes }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-continent">{{ t.filter_continent }}</label>
+      <select id="map-filter-continent" data-map-filter="continent">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cont in continents %}
+          <option value="{{ cont.id }}">{{ cont.label[current_lang] | default: cont.label.en }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-classification">{{ t.filter_classification }}</label>
+      <select id="map-filter-classification" data-map-filter="classification">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cls in classifications %}
+          <option value="{{ cls.id }}">{{ cls.label[current_lang] | default: cls.label.en }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-country">{{ t.filter_country }}</label>
+      <select id="map-filter-country" data-map-filter="country">
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-range">{{ t.map_filter_range }}</label>
+      <select id="map-filter-range" data-map-filter="range">
+        <option value="all">{{ t.filter_all }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-difficulty">{{ t.filter_difficulty }}</label>
+      <select id="map-filter-difficulty" data-map-filter="difficulty">
+        <option value="all">{{ t.filter_all }}</option>
+        <option value="beginner">{{ t.meta_difficulty_beginner }}</option>
+        <option value="intermediate">{{ t.meta_difficulty_intermediate }}</option>
+        <option value="intermediate-advanced">{{ t.meta_difficulty_intermediate_advanced }}</option>
+        <option value="advanced">{{ t.meta_difficulty_advanced }}</option>
+        <option value="extreme">{{ t.meta_difficulty_extreme }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field" style="flex: 1.5 1 200px;">
+      <label for="map-filter-query">{{ t.search }}</label>
+      <input id="map-filter-query" type="search" data-map-search placeholder="{{ t.filter_search | escape }}">
+    </div>
+
+    <div class="map-filter-actions">
+      <label class="form-checkbox map-gpx-toggle">
+        <input type="checkbox" data-map-gpx-only>
+        <span>{{ t.map_filter_gpx_only }}</span>
+      </label>
+      <button type="button" class="btn btn--outline btn--sm" data-map-fit>{{ t.map_fit_bounds }}</button>
+      <button type="button" class="btn btn--outline btn--sm" data-map-reset>{{ t.reset_filters }}</button>
+    </div>
+  </div>
+
+  <div class="map-toolbar">
+    <div class="map-legend" aria-label="{{ t.map_filter_type }}">
+      <span class="map-legend__item"><span class="map-dot map-dot--destination" aria-hidden="true"></span> {{ t.map_legend_destination }}</span>
+      <span class="map-legend__item"><span class="map-dot map-dot--route" aria-hidden="true"></span> {{ t.map_legend_route }}</span>
+    </div>
+    <div class="map-toolbar__right">
+      <span class="map-status" data-map-status aria-live="polite"></span>
+      <div class="map-baselayer-group" role="group" aria-label="{{ t.map_filter_type }}">
+        <button type="button" class="filter-pill" data-map-baselayer="osm" aria-pressed="true">{{ t.map_layer_osm }}</button>
+        <button type="button" class="filter-pill" data-map-baselayer="topo" aria-pressed="false">{{ t.map_layer_topo }}</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="map-workspace">
+    <div class="map-canvas-wrap">
+      <div id="skimo-global-map" class="map-canvas" data-map-canvas role="region" aria-label="{{ t.map_title }}"></div>
+      <noscript>
+        <div class="callout" style="margin: 1rem;">
+          <p>{{ t.map_no_js_notice }}</p>
+        </div>
+      </noscript>
+      <p class="map-attribution-bar">{{ t.map_attribution_note }}</p>
+    </div>
+
+    <aside class="map-sidebar" aria-label="{{ t.map_title }}">
+      <div class="map-list" data-map-list>
+        {% comment %} Server-rendered fallback cards for instant paint & no-JS accessibility {% endcomment %}
+        {% for d in map_dests %}
+          {% if d.latitude and d.longitude %}
+          {% assign cls_obj = classifications | where: "id", d.classification | first %}
+          <article class="map-list-item">
+            <div class="card__meta">
+              <span class="badge">{{ t.map_legend_destination }}</span>
+              {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
+              <span>{{ d.country }}</span>
+            </div>
+            <h3><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
+            <p class="map-list-item__meta">{{ d.range }} &middot; {{ d.elevation }}</p>
+            <p class="map-list-item__coords tabular">{% include format-coords.html lat=d.latitude lng=d.longitude %}</p>
+          </article>
+          {% endif %}
+        {% endfor %}
+        {% for r in map_routes %}
+          {% if r.latitude and r.longitude %}
+          <article class="map-list-item">
+            <div class="card__meta">
+              <span class="badge badge--orange">{{ t.map_legend_route }}</span>
+              <span>{{ r.country }}</span>
+            </div>
+            <h3><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
+            <p class="map-list-item__meta">{{ r.range }} &middot; {{ r.difficulty }}</p>
+            <p class="map-list-item__coords tabular">{% include format-coords.html lat=r.latitude lng=r.longitude %}</p>
+          </article>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </aside>
+  </div>
+</section>

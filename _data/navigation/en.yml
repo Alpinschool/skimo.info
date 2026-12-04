@@ -14,6 +14,9 @@ primary:
   - title: Destinations
     url: /en/destinations/
     section: destinations
+  - title: Beyond the Peaks
+    url: /en/beyond-the-peaks/
+    section: discovery-engine
   - title: Routes
     url: /en/routes/
     section: routes
@@ -22,9 +25,15 @@ primary:
     section: blog
 
 secondary:
+  - title: The Wider Alpine World
+    url: /en/alpine-world/
+    section: alpine-world
   - title: Where Disciplines Meet
     url: /en/where-disciplines-meet/
-    section: discover
+    section: where-disciplines-meet
+  - title: Interactive Map
+    url: /en/map/
+    section: map
   - title: Training
     url: /en/training/
     section: training
@@ -43,6 +52,12 @@ secondary:
   - title: Glossary
     url: /en/glossary/
     section: glossary
+  - title: Community
+    url: /en/community/
+    section: community
+  - title: Newsletter
+    url: /en/newsletter/
+    section: newsletter
 
 footer:
   knowledge:
@@ -50,8 +65,6 @@ footer:
     links:
       - title: Discover SkiMo
         url: /en/discover/
-      - title: Where Disciplines Meet
-        url: /en/where-disciplines-meet/
       - title: Learning Center
         url: /en/learn/
       - title: Mountain Safety
@@ -62,9 +75,17 @@ footer:
         url: /en/training/
       - title: Science & Research
         url: /en/research/
+      - title: The Wider Alpine World
+        url: /en/alpine-world/
+      - title: Where Disciplines Meet
+        url: /en/where-disciplines-meet/
   explore:
     heading: Explore
     links:
+      - title: Discover Beyond the Famous Peaks
+        url: /en/beyond-the-peaks/
+      - title: Interactive Map
+        url: /en/map/
       - title: Destinations
         url: /en/destinations/
       - title: Route Database
@@ -77,6 +98,8 @@ footer:
         url: /en/media/
       - title: Technical Glossary
         url: /en/glossary/
+      - title: Community & Resources
+        url: /en/community/
   editorial:
     heading: Journal & Search
     links:
@@ -92,6 +115,8 @@ footer:
         url: /en/blog/archive/
       - title: Search SKIMO
         url: /en/search/
+      - title: Newsletter (EN)
+        url: /en/newsletter/
       - title: Atom Feed (EN)
         url: /en/blog/feed.xml
   governance:

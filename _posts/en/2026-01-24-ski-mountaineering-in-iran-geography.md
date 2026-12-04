@@ -1,7 +1,10 @@
 ---
+content_id: article-en-ski-mountaineering-in-iran-geography
 lang: en
+content_type: article
+status: published
 translation_id: article-iran-skimo-geography
-title: "Ski Mountaineering in Iran: A Geographic Overview"
+title: 'Ski Mountaineering in Iran: A Geographic Overview'
 subtitle: Continental snowpacks, 4,000 m to 5,600 m relief across the Alborz and Zagros ranges, and logistical realities for international ski mountaineers.
 description: Objective geographic overview of ski mountaineering in Iran—covering the Alborz (Damavand, Alam-Kuh) and Zagros (Zard-Kuh, Dena) ranges, seasonality, and safety logistics.
 date: 2026-01-24
@@ -10,17 +13,17 @@ author: alpine-geography-desk
 reviewer: safety-review-desk
 category: destinations
 tags:
-  - iran
-  - alborz
-  - zagros
-  - damavand
-  - high-altitude
+- iran
+- alborz
+- zagros
+- damavand
+- high-altitude
 hero_image_id: damavand-winter-cone
-direct_answer: "Iran offers extensive high-altitude ski mountaineering across two principal mountain chains—the Alborz in the north (including Mount Damavand above 5,600 m and Alam-Kuh at ~4,850 m) and the Zagros in the west and southwest (including Zard-Kuh and the Dena massif)—characterized by spring firn seasons, continental snowpacks, and remote rescue logistics."
+direct_answer: Iran offers extensive high-altitude ski mountaineering across two principal mountain chains—the Alborz in the north (including Mount Damavand above 5,600 m and Alam-Kuh at ~4,850 m) and the Zagros in the west and southwest (including Zard-Kuh and the Dena massif)—characterized by spring firn seasons, continental snowpacks, and remote rescue logistics.
 references:
-  - title: "SKIMO Destinations Directory"
-    url: "https://skimo.info/en/destinations/"
-    note: "Structured regional profiles for Damavand, Alam-Kuh, Zard-Kuh, and Dena."
+- title: SKIMO Destinations Directory
+  url: https://skimo.info/en/destinations/
+  note: Structured regional profiles for Damavand, Alam-Kuh, Zard-Kuh, and Dena.
 ---
 
 Beyond the European Alps and Scandinavia, Iran's two dominant mountain chains—the **Alborz** bordering the Caspian Sea and the **Zagros** stretching across western and southwestern Iran—hold vast high-altitude terrain suitable for spring ski mountaineering.

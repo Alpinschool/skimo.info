@@ -1,24 +1,31 @@
 ---
+content_id: article-fr-disciplines-ski-alpinisme-competition
 lang: fr
+content_type: article
+status: published
 translation_id: article-disciplines
 title: Les disciplines du ski-alpinisme de compétition
 subtitle: Du Sprint olympique et du Relais mixte aux courses Vertical, Individuelle et grandes classiques alpines par équipes.
-description: "Présentation complète des formats de compétition en ski-alpinisme : Sprint, Relais mixte, Vertical, Individuel et courses par équipes historiques."
+description: 'Présentation complète des formats de compétition en ski-alpinisme : Sprint, Relais mixte, Vertical, Individuel et courses par équipes historiques.'
 date: 2026-02-04
 last_modified_at: 2026-03-11
 author: skimo-editorial
 category: competitions
 tags:
-  - competitions
-  - disciplines
-  - sprint
-  - vertical
-  - jeux-olympiques
-direct_answer: "Le ski-alpinisme de compétition s'articule autour de cinq grands formats codifiés — Sprint, Relais mixte, Vertical, Individuel et courses par équipes — aux côtés des pratiques non compétitives de haute montagne, raids et pente raide."
+- competitions
+- disciplines
+- sprint
+- vertical
+- jeux-olympiques
+direct_answer: Le ski-alpinisme de compétition s'articule autour de cinq grands formats codifiés — Sprint, Relais mixte, Vertical, Individuel et courses par équipes — aux côtés des pratiques non compétitives de haute montagne, raids et pente raide.
+related_ids:
+- event-fr-milano-cortina-2026-debut-olympique
+- event-fr-pierra-menta
+- article-fr-quest-ce-que-le-ski-alpinisme
 references:
-  - title: "Rubrique Compétitions SKIMO"
-    url: "https://skimo.info/fr/competitions/"
-    note: "Présentation indépendante des formats internationaux et de Milano Cortina 2026."
+- title: Rubrique Compétitions SKIMO
+  url: https://skimo.info/fr/competitions/
+  note: Présentation indépendante des formats internationaux et de Milano Cortina 2026.
 ---
 
 L'appellation « SkiMo » couvre aujourd'hui aussi bien un sprint explosif de trois minutes sur piste balisée qu'un raid glaciaire de plusieurs jours. Distinguer chaque discipline clarifie les règles, l'équipement et la préparation physique.

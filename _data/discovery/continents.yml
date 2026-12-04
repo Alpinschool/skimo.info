@@ -1,0 +1,81 @@
+# Expandable Global Geographic Framework for SKIMO
+
+- id: europe
+  label:
+    en: Europe
+    de: Europa
+    fr: Europe
+  ranges_summary:
+    en: European Alps, Dolomites, Pyrenees, Scandinavian Mountains, Julian Alps, Balkans, Carpathians
+    de: Alpen, Dolomiten, Pyrenäen, Skanden, Julische Alpen, Balkan, Karpaten
+    fr: Alpes, Dolomites, Pyrénées, Alpes scandinaves, Alpes juliennes, Balkans, Carpates
+
+- id: caucasus-west-asia
+  label:
+    en: Caucasus & West Asia
+    de: Kaukasus & Westasien
+    fr: Caucase & Asie occidentale
+  ranges_summary:
+    en: Greater & Lesser Caucasus, Pontic & Taurus Mountains, Alborz, Zagros, Armenian Highlands
+    de: Großer & Kleiner Kaukasus, Pontisches Gebirge, Taurus, Alborz, Zagros, Armenisches Hochland
+    fr: Grand & Petit Caucase, Alpes pontiques, Taurus, Elbourz, Zagros, Hauts plateaux arméniens
+
+- id: central-south-asia
+  label:
+    en: Central & South Asia
+    de: Zentral- & Südasien
+    fr: Asie centrale & du Sud
+  ranges_summary:
+    en: Tian Shan, Pamir, Altai, Himalaya, Karakoram, Hindu Kush
+    de: Tienschan, Pamir, Altai, Himalaya, Karakorum, Hindukusch
+    fr: Tian Shan, Pamir, Altaï, Himalaya, Karakoram, Hindou Kouch
+
+- id: east-asia
+  label:
+    en: East Asia
+    de: Ostasien
+    fr: Asie de l'Est
+  ranges_summary:
+    en: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Japanese Alps (Hida, Kiso, Akaishi), Tohoku volcanoes
+    de: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Japanische Alpen (Hida, Kiso, Akaishi), Tohoku-Vulkane
+    fr: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Alpes japonaises (Hida, Kiso, Akaishi), volcans du Tohoku
+
+- id: north-america
+  label:
+    en: North America
+    de: Nordamerika
+    fr: Amérique du Nord
+  ranges_summary:
+    en: Columbia & Selkirk Mountains, Canadian & American Rockies, Coast Mountains, Cascades, Sierra Nevada, Alaska Range
+    de: Columbia- & Selkirk-Gebirge, Rocky Mountains, Coast Mountains, Kaskadenkette, Sierra Nevada, Alaskakette
+    fr: Chaînes Columbia et Selkirk, Rocheuses, chaîne Côtière, Cascades, Sierra Nevada, chaîne d'Alaska
+
+- id: south-america
+  label:
+    en: South America
+    de: Südamerika
+    fr: Amérique du Sud
+  ranges_summary:
+    en: Patagonian Andes, Central Andes, Southern Andes, Cordillera Blanca & Real
+    de: Patagonische Anden, Zentralanden, Südanden, Cordillera Blanca & Real
+    fr: Andes de Patagonie, Andes centrales, Andes australes, Cordillères Blanche et Royale
+
+- id: africa
+  label:
+    en: Africa
+    de: Afrika
+    fr: Afrique
+  ranges_summary:
+    en: High Atlas (Morocco) and seasonal high-altitude massifs under verification
+    de: Hoher Atlas (Marokko) sowie saisonale Hochgebirgsräume in Prüfung
+    fr: Haut Atlas (Maroc) et massifs d'altitude saisonniers en cours d'évaluation
+
+- id: oceania
+  label:
+    en: Oceania
+    de: Ozeanien
+    fr: Océanie
+  ranges_summary:
+    en: Southern Alps of New Zealand (Kā Tiritiri o te Moana) and Australian Alps
+    de: Neuseeländische Alpen (Southern Alps) und Australische Alpen
+    fr: Alpes du Sud (Nouvelle-Zélande) et Alpes australiennes

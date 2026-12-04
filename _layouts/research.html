@@ -4,17 +4,21 @@ layout: default
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign author_id = page.author | default: "science-desk" %}
-{% assign mod_date = page.updated | default: page.last_modified_at %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.research_field | default: page.topic_label | default: t.section_research }}</p>
+      <p class="eyebrow">{{ page.topic_label | default: page.research_field | default: t.section_research }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       <div class="page-header__meta">
+        {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
         {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         <span>{% include reading-time.html content=content lang=current_lang %}</span>
+        {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
       </div>
       {% include translation-bar.html %}
     </div>
@@ -54,3 +58,7 @@ layout: default
     </aside>
   </div>
 </article>
+
+<div class="wrap">
+  {% include related-content.html %}
+</div>

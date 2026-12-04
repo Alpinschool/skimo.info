@@ -92,7 +92,7 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: All
-filter_continent: Continent
+filter_continent: Continent / Region
 filter_country: Country / Region
 filter_classification: Classification
 filter_difficulty: Character / Difficulty
@@ -111,7 +111,7 @@ discover_beyond_eyebrow: Discover Beyond the Famous Peaks
 discover_beyond_heading: Emerging, Regional & Lesser-Known Mountain Regions
 discover_beyond_lede: Balanced international destination profiles extending beyond classic alpine hubs into emerging, regional, and under-documented ranges worldwide.
 where_disciplines_meet: Where Disciplines Meet
-where_disciplines_meet_lede: How ski mountaineering connects organically with alpine climbing, glacier travel, mixed terrain, winter ridges, and mountain safety.
+where_disciplines_meet_lede: Real mountain objectives frequently cross disciplinary boundaries between approach, technical ascent, summit ridge, and descent. Below we document which discipline governs each stage.
 discipline_cat_backcountry: Core Backcountry SkiMo
 discipline_cat_competition: Competitive SkiMo
 discipline_cat_closely_related: Closely Related Alpine & Winter
@@ -121,7 +121,7 @@ discipline_cat_wider_related: Wider Mountain Disciplines
 dest_elevation: Elevation
 dest_season: Typical Season
 dest_difficulty: Character
-dest_huts: Huts & Refuges
+dest_huts: Huts / Refuges
 dest_access: Access
 dest_classification: Classification
 dest_verification: Verification Status
@@ -195,3 +195,169 @@ months:
 # 404
 not_found_title: Page not found
 not_found_body: The requested address does not exist on skimo.info. Choose a language environment below or search the platform.
+
+# Interactive Global Map
+section_map: Interactive Map
+map_title: Global Destination & Route Map
+map_subtitle: Explore verified ski mountaineering destinations and historical route corridors across Alpine, Nordic, and Iranian mountain ranges.
+map_filter_type: Layer
+map_type_all: Destinations & Routes
+map_type_destinations: Destinations only
+map_type_routes: Routes only
+map_filter_range: Mountain Range
+map_filter_gpx_only: Verified GPX only
+map_fit_bounds: Fit visible markers
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Contours)
+map_legend_destination: Destination Region
+map_legend_route: Route Reference
+map_coordinates: Verified Coordinates (WGS84)
+map_coordinates_source: Coordinate Source
+map_view_on_map: View on interactive map
+map_open_detail: Open full profile
+map_showing_count: locations shown
+map_no_results: No destinations or routes match the selected filters.
+map_attribution_note: Map tiles by OpenStreetMap contributors (ODbL) and OpenTopoMap (CC-BY-SA). Interactive engine powered by Leaflet (BSD-2-Clause).
+map_no_js_notice: JavaScript is required for the interactive map canvas. All verified locations, coordinates, and detail links remain accessible in the directory below.
+map_minimap_heading: Geographic Location
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Newsletter
+newsletter_page_title: SKIMO Multilingual Editorial Dispatch
+newsletter_page_lede: Independent English, German, and French ski mountaineering dispatches with topic preferences, mandatory double opt-in, and GDPR-first privacy.
+newsletter_segment_badge: English Edition (EN)
+newsletter_name_label: First name (optional)
+newsletter_topics_heading: Topic preferences (optional)
+newsletter_topic_safety: Mountain Safety, Avalanche & Snow Science
+newsletter_topic_routes: Destinations, Mountain Ranges & Route Profiles
+newsletter_topic_equipment: Equipment Guides & Gear Principles
+newsletter_topic_training: Training, Physiology & Competitions
+newsletter_topic_journal: Editorial Journal Highlights
+newsletter_doi_title: Mandatory Double Opt-In
+newsletter_doi_body: After submitting, your email provider sends a confirmation link. You are only added to the English list once you explicitly confirm your address.
+newsletter_gdpr_consent: I consent to receiving the English-language SKIMO newsletter on my selected topics via double opt-in. I know I can withdraw consent or unsubscribe at any time.
+newsletter_unsubscribe_title: Unsubscribe & Preference Management
+newsletter_unsubscribe_body: Every dispatch includes a one-click unsubscribe link and preference controls. Because SKIMO stores zero subscriber data in static site files, unsubscribe requests are processed directly by the connected email service or via our editorial privacy contact.
+newsletter_unsubscribe_btn: Manage preferences / Unsubscribe
+newsletter_submitting: Submitting your request...
+newsletter_success_doi: Almost done — please check your inbox and click the confirmation link to complete double opt-in.
+newsletter_error_email: Please enter a valid email address.
+newsletter_error_consent: Please confirm GDPR consent before subscribing.
+newsletter_error_network: Subscription request could not be completed. Please try again later or contact the editorial desk.
+newsletter_privacy_link: Privacy & Cookie Policy
+
+# Advanced Content Discovery
+search_filter_lang: Language
+search_lang_current: English (current)
+search_lang_all: All languages (EN / DE / FR)
+search_lang_en: English (EN)
+search_lang_de: German (DE)
+search_lang_fr: French (FR)
+search_filter_type: Content Type
+search_filter_category: Category
+search_filter_tag: Tag
+search_filter_country: Country
+search_filter_range: Mountain Range
+search_filter_equipment: Equipment Type
+search_filter_difficulty: Difficulty
+search_sort_label: Sort by
+search_sort_relevance: Relevance
+search_sort_recent: Most recent
+search_sort_title: Title (A–Z)
+search_featured_heading: Editor-Selected Featured Content
+search_recent_heading: Recently Published & Updated
+search_active_filters: Active filters
+search_clear_all: Clear all filters
+search_type_trip_reports: Trip Reports
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Content ID
+meta_status: Status
+meta_status_published: Published
+meta_status_draft: Draft
+meta_status_review: In Review
+meta_status_archived: Archived
+meta_content_type: Content Type
+meta_difficulty_beginner: Beginner
+meta_difficulty_intermediate: Intermediate
+meta_difficulty_intermediate_advanced: Intermediate to Advanced
+meta_difficulty_advanced: Advanced
+meta_difficulty_extreme: Extreme
+
+# Community & Expansion Hub
+section_community: Community & Resources
+community_planned_badge: Planned Module
+community_active_badge: Active Workflow
+community_resources_heading: Printable & Downloadable Educational Resources
+community_checklist_btn: Print checklist
+community_contribute_heading: Contribute via Editorial Review
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Discover Beyond the Famous Peaks
+discovery_nav_title: Discover Beyond the Famous Peaks
+discovery_home_eyebrow: Global Ski Mountaineering Discovery Engine
+discovery_home_heading: Beyond the Famous Peaks — Discover Your Next Mountain Region
+discovery_home_title: Beyond the Famous Peaks — Discover Your Next Mountain Region
+discovery_home_lede: A curated, rotating selection spanning continents—connecting established alpine hubs with emerging, lesser-known, and remote mountain ranges worldwide.
+discovery_home_cta: Explore Beyond the Famous Peaks
+discovery_explore_cta: Explore Beyond the Famous Peaks
+discovery_all_destinations_cta: Browse Global Destination Directory
+discovery_filter_continent: Continent / Region
+discovery_filter_classification: Classification
+discovery_filter_season: Snow Season
+discovery_filter_has_routes: Documented routes on SKIMO
+filter_routes_available: Documented Routes
+filter_routes_yes: Has documented routes
+discovery_classification_note: Classification reflects international recognition and documentation status—not technical difficulty or avalanche safety.
+discovery_categories_heading: Editorial Discovery Categories
+discovery_continents_heading: Explore by Continent & Mountain Region
+discovery_classifications_heading: Destination Classification System
+discovery_backlog_heading: Active Research Backlog (Under Verification)
+discovery_backlog_notice: Regions listed below are internal editorial research candidates under investigation. They are not confirmed destinations until local sources, snow characteristics, and safety context are verified.
+discovery_pipeline_heading: 8-Stage Editorial Discovery Pipeline
+dest_local_name: Local / Alternative Name
+dest_continent: Continent / Region
+dest_last_verified: Last Verified
+dest_terrain: Terrain Characteristics
+dest_transport: Transportation
+dest_accommodation: Accommodation & Guiding
+dest_organizations: Local Organizations
+dest_local_orgs: Local Organizations
+dest_environment: Environmental Considerations
+dest_safety: Safety Considerations
+dest_avalanche_resources: Weather & Avalanche Resources
+dest_weather_avalanche: Weather & Avalanche Resources
+dest_references: References & Sources
+dest_known_routes: Documented Routes in This Region
+dest_similar_heading: Contextual Destination Recommendations
+dest_recommendations: Contextual Destination Recommendations
+dest_similar_lede: Explore comparable terrain, neighboring mountain ranges, and alternative ski mountaineering regions worldwide.
+dest_status_verified: Verified Editorial Profile
+dest_status_partial: Partially Verified — Further Research Ongoing
+dest_not_verified_short: Not yet independently verified
+discovery_hero_stat_continents: 6 Continents Covered
+discovery_hero_stat_languages: 3 Independent Editions
+discovery_hero_stat_neutral: Globally Neutral · Evidence-Based
+
+# Expanded Editorial Scope: The Wider Alpine World
+section_alpine_world: The Wider Alpine World
+alpine_world_eyebrow: Expanded Editorial Scope · SkiMo at the Center
+alpine_world_home_title: The Wider Alpine World — Where Ski Mountaineering Meets Alpinism
+alpine_world_home_lede: Ski Mountaineering remains SKIMO's primary focus. Alongside it, we document the closely related alpine, glacial, winter, ice, and mixed disciplines that intersect with SkiMo in high-mountain environments—keeping every discipline clearly distinct.
+alpine_world_home_cta: Explore The Wider Alpine World
+alpine_world_principle_title: Editorial Principle — Clear Boundaries, Connected Knowledge
+alpine_world_principle_body: SKIMO does not redefine alpine climbing, mixed climbing, or ice climbing as Ski Mountaineering. Each discipline keeps its own standards, equipment certifications, and route labels while we explain where skills, terrain, and safety frameworks genuinely meet.
+where_disciplines_meet_heading: Where Disciplines Meet
+alpine_tiers_heading: Discipline Architecture Around Ski Mountaineering
+alpine_equip_matrix_heading: Cross-Disciplinary Equipment Overlap & Non-Interchangeability
+alpine_equip_overlap_col: Where Gear Overlaps
+alpine_equip_boundary_col: Where Gear Is NOT Interchangeable
+alpine_equip_family_col: Equipment Family
+alpine_safety_framework_heading: Shared Safety & Knowledge Framework
+alpine_safety_framework_note: Educational articles on SKIMO provide evidence-based conceptual reference only. They never substitute for certified field training (IFMGA/UIAGM, national alpine clubs) or real-time local avalanche and weather forecasts.
+alpine_tagged_content_heading: Interdisciplinary Guides, Equipment & Routes
+route_activity_label: Primary Activity
+filter_activity: Activity / Discipline
+dest_alpine_activities: Mountain Activities Beyond Ski Mountaineering
+dest_alpine_activities_note: Activities documented below are kept distinct from Ski Mountaineering routes; a climbing or glacier route in a ski region is never mislabeled as SkiMo.
+related_disciplines_label: Connected Disciplines

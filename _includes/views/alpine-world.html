@@ -1,0 +1,148 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign aw = site.data.disciplines.alpine_world %}
+{% assign lang_guides = site.guides | where: "lang", current_lang %}
+{% assign lang_equip = site.equipment | where: "lang", current_lang %}
+{% assign lang_routes = site.routes | where: "lang", current_lang %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign all_tagged = lang_guides | concat: lang_equip | concat: lang_routes | concat: lang_posts %}
+
+<div class="callout callout--answer" style="margin-top:0;">
+  <p class="callout__title">{{ t.alpine_world_principle_title }}</p>
+  <p>{{ t.alpine_world_principle_body }}</p>
+</div>
+
+<section class="section" style="padding-top:1.25rem;" aria-labelledby="where-disciplines-meet">
+  <p class="eyebrow">{{ t.alpine_world_eyebrow }}</p>
+  <h2 id="where-disciplines-meet">{{ t.where_disciplines_meet_heading }}</h2>
+  <p style="max-width:74ch;color:var(--ink-soft);margin-bottom:1.25rem;">{{ t.where_disciplines_meet_lede }}</p>
+
+  <div class="grid grid--2">
+    {% for item in aw.where_disciplines_meet %}
+    <article class="card">
+      <div class="card__body">
+        <div class="card__meta">
+          {% for did in item.disciplines %}
+            {% assign dobj = aw.disciplines | where: "id", did | first %}
+            {% if dobj %}<span class="badge {{ dobj.badge_style }}">{{ dobj.name[current_lang] | default: dobj.name.en }}</span>{% endif %}
+          {% endfor %}
+        </div>
+        <h3 class="card__title">{{ item.title[current_lang] | default: item.title.en }}</h3>
+        <p class="card__excerpt">{{ item.stages[current_lang] | default: item.stages.en }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tiers-heading">
+  <h2 id="alpine-tiers-heading">{{ t.alpine_tiers_heading }}</h2>
+
+  <div data-filter-root>
+    <div class="filter-pills" role="group" aria-label="{{ t.alpine_tiers_heading }}" style="margin-bottom:1.25rem;">
+      <button type="button" class="filter-pill" data-filter-pill-key="tier" data-filter-pill-value="all" aria-pressed="true">{{ t.filter_all }}</button>
+      {% for tier in aw.tiers %}
+        <button type="button" class="filter-pill" data-filter-pill-key="tier" data-filter-pill-value="{{ tier.id }}" aria-pressed="false">{{ tier.label[current_lang] | default: tier.label.en }}</button>
+      {% endfor %}
+    </div>
+
+    <div class="grid grid--3">
+      {% for disc in aw.disciplines %}
+        {% assign tier_obj = aw.tiers | where: "id", disc.tier | first %}
+        <article class="card" id="disc-{{ disc.id }}" data-filter-item data-tier="{{ disc.tier }}">
+          <div class="card__body">
+            <div class="card__meta">
+              <span class="badge {{ disc.badge_style }}">{{ tier_obj.label[current_lang] | default: disc.tier }}</span>
+            </div>
+            <h3 class="card__title">{{ disc.name[current_lang] | default: disc.name.en }}</h3>
+            <p class="card__excerpt">{{ disc.summary[current_lang] | default: disc.summary.en }}</p>
+            <div class="card__footer">
+              <a href="{{ '/' | append: current_lang | append: '/search/?q=' | append: disc.name[current_lang] | uri_escape | relative_url }}">{{ t.search }} &rarr;</a>
+            </div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-equip-matrix">
+  <h2 id="alpine-equip-matrix">{{ t.alpine_equip_matrix_heading }}</h2>
+  <div class="table-wrap" style="margin-top:0.85rem;">
+    <table>
+      <thead>
+        <tr>
+          <th>{{ t.alpine_equip_family_col }}</th>
+          <th>{{ t.alpine_equip_overlap_col }}</th>
+          <th>{{ t.alpine_equip_boundary_col }}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for row in aw.equipment_overlap %}
+        <tr>
+          <td><strong>{{ row.item[current_lang] | default: row.item.en }}</strong></td>
+          <td>{{ row.overlap[current_lang] | default: row.overlap.en }}</td>
+          <td>{{ row.boundary[current_lang] | default: row.boundary.en }}</td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-safety-framework">
+  <h2 id="alpine-safety-framework">{{ t.alpine_safety_framework_heading }}</h2>
+  <div class="callout callout--safety" style="margin-top:0.5rem;">
+    <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+    <p>{{ t.alpine_safety_framework_note }}</p>
+  </div>
+
+  <div class="grid grid--2" style="margin-top:1rem;">
+    {% for pillar in aw.shared_safety_pillars %}
+    {% assign p_path = pillar.link_paths[current_lang] | default: pillar.link_path %}
+    <article class="card">
+      <div class="card__body">
+        <h3 class="card__title"><a href="{{ '/' | append: current_lang | append: p_path | relative_url }}">{{ pillar.title[current_lang] | default: pillar.title.en }}</a></h3>
+        <p class="card__excerpt">{{ pillar.summary[current_lang] | default: pillar.summary.en }}</p>
+        <div class="card__footer">
+          <a href="{{ '/' | append: current_lang | append: p_path | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tagged-content">
+  <h2 id="alpine-tagged-content">{{ t.alpine_tagged_content_heading }}</h2>
+  <div class="grid grid--3">
+    {% for doc in all_tagged %}
+      {% if doc.interdisciplinary == true or doc.primary_activity == "mixed-climbing" or doc.primary_activity == "alpine-mountaineering" %}
+      <article class="card">
+        <div class="card__body">
+          <div class="card__meta">
+            <span class="badge">{{ doc.content_type | default: doc.collection }}</span>
+            {% if doc.primary_activity %}
+              {% assign pact = aw.disciplines | where: "id", doc.primary_activity | first %}
+              {% if pact %}<span class="badge {{ pact.badge_style }}">{{ pact.name[current_lang] | default: pact.name.en }}</span>{% endif %}
+            {% endif %}
+          </div>
+          <h3 class="card__title"><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></h3>
+          <p class="card__excerpt">{{ doc.summary | default: doc.lede | default: doc.description | strip_html | truncate: 135 }}</p>
+          <div class="card__footer">
+            <a href="{{ doc.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+          </div>
+        </div>
+      </article>
+      {% endif %}
+    {% endfor %}
+  </div>
+</section>

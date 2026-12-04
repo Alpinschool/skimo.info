@@ -4,21 +4,22 @@ lang: en
 is_home: true
 translation_id: home
 title: SKIMO
-eyebrow: International Ski Mountaineering & Alpine Winter Reference · English Edition
-hero_title: Ski Mountaineering — Knowledge, Safety &amp; Alpine Winter Science
+eyebrow: International Ski Mountaineering Platform · English Edition
+hero_title: Discover the World of Ski Mountaineering
 hero_lede: >-
-  An independent international platform with Ski Mountaineering at its core,
-  embracing the wider world of alpine and winter mountain disciplines: structured
-  education, avalanche and glacier safety, equipment engineering, balanced global
-  mountain destinations, route records, sports science, and an English editorial journal.
-cta_primary: Discover SkiMo
+  Discover the world of Ski Mountaineering. Explore iconic alpine destinations,
+  hidden mountain regions, routes, equipment, techniques, safety, science, and
+  the international SkiMo community.
+cta_primary: Beyond the Famous Peaks
+cta_primary_url: /en/beyond-the-peaks/
 cta_secondary: Mountain Safety
 hero_image: alpine-skimo-hero
-destinations_heading: Discover Beyond the Famous Peaks
+destinations_heading: Featured Mountain Destinations
 permalink: /en/
 description: >-
-  SKIMO English edition: independent ski mountaineering and alpine winter knowledge,
-  learning center, mountain safety, equipment, global destinations, routes, research, and journal.
+  Discover the world of Ski Mountaineering on SKIMO: established and hidden
+  mountain destinations across six continents, routes, safety, equipment,
+  sports science, and an independent English journal.
 ---
 
 <section aria-labelledby="pillars-heading">
@@ -27,10 +28,10 @@ description: >-
   <div class="grid grid--3">
     <article class="card">
       <div class="card__body">
-        <p class="eyebrow">Education &amp; Progression</p>
-        <h3 class="card__title"><a href="{{ '/en/learn/' | relative_url }}">Learning Center</a></h3>
-        <p class="card__excerpt">Structured progression from first skin track and kick turns to alpine transitions, glacier movement, navigation, and technical ski mountaineering.</p>
-        <div class="card__footer"><a href="{{ '/en/learn/' | relative_url }}">Enter Learning Center &rarr;</a></div>
+        <p class="eyebrow">Global Discovery Engine</p>
+        <h3 class="card__title"><a href="{{ '/en/beyond-the-peaks/' | relative_url }}">Discover Beyond the Famous Peaks</a></h3>
+        <p class="card__excerpt">Systematic global discovery connecting iconic alpine hubs with emerging, lesser-known, and remote ski mountaineering regions across six continents.</p>
+        <div class="card__footer"><a href="{{ '/en/beyond-the-peaks/' | relative_url }}">Explore Discovery Engine &rarr;</a></div>
       </div>
     </article>
 
@@ -38,26 +39,26 @@ description: >-
       <div class="card__body">
         <p class="eyebrow">Evidence-Based Safety</p>
         <h3 class="card__title"><a href="{{ '/en/safety/' | relative_url }}">Mountain Safety</a></h3>
-        <p class="card__excerpt">Avalanche terrain recognition, snowpack stratification, EAWS danger scales, glacier travel, companion rescue, and alpine risk decisions.</p>
+        <p class="card__excerpt">Avalanche terrain recognition, snowpack stratification, EAWS danger scales, glacier travel, companion rescue, and structured risk decisions.</p>
         <div class="card__footer"><a href="{{ '/en/safety/' | relative_url }}">Mountain Safety &rarr;</a></div>
       </div>
     </article>
 
     <article class="card">
       <div class="card__body">
-        <p class="eyebrow">Technical Hardware</p>
-        <h3 class="card__title"><a href="{{ '/en/equipment/' | relative_url }}">Equipment Reference</a></h3>
-        <p class="card__excerpt">Objective analysis of touring skis, pin bindings, boots, climbing skins, rescue trios, and alpine winter hardware without fabricated ratings.</p>
-        <div class="card__footer"><a href="{{ '/en/equipment/' | relative_url }}">Equipment Reference &rarr;</a></div>
+        <p class="eyebrow">Education &amp; Hardware</p>
+        <h3 class="card__title"><a href="{{ '/en/learn/' | relative_url }}">Learning Center &amp; Equipment</a></h3>
+        <p class="card__excerpt">Structured progression from first skin track and kick turns to alpine transitions alongside objective touring hardware references.</p>
+        <div class="card__footer"><a href="{{ '/en/learn/' | relative_url }}">Learn</a><a href="{{ '/en/equipment/' | relative_url }}">Equipment &rarr;</a></div>
       </div>
     </article>
 
     <article class="card">
       <div class="card__body">
-        <p class="eyebrow">Global Mountain Geography</p>
-        <h3 class="card__title"><a href="{{ '/en/destinations/' | relative_url }}">Destinations &amp; Routes</a></h3>
-        <p class="card__excerpt">Balanced international destination profiles across six continents and historical route records strictly separated from live snow bulletins.</p>
-        <div class="card__footer"><a href="{{ '/en/destinations/' | relative_url }}">Destinations</a><a href="{{ '/en/routes/' | relative_url }}">Routes &rarr;</a></div>
+        <p class="eyebrow">Geographic Reference</p>
+        <h3 class="card__title"><a href="{{ '/en/map/' | relative_url }}">Global Map &amp; Route Database</a></h3>
+        <p class="card__excerpt">Interactive Leaflet map with verified WGS84 coordinates, classification filters, and historical route profiles separated from live snow bulletins.</p>
+        <div class="card__footer"><a href="{{ '/en/map/' | relative_url }}">Global Map</a><a href="{{ '/en/routes/' | relative_url }}">Routes &rarr;</a></div>
       </div>
     </article>
 
@@ -65,7 +66,7 @@ description: >-
       <div class="card__body">
         <p class="eyebrow">Science &amp; Performance</p>
         <h3 class="card__title"><a href="{{ '/en/research/' | relative_url }}">Science &amp; Training</a></h3>
-        <p class="card__excerpt">Snow metamorphism, mountain meteorology, aerobic endurance physiology, biomechanics, and structured uphill training principles.</p>
+        <p class="card__excerpt">Snow metamorphism, cryosphere monitoring, aerobic endurance physiology, uphill biomechanics, and structured training principles.</p>
         <div class="card__footer"><a href="{{ '/en/research/' | relative_url }}">Research</a><a href="{{ '/en/training/' | relative_url }}">Training &rarr;</a></div>
       </div>
     </article>

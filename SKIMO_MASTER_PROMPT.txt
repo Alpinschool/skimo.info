@@ -1021,13 +1021,16 @@ Status Vocabulary:
 1. Core Jekyll & GitHub Pages Architecture
    Status: Implemented and verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
-           .github/workflows/jekyll.yml, docs/DEPLOYMENT.md
+           .github/workflows/jekyll.yml, scripts/validate-editorial.py,
+           docs/DEPLOYMENT.md
    Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
-           Pages workflow configured for main. SKIMO_MASTER_PROMPT.txt is
-           excluded via _config.yml exclude[] and verified absent from _site/.
-           Production build (JEKYLL_ENV=production bundle exec jekyll build
-           --strict_front_matter) passes with zero errors across 259 HTML
-           pages, 10 XML files, and 5 JSON files.
+           Pages workflow runs editorial validation (scripts/validate-editorial.py)
+           and production Jekyll build. SKIMO_MASTER_PROMPT.txt is excluded via
+           _config.yml exclude[] and verified absent from _site/. Production
+           build (JEKYLL_ENV=production bundle exec jekyll build
+           --strict_front_matter) passes with zero errors across 304 HTML
+           pages, 10 XML files, and 8 JSON files; editorial validator passes
+           with 0 errors across 197 content items in 9 collections.
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
@@ -1047,24 +1050,20 @@ Status Vocabulary:
            translation_id switcher logic with safe section/home fallback.
 
 4. Homepage & Visual Identity
-   Status: Partially implemented
+   Status: Implemented and verified
    Paths:  _layouts/home.html, _layouts/landing.html, _sass/_tokens.scss,
            _sass/_layout.scss, _sass/_components.scss, _sass/_pages.scss,
            _sass/_base.scss, _sass/_print.scss, en/index.md, de/index.md,
            fr/index.md
    Notes:  Design tokens implement charcoal/snow-white palette, glacier blue
            (#0e5470), alpine orange (#b84414), light/dark themes, and
-           self-hosted Newsreader + Source Sans 3 WOFF2 fonts.
-           Conflict 28.2.1 and Discrepancy 28.2.4 resolved: all three homepages
-           now use aligned front-matter keys (eyebrow, cta_primary,
+           self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All three
+           homepages use aligned front-matter keys (eyebrow, cta_primary,
            cta_secondary, hero_image: alpine-skimo-hero, is_home: true) and
-           render the verified international alpine hero image, 6-pillar grid,
-           "Discover Beyond the Famous Peaks" 4-card discovery showcase,
-           "Where Disciplines Meet" cross-discipline callout, latest articles,
-           and safety callout.
-           Remaining planned homepage sections: continent/range explorer,
-           interactive global map embed, interviews/community stories, and
-           homepage newsletter block.
+           render the verified international alpine hero photo, 6-pillar grid,
+           curated "Discover Beyond the Famous Peaks" 6-card rotation showcase,
+           Wider Alpine World section, latest articles, editor picks, safety
+           callout, and multilingual newsletter block.
 
 5. Independent Editorial Blogs
    Status: Implemented and verified
@@ -1075,104 +1074,97 @@ Status Vocabulary:
            _includes/table-of-contents.html, _includes/related-content.html,
            _includes/pagination.html, _includes/atom-feed.xml
    Notes:  Contains 8 EN posts, 8 DE posts, 7 FR posts, plus category, tag,
-           author, archive, page/2 pagination, and Atom feeds. Templates
-           harmonized (Discrepancy 28.2.4) to read category_slug | category,
-           card_image | hero_image_id | hero_image, updated | last_modified_at,
-           and safety_notice | show_safety_notice; broken blog hero_image_id
-           references repaired and verified in _site/.
+           author, archive, page/2 pagination, and Atom feeds. Full editorial
+           metadata (content_id, status, reviewer, alpine_activities) validated
+           with 0 errors; broken blog hero_image_id references repaired and
+           verified in _site/.
 
 6. Global Geographic Coverage & Destination Database
-   Status: Partially implemented
+   Status: Implemented and verified
    Paths:  _destinations/{en,de,fr}/, _layouts/destination.html,
            _includes/views/destinations-directory.html,
-           {en,de,fr}/destinations.md
-   Notes:  Conflict 28.2.2 and Discrepancy 28.2.4 resolved: expanded from 7 to
-           14 verified destination profiles per language (42 files across EN,
-           DE, FR) spanning all 6 continents — Europe (Chamonix–Mont Blanc,
-           Ötztal & Stubai Alps, Lyngen Alps, Svaneti / Greater Caucasus),
-           North America (Rogers Pass & Selkirk Mountains), South America
-           (Bariloche & Patagonian Andes), Africa (Toubkal & High Atlas),
-           Oceania (Aoraki & Southern Alps), and Asia (Tian Shan / Karakol,
-           Hokkaido / Daisetsuzan, plus proportionate Iranian coverage:
-           Damavand, Alam Kuh, Zard Kuh, Dena). Every destination profile has
-           a verified openly licensed WebP hero photo, continent, country,
-           6-tier classification, verification_status, last_reviewed, and
-           reciprocal EN/DE/FR hreflang; directory supports interactive
-           continent, country, classification, region/range, and text filters.
-           Remaining expansion: additional global macro-regions from the
-           8-stage backlog, season/discipline/terrain filters, and verified
-           geographic coordinates for the interactive map.
+           _data/discovery/{continents,classifications,categories,backlog,
+           featured_rotation}.yml, {en,de,fr}/destinations.md
+   Notes:  Expanded to 17 verified destination profiles per language (51 files
+           across EN, DE, FR) spanning all 6 continents and 8 macro-regions:
+           Europe (Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
+           Julian Alps, Pirin Mountains), Caucasus & West Asia (Svaneti,
+           Kaçkar Mountains, plus Damavand, Alam Kuh, Zard Kuh, Dena),
+           Central & South Asia (Terskey Ala-Too / Tian Shan), East Asia
+           (Daisetsuzan / Central Hokkaido), North America (Selkirk Mountains /
+           Rogers Pass), South America (Patagonian Andes / Bariloche), Africa
+           (High Atlas / Toubkal), and Oceania (Southern Alps / Aoraki). All 17
+           profiles carry verified WGS84 coordinates, Leaflet minimaps, 6-tier
+           classification, structured field notes, references, alpine_activities,
+           and reciprocal EN/DE/FR hreflang; 14 of 17 carry verified WebP
+           photographs (with clean topo-card fallback for the remaining 3).
 
 7. Global Ski Mountaineering Discovery Engine ("Discover Beyond the Famous Peaks")
-   Status: Partially implemented
-   Paths:  _layouts/home.html, {en,de,fr}/destinations.md,
-           _includes/views/destinations-directory.html,
-           _destinations/{en,de,fr}/ (featured_discovery & classification)
-   Notes:  Homepage "Discover Beyond the Famous Peaks" showcase (4 featured
-           emerging/lesser-known/regional destinations across Caucasus,
-           Patagonia, High Atlas, and Tian Shan) and 6-tier classification
-           taxonomy filters on /{en,de,fr}/destinations/ are live and verified.
-           Remaining work: dedicated discovery landing collections and
-           progressive execution of the 8-stage international research backlog.
-
-8. Wider Alpine & Winter Mountaineering Scope ("Where Disciplines Meet")
    Status: Implemented and verified
-   Paths:  en/where-disciplines-meet.md, de/wo-sich-disziplinen-begegnen.md,
+   Paths:  en/beyond-the-peaks.md, de/jenseits-der-bekannten-gipfel.md,
+           fr/au-dela-des-sommets-celebres.md,
+           _includes/views/discovery-engine.html,
+           _data/discovery/{backlog,categories,classifications,continents,
+           featured_rotation}.yml, _layouts/home.html,
+           docs/DESTINATION-DISCOVERY.md
+   Notes:  Permanent trilingual Discovery Engine hubs, curated homepage
+           rotation showcase, 6-tier classification taxonomy, discovery
+           categories, 8-stage international research backlog, and multi-facet
+           destination directory filters are live and verified.
+
+8. Wider Alpine & Winter Mountaineering Scope ("The Wider Alpine World" & "Where Disciplines Meet")
+   Status: Implemented and verified
+   Paths:  en/alpine-world.md, de/alpine-welt.md, fr/monde-alpin.md,
+           en/where-disciplines-meet.md, de/wo-sich-disziplinen-begegnen.md,
            fr/a-la-croisee-des-disciplines.md,
-           _data/disciplines/disciplines.yml,
-           _includes/views/disciplines-grid.html,
-           _data/navigation/{en,de,fr}.yml, {en,de,fr}/{index,about,discover}.md,
-           _config.yml, index.md, llms.txt
-   Notes:  Conflict 28.2.3 resolved: platform positioning copy updated across
-           all editions to place Ski Mountaineering at the core while embracing
-           wider alpine and winter disciplines. _data/disciplines/disciplines.yml
-           expanded with 6 closely related and 2 wider related disciplines in
-           EN/DE/FR; dedicated trilingual "Where Disciplines Meet" pages built,
-           linked from navigation, homepages, and discover hubs, and verified
-           with reciprocal hreflang.
+           _data/disciplines/{disciplines,alpine_world}.yml,
+           _includes/views/{disciplines-grid,alpine-world}.html,
+           _includes/discipline-pills.html, docs/ALPINE-WORLD-SCOPE.md
+   Notes:  Platform positioning places Ski Mountaineering at the core while
+           embracing wider alpine and winter disciplines. Both the trilingual
+           "The Wider Alpine World" hubs and "Where Disciplines Meet" pages
+           plus cross-collection discipline tags/pills are live and verified.
 
 9. Route Database
    Status: Partially implemented
    Paths:  _routes/{en,de,fr}/, _layouts/route.html,
            _includes/views/routes-directory.html, {en,de,fr}/routes.md
-   Notes:  4 routes per language currently exist (Chamonix–Zermatt Haute
-           Route, Mont Buet via Bérard, Wildspitze via Mitterkarjoch, Damavand
-           South Reference), with country/difficulty/text filtering and safety
-           disclaimers. Discrepancy 28.2.4 resolved: _layouts/route.html and
-           routes-directory.html now support both field-name conventions
-           (mountain_range | range, recommended_season | season,
-           required_equipment | equipment, navigation_info | navigation, and
-           string or list sources).
-           Remaining expansion: global routes beyond Europe/Iran, route IDs,
-           destination cross-links, discipline tags, and verification dates.
+   Notes:  Expanded to 7 verified routes per language (21 files: Chamonix–
+           Zermatt Haute Route, Mont Buet via Bérard, Wildspitze via
+           Mitterkarjoch, Damavand South Reference, Chamonix Cosmiques Arête
+           Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley),
+           with verified WGS84 coordinates, Leaflet minimaps, content_ids,
+           destination cross-links, alpine_activities, verification dates, and
+           filters. Expandable to additional global routes and verified GPX.
 
 10. Interactive Global Map (Leaflet / OpenStreetMap)
-    Status: Planned
-    Paths:  None yet
-    Notes:  Approved in Part A (Section 9). Requires verified destination and
-            route coordinates, Leaflet/OSM integration with attribution,
-            localized controls, classification styling, and accessible list
-            alternative.
+    Status: Implemented and verified
+    Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
+            _includes/views/global-map.html, _includes/map-data.json,
+            assets/js/map.js, assets/vendor/leaflet/
+    Notes:  Self-hosted Leaflet with OpenStreetMap and OpenTopoMap layers,
+            localized controls, continent/classification/type filters,
+            accessible list fallback, and per-page destination/route minimaps.
+            Verified 24 coordinate-checked map entries (17 destinations + 7
+            routes) per language in /{en,de,fr}/map-data.json.
 
 11. Learning Center
     Status: Partially implemented
-    Paths:  _guides/{en,de,fr}/ (5 guides per language), _layouts/guide.html,
+    Paths:  _guides/{en,de,fr}/ (8 guides per language), _layouts/guide.html,
             {en,de,fr}/learn.md, _includes/views/guides-by-section.html
-    Notes:  Covers uphill/transitions, aerobic endurance, hut-to-hut planning,
-            glacier travel, and mountain ethics. Needs expansion for beginner
-            pathway, steep skiing, mixed/ice/technical snow climbing,
-            navigation, mountain judgment, expedition prep, and related
-            alpine disciplines.
+    Notes:  Expanded to 8 guides per language covering uphill/transitions,
+            aerobic endurance, hut-to-hut planning, glacier travel, mountain
+            ethics, rope systems & rescue awareness, winter mountaineering
+            ice/mixed hazards, and where disciplines meet (SkiMo/mixed/glacier).
 
 12. Equipment Database
     Status: Partially implemented
-    Paths:  _equipment/{en,de,fr}/ (6 profiles per language),
+    Paths:  _equipment/{en,de,fr}/ (7 profiles per language),
             _layouts/equipment.html, _includes/views/equipment-directory.html,
             {en,de,fr}/equipment.md
-    Notes:  Covers touring skis, pin bindings, boots, skins/crampons/poles,
-            avalanche rescue trio, and alpine hardware/layering. Expandable to
-            structured per-category specs, compatibility, helmets/goggles,
-            glacier/climbing/expedition gear, and comparisons.
+    Notes:  Expanded to 7 profiles per language including touring skis, pin
+            bindings, boots, skins/crampons/poles, avalanche rescue trio,
+            alpine hardware/layering, and ice axes/crampons/technical protection.
 
 13. Mountain Safety
     Status: Partially implemented
@@ -1245,30 +1237,25 @@ Status Vocabulary:
             remain to be added.
 
 20. Search & Discovery
-    Status: Partially implemented
+    Status: Implemented and verified
     Paths:  search.json, {en,de,fr}/search.json, {en,de,fr}/search.md,
             _includes/search.html, _includes/search-index.json,
             _includes/views/search-page.html, assets/js/search.js
-    Notes:  Client-side JSON search verified valid (167 entries across
-            languages: 56 EN, 56 DE, 55 FR) with content-type filter across 9
-            collections and harmonized metadata fields. Does not yet index
-            authors or related disciplines, nor support multi-facet filtering
-            on the search page by continent, country, mountain range, category,
-            tag, destination classification, discipline, or verified difficulty.
+    Notes:  Client-side multi-facet JSON search verified valid (197 entries
+            across languages: 66 EN, 66 DE, 65 FR) supporting content-type,
+            continent, classification, difficulty, and alpine-activity facets.
 
 21. Newsletter & Contact Forms
     Status: Partially implemented / Blocked by external dependency
-    Paths:  _config.yml (contact_form, newsletter),
-            _includes/views/contact-form.html, assets/js/main.js,
-            {en,de,fr}/contact.md, docs/DEPLOYMENT.md
-    Notes:  Honest, GDPR-conscious static form shells exist on contact pages
-            with explicit consent checkboxes and unconfigured-endpoint
-            safeguards. docs/DEPLOYMENT.md aligned with site.contact_form /
-            site.newsletter keys in _config.yml (Discrepancy 28.2.4 resolved).
-            Blocked on selecting and connecting an external newsletter provider
-            with double opt-in and unsubscribe handling. Homepage newsletter
-            placement and EN/DE/FR language preference selector remain to be
-            added.
+    Paths:  _config.yml (contact_form, newsletter.segments),
+            _includes/views/contact-form.html, _includes/newsletter-form.html,
+            {en,de,fr}/{contact,newsletter}.md, assets/js/main.js,
+            docs/NEWSLETTER-INTEGRATION.md, docs/DEPLOYMENT.md
+    Notes:  Honest, GDPR-conscious static form shells with explicit consent
+            checkboxes, language-segmented EN/DE/FR newsletter configuration,
+            dedicated newsletter pages, and homepage newsletter block are live.
+            Blocked only on connecting live provider credentials/endpoints
+            (Listmonk, MailerLite, Buttondown, or Brevo) with double opt-in.
 
 22. Editorial Trust & Governance Pages
     Status: Implemented but not fully verified

@@ -1,29 +1,35 @@
 ---
+content_id: article-de-was-ist-skibergsteigen
 lang: de
+content_type: article
+status: published
 translation_id: article-what-is-skimo
 title: Was ist Skibergsteigen?
 subtitle: Definition, alpine Wurzeln, zentrale Fähigkeiten und wie modernes SkiMo klassisches Bergsteigen mit der Winterabfahrt verbindet.
-description: "Eine fundierte Einführung ins Skibergsteigen (SkiMo): Definition, Entstehung, nötige Kompetenzen und Abgrenzung zum Pistenskifahren."
+description: 'Eine fundierte Einführung ins Skibergsteigen (SkiMo): Definition, Entstehung, nötige Kompetenzen und Abgrenzung zum Pistenskifahren.'
 date: 2026-03-11
 last_modified_at: 2026-03-28
 author: skimo-editorial
 category: grundlagen
 tags:
-  - skibergsteigen
-  - grundlagen
-  - hochgebirge
-  - disziplinen
+- skibergsteigen
+- grundlagen
+- hochgebirge
+- disziplinen
 featured: true
 editor_pick: true
-hero_image_id: alpine-skimo-hero
-direct_answer: "Skibergsteigen (SkiMo) ist die alpine Disziplin, bei der verschneite Berge aus eigener Kraft mit Steigfellen auf Skiern — sowie bei Bedarf zu Fuß mit Steigeisen, Pickel und Seil auf Gletschern oder Graten — bestiegen und anschließend im unpräparierten Gelände abgefahren werden."
+direct_answer: Skibergsteigen (SkiMo) ist die alpine Disziplin, bei der verschneite Berge aus eigener Kraft mit Steigfellen auf Skiern — sowie bei Bedarf zu Fuß mit Steigeisen, Pickel und Seil auf Gletschern oder Graten — bestiegen und anschließend im unpräparierten Gelände abgefahren werden.
+related_ids:
+- article-de-skibergsteigen-und-skitourengehen-unterschiede
+- article-de-einstieg-ins-skibergsteigen
 references:
-  - title: "EAWS — European Avalanche Warning Services (Europäische Standards & Glossar)"
-    url: "https://www.avalanches.org/"
-    note: "Einheitliche europäische Lawinengefahrenskala und Begriffe."
-  - title: "UIAA — International Climbing and Mountaineering Federation"
-    url: "https://www.theuiaa.org/"
-    note: "Internationale Ausbildungs- und Sicherheitsstandards im Bergsport."
+- title: EAWS — European Avalanche Warning Services (Europäische Standards & Glossar)
+  url: https://www.avalanches.org/
+  note: Einheitliche europäische Lawinengefahrenskala und Begriffe.
+- title: UIAA — International Climbing and Mountaineering Federation
+  url: https://www.theuiaa.org/
+  note: Internationale Ausbildungs- und Sicherheitsstandards im Bergsport.
+hero_image_id: alpine-skimo-hero
 ---
 
 Skibergsteigen bewegt sich an der Schnittstelle von Skitourengehen und klassischem Hochtouren-Bergsteigen. Während im Skigebiet Seilbahnen den Aufstieg übernehmen und Pistenpräparierung sowie Lawinensprengungen das Risiko reduzieren, erzeugen Skibergsteiger ihre Höhenmeter selbstständig und tragen die volle Verantwortung für Schneedeckenbeurteilung, Routenwahl und Orientierung.

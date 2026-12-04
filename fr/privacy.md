@@ -22,7 +22,11 @@ SKIMO (`https://skimo.info`) est un site statique conçu pour fonctionner sans c
 
 ## Formulaires de contact &amp; lettre d'information
 
-En l'absence de serveur de traitement actif au lancement, aucun formulaire de ce site ne collecte ni ne stocke silencieusement de données personnelles. Les courriels envoyés directement à la rédaction sont utilisés exclusivement pour répondre à votre demande ou corriger un contenu.
+En l'absence de serveur de traitement actif au lancement, aucun formulaire de ce site ne collecte, ne stocke ni ne transmet de données personnelles — et aucune adresse d'abonné n'est jamais enregistrée dans les fichiers statiques du dépôt ou le stockage du navigateur. Lorsqu'un prestataire d'envoi externe (par ex. Listmonk, MailerLite, Buttondown ou Brevo) est configuré dans `_config.yml`, les inscriptions s'effectuent par segment linguistique (`en`, `de`, `fr`) avec double opt-in obligatoire, préférences thématiques facultatives et désinscription en un clic. Les courriels envoyés directement à la rédaction sont utilisés exclusivement pour répondre à votre demande ou corriger un contenu.
+
+## Tuiles cartographiques (OpenStreetMap &amp; OpenTopoMap)
+
+Sur la [Carte interactive]({{ '/fr/map/' | relative_url }}) ainsi que sur les fiches de destinations et d'itinéraires, le moteur Leaflet hébergé localement charge des tuiles cartographiques auprès d'OpenStreetMap (`tile.openstreetmap.org`) ou d'OpenTopoMap (`opentopomap.org`). Comme pour toute requête d'image externe, votre navigateur transmet des données techniques standard (adresse IP, agent utilisateur) au serveur de tuiles selon sa propre politique de confidentialité. Aucun script externe CDN ni cookie de suivi n'est chargé par SKIMO.
 
 ## Hébergement statique &amp; journaux techniques
 

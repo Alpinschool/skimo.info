@@ -30,8 +30,8 @@
 
   <div class="grid grid--3">
     {% for item in items %}
-      {% assign eq_grp = item.equipment_group | default: item.category %}
-      {% assign eq_lbl = item.equipment_category | default: item.category_label | default: eq_grp %}
+    {% assign eq_grp = item.equipment_group | default: item.category %}
+    {% assign eq_lbl = item.equipment_category | default: item.category_label | default: eq_grp %}
     <article class="card" data-filter-item
       data-cat="{{ eq_grp | downcase | escape }}"
       data-search="{{ item.title | escape }} {{ eq_lbl | escape }} {{ item.summary | escape }}">

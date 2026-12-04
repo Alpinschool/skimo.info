@@ -1,21 +1,27 @@
 ---
+content_id: research-de-schneemetamorphose-schwachschichten
 lang: de
+content_type: research
+status: published
 translation_id: research-snow-metamorphism
-topic: schneeforschung
-topic_label: Schnee- & Lawinenforschung
 title: Schneemetamorphose & Entstehung langlebiger Schwachschichten
-summary: Wie Temperaturgradienten in der Schneedecke abbauende und aufbauende Kristallumwandlung steuern und die Schneebrett-Stabilität bestimmen.
 description: Wissenschaftliche Zusammenfassung zu Schneemetamorphose, aufbauender Umwandlung, Schwimmschnee, Oberflächenreif und Bruchausbreitung.
+summary: Wie Temperaturgradienten in der Schneedecke abbauende und aufbauende Kristallumwandlung steuern und die Schneebrett-Stabilität bestimmen.
 date: 2026-03-01
 last_modified_at: 2026-03-22
 author: science-desk
 reviewer: safety-review-desk
-direct_answer: "Bleibt der vertikale Temperaturgradient in der Schneedecke gering (grob unter 10 °C/m), runden und verfestigen sich Schneekristalle (abbauende Umwandlung); bei starken Gradienten (über ca. 10 °C/m) entstehen schwach gebundene kantige Kristalle und Schwimmschnee, die als langlebige Schwachschichten wirken."
+topic: schneeforschung
+topic_label: Schnee- & Lawinenforschung
+tags:
+- research
+- schneeforschung
+direct_answer: Bleibt der vertikale Temperaturgradient in der Schneedecke gering (grob unter 10 °C/m), runden und verfestigen sich Schneekristalle (abbauende Umwandlung); bei starken Gradienten (über ca. 10 °C/m) entstehen schwach gebundene kantige Kristalle und Schwimmschnee, die als langlebige Schwachschichten wirken.
 references:
-  - title: "WSL-Institut für Schnee- und Lawinenforschung SLF"
-    url: "https://www.slf.ch/de/"
-  - title: "EAWS — Europäische Lawinenwarndienste"
-    url: "https://www.avalanches.org/"
+- title: WSL-Institut für Schnee- und Lawinenforschung SLF
+  url: https://www.slf.ch/de/
+- title: EAWS — Europäische Lawinenwarndienste
+  url: https://www.avalanches.org/
 ---
 
 ## Zentrale physikalische Prozesse

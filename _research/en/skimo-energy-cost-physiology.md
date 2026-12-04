@@ -1,18 +1,29 @@
 ---
+content_id: research-en-skimo-energy-cost-physiology
 lang: en
+content_type: research
+status: published
 translation_id: research-skimo-physiology
-topic: physiology
-topic_label: Sports Physiology & Biomechanics
 title: Energy Cost, Foot Mass & Aerobic Physiology in Ski Mountaineering
+description: 'Synthesis of ski mountaineering sports physiology and biomechanics: foot-mass energy penalty, uphill stride economy, altitude hypoxia, and endurance demands.'
 summary: Why equipment mass carried on the feet imposes a disproportionately higher metabolic penalty than torso mass, and how uphill ski mountaineering stresses aerobic systems.
-description: "Synthesis of ski mountaineering sports physiology and biomechanics: foot-mass energy penalty, uphill stride economy, altitude hypoxia, and endurance demands."
 date: 2026-02-20
 last_modified_at: 2026-03-20
 author: science-desk
-direct_answer: "Biomechanics and exercise physiology consistently show that carrying extra weight on the feet (skis, boots, bindings, skins) increases uphill metabolic energy cost substantially more per kilogram than carrying the same weight close to the body's center of mass in a backpack."
+reviewer: safety-review-desk
+topic: physiology
+topic_label: Sports Physiology & Biomechanics
+tags:
+- research
+- physiology
+direct_answer: Biomechanics and exercise physiology consistently show that carrying extra weight on the feet (skis, boots, bindings, skins) increases uphill metabolic energy cost substantially more per kilogram than carrying the same weight close to the body's center of mass in a backpack.
+related_ids:
+- guide-en-aerobic-endurance-uphill-economy
+- article-en-understanding-ski-mountaineering-disciplines
+- event-en-pierra-menta
 references:
-  - title: "International Journal of Sports Physiology and Performance (Endurance & Winter Sports Literature)"
-    url: "https://journals.humankinetics.com/view/journals/ijspp/ijspp-overview.xml"
+- title: International Journal of Sports Physiology and Performance (Endurance & Winter Sports Literature)
+  url: https://journals.humankinetics.com/view/journals/ijspp/ijspp-overview.xml
 ---
 
 ## Metabolic Cost of Distal Mass

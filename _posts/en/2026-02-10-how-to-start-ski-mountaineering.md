@@ -1,24 +1,30 @@
 ---
+content_id: article-en-how-to-start-ski-mountaineering
 lang: en
+content_type: article
+status: published
 translation_id: article-how-to-start
 title: How to Start Ski Mountaineering
 subtitle: A step-by-step progression from solid off-piste skiing and avalanche training to your first alpine ski mountaineering objectives.
-description: "Practical roadmap for starting ski mountaineering safely: prerequisite skiing skills, certified courses, renting gear first, fitness preparation, and beginner terrain choices."
+description: 'Practical roadmap for starting ski mountaineering safely: prerequisite skiing skills, certified courses, renting gear first, fitness preparation, and beginner terrain choices.'
 date: 2026-02-10
 last_modified_at: 2026-03-14
 author: skimo-editorial
 reviewer: safety-review-desk
 category: fundamentals
 tags:
-  - beginners
-  - progression
-  - training
-  - avalanche-safety
-direct_answer: "To start ski mountaineering safely, first develop reliable parallel turns on varied off-piste snow, complete a certified introductory avalanche and ski-touring course, rent touring gear before buying, practice transitions and kick turns on low-angle terrain below 30°, and build aerobic endurance progressively."
+- beginners
+- progression
+- training
+- avalanche-safety
+direct_answer: To start ski mountaineering safely, first develop reliable parallel turns on varied off-piste snow, complete a certified introductory avalanche and ski-touring course, rent touring gear before buying, practice transitions and kick turns on low-angle terrain below 30°, and build aerobic endurance progressively.
+related_ids:
+- article-en-what-is-ski-mountaineering
+- article-en-essential-ski-mountaineering-equipment
 references:
-  - title: "Alpine Club Introductory Ski Touring Curricula (DAV / SAC / CAF)"
-    url: "https://www.theuiaa.org/"
-    note: "Standardized European progression models for winter backcountry entry."
+- title: Alpine Club Introductory Ski Touring Curricula (DAV / SAC / CAF)
+  url: https://www.theuiaa.org/
+  note: Standardized European progression models for winter backcountry entry.
 ---
 
 Breaking into ski mountaineering is far smoother—and safer—when approached as a multi-season skill progression rather than an equipment shopping list.

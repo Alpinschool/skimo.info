@@ -1,15 +1,21 @@
 ---
+content_id: guide-de-planung-huettendurchquerungen
 lang: de
+content_type: guide
+status: published
 translation_id: guide-hut-trip-planning
-guide_section: travel
 title: Planung mehrtägiger Hüttendurchquerungen auf Ski
-level: Fortgeschrittene
-summary: "Checkliste für mehrtägige Hüttentouren: Tagesetappen realistisch abstimmen, Hüttenlogistik klären, Rucksackgewicht begrenzen und Reservetage einplanen."
-description: "Praktischer Planungsrahmen für mehrtägige Ski-Hüttentouren: Reservierungen, Teamtempo, Rucksackgewicht und Rückzugsmöglichkeiten."
+description: 'Praktischer Planungsrahmen für mehrtägige Ski-Hüttentouren: Reservierungen, Teamtempo, Rucksackgewicht und Rückzugsmöglichkeiten.'
+summary: 'Checkliste für mehrtägige Hüttentouren: Tagesetappen realistisch abstimmen, Hüttenlogistik klären, Rucksackgewicht begrenzen und Reservetage einplanen.'
 date: 2026-03-05
 last_modified_at: 2026-03-21
 author: alpine-geography-desk
-direct_answer: "Erfolgreiche mehrtägige Hüttendurchquerungen erfordern realistische Tageshöhenmeter passend zum langsamsten Teammitglied, frühzeitige Hüttenreservierungen, diszipliniertes Packgewicht sowie geplante Wetter- und Talabstiegsoptionen für jede Etappe."
+guide_section: travel
+level: Fortgeschrittene
+tags:
+- guides
+- travel
+direct_answer: Erfolgreiche mehrtägige Hüttendurchquerungen erfordern realistische Tageshöhenmeter passend zum langsamsten Teammitglied, frühzeitige Hüttenreservierungen, diszipliniertes Packgewicht sowie geplante Wetter- und Talabstiegsoptionen für jede Etappe.
 ---
 
 ## Zentrale Planungsschritte

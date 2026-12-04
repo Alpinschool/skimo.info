@@ -14,6 +14,9 @@ primary:
   - title: Ziele
     url: /de/destinations/
     section: destinations
+  - title: Neue Gipfel
+    url: /de/jenseits-der-bekannten-gipfel/
+    section: discovery-engine
   - title: Routen
     url: /de/routes/
     section: routes
@@ -22,9 +25,15 @@ primary:
     section: blog
 
 secondary:
+  - title: Alpine Welt
+    url: /de/alpine-welt/
+    section: alpine-world
   - title: Wo sich Disziplinen begegnen
     url: /de/wo-sich-disziplinen-begegnen/
-    section: discover
+    section: where-disciplines-meet
+  - title: Karte
+    url: /de/map/
+    section: map
   - title: Training
     url: /de/training/
     section: training
@@ -43,6 +52,12 @@ secondary:
   - title: Glossar
     url: /de/glossary/
     section: glossary
+  - title: Community
+    url: /de/community/
+    section: community
+  - title: Newsletter
+    url: /de/newsletter/
+    section: newsletter
 
 footer:
   knowledge:
@@ -50,8 +65,6 @@ footer:
     links:
       - title: Skibergsteigen entdecken
         url: /de/discover/
-      - title: Wo sich Disziplinen begegnen
-        url: /de/wo-sich-disziplinen-begegnen/
       - title: Lernzentrum
         url: /de/learn/
       - title: Bergsicherheit
@@ -62,9 +75,17 @@ footer:
         url: /de/training/
       - title: Wissenschaft & Forschung
         url: /de/research/
+      - title: Die weitere alpine Welt
+        url: /de/alpine-welt/
+      - title: Wo sich Disziplinen begegnen
+        url: /de/wo-sich-disziplinen-begegnen/
   explore:
     heading: Entdecken
     links:
+      - title: Jenseits der bekannten Gipfel
+        url: /de/jenseits-der-bekannten-gipfel/
+      - title: Interaktive Karte
+        url: /de/map/
       - title: Ziele & Gebirge
         url: /de/destinations/
       - title: Routendatenbank
@@ -77,6 +98,8 @@ footer:
         url: /de/media/
       - title: Fachglossar
         url: /de/glossary/
+      - title: Community & Ressourcen
+        url: /de/community/
   editorial:
     heading: Journal & Suche
     links:
@@ -92,6 +115,8 @@ footer:
         url: /de/blog/archive/
       - title: SKIMO durchsuchen
         url: /de/search/
+      - title: Newsletter (DE)
+        url: /de/newsletter/
       - title: Atom-Feed (DE)
         url: /de/blog/feed.xml
   governance:

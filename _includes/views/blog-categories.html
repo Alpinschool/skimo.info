@@ -14,29 +14,29 @@
 
 <ul class="tag-list" style="margin-bottom: 2rem;">
   {% for cat in categories %}
-    {% assign cat_count = 0 %}
+    {% assign count_c = 0 %}
     {% for p in lang_posts %}
-      {% assign p_cat = p.category_slug | default: p.category %}
-      {% if p_cat == cat.slug %}{% assign cat_count = cat_count | plus: 1 %}{% endif %}
+      {% assign pcat = p.category_slug | default: p.category %}
+      {% if pcat == cat.slug %}{% assign count_c = count_c | plus: 1 %}{% endif %}
     {% endfor %}
-    <li><a class="tag-pill" href="#{{ cat.slug }}">{{ cat.name }} ({{ cat_count }})</a></li>
+    <li><a class="tag-pill" href="#{{ cat.slug }}">{{ cat.name }} ({{ count_c }})</a></li>
   {% endfor %}
 </ul>
 
 {% for cat in categories %}
-  {% assign cat_count = 0 %}
+  {% assign count_c = 0 %}
   {% for p in lang_posts %}
-    {% assign p_cat = p.category_slug | default: p.category %}
-    {% if p_cat == cat.slug %}{% assign cat_count = cat_count | plus: 1 %}{% endif %}
+    {% assign pcat = p.category_slug | default: p.category %}
+    {% if pcat == cat.slug %}{% assign count_c = count_c | plus: 1 %}{% endif %}
   {% endfor %}
   <section id="{{ cat.slug }}" style="margin-bottom: 2.75rem;">
     <h2>{{ cat.name }}</h2>
     <p>{{ cat.description }}</p>
-    {% if cat_count > 0 %}
+    {% if count_c > 0 %}
       <div class="grid grid--3">
         {% for post in lang_posts %}
-          {% assign p_cat = post.category_slug | default: post.category %}
-          {% if p_cat == cat.slug %}
+          {% assign pcat = post.category_slug | default: post.category %}
+          {% if pcat == cat.slug %}
             {% include article-card.html post=post %}
           {% endif %}
         {% endfor %}

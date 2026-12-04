@@ -14,6 +14,9 @@ primary:
   - title: Destinations
     url: /fr/destinations/
     section: destinations
+  - title: Hors des sentiers
+    url: /fr/au-dela-des-sommets-celebres/
+    section: discovery-engine
   - title: Itinéraires
     url: /fr/routes/
     section: routes
@@ -22,9 +25,15 @@ primary:
     section: blog
 
 secondary:
+  - title: Monde alpin
+    url: /fr/monde-alpin/
+    section: alpine-world
   - title: À la croisée des disciplines
     url: /fr/a-la-croisee-des-disciplines/
-    section: discover
+    section: where-disciplines-meet
+  - title: Carte
+    url: /fr/map/
+    section: map
   - title: Entraînement
     url: /fr/training/
     section: training
@@ -43,6 +52,12 @@ secondary:
   - title: Glossaire
     url: /fr/glossary/
     section: glossary
+  - title: Communauté
+    url: /fr/community/
+    section: community
+  - title: Newsletter
+    url: /fr/newsletter/
+    section: newsletter
 
 footer:
   knowledge:
@@ -50,8 +65,6 @@ footer:
     links:
       - title: Découvrir le ski-alpinisme
         url: /fr/discover/
-      - title: À la croisée des disciplines
-        url: /fr/a-la-croisee-des-disciplines/
       - title: Centre d'apprentissage
         url: /fr/learn/
       - title: Sécurité en montagne
@@ -62,9 +75,17 @@ footer:
         url: /fr/training/
       - title: Science & Recherche
         url: /fr/research/
+      - title: Le monde alpin élargi
+        url: /fr/monde-alpin/
+      - title: À la croisée des disciplines
+        url: /fr/a-la-croisee-des-disciplines/
   explore:
     heading: Explorer
     links:
+      - title: Au-delà des sommets célèbres
+        url: /fr/au-dela-des-sommets-celebres/
+      - title: Carte interactive
+        url: /fr/map/
       - title: Destinations
         url: /fr/destinations/
       - title: Base d'itinéraires
@@ -77,6 +98,8 @@ footer:
         url: /fr/media/
       - title: Glossaire technique
         url: /fr/glossary/
+      - title: Communauté & Ressources
+        url: /fr/community/
   editorial:
     heading: Journal & Recherche
     links:
@@ -92,6 +115,8 @@ footer:
         url: /fr/blog/archive/
       - title: Rechercher sur SKIMO
         url: /fr/search/
+      - title: Lettre d'information (FR)
+        url: /fr/newsletter/
       - title: Flux Atom (FR)
         url: /fr/blog/feed.xml
   governance:

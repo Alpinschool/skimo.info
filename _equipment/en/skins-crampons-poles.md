@@ -1,15 +1,28 @@
 ---
+content_id: equipment-en-skins-crampons-poles
 lang: en
+content_type: equipment
+status: published
 translation_id: equip-skins-crampons-poles
+title: Climbing Skins, Ski Crampons & Poles
+description: Technical guide to climbing skins, ski crampons (harscheisen), and touring ski poles for ski mountaineering.
+summary: Mohair vs. nylon plush trade-offs, glue care, matching ski crampons to icy traverses, and choosing reliable touring poles.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Climbing Skins, Ski Crampons & Poles
-summary: Mohair vs. nylon plush trade-offs, glue care, matching ski crampons to icy traverses, and choosing reliable touring poles.
-description: Technical guide to climbing skins, ski crampons (harscheisen), and touring ski poles for ski mountaineering.
 use_case: Uphill traction on powder, windboard, and frozen spring firn
 typical_weight_class: Variable by width and construction
 compatibility: Skins trimmed 2 mm inside steel edges; ski crampons wider than ski waist by ~4–8 mm
 maintenance: Dry skins away from direct heat; renew adhesive before glue transfers onto bases
+tags:
+- equipment
+- locomotion
+disciplines:
+- ski-mountaineering
+- ski-touring
+- snowfield-travel
 ---
 
 ## Climbing Skins

@@ -1,15 +1,27 @@
 ---
+content_id: guide-fr-endurance-aerobie-economie-montee
 lang: fr
+content_type: guide
+status: published
 translation_id: guide-aerobic-endurance
-guide_section: training
 title: Développer l'endurance aérobie & l'économie en montée
-level: Tous niveaux
+description: 'Guide d''entraînement pour le ski-alpinisme : endurance fondamentale, puissance en montée, force de descente, récupération et nutrition.'
 summary: Structurer la préparation foncière, le renforcement excentrique des jambes pour la descente et l'alimentation en milieu froid.
-description: "Guide d'entraînement pour le ski-alpinisme : endurance fondamentale, puissance en montée, force de descente, récupération et nutrition."
 date: 2026-03-04
 last_modified_at: 2026-03-20
 author: science-desk
-direct_answer: "Une progression durable en ski-alpinisme repose sur une large proportion d'endurance aérobie fondamentale (75 à 85 % du volume hebdomadaire), complétée par de l'endurance de force en montée, du renforcement excentrique unilatéral et une hydratation rigoureuse au froid."
+guide_section: training
+level: Tous niveaux
+tags:
+- guides
+- training
+direct_answer: Une progression durable en ski-alpinisme repose sur une large proportion d'endurance aérobie fondamentale (75 à 85 % du volume hebdomadaire), complétée par de l'endurance de force en montée, du renforcement excentrique unilatéral et une hydratation rigoureuse au froid.
+related_ids:
+- research-fr-cout-energetique-physiologie-skimo
+- article-fr-disciplines-ski-alpinisme-competition
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
 ---
 
 ## Approche polarisée de l'endurance

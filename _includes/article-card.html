@@ -4,10 +4,10 @@
 {% assign cat_slug = post.category_slug | default: post.category %}
 {% assign cat_obj = site.data.categories[current_lang] | where: "slug", cat_slug | first %}
 {% assign cat_name = cat_obj.name | default: post.category_name | default: cat_slug %}
-{% assign img_id = post.card_image | default: post.hero_image_id | default: post.hero_image %}
+{% assign img_id = post.card_image | default: post.hero_image_id %}
 
 <article class="card" data-filter-item data-pill="{{ cat_slug | default: 'all' }}" data-search="{{ post.title | escape }} {{ post.summary | default: post.subtitle | escape }} {{ post.tags | join: ' ' | escape }}">
-  {% if img_id and img_id != "" %}
+  {% if img_id %}
     <a class="card__media" href="{{ post.url | relative_url }}" tabindex="-1" aria-hidden="true">
       {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, (min-width: 640px) 50vw, 100vw" %}
     </a>
@@ -19,7 +19,7 @@
   {% endif %}
   <div class="card__body">
     <div class="card__meta">
-      {% if cat_name and cat_slug %}
+      {% if cat_name %}
         <a class="badge" href="{{ '/' | append: current_lang | append: '/blog/category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
       {% endif %}
       {% if post.date %}{% include local-date.html date=post.date lang=current_lang %}{% endif %}

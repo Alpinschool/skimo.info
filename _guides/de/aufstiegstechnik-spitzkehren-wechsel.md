@@ -1,15 +1,21 @@
 ---
+content_id: guide-de-aufstiegstechnik-spitzkehren-wechsel
 lang: de
+content_type: guide
+status: published
 translation_id: guide-uphill-transitions
-guide_section: learn
 title: Aufstiegstechnik, Spitzkehren & effiziente Wechsel
-level: Einsteiger bis Fortgeschrittene
+description: 'Technikleitfaden für den Aufstieg beim Skibergsteigen: gleitender Schritt, Steighilfe, Spitzkehren und systematischer Umbau am Gipfel.'
 summary: Bewegungsabläufe für energiesparendes Spuren, saubere Spitzkehren im Steilhang und sichere Wechsel bei Wind und Kälte.
-description: "Technikleitfaden für den Aufstieg beim Skibergsteigen: gleitender Schritt, Steighilfe, Spitzkehren und systematischer Umbau am Gipfel."
 date: 2026-03-02
 last_modified_at: 2026-03-21
 author: skimo-editorial
-direct_answer: "Effizientes Aufsteigen beim Skibergsteigen entsteht durch gleitendes Vorschieben statt Anheben der Ski, gleichmäßige Spurwinkel von 12°–18°, sparsamen Einsatz der Steighilfe und geübte Wechselroutinen bei Kälte."
+guide_section: learn
+level: Einsteiger bis Fortgeschrittene
+tags:
+- guides
+- learn
+direct_answer: Effizientes Aufsteigen beim Skibergsteigen entsteht durch gleitendes Vorschieben statt Anheben der Ski, gleichmäßige Spurwinkel von 12°–18°, sparsamen Einsatz der Steighilfe und geübte Wechselroutinen bei Kälte.
 ---
 
 ## Gleitender Schritt &amp; Spuranlage

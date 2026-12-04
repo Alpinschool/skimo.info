@@ -145,15 +145,17 @@
     }
   }
 
-  // 7. Generic multi-facet client-side filtering (Destinations, Routes, Equipment, Glossary)
+  // 7. Generic multi-facet client-side filtering (Destinations, Discovery Engine, Routes, Equipment, Glossary)
   document.querySelectorAll("[data-filter-root]").forEach(function (container) {
     var items = Array.prototype.slice.call(container.querySelectorAll("[data-filter-item]"));
     var selects = Array.prototype.slice.call(container.querySelectorAll("select[data-filter-key]"));
     var textInput = container.querySelector("input[data-filter-text]");
     var pills = Array.prototype.slice.call(container.querySelectorAll("button[data-filter-pill]"));
+    var keyedPills = Array.prototype.slice.call(container.querySelectorAll("button[data-filter-pill-key]"));
     var resetBtn = container.querySelector("[data-filter-reset]");
     var emptyMsg = container.querySelector("[data-filter-empty]");
     var activePill = "all";
+    var activeKeyed = {};
 
     function runFilter() {
       var q = textInput ? textInput.value.trim().toLowerCase() : "";
@@ -164,6 +166,13 @@
           var pillVal = (item.getAttribute("data-pill") || "").toLowerCase();
           if (pillVal.split("|").indexOf(activePill.toLowerCase()) === -1) match = false;
         }
+        Object.keys(activeKeyed).forEach(function (k) {
+          var v = activeKeyed[k];
+          if (v && v !== "all") {
+            var tokens = (item.getAttribute("data-" + k) || "").toLowerCase().split(/\s+/);
+            if (tokens.indexOf(v.toLowerCase()) === -1) match = false;
+          }
+        });
         selects.forEach(function (sel) {
           var key = sel.getAttribute("data-filter-key");
           var val = sel.value;
@@ -182,6 +191,31 @@
       if (emptyMsg) emptyMsg.hidden = visible > 0;
     }
 
+    // Hydrate select filters from URL query parameters (e.g. ?continent=europe&classification=emerging)
+    try {
+      var urlParams = new URLSearchParams(window.location.search);
+      var hadParam = false;
+      selects.forEach(function (sel) {
+        var key = sel.getAttribute("data-filter-key");
+        var paramVal = key ? urlParams.get(key) : null;
+        if (paramVal) {
+          var lower = paramVal.toLowerCase();
+          var matched = Array.prototype.some.call(sel.options, function (o) {
+            return o.value.toLowerCase() === lower;
+          });
+          if (matched) {
+            sel.value = lower;
+            hadParam = true;
+          }
+        }
+      });
+      if (urlParams.get("q") && textInput) {
+        textInput.value = urlParams.get("q");
+        hadParam = true;
+      }
+      if (hadParam) runFilter();
+    } catch (e) {}
+
     selects.forEach(function (sel) {
       sel.addEventListener("change", runFilter);
     });
@@ -197,6 +231,19 @@
         runFilter();
       });
     });
+    keyedPills.forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        var k = pill.getAttribute("data-filter-pill-key");
+        var v = pill.getAttribute("data-filter-pill-value") || "all";
+        if (k) activeKeyed[k] = v;
+        keyedPills.forEach(function (p) {
+          if (p.getAttribute("data-filter-pill-key") === k) {
+            p.setAttribute("aria-pressed", p === pill ? "true" : "false");
+          }
+        });
+        runFilter();
+      });
+    });
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
         selects.forEach(function (sel) {
@@ -204,15 +251,19 @@
         });
         if (textInput) textInput.value = "";
         activePill = "all";
+        activeKeyed = {};
         pills.forEach(function (p) {
           p.setAttribute("aria-pressed", p.getAttribute("data-filter-pill") === "all" ? "true" : "false");
+        });
+        keyedPills.forEach(function (p) {
+          p.setAttribute("aria-pressed", p.getAttribute("data-filter-pill-value") === "all" ? "true" : "false");
         });
         runFilter();
       });
     }
   });
 
-  // 8. Honest static form handler (contact & newsletter integration points)
+  // 8. Honest static form handler (contact form integration point)
   document.querySelectorAll("[data-static-form]").forEach(function (form) {
     form.addEventListener("submit", function (event) {
       var configured = form.getAttribute("data-configured") === "true";
@@ -222,6 +273,7 @@
         event.preventDefault();
         if (status) {
           status.hidden = false;
+          status.className = "form-status form-status--error";
           status.textContent = form.getAttribute("data-error-msg") || "Please check the required fields.";
         }
         return;
@@ -230,9 +282,90 @@
         event.preventDefault();
         if (status) {
           status.hidden = false;
+          status.className = "form-status";
           status.textContent = form.getAttribute("data-unconfigured-msg") || "No backend configured.";
         }
       }
+    });
+  });
+
+  // 9. Multilingual GDPR Newsletter Form handler (language-segmented, double opt-in, zero static storage)
+  document.querySelectorAll("[data-newsletter-form]").forEach(function (form) {
+    form.addEventListener("submit", function (event) {
+      var configured = form.getAttribute("data-configured") === "true";
+      var status = form.querySelector("[data-form-status]");
+      var emailInput = form.querySelector("input[name='email']");
+      var consentInput = form.querySelector("input[name='gdpr_consent']");
+      var honeypot = form.querySelector("input[name='website_url']");
+
+      function showStatus(msg, variant) {
+        if (!status) return;
+        status.hidden = false;
+        status.className = "form-status" + (variant ? " form-status--" + variant : "");
+        status.textContent = msg;
+      }
+
+      // Silently ignore bot submissions that fill the hidden honeypot
+      if (honeypot && honeypot.value.trim() !== "") {
+        event.preventDefault();
+        return;
+      }
+
+      if (!emailInput || !emailInput.value.trim() || !emailInput.checkValidity()) {
+        event.preventDefault();
+        showStatus(form.getAttribute("data-msg-email") || "Please enter a valid email address.", "error");
+        if (emailInput) emailInput.focus();
+        return;
+      }
+
+      if (!consentInput || !consentInput.checked) {
+        event.preventDefault();
+        showStatus(form.getAttribute("data-msg-consent") || "Please confirm GDPR consent.", "error");
+        if (consentInput) consentInput.focus();
+        return;
+      }
+
+      if (!configured) {
+        event.preventDefault();
+        showStatus(form.getAttribute("data-msg-unconfigured") || "Newsletter service is not connected yet.", "info");
+        return;
+      }
+
+      // Configured external provider: submit asynchronously with localized double opt-in feedback
+      var provider = (form.getAttribute("data-provider") || "").toLowerCase();
+      var action = form.getAttribute("action");
+      if (action && action !== "#" && typeof window.fetch === "function" && provider !== "form-post") {
+        event.preventDefault();
+        var submitBtn = form.querySelector("button[type='submit']");
+        if (submitBtn) submitBtn.disabled = true;
+        showStatus(form.getAttribute("data-msg-submitting") || "Submitting...", "info");
+
+        var formData = new FormData(form);
+        formData.delete("website_url");
+        fetch(action, {
+          method: "POST",
+          body: formData,
+          headers: { Accept: "application/json" }
+        })
+          .then(function (resp) {
+            if (!resp.ok) throw new Error("HTTP " + resp.status);
+            form.reset();
+            showStatus(form.getAttribute("data-msg-success") || "Check your inbox to confirm double opt-in.", "success");
+          })
+          .catch(function () {
+            showStatus(form.getAttribute("data-msg-network") || "Subscription could not be completed.", "error");
+          })
+          .finally(function () {
+            if (submitBtn) submitBtn.disabled = false;
+          });
+      }
+    });
+  });
+
+  // 10. Print button for printable educational checklists
+  document.querySelectorAll("[data-print-page]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      window.print();
     });
   });
 })();

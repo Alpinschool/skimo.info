@@ -3,13 +3,20 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign eq_cat = page.equipment_category | default: page.category_label | default: t.section_equipment %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.equipment_category | default: page.category_label | default: t.section_equipment }}</p>
+      <p class="eyebrow">{{ eq_cat }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      <div class="page-header__meta">
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
+        {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
+      </div>
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>
@@ -23,23 +30,18 @@ layout: default
       </div>
       {% endif %}
 
-      {% if page.specs and page.specs.size > 0 %}
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
-        {% for sp in page.specs %}
-        <div class="fact-item">
-          <span class="fact-item__label">{{ sp.label }}</span>
-          <span class="fact-item__value">{{ sp.value }}</span>
-        </div>
-        {% endfor %}
+        {% if page.specs and page.specs.size > 0 %}
+          {% for sp in page.specs %}
+          <div class="fact-item"><span class="fact-item__label">{{ sp.label }}</span><span class="fact-item__value">{{ sp.value }}</span></div>
+          {% endfor %}
+        {% else %}
+          {% if page.use_case %}<div class="fact-item"><span class="fact-item__label">Use Case</span><span class="fact-item__value">{{ page.use_case }}</span></div>{% endif %}
+          {% if page.typical_weight_class %}<div class="fact-item"><span class="fact-item__label">Weight Class</span><span class="fact-item__value">{{ page.typical_weight_class }}</span></div>{% endif %}
+          {% if page.compatibility %}<div class="fact-item"><span class="fact-item__label">Compatibility</span><span class="fact-item__value">{{ page.compatibility }}</span></div>{% endif %}
+          {% if page.maintenance %}<div class="fact-item"><span class="fact-item__label">Maintenance</span><span class="fact-item__value">{{ page.maintenance }}</span></div>{% endif %}
+        {% endif %}
       </div>
-      {% elsif page.typical_weight_class or page.use_case or page.compatibility or page.maintenance %}
-      <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
-        {% if page.typical_weight_class %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_weight }}</span><span class="fact-item__value">{{ page.typical_weight_class }}</span></div>{% endif %}
-        {% if page.use_case %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_use_case }}</span><span class="fact-item__value">{{ page.use_case }}</span></div>{% endif %}
-        {% if page.compatibility %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_compatibility }}</span><span class="fact-item__value">{{ page.compatibility }}</span></div>{% endif %}
-        {% if page.maintenance %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_maintenance }}</span><span class="fact-item__value">{{ page.maintenance }}</span></div>{% endif %}
-      </div>
-      {% endif %}
 
       {{ content }}
 
@@ -58,3 +60,7 @@ layout: default
     </aside>
   </div>
 </article>
+
+<div class="wrap">
+  {% include related-content.html %}
+</div>

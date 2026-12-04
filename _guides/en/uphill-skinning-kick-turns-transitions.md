@@ -1,15 +1,21 @@
 ---
+content_id: guide-en-uphill-skinning-kick-turns-transitions
 lang: en
+content_type: guide
+status: published
 translation_id: guide-uphill-transitions
-guide_section: learn
 title: Uphill Skinning, Kick Turns & Efficient Transitions
-level: Beginner to Intermediate
+description: 'Technical guide to ski mountaineering uphill efficiency: gliding stride, heel-riser discipline, kick turns, and fast cold-weather transitions.'
 summary: Core mechanical habits for conserving energy on long ascents, executing clean kick turns on steep slopes, and running reliable summit transitions in cold wind.
-description: "Technical guide to ski mountaineering uphill efficiency: gliding stride, heel-riser discipline, kick turns, and fast cold-weather transitions."
 date: 2026-03-02
 last_modified_at: 2026-03-21
 author: skimo-editorial
-direct_answer: "Uphill efficiency in ski mountaineering comes from sliding skis smoothly rather than lifting them, keeping skin tracks at a steady 12°–18° incline, using minimal heel risers on flat snow, and practicing repeatable cold-weather transition routines."
+guide_section: learn
+level: Beginner to Intermediate
+tags:
+- guides
+- learn
+direct_answer: Uphill efficiency in ski mountaineering comes from sliding skis smoothly rather than lifting them, keeping skin tracks at a steady 12°–18° incline, using minimal heel risers on flat snow, and practicing repeatable cold-weather transition routines.
 ---
 
 ## Uphill Gliding &amp; Track Setting

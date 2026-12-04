@@ -1,15 +1,28 @@
 ---
+content_id: guide-de-alpine-ethik-wildruhezonen
 lang: de
+content_type: guide
+status: published
 translation_id: guide-mountain-ethics
-guide_section: discover
 title: Alpine Ethik & Schutz winterlicher Wildruhezonen
-level: Alle Stufen
+description: 'Verantwortungsvolles Skibergsteigen: Wildruhezonen, Schutzwald, Spuretikette und abfallfreies Verhalten im Wintergebirge.'
 summary: Praktische Grundsätze zum Schutz von Wildtieren im Winter, Schutzwald, Hütten und gemeinsamer Tourenkultur.
-description: "Verantwortungsvolles Skibergsteigen: Wildruhezonen, Schutzwald, Spuretikette und abfallfreies Verhalten im Wintergebirge."
 date: 2026-03-01
 last_modified_at: 2026-03-20
 author: skimo-editorial
-direct_answer: "Verantwortungsvolles Skibergsteigen schützt winterliche Wildruhezonen und Jungwald, respektiert angelegte Aufstiegsspuren sowie andere Seilschaften und hinterlässt keinerlei Abfall im Gebirge."
+guide_section: discover
+level: Alle Stufen
+tags:
+- guides
+- discover
+direct_answer: Verantwortungsvolles Skibergsteigen schützt winterliche Wildruhezonen und Jungwald, respektiert angelegte Aufstiegsspuren sowie andere Seilschaften und hinterlässt keinerlei Abfall im Gebirge.
+related_ids:
+- research-de-alpine-kryosphaere-schneegrenze
+- article-de-was-ist-skibergsteigen
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- alpine-mountaineering
 ---
 
 ## Winterliche Wildruhezonen
