@@ -2,16 +2,17 @@
 layout: landing
 lang: en
 title: SKIMO
+seo_title: "SKIMO — Ski Mountaineering Platform (EN / DE / FR)"
 permalink: /
+last_modified_at: 2026-12-04
 hero_title: Discover the World of Ski Mountaineering
 hero_lede: >-
   Explore iconic alpine destinations, hidden mountain regions, routes, equipment,
   techniques, safety, science, and the international SkiMo community — published
   independently in English, German, and French.
 description: >-
-  SKIMO (skimo.info) is an independent international platform dedicated to Ski
-  Mountaineering worldwide, with independent editions and journals in English,
-  German, and French.
+  SKIMO (skimo.info) is an independent ski mountaineering platform with
+  trilingual knowledge, destinations, safety, and journals in EN, DE, and FR.
 ---
 
 <section class="grid grid--3" aria-label="Platform Pillars">

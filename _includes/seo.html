@@ -4,12 +4,29 @@
 {% assign lang_list = site.data.site.languages %}
 {% assign lang_obj = lang_list | where: "code", current_lang | first %}
 {% assign page_title = page.title | default: site.title %}
-{% if page.layout == "landing" or page.is_home %}
-  {% assign full_title = page_title | append: " — " | append: t.site_tagline %}
+{% if page.seo_title %}
+  {% assign full_title = page.seo_title %}
+{% elsif page.layout == "landing" or page.is_home %}
+  {% if page_title == site.title %}
+    {% assign full_title = page_title | append: " — " | append: t.site_tagline %}
+  {% elsif page_title contains site.title %}
+    {% assign full_title = page_title %}
+  {% else %}
+    {% assign full_title = page_title | append: " | " | append: site.title %}
+  {% endif %}
 {% else %}
   {% assign full_title = page_title | append: " | " | append: site.title %}
 {% endif %}
-{% assign meta_desc = page.description | default: page.summary | default: site.description | strip_html | strip_newlines | truncate: 160 %}
+{% assign social_title = page.seo_title | default: page_title %}
+{% if social_title == site.title %}
+  {% assign social_title = full_title %}
+{% endif %}
+{% assign raw_desc = page.description | default: page.summary | default: page.definition | default: site.description | strip_html | strip_newlines | split: " " | join: " " | strip %}
+{% if raw_desc.size > 160 %}
+  {% assign meta_desc = raw_desc | truncatewords: 22, "" %}
+{% else %}
+  {% assign meta_desc = raw_desc %}
+{% endif %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
 {% assign og_img_path = page.image | default: site.image %}
 {% assign seo_img_id = page.card_image | default: page.hero_image_id | default: page.hero_image %}
@@ -32,23 +49,30 @@
 {% assign alt_en = nil %}
 {% assign alt_de = nil %}
 {% assign alt_fr = nil %}
-{% if page.layout == "landing" %}
-  <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}">
-  <link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}">
-  <link rel="alternate" hreflang="fr" href="{{ '/fr/' | absolute_url }}">
+{% if page.layout == "landing" or page.translation_id == "home" %}
+  {% assign alt_en = '/en/' | absolute_url %}
+  {% assign alt_de = '/de/' | absolute_url %}
+  {% assign alt_fr = '/fr/' | absolute_url %}
+  <link rel="alternate" hreflang="en" href="{{ alt_en }}">
+  <link rel="alternate" hreflang="de" href="{{ alt_de }}">
+  <link rel="alternate" hreflang="fr" href="{{ alt_fr }}">
   <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
 {% elsif page.translation_id %}
   {% assign matched_pages = site.pages | where: "translation_id", page.translation_id %}
   {% assign matched_docs = site.documents | where: "translation_id", page.translation_id %}
   {% for item in matched_pages %}
-    {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% unless item.noindex == true or item.status == "draft" %}
+      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% endunless %}
   {% endfor %}
   {% for item in matched_docs %}
-    {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% unless item.noindex == true or item.status == "draft" %}
+      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
+    {% endunless %}
   {% endfor %}
   {% if alt_en %}<link rel="alternate" hreflang="en" href="{{ alt_en }}">{% endif %}
   {% if alt_de %}<link rel="alternate" hreflang="de" href="{{ alt_de }}">{% endif %}
@@ -70,14 +94,15 @@
 
 {% comment %} Open Graph & Social Cards {% endcomment %}
 <meta property="og:site_name" content="{{ site.title }}">
-<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:title" content="{{ social_title | escape }}">
 <meta property="og:description" content="{{ meta_desc | escape }}">
 <meta property="og:url" content="{{ canonical_url }}">
 <meta property="og:image" content="{{ og_img_url }}">
 {% if page.layout == "article" or page.layout == "guide" or page.layout == "research" %}
 <meta property="og:type" content="article">
 {% if page.date %}<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">{% endif %}
-{% if page.updated %}<meta property="article:modified_time" content="{{ page.updated | date_to_xmlschema }}">{% endif %}
+{% assign mod_time = page.last_modified_at | default: page.updated %}
+{% if mod_time %}<meta property="article:modified_time" content="{{ mod_time | date_to_xmlschema }}">{% endif %}
 {% else %}
 <meta property="og:type" content="website">
 {% endif %}
@@ -89,7 +114,7 @@
 {% if alt_fr and current_lang != "fr" %}<meta property="og:locale:alternate" content="fr_FR">{% endif %}
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{{ page_title | escape }}">
+<meta name="twitter:title" content="{{ social_title | escape }}">
 <meta name="twitter:description" content="{{ meta_desc | escape }}">
 <meta name="twitter:image" content="{{ og_img_url }}">
 

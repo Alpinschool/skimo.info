@@ -7,8 +7,10 @@ sitemap: false
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {% for p in site.pages %}
   {% if p.sitemap != false and p.noindex != true and p.layout != nil and p.layout != "redirect" %}
-    {% unless p.url contains ".xml" or p.url contains ".json" or p.url contains ".css" or p.url contains ".txt" or p.url == "/404.html" %}
-      {% include sitemap-url.xml item=p %}
+    {% unless p.blog_page and p.blog_page > 1 %}
+      {% unless p.url contains ".xml" or p.url contains ".json" or p.url contains ".css" or p.url contains ".txt" or p.url == "/404.html" %}
+        {% include sitemap-url.xml item=p %}
+      {% endunless %}
     {% endunless %}
   {% endif %}
 {% endfor %}

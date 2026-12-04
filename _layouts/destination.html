@@ -216,6 +216,8 @@ layout: default
                 <button type="button" class="gallery-btn"
                   data-lightbox-src="{{ gimg.src | relative_url }}"
                   data-lightbox-alt="{{ galt | escape }}"
+                  data-lightbox-width="{{ gimg.width }}"
+                  data-lightbox-height="{{ gimg.height }}"
                   data-lightbox-caption="{{ gcap | escape }} — {{ t.photo_by }} {{ gimg.photographer }} ({{ gimg.license }})">
                   {% include picture.html id=gid sizes="(min-width: 900px) 360px, 100vw" %}
                 </button>
