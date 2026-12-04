@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+
+<article>
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">{{ page.event_category | default: t.section_competitions }}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      {% include translation-bar.html %}
+    </div>
+  </header>
+
+  <div class="wrap article-layout">
+    <div class="article-prose" data-toc-content>
+      <div class="callout">
+        <p class="callout__title">{{ t.section_competitions }}</p>
+        <p>{{ t.ismf_disclaimer }}</p>
+      </div>
+
+      {% if page.facts and page.facts.size > 0 %}
+      <div class="fact-grid">
+        {% for fact in page.facts %}
+        <div class="fact-item">
+          <span class="fact-item__label">{{ fact.label }}</span>
+          <span class="fact-item__value">{{ fact.value }}</span>
+        </div>
+        {% endfor %}
+      </div>
+      {% endif %}
+
+      {{ content }}
+    </div>
+
+    <aside class="article-sidebar">
+      {% include table-of-contents.html %}
+      <div class="callout">
+        <p class="callout__title">{{ t.section_competitions }}</p>
+        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/competitions/' | relative_url }}">&larr; {{ t.section_competitions }}</a></p>
+      </div>
+    </aside>
+  </div>
+</article>

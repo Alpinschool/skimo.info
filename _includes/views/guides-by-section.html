@@ -1,0 +1,24 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign target_sec = include.section %}
+{% assign guides = site.guides | where: "lang", current_lang | where: "guide_section", target_sec | sort: "order" %}
+
+{% if guides.size > 0 %}
+<div class="grid grid--3" style="margin-top: 1.5rem;">
+  {% for g in guides %}
+  <article class="card">
+    <div class="card__body">
+      <div class="card__meta">
+        <span class="badge">{{ g.eyebrow | default: t.section_learn }}</span>
+        {% include reading-time.html content=g.content lang=current_lang %}
+      </div>
+      <h3 class="card__title"><a href="{{ g.url | relative_url }}">{{ g.title }}</a></h3>
+      <p class="card__excerpt">{{ g.summary | default: g.lede }}</p>
+      <div class="card__footer">
+        <a href="{{ g.url | relative_url }}">{{ t.read_guide }} &rarr;</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endif %}

@@ -1,8 +1,16 @@
-{% assign stamp = include.date %}
-{% if include.lang == "de" %}
-  {% assign months = "Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember" | split: "|" %}
-{% else %}
-  {% assign months = "January|February|March|April|May|June|July|August|September|October|November|December" | split: "|" %}
+{% assign current_lang = include.lang | default: page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign d = include.date %}
+{% if d %}
+  {% assign m_idx = d | date: "%-m" | minus: 1 %}
+  {% assign month_name = t.months[m_idx] %}
+  {% assign day_num = d | date: "%-d" %}
+  {% assign year_num = d | date: "%Y" %}
+  {% if current_lang == "de" %}
+    <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }}. {{ month_name }} {{ year_num }}</time>
+  {% elsif current_lang == "fr" %}
+    <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }} {{ month_name }} {{ year_num }}</time>
+  {% else %}
+    <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }} {{ month_name }} {{ year_num }}</time>
+  {% endif %}
 {% endif %}
-{% assign month_index = stamp | date: "%m" | minus: 1 %}
-{{ stamp | date: "%-d" }} {{ months[month_index] }} {{ stamp | date: "%Y" }}

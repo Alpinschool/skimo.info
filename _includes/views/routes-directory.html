@@ -1,0 +1,76 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.routes | where: "lang", current_lang | sort: "order" %}
+
+<div class="callout callout--safety">
+  <p class="callout__title">{{ t.route_disclaimer_title }}</p>
+  <p>{{ t.route_disclaimer_body }}</p>
+</div>
+
+<div data-filter-root>
+  <div class="filter-bar">
+    <div class="filter-field">
+      <label for="route-country">{{ t.filter_country }}</label>
+      <select id="route-country" data-filter-key="country">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_c = "" | split: "," %}
+        {% for r in items %}
+          {% if r.country %}
+            {% unless seen_c contains r.country %}
+              {% assign seen_c = seen_c | push: r.country %}
+              <option value="{{ r.country | downcase }}">{{ r.country }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="route-diff">{{ t.filter_difficulty }}</label>
+      <select id="route-diff" data-filter-key="difficulty">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_d = "" | split: "," %}
+        {% for r in items %}
+          {% if r.difficulty %}
+            {% unless seen_d contains r.difficulty %}
+              {% assign seen_d = seen_d | push: r.difficulty %}
+              <option value="{{ r.difficulty | downcase }}">{{ r.difficulty }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="route-search">{{ t.search }}</label>
+      <input id="route-search" type="search" data-filter-text placeholder="{{ t.filter_search }}">
+    </div>
+    <button type="button" class="btn btn--outline btn--sm" data-filter-reset>{{ t.reset_filters }}</button>
+  </div>
+
+  <div class="grid grid--2">
+    {% for r in items %}
+    <article class="card" data-filter-item
+      data-country="{{ r.country | downcase | escape }}"
+      data-difficulty="{{ r.difficulty | downcase | escape }}"
+      data-search="{{ r.title | escape }} {{ r.mountain_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
+      <div class="card__body">
+        <div class="card__meta">
+          <span class="badge">{{ r.country }}</span>
+          <span class="badge badge--orange">{{ r.difficulty }}</span>
+          <span>{{ r.mountain_range }}</span>
+        </div>
+        <h3 class="card__title"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
+        <p class="card__excerpt">{{ r.summary }}</p>
+        <div class="fact-grid" style="margin: 0.75rem 0 1rem;">
+          <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ r.elevation }}</span></div>
+          <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ r.vertical_gain }}</span></div>
+          <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ r.recommended_season }}</span></div>
+        </div>
+        <div class="card__footer">
+          <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="callout" data-filter-empty hidden>{{ t.search_no_results }}</p>
+</div>

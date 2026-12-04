@@ -1,0 +1,75 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.destinations | where: "lang", current_lang | sort: "order" %}
+
+<div data-filter-root>
+  <div class="filter-bar">
+    <div class="filter-field">
+      <label for="dest-country">{{ t.filter_country }}</label>
+      <select id="dest-country" data-filter-key="country">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_countries = "" | split: "," %}
+        {% for d in items %}
+          {% if d.country %}
+            {% unless seen_countries contains d.country %}
+              {% assign seen_countries = seen_countries | push: d.country %}
+              <option value="{{ d.country | downcase }}">{{ d.country }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="dest-region">{{ t.route_range }}</label>
+      <select id="dest-region" data-filter-key="region">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_regions = "" | split: "," %}
+        {% for d in items %}
+          {% if d.region_group %}
+            {% unless seen_regions contains d.region_group %}
+              {% assign seen_regions = seen_regions | push: d.region_group %}
+              <option value="{{ d.region_group | downcase }}">{{ d.region_group }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="dest-search">{{ t.search }}</label>
+      <input id="dest-search" type="search" data-filter-text placeholder="{{ t.filter_search }}">
+    </div>
+    <button type="button" class="btn btn--outline btn--sm" data-filter-reset>{{ t.reset_filters }}</button>
+  </div>
+
+  <div class="grid grid--3">
+    {% for d in items %}
+    <article class="card" data-filter-item
+      data-country="{{ d.country | downcase | escape }}"
+      data-region="{{ d.region_group | downcase | escape }}"
+      data-search="{{ d.title | escape }} {{ d.range | escape }} {{ d.country | escape }} {{ d.summary | escape }}">
+      {% if d.card_image %}
+        <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {% include picture.html id=d.card_image sizes="(min-width: 960px) 33vw, 100vw" %}
+        </a>
+      {% else %}
+        <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <span class="card__media-tag">{{ d.country }} &middot; {{ d.range }}</span>
+          <span class="card__media-title">{{ d.title }}</span>
+        </a>
+      {% endif %}
+      <div class="card__body">
+        <div class="card__meta">
+          <span class="badge">{{ d.country }}</span>
+          <span>{{ d.range }}</span>
+        </div>
+        <h3 class="card__title"><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
+        <p class="card__excerpt">{{ d.summary }}</p>
+        <div class="card__footer">
+          <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="callout" data-filter-empty hidden>{{ t.search_no_results }}</p>
+</div>

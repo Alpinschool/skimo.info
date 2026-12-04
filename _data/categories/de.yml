@@ -1,0 +1,18 @@
+- slug: grundlagen
+  name: Grundlagen
+  description: Zentrale Begriffe, Disziplinen, Geschichte und systematischer Einstieg ins Skibergsteigen.
+- slug: sicherheit
+  name: Bergsicherheit
+  description: Lawinenkunde, Schneedeckenbeurteilung, Gletscherbegehung und alpines Risikomanagement.
+- slug: ausruestung
+  name: Ausrüstung
+  description: Technische Grundlagen zu Tourenski, Bindungen, Schuhen, Fellen und Notfallausrüstung.
+- slug: ziele
+  name: Ziele & Routen
+  description: Gebirgsgruppen, regionale Geografie, saisonale Fenster und logistische Planung.
+- slug: wettkampf
+  name: Wettkampf
+  description: ISMF-Wettkampfformate, Regelwerk, Ausdauerrennen und olympisches Skibergsteigen.
+- slug: training-wissenschaft
+  name: Training & Wissenschaft
+  description: Ausdauerphysiologie, Biomechanik, Schneekunde und Gebirgsmeteorologie.

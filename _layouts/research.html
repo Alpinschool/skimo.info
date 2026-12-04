@@ -1,0 +1,55 @@
+---
+layout: default
+---
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign author_id = page.author | default: "science-desk" %}
+
+<article>
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">{{ page.research_field | default: t.section_research }}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      <div class="page-header__meta">
+        {% if page.updated %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=page.updated lang=current_lang %}</span>{% endif %}
+        <span>{% include reading-time.html content=content lang=current_lang %}</span>
+      </div>
+      {% include translation-bar.html %}
+    </div>
+  </header>
+
+  <div class="wrap article-layout">
+    <div class="article-prose" data-toc-content>
+      {% if page.direct_answer %}
+      <div class="callout callout--answer">
+        <p class="callout__title">{{ t.key_takeaway }}</p>
+        <p>{{ page.direct_answer }}</p>
+      </div>
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.references and page.references.size > 0 %}
+      <section class="references-box">
+        <h2>{{ t.references_heading }}</h2>
+        <ol>
+          {% for ref in page.references %}
+            <li>{% if ref.url %}<a href="{{ ref.url }}" rel="noopener">{{ ref.title }}</a>{% else %}{{ ref.title }}{% endif %}{% if ref.note %} — {{ ref.note }}{% endif %}</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+
+      {% include author-card.html author_id=author_id %}
+    </div>
+
+    <aside class="article-sidebar">
+      {% include table-of-contents.html %}
+      <div class="callout">
+        <p class="callout__title">{{ t.section_research }}</p>
+        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/research/' | relative_url }}">&larr; {{ t.section_research }}</a></p>
+      </div>
+    </aside>
+  </div>
+</article>

@@ -1,0 +1,9 @@
+# Local development overrides
+# Usage: bundle exec jekyll serve --config _config.yml,_config_dev.yml
+
+url: "http://127.0.0.1:4000"
+baseurl: ""
+show_drafts: true
+future: true
+sass:
+  style: expanded

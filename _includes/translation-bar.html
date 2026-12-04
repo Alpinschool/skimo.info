@@ -1,0 +1,26 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% if page.translation_id %}
+  {% assign found_pages = site.pages | where: "translation_id", page.translation_id %}
+  {% assign found_docs = site.documents | where: "translation_id", page.translation_id %}
+  {% assign has_other = false %}
+  {% for item in found_pages %}{% if item.lang != current_lang %}{% assign has_other = true %}{% endif %}{% endfor %}
+  {% for item in found_docs %}{% if item.lang != current_lang %}{% assign has_other = true %}{% endif %}{% endfor %}
+  {% if has_other %}
+  <div class="translation-bar">
+    <span>{{ t.languages_available }}:</span>
+    {% for lang_item in site.data.site.languages %}
+      {% if lang_item.code != current_lang %}
+        {% assign target = nil %}
+        {% for item in found_pages %}{% if item.lang == lang_item.code %}{% assign target = item %}{% endif %}{% endfor %}
+        {% if target == nil %}
+          {% for item in found_docs %}{% if item.lang == lang_item.code %}{% assign target = item %}{% endif %}{% endfor %}
+        {% endif %}
+        {% if target %}
+          <a href="{{ target.url | relative_url }}" lang="{{ lang_item.code }}" hreflang="{{ lang_item.code }}">{{ lang_item.label }}</a>
+        {% endif %}
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endif %}

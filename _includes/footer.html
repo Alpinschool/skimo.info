@@ -1,48 +1,63 @@
-{% assign t = site.data.ui[page.lang] %}
-{% assign items = site.data.navigation[page.lang] %}
-{% assign home_url = site.data.translations.home[page.lang] %}
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign nav = site.data.navigation[current_lang] | default: site.data.navigation.en %}
+
 <footer class="site-footer">
-  <div class="wrap footer-grid">
+  <div class="wrap footer-top">
     <div>
-      <p class="footer-brand">
-        <img class="footer-logo" src="{{ '/assets/images/logo-mono-256.png' | relative_url }}" width="48" height="48" alt="KAVEHRS">
-        <span>{{ t.wordmark }}</span>
-      </p>
-      <p>{{ site.description }}</p>
+      <div class="footer-brand">
+        <img src="{{ '/assets/images/logo-mono-256.png' | relative_url }}" width="38" height="38" alt="SKIMO">
+        <span>SKIMO</span>
+      </div>
+      <p class="footer-desc">{{ t.site_footer_desc }}</p>
+      <div class="footer-langs" aria-label="{{ t.language }}">
+        {% for lang_item in site.data.site.languages %}
+          <a href="{{ lang_item.home_url | relative_url }}" lang="{{ lang_item.code }}" hreflang="{{ lang_item.code }}">{{ lang_item.label }}</a>
+        {% endfor %}
+      </div>
     </div>
-    <div>
-      <h2>{{ t.footer_nav }}</h2>
+
+    <div class="footer-col">
+      <h2>{{ nav.footer.knowledge.heading }}</h2>
       <ul>
-        <li><a href="{{ home_url | relative_url }}">{{ t.home }}</a></li>
-        {% for item in items %}
-          <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+        {% for link in nav.footer.knowledge.links %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
-    <div>
-      <h2>{{ t.language }}</h2>
+
+    <div class="footer-col">
+      <h2>{{ nav.footer.explore.heading }}</h2>
       <ul>
-        {% for language in site.data.languages %}
-          {% if language.enabled %}
-            <li><a href="{% if language.prefix == '' %}/{% else %}{{ language.prefix }}/{% endif %}" hreflang="{{ language.code }}" lang="{{ language.code }}">{{ language.label }}</a></li>
-          {% endif %}
+        {% for link in nav.footer.explore.links %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
-      <p>{{ t.future_languages }}</p>
     </div>
-    <div>
-      <h2>{{ t.legal }}</h2>
+
+    <div class="footer-col">
+      <h2>{{ nav.footer.editorial.heading }}</h2>
       <ul>
-        <li><a href="{{ site.data.translations.contact[page.lang] | relative_url }}#inquiry">{{ t.plan }}</a></li>
-        {% assign credits_key = "photo-credits" %}
-        <li><a href="{{ site.data.translations[credits_key][page.lang] | relative_url }}">{{ t.credits }}</a></li>
-        <li><a href="{{ site.data.translations.privacy[page.lang] | relative_url }}">{{ t.privacy }}</a></li>
-        <li><a href="{{ site.data.translations.legal[page.lang] | relative_url }}">{{ t.legal }}</a></li>
+        {% for link in nav.footer.editorial.links %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h2>{{ nav.footer.governance.heading }}</h2>
+      <ul>
+        {% for link in nav.footer.governance.links %}
+          <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
+        {% endfor %}
       </ul>
     </div>
   </div>
-  <div class="wrap footer-base">
-    <span>© {{ site.time | date: "%Y" }} <a href="https://kavehrs.com" rel="noopener">KavehRS.com</a></span>
-    <span>{{ t.rights }}</span>
+
+  <div class="footer-bottom">
+    <div class="wrap footer-bottom__inner">
+      <span>© 2026 <a href="https://www.kavehrs.com/" rel="noopener">KavehRS.com</a></span>
+      <span>{{ t.ismf_disclaimer }}</span>
+    </div>
   </div>
 </footer>

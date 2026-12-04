@@ -1,0 +1,66 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign cfg = site.data.site.config %}
+{% assign contact_configured = false %}
+{% if site.contact_form.endpoint and site.contact_form.endpoint != "" %}{% assign contact_configured = true %}{% endif %}
+{% assign news_configured = false %}
+{% if site.newsletter.endpoint and site.newsletter.endpoint != "" %}{% assign news_configured = true %}{% endif %}
+
+<div class="grid grid--2">
+  <section class="card">
+    <div class="card__body">
+      <h2>{{ t.contact_heading }}</h2>
+      {% if cfg.contact.email and cfg.contact.email != "" %}
+      <p><strong>{{ t.contact_email_label }}:</strong> <a href="mailto:{{ cfg.contact.email }}">{{ cfg.contact.email }}</a></p>
+      {% endif %}
+      {% unless contact_configured %}
+      <div class="callout">
+        <p>{{ t.contact_form_unconfigured }}</p>
+      </div>
+      {% endunless %}
+      <form class="form-stack" method="post" action="{{ site.contact_form.endpoint | default: '#' }}" data-static-form data-configured="{{ contact_configured }}" data-error-msg="{{ t.form_error_required | escape }}" data-unconfigured-msg="{{ t.contact_form_unconfigured | escape }}" novalidate>
+        <div class="form-field">
+          <label for="c-name">{{ t.form_name }} *</label>
+          <input id="c-name" name="name" type="text" required autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="c-email">{{ t.form_email }} *</label>
+          <input id="c-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <div class="form-field">
+          <label for="c-subject">{{ t.form_subject }} *</label>
+          <input id="c-subject" name="subject" type="text" required>
+        </div>
+        <div class="form-field">
+          <label for="c-msg">{{ t.form_message }} *</label>
+          <textarea id="c-msg" name="message" rows="5" required></textarea>
+        </div>
+        <label class="form-checkbox">
+          <input type="checkbox" name="privacy_consent" required>
+          <span>{{ t.form_privacy_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
+        </label>
+        <p class="form-status" data-form-status hidden aria-live="polite"></p>
+        <div><button type="submit" class="btn btn--primary">{{ t.form_send }}</button></div>
+      </form>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card__body">
+      <h2>{{ t.newsletter_heading }}</h2>
+      <p>{{ t.newsletter_intro }}</p>
+      <form class="form-stack" method="post" action="{{ site.newsletter.endpoint | default: '#' }}" data-static-form data-configured="{{ news_configured }}" data-error-msg="{{ t.form_error_required | escape }}" data-unconfigured-msg="{{ t.newsletter_unconfigured | escape }}" novalidate>
+        <div class="form-field">
+          <label for="n-email">{{ t.newsletter_email_label }} *</label>
+          <input id="n-email" name="email" type="email" required autocomplete="email">
+        </div>
+        <label class="form-checkbox">
+          <input type="checkbox" name="consent" required>
+          <span>{{ t.newsletter_consent }}</span>
+        </label>
+        <p class="form-status" data-form-status hidden aria-live="polite"></p>
+        <div><button type="submit" class="btn btn--outline">{{ t.newsletter_button }}</button></div>
+      </form>
+    </div>
+  </section>
+</div>

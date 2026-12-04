@@ -1,0 +1,26 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+
+<nav class="blog-subnav" style="margin-bottom: 2rem;" aria-label="{{ t.blog_title }}">
+  <a href="{{ base_blog | relative_url }}">{{ t.all_articles }}</a>
+  <a href="{{ base_blog | append: 'category/' | relative_url }}">{{ t.categories }}</a>
+  <a href="{{ base_blog | append: 'tag/' | relative_url }}">{{ t.tags }}</a>
+  <a href="{{ base_blog | append: 'author/' | relative_url }}" aria-current="page">{{ t.authors }}</a>
+  <a href="{{ base_blog | append: 'archive/' | relative_url }}">{{ t.archives }}</a>
+</nav>
+
+{% for author in site.data.authors.authors %}
+  {% assign author_posts = lang_posts | where: "author", author.id %}
+  <section id="{{ author.id }}" style="margin-bottom: 3rem;">
+    {% include author-card.html author_id=author.id %}
+    {% if author_posts.size > 0 %}
+      <div class="grid grid--3">
+        {% for post in author_posts %}
+          {% include article-card.html post=post %}
+        {% endfor %}
+      </div>
+    {% endif %}
+  </section>
+{% endfor %}

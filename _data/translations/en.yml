@@ -1,0 +1,167 @@
+site_tagline: International Ski Mountaineering Knowledge, Education & Research Platform
+site_footer_desc: Independent international reference platform for ski mountaineering education, alpine safety, equipment principles, destinations, routes, and mountain research.
+skip_to_content: Skip to main content
+home: Home
+menu: Menu
+more_sections: More
+open_menu: Open navigation menu
+close_menu: Close navigation menu
+primary_nav: Primary navigation
+secondary_nav: Additional sections
+breadcrumb: Breadcrumb
+language: Language
+switch_language: Switch language
+languages_available: Also available in
+theme_toggle: Toggle color theme
+theme_light: Light
+theme_dark: Dark
+search: Search
+search_placeholder: Search articles, guides, equipment, destinations, routes, glossary...
+search_scope_lang: English only
+search_scope_all: All languages (EN / DE / FR)
+search_button: Search
+search_no_results: No matching entries found. Try broader ski mountaineering terms.
+search_results_count: results
+search_loading: Loading search index...
+
+# Blog & editorial metadata
+blog_title: SKIMO Journal
+blog_subtitle: Independent English-language editorial reporting, technical essays, safety analysis, and alpine reference articles.
+featured_article: Featured Article
+editor_picks: Editor's Selection
+latest_articles: Latest Articles
+all_articles: All Articles
+categories: Categories
+all_categories: All Categories
+tags: Tags
+authors: Authors
+archives: Archives
+feed_subscribe: Atom Feed (EN)
+read_article: Read article
+read_guide: Read guide
+view_profile: View profile
+min_read: min read
+published_on: Published
+updated_on: Updated
+written_by: Author
+reviewed_by: Technical Review
+category_label: Category
+tags_label: Tags
+toc_heading: Contents
+key_takeaway: Direct Answer & Summary
+references_heading: References & Sources
+related_heading: Related Content
+author_bio_heading: About the Contributor
+previous_article: Previous Article
+next_article: Next Article
+share_heading: Share & Print
+copy_link: Copy link
+link_copied: Link copied
+print_page: Print article
+pagination_label: Pagination
+pagination_prev: Newer articles
+pagination_next: Older articles
+pagination_page: Page
+pagination_of: of
+no_articles: No articles published in this section yet.
+editorial_sample_notice: Editorial reference article — independent English edition.
+
+# Safety & integrity notices
+safety_disclaimer_title: Mountain Safety Notice
+safety_disclaimer_body: Ski mountaineering involves inherent alpine, avalanche, glacier, and weather hazards. Online reference material never replaces certified alpine instruction, companion-rescue practice, or official local avalanche bulletins.
+route_disclaimer_title: Historical Route Reference Only
+route_disclaimer_body: Route records describe general geographic and historical alpine context. They are not live snow, glacier, or avalanche condition reports. Never rely on static descriptions or unverified tracks for navigation.
+ismf_disclaimer: SKIMO is an independent publication and is not officially affiliated with the International Ski Mountaineering Federation (ISMF) or any national governing body.
+no_gpx: No verified GPX track attached
+gpx_download: Download verified GPX
+
+# Collection labels
+section_discover: Discover SkiMo
+section_learn: Learning Center
+section_equipment: Equipment
+section_safety: Mountain Safety
+section_destinations: Destinations
+section_routes: Route Database
+section_training: Training & Performance
+section_research: Science & Research
+section_competitions: Competitions
+section_travel: Travel & Expeditions
+section_media: Media
+section_glossary: Glossary
+section_blog: Journal / Blog
+
+# Filters & directory UI
+filter_all: All
+filter_country: Country / Region
+filter_difficulty: Character / Difficulty
+filter_season: Season
+filter_category: Category
+filter_search: Filter entries...
+reset_filters: Reset filters
+at_a_glance: At a Glance
+photo_by: Photograph by
+photo_license: License
+enlarge_photo: Enlarge photograph
+close_dialog: Close
+
+# Glossary
+glossary_en: English
+glossary_de: German (Deutsch)
+glossary_fr: French (Français)
+glossary_pronunciation: Usage & Notes
+glossary_related_terms: Related Terms
+glossary_related_articles: Related Reading
+
+# Route metadata labels
+route_country: Country
+route_range: Mountain Range
+route_start: Starting Point
+route_elevation: Summit / High Point
+route_vertical: Vertical Gain
+route_distance: Distance
+route_difficulty: Difficulty
+route_grade: Technical Grade
+route_aspect: Dominant Aspect
+route_season: Recommended Season
+route_equipment: Required Equipment
+route_navigation: Navigation Notes
+route_safety: Safety Notes
+route_sources: Sources
+route_gpx: GPX Attachment
+
+# Contact & newsletter
+contact_heading: Contact SKIMO
+contact_email_label: Editorial Email
+contact_form_unconfigured: This static publication does not collect or store form submissions until an external backend is configured in _config.yml. For editorial inquiries, write directly to the published email address above.
+newsletter_heading: Editorial Dispatch
+newsletter_intro: Prepare an integration endpoint (Buttondown, MailerLite, or self-hosted Listmonk) in _config.yml to enable privacy-conscious newsletter subscriptions with explicit double opt-in.
+newsletter_email_label: Email address
+newsletter_consent: I consent to receiving editorial updates in accordance with the Privacy Policy.
+newsletter_button: Subscribe
+newsletter_unconfigured: Newsletter delivery is not connected yet. No email address has been stored or transmitted.
+form_name: Full name
+form_email: Email address
+form_subject: Subject
+form_message: Message
+form_privacy_consent: I have read the Privacy Policy and understand how my inquiry is handled.
+form_send: Send message
+form_error_required: Please complete all required fields with valid information.
+
+# Months (1-12)
+months:
+  - January
+  - February
+  - March
+  - April
+  - May
+  - June
+  - July
+  - August
+  - September
+  - October
+  - November
+  - December
+
+# 404
+not_found_title: Page not found
+not_found_body: The requested address does not exist on skimo.info. Choose a language environment below or search the platform.

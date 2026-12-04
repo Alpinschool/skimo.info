@@ -1,0 +1,13 @@
+---
+layout: null
+sitemap: false
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>{{ '/sitemap-pages.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-articles.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-guides.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-destinations.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-routes.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-reference.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+</sitemapindex>

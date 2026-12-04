@@ -1,0 +1,48 @@
+# SKIMO — https://skimo.info
+# Experimental supplementary discovery file for answer engines and language models.
+# Not a substitute for robots.txt, sitemap.xml, canonical HTML, or structured data.
+
+> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to Ski Mountaineering (SkiMo). Published independently in English (/en/), German (/de/), and French (/fr/).
+
+## Identity
+- Brand: SKIMO
+- Canonical Domain: https://skimo.info
+- Subject: Ski Mountaineering (SkiMo), Alpine Touring, Mountain Safety, Snow Science, Equipment, Destinations, Routes, Training & Competitions
+- Languages: English (en), German (de), French (fr)
+- Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins.
+
+## Primary Language Entry Points
+- English: https://skimo.info/en/
+- German (Deutsch): https://skimo.info/de/
+- French (Français): https://skimo.info/fr/
+
+## Independent Language Blogs & Feeds
+- English Blog: https://skimo.info/en/blog/ (Feed: https://skimo.info/en/blog/feed.xml)
+- German Blog: https://skimo.info/de/blog/ (Feed: https://skimo.info/de/blog/feed.xml)
+- French Blog: https://skimo.info/fr/blog/ (Feed: https://skimo.info/fr/blog/feed.xml)
+
+## Core Knowledge Sections (Available in /en/, /de/, /fr/)
+- Discover Ski Mountaineering: /en/discover/, /de/discover/, /fr/discover/
+- Learning Center: /en/learn/, /de/learn/, /fr/learn/
+- Equipment Reference: /en/equipment/, /de/equipment/, /fr/equipment/
+- Mountain Safety: /en/safety/, /de/safety/, /fr/safety/
+- Destinations: /en/destinations/, /de/destinations/, /fr/destinations/
+- Route Database: /en/routes/, /de/routes/, /fr/routes/
+- Training & Performance: /en/training/, /de/training/, /fr/training/
+- Science & Research: /en/research/, /de/research/, /fr/research/
+- Competitions: /en/competitions/, /de/competitions/, /fr/competitions/
+- Travel & Expeditions: /en/travel/, /de/travel/, /fr/travel/
+- Media & Photo Credits: /en/media/, /de/media/, /fr/media/
+- Multilingual Technical Glossary: /en/glossary/, /de/glossary/, /fr/glossary/
+
+## Editorial Governance & Standards
+- About SKIMO: /en/about/, /de/about/, /fr/about/
+- Editorial, Fact-Checking, Review & Sources Policy: /en/editorial-policy/, /de/editorial-policy/, /fr/editorial-policy/
+- Privacy Policy: /en/privacy/, /de/privacy/, /fr/privacy/
+- Terms of Use: /en/terms/, /de/terms/, /fr/terms/
+
+## Machine-Readable Discovery
+- XML Sitemap Index: https://skimo.info/sitemap.xml
+- English Search Index: https://skimo.info/en/search.json
+- German Search Index: https://skimo.info/de/search.json
+- French Search Index: https://skimo.info/fr/search.json

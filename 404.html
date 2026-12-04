@@ -1,17 +1,47 @@
 ---
 layout: page
 lang: en
-title: Page not found
+title: Page not found · Seite nicht gefunden · Page introuvable
 permalink: /404.html
+noindex: true
 sitemap: false
-description: This page is not on SKI-MO.
+description: The requested page does not exist on skimo.info.
 ---
 
-The address does not match a page on this site.
+<div class="grid grid--3">
+  <article class="card" lang="en">
+    <div class="card__body">
+      <p class="eyebrow">EN &middot; English</p>
+      <h2 class="card__title">Page not found</h2>
+      <p class="card__excerpt">The requested address does not exist on skimo.info. Explore the English edition or search across all sections.</p>
+      <div class="card__footer">
+        <a href="{{ '/en/' | relative_url }}">English Home</a>
+        <a href="{{ '/en/search/' | relative_url }}">Search &rarr;</a>
+      </div>
+    </div>
+  </article>
 
-- [English homepage](/)
-- [Deutsche Startseite](/de/)
-- [Destinations](/destinations/)
-- [Ziele](/de/destinations/)
-- [Contact](/contact/)
-- [Kontakt](/de/contact/)
+  <article class="card" lang="de">
+    <div class="card__body">
+      <p class="eyebrow">DE &middot; Deutsch</p>
+      <h2 class="card__title">Seite nicht gefunden</h2>
+      <p class="card__excerpt">Die aufgerufene Adresse existiert auf skimo.info nicht. Wechseln Sie zur deutschen Startseite oder nutzen Sie die Suche.</p>
+      <div class="card__footer">
+        <a href="{{ '/de/' | relative_url }}">Startseite (DE)</a>
+        <a href="{{ '/de/search/' | relative_url }}">Suche &rarr;</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="card" lang="fr">
+    <div class="card__body">
+      <p class="eyebrow">FR &middot; Français</p>
+      <h2 class="card__title">Page introuvable</h2>
+      <p class="card__excerpt">L'adresse demandée n'existe pas sur skimo.info. Accédez à l'édition française ou effectuez une recherche.</p>
+      <div class="card__footer">
+        <a href="{{ '/fr/' | relative_url }}">Accueil (FR)</a>
+        <a href="{{ '/fr/search/' | relative_url }}">Rechercher &rarr;</a>
+      </div>
+    </div>
+  </article>
+</div>

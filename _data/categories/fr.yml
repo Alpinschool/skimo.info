@@ -1,0 +1,18 @@
+- slug: fondamentaux
+  name: Fondamentaux
+  description: Concepts clés, disciplines, histoire et initiation méthodique au ski-alpinisme.
+- slug: securite
+  name: Sécurité en montagne
+  description: Prévention des avalanches, nivologie, progression sur glacier et gestion du risque alpin.
+- slug: equipement
+  name: Équipement
+  description: Principes techniques des skis de randonnée, fixations, chaussures, peaux et matériel de secours.
+- slug: destinations
+  name: Destinations & Itinéraires
+  description: Massifs montagneux, géographie alpine, fenêtres saisonnières et préparation logistique.
+- slug: competitions
+  name: Compétitions
+  description: Formats de course ISMF, règlements, endurance alpine et ski-alpinisme olympique.
+- slug: entrainement-science
+  name: Entraînement & Science
+  description: Physiologie de l'endurance, biomécanique, sciences de la neige et météorologie de montagne.

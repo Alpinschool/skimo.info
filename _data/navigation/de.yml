@@ -1,0 +1,106 @@
+primary:
+  - title: Entdecken
+    url: /de/discover/
+    section: discover
+  - title: Lernen
+    url: /de/learn/
+    section: learn
+  - title: Sicherheit
+    url: /de/safety/
+    section: safety
+  - title: Ausrüstung
+    url: /de/equipment/
+    section: equipment
+  - title: Ziele
+    url: /de/destinations/
+    section: destinations
+  - title: Routen
+    url: /de/routes/
+    section: routes
+  - title: Blog
+    url: /de/blog/
+    section: blog
+
+secondary:
+  - title: Training
+    url: /de/training/
+    section: training
+  - title: Wissenschaft
+    url: /de/research/
+    section: research
+  - title: Wettkampf
+    url: /de/competitions/
+    section: competitions
+  - title: Reisen & Expeditionen
+    url: /de/travel/
+    section: travel
+  - title: Medien
+    url: /de/media/
+    section: media
+  - title: Glossar
+    url: /de/glossary/
+    section: glossary
+
+footer:
+  knowledge:
+    heading: Wissen
+    links:
+      - title: Skibergsteigen entdecken
+        url: /de/discover/
+      - title: Lernzentrum
+        url: /de/learn/
+      - title: Bergsicherheit
+        url: /de/safety/
+      - title: Ausrüstung
+        url: /de/equipment/
+      - title: Training & Leistung
+        url: /de/training/
+      - title: Wissenschaft & Forschung
+        url: /de/research/
+  explore:
+    heading: Entdecken
+    links:
+      - title: Ziele & Gebirge
+        url: /de/destinations/
+      - title: Routendatenbank
+        url: /de/routes/
+      - title: Wettkämpfe
+        url: /de/competitions/
+      - title: Reisen & Expeditionen
+        url: /de/travel/
+      - title: Medien & Galerien
+        url: /de/media/
+      - title: Fachglossar
+        url: /de/glossary/
+  editorial:
+    heading: Journal & Suche
+    links:
+      - title: Deutsches Blog
+        url: /de/blog/
+      - title: Kategorien
+        url: /de/blog/category/
+      - title: Schlagwörter
+        url: /de/blog/tag/
+      - title: Autorinnen & Autoren
+        url: /de/blog/author/
+      - title: Archiv
+        url: /de/blog/archive/
+      - title: SKIMO durchsuchen
+        url: /de/search/
+      - title: Atom-Feed (DE)
+        url: /de/blog/feed.xml
+  governance:
+    heading: Redaktion & Recht
+    links:
+      - title: Über SKIMO
+        url: /de/about/
+      - title: Redaktionsrichtlinien
+        url: /de/editorial-policy/
+      - title: Bildnachweise & Lizenzen
+        url: /de/photo-credits/
+      - title: Datenschutz & Cookies
+        url: /de/privacy/
+      - title: Nutzungsbedingungen
+        url: /de/terms/
+      - title: Kontakt
+        url: /de/contact/

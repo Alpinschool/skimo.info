@@ -1,0 +1,97 @@
+---
+layout: default
+---
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign categories = site.data.categories[current_lang] %}
+{% assign per_page = site.blog_posts_per_page | default: 5 %}
+{% assign cur_page = page.blog_page | default: 1 %}
+{% assign total_posts = lang_posts | size %}
+{% assign total_pages = total_posts | plus: per_page | minus: 1 | divided_by: per_page %}
+{% if total_pages < 1 %}{% assign total_pages = 1 %}{% endif %}
+{% assign offset_val = cur_page | minus: 1 | times: per_page %}
+{% assign featured_post = lang_posts | where: "featured", true | first | default: lang_posts.first %}
+{% assign editor_picks = lang_posts | where: "editor_pick", true %}
+{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+
+<header class="page-header">
+  <div class="wrap">
+    <p class="eyebrow">SKIMO &middot; {{ current_lang | upcase }}</p>
+    <h1>{{ page.title }}</h1>
+    <p class="lede">{{ t.blog_subtitle }}</p>
+
+    <nav class="blog-subnav" aria-label="{{ t.blog_title }}">
+      <a href="{{ base_blog | relative_url }}" aria-current="page">{{ t.all_articles }}</a>
+      <a href="{{ base_blog | append: 'category/' | relative_url }}">{{ t.categories }}</a>
+      <a href="{{ base_blog | append: 'tag/' | relative_url }}">{{ t.tags }}</a>
+      <a href="{{ base_blog | append: 'author/' | relative_url }}">{{ t.authors }}</a>
+      <a href="{{ base_blog | append: 'archive/' | relative_url }}">{{ t.archives }}</a>
+      <a href="{{ base_blog | append: 'feed.xml' | relative_url }}">{{ t.feed_subscribe }}</a>
+    </nav>
+    {% include translation-bar.html %}
+  </div>
+</header>
+
+<div class="wrap section" data-filter-root>
+  {% include search.html %}
+
+  {% if cur_page == 1 and featured_post %}
+    <p class="eyebrow">{{ t.featured_article }}</p>
+    <article class="featured-post">
+      <div class="featured-post__media">
+        {% if featured_post.card_image %}
+          {% include picture.html id=featured_post.card_image loading="eager" sizes="(min-width: 820px) 50vw, 100vw" %}
+        {% endif %}
+      </div>
+      <div class="featured-post__body">
+        <div class="card__meta">
+          {% assign fcat = categories | where: "slug", featured_post.category_slug | first %}
+          {% if fcat %}<span class="badge">{{ fcat.name }}</span>{% endif %}
+          {% include local-date.html date=featured_post.date lang=current_lang %}
+          <span>&middot;</span>
+          {% include reading-time.html content=featured_post.content lang=current_lang %}
+        </div>
+        <h2><a href="{{ featured_post.url | relative_url }}" style="text-decoration:none;color:inherit;">{{ featured_post.title }}</a></h2>
+        <p>{{ featured_post.summary | default: featured_post.description }}</p>
+        <div>
+          <a class="btn btn--primary" href="{{ featured_post.url | relative_url }}">{{ t.read_article }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+  {% endif %}
+
+  {% if cur_page == 1 and categories %}
+    <div class="filter-pills" role="group" aria-label="{{ t.categories }}">
+      <button type="button" class="filter-pill" data-filter-pill="all" aria-pressed="true">{{ t.all_categories }}</button>
+      {% for cat in categories %}
+        <button type="button" class="filter-pill" data-filter-pill="{{ cat.slug }}" aria-pressed="false">{{ cat.name }}</button>
+      {% endfor %}
+    </div>
+  {% endif %}
+
+  <h2>{{ t.latest_articles }}{% if cur_page > 1 %} — {{ t.pagination_page }} {{ cur_page }}{% endif %}</h2>
+
+  {% if total_posts > 0 %}
+    <div class="grid grid--3">
+      {% for post in lang_posts limit: per_page offset: offset_val %}
+        {% include article-card.html post=post %}
+      {% endfor %}
+    </div>
+    <p class="callout" data-filter-empty hidden>{{ t.no_articles }}</p>
+    {% include pagination.html current_page=cur_page total_pages=total_pages %}
+  {% else %}
+    <p class="callout">{{ t.no_articles }}</p>
+  {% endif %}
+
+  {% if cur_page == 1 and editor_picks.size > 0 %}
+    <hr>
+    <p class="eyebrow">{{ t.editor_picks }}</p>
+    <h2>{{ t.editor_picks }}</h2>
+    <div class="grid grid--3">
+      {% for post in editor_picks limit: 3 %}
+        {% include article-card.html post=post %}
+      {% endfor %}
+    </div>
+  {% endif %}
+</div>

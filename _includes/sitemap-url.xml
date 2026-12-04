@@ -1,0 +1,33 @@
+{% assign item = include.item %}
+{% assign loc = item.url | replace: "index.html", "" | absolute_url %}
+  <url>
+    <loc>{{ loc }}</loc>
+    {% if item.updated %}<lastmod>{{ item.updated | date: "%Y-%m-%d" }}</lastmod>{% elsif item.date %}<lastmod>{{ item.date | date: "%Y-%m-%d" }}</lastmod>{% endif %}
+    {% if item.layout == "landing" %}
+    <xhtml:link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
+    <xhtml:link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}" />
+    <xhtml:link rel="alternate" hreflang="fr" href="{{ '/fr/' | absolute_url }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}" />
+    {% elsif item.translation_id %}
+      {% assign m_pages = site.pages | where: "translation_id", item.translation_id %}
+      {% assign m_docs = site.documents | where: "translation_id", item.translation_id %}
+      {% assign url_en = nil %}{% assign url_de = nil %}{% assign url_fr = nil %}
+      {% for m in m_pages %}
+        {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% endfor %}
+      {% for m in m_docs %}
+        {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+        {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
+      {% endfor %}
+      {% if url_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ url_en }}" />{% endif %}
+      {% if url_de %}<xhtml:link rel="alternate" hreflang="de" href="{{ url_de }}" />{% endif %}
+      {% if url_fr %}<xhtml:link rel="alternate" hreflang="fr" href="{{ url_fr }}" />{% endif %}
+      {% if url_en %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_en }}" />{% else %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />{% endif %}
+    {% else %}
+    <xhtml:link rel="alternate" hreflang="{{ item.lang | default: 'en' }}" href="{{ loc }}" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />
+    {% endif %}
+  </url>

@@ -1,0 +1,30 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.glossary | where: "lang", current_lang | sort: "title" %}
+
+<div data-filter-root>
+  <div class="filter-bar">
+    <div class="filter-field">
+      <label for="glossary-filter">{{ t.search }}</label>
+      <input id="glossary-filter" type="search" data-filter-text placeholder="{{ t.filter_search }}">
+    </div>
+    <button type="button" class="btn btn--outline btn--sm" data-filter-reset>{{ t.reset_filters }}</button>
+  </div>
+
+  <div class="grid grid--2">
+    {% for term in items %}
+    <article class="glossary-card" data-filter-item
+      data-search="{{ term.title | escape }} {{ term.term_en | escape }} {{ term.term_de | escape }} {{ term.term_fr | escape }} {{ term.definition | escape }}">
+      <h2 class="card__title" style="margin-bottom:0.35rem;"><a href="{{ term.url | relative_url }}">{{ term.title }}</a></h2>
+      <div class="glossary-langs">
+        <span><strong>EN</strong> {{ term.term_en }}</span>
+        <span><strong>DE</strong> {{ term.term_de }}</span>
+        <span><strong>FR</strong> {{ term.term_fr }}</span>
+      </div>
+      <p style="font-size:0.95rem;color:var(--ink-soft);margin-bottom:0.75rem;">{{ term.definition }}</p>
+      <a href="{{ term.url | relative_url }}" style="font-size:0.86rem;font-weight:600;">{{ t.view_profile }} &rarr;</a>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="callout" data-filter-empty hidden>{{ t.search_no_results }}</p>
+</div>

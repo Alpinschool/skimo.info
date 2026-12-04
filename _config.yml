@@ -1,14 +1,18 @@
-# SKI-MO — https://ski-mo.info
-# GitHub Pages compatible. Plugins below are in the github-pages whitelist.
+# SKIMO — https://skimo.info
+# International Multilingual Ski Mountaineering Platform (EN / DE / FR)
+# GitHub Pages compatible configuration.
 
-title: SKI-MO
+title: SKIMO
+tagline: International Ski Mountaineering Knowledge, Education & Research Platform
 description: >-
-  Ski mountaineering and ski touring in Iran. Research Damavand, Alam Kuh,
-  Zard Kuh and the Dena mountains, then inquire about an expedition.
-url: "https://ski-mo.info"
+  SKIMO is an independent international platform dedicated to ski mountaineering:
+  educational guides, mountain safety, equipment reference, destinations, routes,
+  sports science, competition coverage, and multilingual editorial journals in
+  English, German, and French.
+url: "https://skimo.info"
 baseurl: ""
 lang: en
-timezone: Asia/Tehran
+timezone: UTC
 
 permalink: pretty
 markdown: kramdown
@@ -17,24 +21,45 @@ kramdown:
   input: GFM
   hard_wrap: false
   auto_ids: true
+  toc_levels: 2..3
   syntax_highlighter_opts:
     disable: true
 
+# GitHub Pages whitelisted plugins only.
+# Multilingual SEO, hreflang, structured data, sitemaps, and per-language Atom
+# feeds are implemented directly in Liquid for complete 3-language precision.
 plugins:
-  - jekyll-seo-tag
-  - jekyll-sitemap
+  - jekyll-redirect-from
+
+# Pagination setting used by our language-scoped Liquid blog layouts
+blog_posts_per_page: 5
 
 collections:
+  guides:
+    output: true
   destinations:
     output: true
-    permalink: /destinations/:name/
-  expeditions:
+  routes:
     output: true
-    permalink: /expeditions/:name/
+  equipment:
+    output: true
+  research:
+    output: true
+  trip_reports:
+    output: true
+  events:
+    output: true
+  glossary:
+    output: true
 
 defaults:
   - scope:
       path: ""
+    values:
+      lang: en
+      layout: page
+  - scope:
+      path: "en"
     values:
       lang: en
   - scope:
@@ -42,30 +67,257 @@ defaults:
     values:
       lang: de
   - scope:
-      type: destinations
+      path: "fr"
     values:
-      layout: destination
-      overlay_header: true
+      lang: fr
+
+  # Independent language blogs
   - scope:
-      type: expeditions
-    values:
-      layout: expedition
-      overlay_header: true
-  - scope:
+      path: "_posts/en"
       type: posts
     values:
+      lang: en
       layout: article
+      section: blog
+      permalink: /en/blog/:title/
+  - scope:
+      path: "_posts/de"
+      type: posts
+    values:
+      lang: de
+      layout: article
+      section: blog
+      permalink: /de/blog/:title/
+  - scope:
+      path: "_posts/fr"
+      type: posts
+    values:
+      lang: fr
+      layout: article
+      section: blog
+      permalink: /fr/blog/:title/
 
-# Logo used by jekyll-seo-tag: KavehRS personal seal (color).
+  # Educational guides
+  - scope:
+      path: "_guides/en"
+      type: guides
+    values:
+      lang: en
+      layout: guide
+      section: learn
+      permalink: /en/guides/:name/
+  - scope:
+      path: "_guides/de"
+      type: guides
+    values:
+      lang: de
+      layout: guide
+      section: learn
+      permalink: /de/guides/:name/
+  - scope:
+      path: "_guides/fr"
+      type: guides
+    values:
+      lang: fr
+      layout: guide
+      section: learn
+      permalink: /fr/guides/:name/
+
+  # Destinations
+  - scope:
+      path: "_destinations/en"
+      type: destinations
+    values:
+      lang: en
+      layout: destination
+      section: destinations
+      permalink: /en/destinations/:name/
+  - scope:
+      path: "_destinations/de"
+      type: destinations
+    values:
+      lang: de
+      layout: destination
+      section: destinations
+      permalink: /de/destinations/:name/
+  - scope:
+      path: "_destinations/fr"
+      type: destinations
+    values:
+      lang: fr
+      layout: destination
+      section: destinations
+      permalink: /fr/destinations/:name/
+
+  # Routes
+  - scope:
+      path: "_routes/en"
+      type: routes
+    values:
+      lang: en
+      layout: route
+      section: routes
+      permalink: /en/routes/:name/
+  - scope:
+      path: "_routes/de"
+      type: routes
+    values:
+      lang: de
+      layout: route
+      section: routes
+      permalink: /de/routes/:name/
+  - scope:
+      path: "_routes/fr"
+      type: routes
+    values:
+      lang: fr
+      layout: route
+      section: routes
+      permalink: /fr/routes/:name/
+
+  # Equipment
+  - scope:
+      path: "_equipment/en"
+      type: equipment
+    values:
+      lang: en
+      layout: equipment
+      section: equipment
+      permalink: /en/equipment/:name/
+  - scope:
+      path: "_equipment/de"
+      type: equipment
+    values:
+      lang: de
+      layout: equipment
+      section: equipment
+      permalink: /de/equipment/:name/
+  - scope:
+      path: "_equipment/fr"
+      type: equipment
+    values:
+      lang: fr
+      layout: equipment
+      section: equipment
+      permalink: /fr/equipment/:name/
+
+  # Research
+  - scope:
+      path: "_research/en"
+      type: research
+    values:
+      lang: en
+      layout: research
+      section: research
+      permalink: /en/research/:name/
+  - scope:
+      path: "_research/de"
+      type: research
+    values:
+      lang: de
+      layout: research
+      section: research
+      permalink: /de/research/:name/
+  - scope:
+      path: "_research/fr"
+      type: research
+    values:
+      lang: fr
+      layout: research
+      section: research
+      permalink: /fr/research/:name/
+
+  # Trip Reports
+  - scope:
+      path: "_trip_reports/en"
+      type: trip_reports
+    values:
+      lang: en
+      layout: article
+      section: travel
+      permalink: /en/trip-reports/:name/
+  - scope:
+      path: "_trip_reports/de"
+      type: trip_reports
+    values:
+      lang: de
+      layout: article
+      section: travel
+      permalink: /de/trip-reports/:name/
+  - scope:
+      path: "_trip_reports/fr"
+      type: trip_reports
+    values:
+      lang: fr
+      layout: article
+      section: travel
+      permalink: /fr/trip-reports/:name/
+
+  # Events
+  - scope:
+      path: "_events/en"
+      type: events
+    values:
+      lang: en
+      layout: event
+      section: competitions
+      permalink: /en/events/:name/
+  - scope:
+      path: "_events/de"
+      type: events
+    values:
+      lang: de
+      layout: event
+      section: competitions
+      permalink: /de/events/:name/
+  - scope:
+      path: "_events/fr"
+      type: events
+    values:
+      lang: fr
+      layout: event
+      section: competitions
+      permalink: /fr/events/:name/
+
+  # Glossary
+  - scope:
+      path: "_glossary/en"
+      type: glossary
+    values:
+      lang: en
+      layout: glossary
+      section: glossary
+      permalink: /en/glossary/:name/
+  - scope:
+      path: "_glossary/de"
+      type: glossary
+    values:
+      lang: de
+      layout: glossary
+      section: glossary
+      permalink: /de/glossary/:name/
+  - scope:
+      path: "_glossary/fr"
+      type: glossary
+    values:
+      lang: fr
+      layout: glossary
+      section: glossary
+      permalink: /fr/glossary/:name/
+
 logo: /assets/images/logo-color.png
 image: /assets/images/destinations/damavand/south-face-2010-1800.webp
 
-# Inquiry form. The endpoint is a public FormSubmit address, not a secret.
-# The first real submission makes FormSubmit email me@kavehrs.com a confirmation
-# link. Messages are delivered only after that link is opened.
-inquiry:
-  endpoint: "https://formsubmit.co/ajax/me@kavehrs.com"
-  provider: formsubmit
+# Contact & newsletter integration points.
+# Leave endpoints empty unless a verified external form/newsletter backend is connected.
+# The site never pretends to store or transmit personal data when unconfigured.
+contact_form:
+  endpoint: ""
+  provider: ""
+
+newsletter:
+  endpoint: ""
+  provider: ""
 
 exclude:
   - Gemfile
@@ -73,9 +325,13 @@ exclude:
   - vendor
   - node_modules
   - README.md
+  - docs
   - scripts
+  - _config_dev.yml
+  - assets/fonts/NOTICE.txt
   - assets/fonts/NEWSREADER-OFL.txt
   - assets/fonts/SOURCE-SANS-3-OFL.txt
 
 sass:
+  sass_dir: _sass
   style: compressed

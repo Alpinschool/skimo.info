@@ -1,18 +1,57 @@
 ---
-layout: home
+layout: landing
 lang: en
-ref: home
-title: Ski Mountaineering in Iran
-description: Ski mountaineering and ski touring in Iran, from Damavand and Alam Kuh in the Alborz to Zard Kuh and Dena in the Zagros. Research the ranges and inquire about an expedition.
-image: /assets/images/destinations/damavand/south-face-2010-1800.webp
-overlay_header: true
+title: SKIMO
 permalink: /
+hero_title: Ski Mountaineering — International Reference Platform
+hero_lede: >-
+  An independent knowledge, education, mountain safety, equipment, destination,
+  route, and sports science platform dedicated to Ski Mountaineering — published
+  independently in English, German, and French.
+description: >-
+  SKIMO (skimo.info) is an independent international platform dedicated to Ski
+  Mountaineering with independent editions and journals in English, German, and French.
 ---
 
-## Iran, for people who travel on skis
+<section class="grid grid--3" aria-label="Platform Pillars">
+  <article class="card">
+    <div class="card__body">
+      <p class="eyebrow">EN &middot; English</p>
+      <h2 class="card__title"><a href="{{ '/en/' | relative_url }}">Knowledge, Safety &amp; Research</a></h2>
+      <p class="card__excerpt">Comprehensive ski mountaineering fundamentals, avalanche safety principles, touring equipment guides, alpine and Iranian mountain destinations, route reference records, and an independent English journal.</p>
+      <div class="card__footer">
+        <a href="{{ '/en/discover/' | relative_url }}">Discover</a>
+        <a href="{{ '/en/blog/' | relative_url }}">Journal &rarr;</a>
+      </div>
+    </div>
+  </article>
 
-Iran is not a ski resort with a different flag. It is a country with two major mountain systems, the Alborz in the north and the Zagros through the west and south, and with winters that put snow on summits above 4,000 metres. Damavand, the volcanic high point of the Alborz, is the mountain most visitors can already name. Alam Kuh, Zard Kuh, and the Dena crest are different kinds of ground: a technical massif, a long Zagros ridge, and another long ridge whose maps do not even agree on the height.
+  <article class="card">
+    <div class="card__body">
+      <p class="eyebrow">DE &middot; Deutsch</p>
+      <h2 class="card__title"><a href="{{ '/de/' | relative_url }}">Wissen, Sicherheit &amp; Forschung</a></h2>
+      <p class="card__excerpt">Fundierte Grundlagen zum Skibergsteigen, Lawinenkunde, Ausrüstungsprofile, Gebirgsziele in den Alpen, Norwegen und dem Iran, historische Routendatenbank und eigenständiges deutsches Journal.</p>
+      <div class="card__footer">
+        <a href="{{ '/de/discover/' | relative_url }}">Entdecken</a>
+        <a href="{{ '/de/blog/' | relative_url }}">Journal &rarr;</a>
+      </div>
+    </div>
+  </article>
 
-Ski mountaineering here means unsecured terrain, road approaches that close, and days organised around weather rather than a lift clock. The same mountains are also places people hike in summer. A summer path is not a winter ski line, and this site does not pretend that it is.
+  <article class="card">
+    <div class="card__body">
+      <p class="eyebrow">FR &middot; Français</p>
+      <h2 class="card__title"><a href="{{ '/fr/' | relative_url }}">Savoirs, Sécurité &amp; Science</a></h2>
+      <p class="card__excerpt">Ressources techniques de ski-alpinisme, bases de la sécurité avalanche, équipement, massifs alpins et internationaux, base d'itinéraires historiques, glossaire trilingue et journal francophone indépendant.</p>
+      <div class="card__footer">
+        <a href="{{ '/fr/discover/' | relative_url }}">Découvrir</a>
+        <a href="{{ '/fr/blog/' | relative_url }}">Journal &rarr;</a>
+      </div>
+    </div>
+  </article>
+</section>
 
-What you can do here is read the four destination pages, see which photographs are winter and which are not, and send an inquiry if a journey is worth planning. Prices, guides, and dates are not invented to fill the gaps. Where a fact is disputed, the page says so.
+<div class="callout callout--safety" style="margin-top: 2.5rem;">
+  <p class="callout__title">Editorial Independence &amp; Mountain Safety</p>
+  <p>SKIMO is an independent digital reference platform and is not officially affiliated with the ISMF or any national federation. Online articles never substitute for certified mountain training, companion-rescue practice, or current local avalanche forecasts.</p>
+</div>

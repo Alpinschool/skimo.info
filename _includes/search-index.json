@@ -1,0 +1,30 @@
+[{% assign target_lang = include.lang %}{% assign emitted = false %}
+{% assign all_docs = site.posts | concat: site.guides | concat: site.equipment | concat: site.destinations | concat: site.routes | concat: site.research | concat: site.events | concat: site.glossary | concat: site.trip_reports %}
+{% for doc in all_docs %}
+  {% if target_lang == "all" or doc.lang == target_lang %}
+    {% assign dlang = doc.lang | default: "en" %}
+    {% assign dt = site.data.translations[dlang] | default: site.data.translations.en %}
+    {% assign dtype = doc.collection | default: "posts" %}
+    {% if dtype == "posts" %}{% assign tlabel = dt.section_blog %}
+    {% elsif dtype == "guides" %}{% assign tlabel = dt.section_learn %}
+    {% elsif dtype == "equipment" %}{% assign tlabel = dt.section_equipment %}
+    {% elsif dtype == "destinations" %}{% assign tlabel = dt.section_destinations %}
+    {% elsif dtype == "routes" %}{% assign tlabel = dt.section_routes %}
+    {% elsif dtype == "research" %}{% assign tlabel = dt.section_research %}
+    {% elsif dtype == "events" %}{% assign tlabel = dt.section_competitions %}
+    {% elsif dtype == "glossary" %}{% assign tlabel = dt.section_glossary %}
+    {% else %}{% assign tlabel = dt.section_travel %}{% endif %}
+    {% if emitted %},{% endif %}{% assign emitted = true %}
+    {
+      "title": {{ doc.title | jsonify }},
+      "url": {{ doc.url | relative_url | jsonify }},
+      "lang": {{ dlang | jsonify }},
+      "type": {{ dtype | jsonify }},
+      "type_label": {{ tlabel | jsonify }},
+      "category": {{ doc.category_name | default: doc.equipment_category | default: doc.country | default: "" | jsonify }},
+      "tags": {{ doc.tags | join: " " | jsonify }},
+      "summary": {{ doc.summary | default: doc.definition | default: doc.description | strip_html | strip_newlines | truncate: 220 | jsonify }},
+      "content": {{ doc.content | strip_html | strip_newlines | truncate: 600 | jsonify }}
+    }
+  {% endif %}
+{% endfor %}]

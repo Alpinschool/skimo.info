@@ -1,0 +1,167 @@
+site_tagline: Plateforme internationale de savoir, formation et recherche dédiée au ski-alpinisme
+site_footer_desc: Plateforme de référence indépendante consacrée à la formation, à la sécurité en montagne, à l'équipement, aux destinations, aux itinéraires et à la science du ski-alpinisme.
+skip_to_content: Aller au contenu principal
+home: Accueil
+menu: Menu
+more_sections: Plus
+open_menu: Ouvrir le menu de navigation
+close_menu: Fermer le menu de navigation
+primary_nav: Navigation principale
+secondary_nav: Autres rubriques
+breadcrumb: Fil d'Ariane
+language: Langue
+switch_language: Changer de langue
+languages_available: Également disponible en
+theme_toggle: Changer le thème
+theme_light: Clair
+theme_dark: Sombre
+search: Rechercher
+search_placeholder: Rechercher articles, guides, équipement, destinations, itinéraires, glossaire...
+search_scope_lang: Français uniquement
+search_scope_all: Toutes les langues (EN / DE / FR)
+search_button: Rechercher
+search_no_results: Aucun résultat correspondant. Essayez des termes plus généraux liés au ski-alpinisme.
+search_results_count: résultats
+search_loading: Chargement de l'index de recherche...
+
+# Blog & editorial metadata
+blog_title: Journal SKIMO
+blog_subtitle: Articles de fond, analyses techniques, sécurité nivologique et dossiers de référence indépendants en langue française.
+featured_article: Article à la une
+editor_picks: Sélection de la rédaction
+latest_articles: Derniers articles
+all_articles: Tous les articles
+categories: Catégories
+all_categories: Toutes les catégories
+tags: Étiquettes
+authors: Auteurs
+archives: Archives
+feed_subscribe: Flux Atom (FR)
+read_article: Lire l'article
+read_guide: Lire le guide
+view_profile: Voir la fiche
+min_read: min de lecture
+published_on: Publié le
+updated_on: Mis à jour le
+written_by: Auteur
+reviewed_by: Relecture technique
+category_label: Catégorie
+tags_label: Étiquettes
+toc_heading: Sommaire
+key_takeaway: Réponse directe & Synthèse
+references_heading: Références & Sources
+related_heading: Contenus associés
+author_bio_heading: À propos du contributeur
+previous_article: Article précédent
+next_article: Article suivant
+share_heading: Partager & Imprimer
+copy_link: Copier le lien
+link_copied: Lien copié
+print_page: Imprimer l'article
+pagination_label: Pagination
+pagination_prev: Articles plus récents
+pagination_next: Articles plus anciens
+pagination_page: Page
+pagination_of: sur
+no_articles: Aucun article publié dans cette rubrique pour le moment.
+editorial_sample_notice: Article de référence éditorial — édition francophone indépendante.
+
+# Safety & integrity notices
+safety_disclaimer_title: Avertissement sécurité en montagne
+safety_disclaimer_body: Le ski-alpinisme comporte des risques objectifs liés aux avalanches, aux glaciers, au terrain et à la météorologie. Les ressources en ligne ne remplacent jamais une formation encadrée, l'entraînement au secours en avalanche ou les bulletins officiels d'estimation du risque d'avalanche (BERA).
+route_disclaimer_title: Référence historique uniquement — hors conditions actuelles
+route_disclaimer_body: Les fiches d'itinéraires présentent un contexte géographique et historique général. Elles ne constituent pas un bulletin de neige, d'état glaciaire ou de risque d'avalanche. Ne vous fiez jamais à une fiche statique ou à une trace non vérifiée pour naviguer.
+ismf_disclaimer: SKIMO est une publication indépendante et n'entretient aucune affiliation officielle avec la Fédération internationale de ski-alpinisme (ISMF) ni avec une fédération nationale.
+no_gpx: Aucune trace GPX vérifiée associée
+gpx_download: Télécharger la trace GPX vérifiée
+
+# Collection labels
+section_discover: Découvrir le ski-alpinisme
+section_learn: Centre d'apprentissage
+section_equipment: Équipement
+section_safety: Sécurité en montagne
+section_destinations: Destinations
+section_routes: Base d'itinéraires
+section_training: Entraînement & Performance
+section_research: Science & Recherche
+section_competitions: Compétitions
+section_travel: Voyages & Expéditions
+section_media: Médias
+section_glossary: Glossaire
+section_blog: Journal / Blog
+
+# Filters & directory UI
+filter_all: Tous
+filter_country: Pays / Région
+filter_difficulty: Caractère / Difficulté
+filter_season: Saison
+filter_category: Catégorie
+filter_search: Filtrer les fiches...
+reset_filters: Réinitialiser les filtres
+at_a_glance: En bref
+photo_by: Photographie
+photo_license: Licence
+enlarge_photo: Agrandir la photographie
+close_dialog: Fermer
+
+# Glossary
+glossary_en: Anglais (English)
+glossary_de: Allemand (Deutsch)
+glossary_fr: Français
+glossary_pronunciation: Usage & Précisions
+glossary_related_terms: Termes associés
+glossary_related_articles: Lectures complémentaires
+
+# Route metadata labels
+route_country: Pays
+route_range: Massif
+route_start: Point de départ
+route_elevation: Sommet / Point culminant
+route_vertical: Dénivelé positif
+route_distance: Distance
+route_difficulty: Difficulté
+route_grade: Cotation technique
+route_aspect: Orientation principale
+route_season: Saison habituelle
+route_equipment: Équipement requis
+route_navigation: Indications d'orientation
+route_safety: Notes de sécurité
+route_sources: Sources
+route_gpx: Fichier GPX
+
+# Contact & newsletter
+contact_heading: Contacter SKIMO
+contact_email_label: Courriel de la rédaction
+contact_form_unconfigured: Cette publication statique ne collecte ni ne stocke aucune donnée de formulaire tant qu'un service externe n'est pas configuré dans _config.yml. Pour toute demande éditoriale, écrivez directement à l'adresse publiée ci-dessus.
+newsletter_heading: Lettre éditoriale
+newsletter_intro: Configurez un service externe respectueux de la vie privée (Buttondown, MailerLite ou Listmonk) dans _config.yml pour activer l'abonnement avec double opt-in.
+newsletter_email_label: Adresse e-mail
+newsletter_consent: J'accepte de recevoir les actualités éditoriales conformément à la Politique de confidentialité.
+newsletter_button: S'abonner
+newsletter_unconfigured: L'envoi de la lettre éditoriale n'est pas encore connecté. Aucune adresse e-mail n'a été enregistrée ni transmise.
+form_name: Nom complet
+form_email: Adresse e-mail
+form_subject: Objet
+form_message: Message
+form_privacy_consent: J'ai pris connaissance de la Politique de confidentialité et des modalités de traitement de ma demande.
+form_send: Envoyer le message
+form_error_required: Veuillez renseigner correctement l'ensemble des champs obligatoires.
+
+# Months (1-12)
+months:
+  - janvier
+  - février
+  - mars
+  - avril
+  - mai
+  - juin
+  - juillet
+  - août
+  - septembre
+  - octobre
+  - novembre
+  - décembre
+
+# 404
+not_found_title: Page introuvable
+not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une édition linguistique ci-dessous ou lancez une recherche.

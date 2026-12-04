@@ -1,0 +1,37 @@
+# Global site metadata, governance, verification & analytics integration points.
+# Keep unverified values empty. Never insert fake tracking IDs or verification codes.
+
+brand: SKIMO
+domain: "https://skimo.info"
+copyright_year: "2026"
+copyright_holder: "KavehRS.com"
+copyright_url: "https://www.kavehrs.com/"
+
+contact:
+  email: "me@kavehrs.com"
+  phone: ""
+  address: ""
+
+social:
+  instagram: ""
+  youtube: ""
+  mastodon: ""
+  github: ""
+
+# Search engine verification meta tag placeholders (leave empty until verified)
+verification:
+  google: ""
+  bing: ""
+
+# Privacy-friendly analytics integration placeholders (leave empty until configured)
+analytics:
+  provider: "" # e.g. plausible, matomo, ga4
+  domain: "skimo.info"
+  tracking_id: ""
+  script_url: ""
+
+# Operator / legal disclosure fields (leave empty until confirmed)
+operator:
+  legal_name: ""
+  responsible_person: ""
+  country: ""

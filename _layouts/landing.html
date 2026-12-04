@@ -1,0 +1,40 @@
+---
+layout: default
+---
+<section class="landing-hero">
+  <div class="landing-hero__bg" aria-hidden="true">
+    {% include picture.html id="damavand-mazandaran-winter" loading="eager" fetchpriority="high" sizes="100vw" %}
+  </div>
+  <div class="wrap landing-hero__inner">
+    <p class="eyebrow">SKIMO.INFO &middot; EN &middot; DE &middot; FR</p>
+    <h1>{{ page.hero_title | default: "Ski Mountaineering — International Reference Platform" }}</h1>
+    <p class="lede">{{ page.hero_lede }}</p>
+
+    <div class="lang-gate-grid" role="navigation" aria-label="Language editions">
+      <a class="lang-gate-card" href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">
+        <span class="lang-gate-card__code">EN &middot; English</span>
+        <span class="lang-gate-card__name">English Edition</span>
+        <span class="lang-gate-card__desc">Independent English knowledge base, learning center, mountain safety, equipment, destinations, route database, science, and journal.</span>
+        <span class="lang-gate-card__cta">Enter /en/ &rarr;</span>
+      </a>
+
+      <a class="lang-gate-card" href="{{ '/de/' | relative_url }}" lang="de" hreflang="de">
+        <span class="lang-gate-card__code">DE &middot; Deutsch</span>
+        <span class="lang-gate-card__name">Deutsche Ausgabe</span>
+        <span class="lang-gate-card__desc">Eigenständige Wissensplattform für Skibergsteigen: Lernzentrum, Lawinenkunde, Ausrüstung, Ziele, Routen, Forschung und deutsches Journal.</span>
+        <span class="lang-gate-card__cta">Zu /de/ &rarr;</span>
+      </a>
+
+      <a class="lang-gate-card" href="{{ '/fr/' | relative_url }}" lang="fr" hreflang="fr">
+        <span class="lang-gate-card__code">FR &middot; Français</span>
+        <span class="lang-gate-card__name">Édition française</span>
+        <span class="lang-gate-card__desc">Plateforme francophone indépendante dédiée au ski-alpinisme : formation, sécurité avalanche, équipement, destinations, itinéraires, science et journal.</span>
+        <span class="lang-gate-card__cta">Accéder à /fr/ &rarr;</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="wrap section">
+  {{ content }}
+</div>

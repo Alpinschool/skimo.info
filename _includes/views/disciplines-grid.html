@@ -1,0 +1,15 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign filter_cat = include.category %}
+<div class="grid grid--2" style="margin-top: 1.25rem;">
+  {% for d in site.data.disciplines.disciplines %}
+    {% if filter_cat == nil or d.category == filter_cat %}
+    <article class="card">
+      <div class="card__body">
+        <div class="card__meta"><span class="badge{% if d.category == 'competition' %} badge--orange{% endif %}">{{ d.category }}</span></div>
+        <h3 class="card__title">{{ d.name[current_lang] | default: d.name.en }}</h3>
+        <p class="card__excerpt" style="margin-bottom:0;">{{ d.summary[current_lang] | default: d.summary.en }}</p>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+</div>

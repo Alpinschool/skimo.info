@@ -1,0 +1,56 @@
+---
+layout: default
+---
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+
+<article>
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">{{ t.section_glossary }}</p>
+      <h1>{{ page.title }}</h1>
+      <div class="glossary-langs">
+        <span><strong>EN</strong> {{ page.term_en }}</span>
+        <span><strong>DE</strong> {{ page.term_de }}</span>
+        <span><strong>FR</strong> {{ page.term_fr }}</span>
+      </div>
+      {% include translation-bar.html %}
+    </div>
+  </header>
+
+  <div class="wrap article-layout">
+    <div class="article-prose" data-toc-content>
+      <div class="callout callout--answer">
+        <p class="callout__title">{{ t.key_takeaway }}</p>
+        <p>{{ page.definition }}</p>
+      </div>
+
+      {% if page.usage_notes %}
+      <h2>{{ t.glossary_pronunciation }}</h2>
+      <p>{{ page.usage_notes }}</p>
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.related_terms and page.related_terms.size > 0 %}
+      <h2>{{ t.glossary_related_terms }}</h2>
+      <ul class="tag-list">
+        {% for rel_slug in page.related_terms %}
+          {% assign target_url = "/" | append: current_lang | append: "/glossary/" | append: rel_slug | append: "/" %}
+          {% assign target_doc = site.glossary | where: "url", target_url | first %}
+          {% if target_doc %}
+            <li><a class="tag-pill" href="{{ target_doc.url | relative_url }}">{{ target_doc.title }}</a></li>
+          {% endif %}
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+
+    <aside class="article-sidebar">
+      <div class="callout">
+        <p class="callout__title">{{ t.section_glossary }}</p>
+        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/glossary/' | relative_url }}">&larr; {{ t.section_glossary }}</a></p>
+      </div>
+    </aside>
+  </div>
+</article>

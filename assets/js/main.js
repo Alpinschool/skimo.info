@@ -1,200 +1,238 @@
 (function () {
-  var header = document.querySelector("[data-header]");
-  var toggle = document.querySelector("[data-nav-toggle]");
-  var panel = document.querySelector("[data-nav-panel]");
-  var overlay = document.body.classList.contains("has-overlay-header");
+  "use strict";
 
-  function setSolid() {
-    if (!header) return;
-    var solid = !overlay || window.scrollY > 24;
-    header.classList.toggle("is-solid", solid);
+  // 1. Color theme toggle (light / dark)
+  var root = document.documentElement;
+  var themeBtn = document.querySelector("[data-theme-toggle]");
+  function applyTheme(theme) {
+    root.setAttribute("data-theme", theme);
+    if (themeBtn) {
+      themeBtn.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+    }
   }
-  setSolid();
-  window.addEventListener("scroll", setSolid, { passive: true });
-
-  function closeNav() {
-    if (!panel || !toggle) return;
-    panel.classList.remove("is-open");
-    toggle.setAttribute("aria-expanded", "false");
-    document.body.style.overflow = "";
+  var savedTheme = null;
+  try {
+    savedTheme = localStorage.getItem("skimo-theme");
+  } catch (e) {
+    savedTheme = null;
+  }
+  if (savedTheme === "dark" || savedTheme === "light") {
+    applyTheme(savedTheme);
+  } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+    applyTheme("dark");
+  }
+  if (themeBtn) {
+    themeBtn.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      applyTheme(next);
+      try {
+        localStorage.setItem("skimo-theme", next);
+      } catch (e) {}
+    });
   }
 
-  if (toggle && panel) {
-    toggle.addEventListener("click", function () {
-      var open = toggle.getAttribute("aria-expanded") === "true";
-      toggle.setAttribute("aria-expanded", open ? "false" : "true");
-      panel.classList.toggle("is-open", !open);
-      document.body.style.overflow = open ? "" : "hidden";
+  // 2. Accessible mobile navigation drawer
+  var navToggle = document.querySelector("[data-nav-toggle]");
+  var navDrawer = document.querySelector("[data-nav-drawer]");
+  function closeDrawer() {
+    if (!navToggle || !navDrawer) return;
+    navDrawer.classList.remove("is-open");
+    navToggle.setAttribute("aria-expanded", "false");
+  }
+  if (navToggle && navDrawer) {
+    navToggle.addEventListener("click", function () {
+      var open = navToggle.getAttribute("aria-expanded") === "true";
+      navToggle.setAttribute("aria-expanded", open ? "false" : "true");
+      navDrawer.classList.toggle("is-open", !open);
       if (!open) {
-        var first = panel.querySelector("a");
-        if (first) first.focus();
+        var firstLink = navDrawer.querySelector("a");
+        if (firstLink) firstLink.focus();
       }
     });
-    panel.querySelectorAll("a").forEach(function (link) {
-      link.addEventListener("click", closeNav);
+    navDrawer.querySelectorAll("a").forEach(function (link) {
+      link.addEventListener("click", closeDrawer);
     });
     document.addEventListener("keydown", function (event) {
-      if (event.key === "Escape") closeNav();
+      if (event.key === "Escape") closeDrawer();
     });
   }
 
-  var dialog = document.querySelector("[data-lightbox]");
-  if (dialog && typeof dialog.showModal === "function") {
-    var img = dialog.querySelector("img");
-    var caption = dialog.querySelector("[data-lightbox-caption]");
-    document.querySelectorAll("[data-lightbox-src]").forEach(function (button) {
-      button.addEventListener("click", function () {
-        img.src = button.getAttribute("data-lightbox-src");
-        img.alt = button.getAttribute("data-lightbox-alt") || "";
-        caption.textContent = button.getAttribute("data-lightbox-caption") || "";
-        dialog.showModal();
+  // 3. Reading progress bar
+  var progressBar = document.querySelector("[data-reading-progress]");
+  var progressTarget = document.querySelector("[data-toc-content]");
+  if (progressBar && progressTarget) {
+    var updateProgress = function () {
+      var rect = progressTarget.getBoundingClientRect();
+      var total = Math.max(1, progressTarget.offsetHeight - window.innerHeight * 0.65);
+      var scrolled = Math.min(total, Math.max(0, -rect.top));
+      var pct = Math.round((scrolled / total) * 100);
+      progressBar.style.width = pct + "%";
+    };
+    window.addEventListener("scroll", updateProgress, { passive: true });
+    window.addEventListener("resize", updateProgress, { passive: true });
+    updateProgress();
+  }
+
+  // 4. Table of contents builder (enhances article/guide sidebar)
+  var tocList = document.querySelector("[data-toc-list]");
+  var tocWrapper = document.querySelector("[data-toc-wrapper]");
+  if (tocList && progressTarget) {
+    var headings = progressTarget.querySelectorAll("h2[id], h3[id]");
+    if (headings.length >= 2) {
+      var frag = document.createDocumentFragment();
+      headings.forEach(function (h) {
+        var li = document.createElement("li");
+        if (h.tagName === "H3") li.className = "toc-sub";
+        var a = document.createElement("a");
+        a.href = "#" + h.id;
+        a.textContent = h.textContent;
+        li.appendChild(a);
+        frag.appendChild(li);
       });
-    });
-    dialog.querySelector("[data-lightbox-close]").addEventListener("click", function () {
-      dialog.close();
-    });
-  }
-
-  var filters = document.querySelector("[data-topic-filters]");
-  if (filters) {
-    var items = document.querySelectorAll("[data-topic]");
-    var empty = document.querySelector("[data-topic-empty]");
-    filters.addEventListener("click", function (event) {
-      var button = event.target.closest("button[data-filter]");
-      if (!button) return;
-      filters.querySelectorAll("button").forEach(function (el) {
-        el.setAttribute("aria-pressed", el === button ? "true" : "false");
-      });
-      var topic = button.getAttribute("data-filter");
-      var shown = 0;
-      items.forEach(function (item) {
-        var match = topic === "all" || item.getAttribute("data-topic") === topic;
-        item.hidden = !match;
-        if (match) shown += 1;
-      });
-      if (empty) empty.hidden = shown !== 0;
-    });
-  }
-
-  var form = document.querySelector("[data-inquiry-form]");
-  if (!form) return;
-  var strings = {};
-  try {
-    strings = JSON.parse(form.getAttribute("data-errors") || "{}");
-  } catch (e) {
-    strings = {};
-  }
-  var configured = form.getAttribute("data-configured") === "true";
-  var summary = form.querySelector("[data-form-summary]");
-
-  function setError(field, message) {
-    var error = form.querySelector('[data-error-for="' + field + '"]');
-    var input = form.elements[field];
-    if (!error || !input) return;
-    if (message) {
-      error.hidden = false;
-      error.textContent = message;
-      input.setAttribute("aria-invalid", "true");
-    } else {
-      error.hidden = true;
-      error.textContent = "";
-      input.removeAttribute("aria-invalid");
+      tocList.innerHTML = "";
+      tocList.appendChild(frag);
+      if (tocWrapper) tocWrapper.hidden = false;
+    } else if (tocWrapper) {
+      tocWrapper.hidden = true;
     }
   }
 
-  function validate() {
-    var ok = true;
-    function need(name, test, key) {
-      var value = (form.elements[name] && form.elements[name].value || "").trim();
-      if (!test(value)) {
-        setError(name, strings[key] || strings[name] || "Check this field.");
-        ok = false;
-      } else {
-        setError(name, "");
+  // 5. Copy link & Print buttons
+  document.querySelectorAll("[data-copy-url]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var url = btn.getAttribute("data-copy-url") || window.location.href;
+      var copiedLabel = btn.getAttribute("data-copied-label") || "Copied";
+      var orig = btn.textContent;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          btn.textContent = copiedLabel;
+          setTimeout(function () {
+            btn.textContent = orig;
+          }, 2000);
+        });
       }
-    }
-    need("name", function (v) { return v.length > 1; }, "name");
-    need("email", function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }, "email");
-    need("nationality", function (v) { return v.length > 1; }, "nationality");
-    need("destination", function (v) { return v.length > 0; }, "destination");
-    need("experience_type", function (v) { return v.length > 0; }, "experience_type");
-    need("experience_level", function (v) { return v.length > 0; }, "experience_level");
-    need("dates", function (v) { return v.length > 1; }, "dates");
-    need("participants", function (v) { return /^[1-9]\d*$/.test(v); }, "participants");
-    need("message", function (v) { return v.length > 8; }, "message");
-    var honey = form.querySelector('[name="company_website"]');
-    if (honey && honey.value.trim() !== "") ok = false;
-    return ok;
-  }
-
-  form.addEventListener("input", function (event) {
-    var el = event.target;
-    if (!el || !el.name || el.name === "company_website") return;
-    setError(el.name, "");
-    if (summary && !form.querySelector("[aria-invalid='true']")) summary.hidden = true;
+    });
   });
 
-  form.addEventListener("submit", function (event) {
-    var valid = validate();
-    if (!valid) {
-      event.preventDefault();
-      if (summary) {
-        summary.hidden = false;
-        summary.textContent = strings.summary || "";
-      }
-      var firstInvalid = form.querySelector("[aria-invalid='true']");
-      if (firstInvalid) firstInvalid.focus();
-      return;
-    }
-    if (!configured) {
-      event.preventDefault();
-      if (summary) {
-        summary.hidden = false;
-        summary.classList.remove("is-sent");
-        summary.textContent = form.getAttribute("data-not-sent") || "";
-      }
-      return;
-    }
-    event.preventDefault();
-    var payload = {};
-    Array.prototype.forEach.call(form.elements, function (el) {
-      if (!el.name || el.disabled) return;
-      payload[el.name] = el.value;
+  document.querySelectorAll("[data-print-page]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      window.print();
     });
-    if ((payload.company_website || "").trim() !== "") return;
-    payload._replyto = payload.email;
-    delete payload.company_website;
-    var button = form.querySelector('[type="submit"]');
-    if (button) button.disabled = true;
-    fetch(form.action, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json"
-      },
-      body: JSON.stringify(payload)
-    }).then(function (response) {
-      return response.json().then(function (body) {
-        return { ok: response.ok, body: body || {} };
+  });
+
+  // 6. Photography Lightbox
+  var lightbox = document.querySelector("[data-lightbox]");
+  if (lightbox && typeof lightbox.showModal === "function") {
+    var lbImg = lightbox.querySelector("[data-lightbox-img]");
+    var lbCap = lightbox.querySelector("[data-lightbox-caption]");
+    var lbClose = lightbox.querySelector("[data-lightbox-close]");
+    document.querySelectorAll("[data-lightbox-src]").forEach(function (trigger) {
+      trigger.addEventListener("click", function () {
+        if (lbImg) {
+          lbImg.src = trigger.getAttribute("data-lightbox-src");
+          lbImg.alt = trigger.getAttribute("data-lightbox-alt") || "";
+        }
+        if (lbCap) {
+          lbCap.textContent = trigger.getAttribute("data-lightbox-caption") || "";
+        }
+        lightbox.showModal();
       });
-    }).then(function (result) {
-      var sent = String(result.body.success) === "true";
-      if (summary) {
-        summary.hidden = false;
-        summary.classList.toggle("is-sent", sent);
-        summary.textContent = sent
-          ? (form.getAttribute("data-sent") || "")
-          : (result.body.message || form.getAttribute("data-failed") || "");
+    });
+    if (lbClose) {
+      lbClose.addEventListener("click", function () {
+        lightbox.close();
+      });
+    }
+  }
+
+  // 7. Generic multi-facet client-side filtering (Destinations, Routes, Equipment, Glossary)
+  document.querySelectorAll("[data-filter-root]").forEach(function (container) {
+    var items = Array.prototype.slice.call(container.querySelectorAll("[data-filter-item]"));
+    var selects = Array.prototype.slice.call(container.querySelectorAll("select[data-filter-key]"));
+    var textInput = container.querySelector("input[data-filter-text]");
+    var pills = Array.prototype.slice.call(container.querySelectorAll("button[data-filter-pill]"));
+    var resetBtn = container.querySelector("[data-filter-reset]");
+    var emptyMsg = container.querySelector("[data-filter-empty]");
+    var activePill = "all";
+
+    function runFilter() {
+      var q = textInput ? textInput.value.trim().toLowerCase() : "";
+      var visible = 0;
+      items.forEach(function (item) {
+        var match = true;
+        if (activePill !== "all") {
+          var pillVal = (item.getAttribute("data-pill") || "").toLowerCase();
+          if (pillVal.split("|").indexOf(activePill.toLowerCase()) === -1) match = false;
+        }
+        selects.forEach(function (sel) {
+          var key = sel.getAttribute("data-filter-key");
+          var val = sel.value;
+          if (val && val !== "all") {
+            var itemVal = (item.getAttribute("data-" + key) || "").toLowerCase();
+            if (itemVal.indexOf(val.toLowerCase()) === -1) match = false;
+          }
+        });
+        if (match && q) {
+          var hay = (item.getAttribute("data-search") || item.textContent || "").toLowerCase();
+          if (hay.indexOf(q) === -1) match = false;
+        }
+        item.hidden = !match;
+        if (match) visible += 1;
+      });
+      if (emptyMsg) emptyMsg.hidden = visible > 0;
+    }
+
+    selects.forEach(function (sel) {
+      sel.addEventListener("change", runFilter);
+    });
+    if (textInput) {
+      textInput.addEventListener("input", runFilter);
+    }
+    pills.forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        activePill = pill.getAttribute("data-filter-pill") || "all";
+        pills.forEach(function (p) {
+          p.setAttribute("aria-pressed", p === pill ? "true" : "false");
+        });
+        runFilter();
+      });
+    });
+    if (resetBtn) {
+      resetBtn.addEventListener("click", function () {
+        selects.forEach(function (sel) {
+          sel.value = "all";
+        });
+        if (textInput) textInput.value = "";
+        activePill = "all";
+        pills.forEach(function (p) {
+          p.setAttribute("aria-pressed", p.getAttribute("data-filter-pill") === "all" ? "true" : "false");
+        });
+        runFilter();
+      });
+    }
+  });
+
+  // 8. Honest static form handler (contact & newsletter integration points)
+  document.querySelectorAll("[data-static-form]").forEach(function (form) {
+    form.addEventListener("submit", function (event) {
+      var configured = form.getAttribute("data-configured") === "true";
+      var status = form.querySelector("[data-form-status]");
+      var invalid = !form.checkValidity();
+      if (invalid) {
+        event.preventDefault();
+        if (status) {
+          status.hidden = false;
+          status.textContent = form.getAttribute("data-error-msg") || "Please check the required fields.";
+        }
+        return;
       }
-      if (sent) form.reset();
-    }).catch(function () {
-      if (summary) {
-        summary.hidden = false;
-        summary.classList.remove("is-sent");
-        summary.textContent = form.getAttribute("data-failed") || "";
+      if (!configured) {
+        event.preventDefault();
+        if (status) {
+          status.hidden = false;
+          status.textContent = form.getAttribute("data-unconfigured-msg") || "No backend configured.";
+        }
       }
-    }).then(function () {
-      if (button) button.disabled = false;
     });
   });
 })();
