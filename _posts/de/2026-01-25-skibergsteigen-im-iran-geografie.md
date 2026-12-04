@@ -15,7 +15,7 @@ tags:
   - zagros
   - damavand
   - hoehenbergsteigen
-hero_image_id: damavand-south-slopes
+hero_image_id: damavand-winter-cone
 direct_answer: "Der Iran bietet ausgedehntes Hochgebirgsgelände für Frühjahrs-Skibergsteigen in zwei Hauptketten — dem Elburs im Norden (mit Damavand über 5.600 m und Alam-Kuh um 4.850 m) und dem Zagros im Westen und Südwesten (Zard-Kuh und Dena) — geprägt von großen Höhen, kontinentalen Schneedecken und eigenständiger Logistik."
 references:
   - title: "SKIMO Gebietsverzeichnis"

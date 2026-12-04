@@ -1,36 +1,72 @@
-# Transparent photography needs manifest.
+# Transparent international photography needs manifest.
+- id: svaneti-ski-ascent
+  file: /assets/images/placeholders/damavand-ski-descent-needed.svg
+  title_en: Ski mountaineering traverse in Svaneti (Georgia)
+  title_de: Skihochtour in Swanetien (Georgien)
+  title_fr: Raid à ski-alpinisme en Svanétie (Géorgie)
+  need_en: A licensed photograph of an active winter ski mountaineering ascent or ridge traverse in the Svaneti or Upper Racha Greater Caucasus.
+  need_de: Eine lizenzierte Aufnahme eines winterlichen Skianstiegs oder einer Gratüberschreitung in Swanetien oder Ober-Ratscha im Großen Kaukasus.
+  need_fr: Une photographie sous licence d'une ascension ou traversée hivernale à ski-alpinisme en Svanétie ou Haute-Ratcha dans le Grand Caucase.
+
+- id: tian-shan-yurt-touring
+  file: /assets/images/placeholders/alam-kuh-winter-ski-needed.svg
+  title_en: Backcountry ski touring in the Terskey Alatau (Kyrgyzstan)
+  title_de: Skitourengehen im Terskej-Alatau (Kirgisistan)
+  title_fr: Ski de randonnée dans le Terskey Alatau (Kirghizistan)
+  need_en: A licensed photograph documenting ski mountaineering terrain or winter basecamp touring around Karakol and Jyrgalan in Kyrgyzstan.
+  need_de: Eine lizenzierte Aufnahme von Skitourengelände oder Winter-Basislagern rund um Karakol und Dschyrgalan in Kirgisistan.
+  need_fr: Une photographie sous licence de terrain de ski-alpinisme ou de camp de base hivernal autour de Karakol et Jyrgalan au Kirghizistan.
+
+- id: high-atlas-spring-ski
+  file: /assets/images/placeholders/zard-kuh-ski-tour-needed.svg
+  title_en: Spring ski mountaineering in the High Atlas (Morocco)
+  title_de: Frühjahrsskitouren im Hohen Atlas (Marokko)
+  title_fr: Ski-alpinisme de printemps dans le Haut Atlas (Maroc)
+  need_en: A verified open-license photograph of ski mountaineers ascending snow gullies or ridges in the Toubkal or M'Goun massif.
+  need_de: Eine verifizierte Aufnahme unter freier Lizenz von Skibergsteigern in Schneerinnen oder an Graten im Toubkal- oder M'Goun-Massiv.
+  need_fr: Une photographie sous licence libre de ski-alpinistes dans les couloirs ou sur les arêtes du Toubkal ou du M'Goun.
+
+- id: southern-alps-glacier-ski
+  file: /assets/images/placeholders/dena-ski-tour-needed.svg
+  title_en: Glacier ski touring in the Southern Alps (New Zealand)
+  title_de: Gletscherskitour in den Neuseeländischen Alpen
+  title_fr: Ski de randonnée glaciaire dans les Alpes du Sud (Nouvelle-Zélande)
+  need_en: A licensed photograph of roped glacier ski travel on the Tasman, Murchison, or Bonar glaciers in New Zealand's Southern Alps.
+  need_de: Eine lizenzierte Aufnahme einer angeseilten Gletscherskitour am Tasman-, Murchison- oder Bonar-Gletscher in Neuseeland.
+  need_fr: Une photographie sous licence d'une cordée à ski sur les glaciers Tasman, Murchison ou Bonar dans les Alpes du Sud néo-zélandaises.
+
 - id: damavand-ski-descent
   file: /assets/images/placeholders/damavand-ski-descent-needed.svg
-  title_en: Ski descent on Mount Damavand
-  title_de: Skiabfahrt am Damavand
-  title_fr: Descente à ski sur le mont Damavand
+  title_en: Ski descent on Mount Damavand (Iran)
+  title_de: Skiabfahrt am Damavand (Iran)
+  title_fr: Descente à ski sur le mont Damavand (Iran)
   need_en: A licensed ski mountaineering descent or approach photograph taken directly on Mount Damavand.
   need_de: Eine lizenzierte Aufnahme einer Skiabfahrt oder eines Skianstiegs direkt am Damavand.
   need_fr: Une photographie sous licence d'une ascension ou descente à ski prise directement sur le mont Damavand.
 
 - id: alam-kuh-winter-ski
   file: /assets/images/placeholders/alam-kuh-winter-ski-needed.svg
-  title_en: Winter ski travel around Alam Kuh
-  title_de: Winterliche Skibefahrung am Alam Kuh
-  title_fr: Parcours hivernal à ski autour de l'Alam Kuh
+  title_en: Winter ski travel around Alam Kuh (Iran)
+  title_de: Winterliche Skibefahrung am Alam Kuh (Iran)
+  title_fr: Parcours hivernal à ski autour de l'Alam Kuh (Iran)
   need_en: Ski mountaineering in the Takht-e Soleyman massif in winter or spring snow.
   need_de: Skibergsteigen im Takht-e-Soleyman-Massiv bei Winter- oder Frühjahrsschnee.
   need_fr: Ski-alpinisme dans le massif du Takht-e Soleyman en neige d'hiver ou de printemps.
 
 - id: zard-kuh-ski-tour
   file: /assets/images/placeholders/zard-kuh-ski-tour-needed.svg
-  title_en: Ski tour on Zard Kuh
-  title_de: Skitour am Zard Kuh
-  title_fr: Randonnée à ski sur le Zard Kuh
+  title_en: Ski tour on Zard Kuh (Iran)
+  title_de: Skitour am Zard Kuh (Iran)
+  title_fr: Randonnée à ski sur le Zard Kuh (Iran)
   need_en: A ski touring party or ski line on Zard Kuh with verified licensing.
   need_de: Eine Skitourengruppe oder Skilinie am Zard Kuh mit geklärter Lizenz.
   need_fr: Une cordée ou une trace de ski de randonnée sur le Zard Kuh sous licence libre ou autorisée.
 
 - id: dena-ski-tour
   file: /assets/images/placeholders/dena-ski-tour-needed.svg
-  title_en: Ski tour in the Dena mountains
-  title_de: Skitour in der Dena
-  title_fr: Randonnée à ski dans le massif du Dena
+  title_en: Ski tour in the Dena mountains (Iran)
+  title_de: Skitour in der Dena (Iran)
+  title_fr: Randonnée à ski dans le massif du Dena (Iran)
   need_en: Ski touring on the Dena crest or in one of its high valleys.
   need_de: Skitourengehen auf dem Dena-Kamm oder in einem seiner Hochtäler.
   need_fr: Ski de randonnée sur la crête du Dena ou dans l'une de ses hautes vallées.

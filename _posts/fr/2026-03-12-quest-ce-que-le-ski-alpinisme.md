@@ -15,7 +15,7 @@ tags:
   - disciplines
 featured: true
 editor_pick: true
-hero_image_id: hero-damavand
+hero_image_id: alpine-skimo-hero
 direct_answer: "Le ski-alpinisme (SkiMo) est la discipline de montagne consistant à gravir des terrains enneigés non aménagés à skis munis de peaux de phoque — et à pied avec crampons, piolet et corde sur glacier ou arête — pour en redescendre à skis."
 references:
   - title: "EAWS — European Avalanche Warning Services (Standards & Glossaire)"
