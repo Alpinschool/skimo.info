@@ -30,6 +30,19 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Technical & On-Page SEO Hardening (Titles, Reciprocal Hreflang, Meta Descriptions, Sitemap Hygiene, Lightbox Image Dimensions)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 23, 24)
+- **Summary:**
+  - Fixed duplicated `site_tagline` appending in `/de/` and `/fr/` `<title>` tags and deduplicated `/` vs `/en/` titles via `seo_title` support and smart brand/tagline detection in `_includes/seo.html` (plus non-generic `og:title`/`twitter:title` and `last_modified_at` support for `article:modified_time`).
+  - Made `hreflang="x-default"` strictly reciprocal (`https://skimo.info/`) across `/`, `/en/`, `/de/`, and `/fr/` in both `_includes/seo.html` and `_includes/sitemap-url.xml`, and filtered `noindex`/`draft` items out of hreflang clusters.
+  - Replaced mid-word `truncate: 160` in `_includes/seo.html` with whitespace-normalized word-boundary fallback plus `page.definition` fallback, and tightened meta descriptions across landing/home, static hub, collection, and glossary pages so 0 of 294 rendered pages exceed 160 chars or truncate with `...`.
+  - Added default `last_modified_at: 2026-12-04` for `type: pages` in `_config.yml` (giving all 91 pages in `sitemap-pages.xml` truthful `<lastmod>` dates) and excluded paginated `/blog/page/2/` pages via `sitemap: false` and a `blog_page > 1` guard in `sitemap-pages.xml`.
+  - Removed the empty static `<img alt="" data-lightbox-img>` from `_includes/lightbox.html` in favor of lazy image creation in `assets/js/main.js` with explicit `width`/`height` attributes passed from `_layouts/destination.html` and `_includes/views/photo-credits-list.html` (0 images missing `width`/`height` or `src` across all 294 pages).
+- **Reason for change:** Complete remediation of technical and on-page SEO bugs identified during live-site SEO audit of `skimo.info`.
+- **Related implementation paths / commits:** `_includes/seo.html`, `_includes/sitemap-url.xml`, `sitemap-pages.xml`, `_config.yml`, `_includes/lightbox.html`, `assets/js/main.js`, `_layouts/destination.html`, `_includes/views/photo-credits-list.html`, `_sass/_components.scss`, `index.md`, `{en,de,fr}/index.md`, `{en,de,fr}/blog/page/2/index.md`, and tightened page/collection/glossary `description` frontmatter.
+
 ## 2026-12-04 — Full Reconciliation of PR #2 Platform Expansion with PR #3 / PR #4 Conflict Resolution & Verified Global Photography
 
 - **Change type:** Implementation status update
