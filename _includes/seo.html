@@ -38,7 +38,7 @@
 
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ meta_desc | escape }}">
-{% if page.noindex or page.status == "draft" or page.url == "/404.html" %}
+{% if page.noindex or page.status == "draft" or page.url == "/404.html" or page.blog_page and page.blog_page > 1 %}
 <meta name="robots" content="noindex, follow">
 {% else %}
 <meta name="robots" content="index, follow, max-image-preview:large">

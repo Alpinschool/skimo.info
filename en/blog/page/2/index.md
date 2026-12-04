@@ -8,6 +8,7 @@ parent_title: SKIMO English Journal
 parent_url: /en/blog/
 blog_page: 2
 sitemap: false
+noindex: true
 permalink: /en/blog/page/2/
 description: Page 2 of the independent English SKIMO Journal.
 ---
