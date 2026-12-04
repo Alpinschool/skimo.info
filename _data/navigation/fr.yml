@@ -55,9 +55,9 @@ secondary:
   - title: Communauté
     url: /fr/community/
     section: community
-  - title: Newsletter
-    url: /newsletter/
-    section: newsletter
+  - title: Fil des fédérations
+    url: /feed/
+    section: feed
 
 footer:
   knowledge:
@@ -115,8 +115,8 @@ footer:
         url: /fr/blog/archive/
       - title: Rechercher sur SKIMO
         url: /fr/search/
-      - title: Lettre d'information
-        url: /newsletter/
+      - title: Fil des fédérations
+        url: /feed/
       - title: Flux Atom (FR)
         url: /fr/blog/feed.xml
   governance:

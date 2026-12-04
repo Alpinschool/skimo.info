@@ -1,6 +1,8 @@
 # Multilingual Newsletter & Audience Engagement Integration
 
-SKIMO provides a shared newsletter hub at `/newsletter/` with independent EN / DE / FR subscription forms (separate list segments), plus embedded subscription modules on each language's contact page. Legacy URLs `/en/newsletter/`, `/de/newsletter/`, and `/fr/newsletter/` permanently redirect to `/newsletter/`.
+The public federation headline hub lives at `/feed/`. Legacy newsletter URLs (`/newsletter/`, `/en/newsletter/`, `/de/newsletter/`, `/fr/newsletter/`) permanently redirect there.
+
+EN / DE / FR newsletter subscription forms are currently **unpublished drafts** in `_drafts/en/newsletter-subscription.md` and must stay disabled until an external mailing provider endpoint is configured. Do not re-publish subscription UI on contact pages or the public feed hub while the draft remains inactive.
 
 ## Privacy & Security Guarantee
 
@@ -66,15 +68,16 @@ Each form sends standard `multipart/form-data` (or HTML form POST when `provider
 
 ## Federation News Feeds on Newsletter Pages
 
-The shared `/newsletter/` hub also displays a curated **Federation News Feed** for alpine sports and institutions commonly practiced alongside ski mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
+The public `/feed/` hub displays a curated **Federation News Feed** for alpine sports and institutions commonly practiced alongside ski mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
 
 Architecture:
 
-1. Shared page: `newsletter.md` → `/newsletter/` (with `redirect_from` for the former language-scoped URLs).
-2. Source catalog: `_data/federation_feeds.yml` (official websites + public RSS/Atom URLs when available).
-3. Build-time fetcher: `scripts/fetch-federation-feeds.py` writes `_data/generated/federation_news.yml` with title/link/date only (never full article HTML or subscriber data).
-4. Presentation: `_includes/federation-news.html` renders a merged chronological list plus per-source cards; three compact edition forms share the same page.
-5. CI refresh: `.github/workflows/jekyll.yml` runs the fetcher before every Jekyll build (push, PR, and daily `06:00 UTC` schedule). Individual feed failures are non-fatal; the last committed snapshot keeps the site buildable.
+1. Shared public page: `feed.md` → `/feed/` (with `redirect_from` for former newsletter URLs).
+2. Draft subscription forms: `_drafts/en/newsletter-subscription.md` (not published in production builds).
+3. Source catalog: `_data/federation_feeds.yml` (official websites + public RSS/Atom URLs when available).
+4. Build-time fetcher: `scripts/fetch-federation-feeds.py` writes `_data/generated/federation_news.yml` with title/link/date only (never full article HTML or subscriber data).
+5. Presentation: `_includes/federation-news.html` renders a merged chronological list plus per-source cards.
+6. CI refresh: `.github/workflows/jekyll.yml` runs the fetcher before every Jekyll build (push, PR, and daily `06:00 UTC` schedule). Individual feed failures are non-fatal; the last committed snapshot keeps the site buildable.
 
 Editorial independence:
 

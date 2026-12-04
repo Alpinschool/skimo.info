@@ -223,6 +223,7 @@ map_minimap_heading: Geographic Location
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter
+section_feed: Federation Feed
 newsletter_page_title: SKIMO Multilingual Editorial Dispatch
 newsletter_page_lede: Independent English, German, and French ski mountaineering dispatches with topic preferences, mandatory double opt-in, and GDPR-first privacy.
 newsletter_segment_badge: English Edition (EN)

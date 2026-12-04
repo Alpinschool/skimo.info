@@ -3,9 +3,6 @@
 {% assign cfg = site.data.site.config %}
 {% assign contact_configured = false %}
 {% if site.contact_form.endpoint and site.contact_form.endpoint != "" %}{% assign contact_configured = true %}{% endif %}
-{% assign news_configured = false %}
-{% if site.newsletter.endpoint and site.newsletter.endpoint != "" %}{% assign news_configured = true %}{% endif %}
-
 <div class="grid grid--2">
   <section class="card">
     <div class="card__body">
@@ -47,9 +44,11 @@
 
   <section class="card">
     <div class="card__body">
-      {% include newsletter-form.html compact=true id_prefix="nl-contact" %}
-      <p style="margin-top: 1rem; font-size: 0.88rem;">
-        <a href="{{ '/newsletter/' | relative_url }}">{{ t.newsletter_unsubscribe_title }} &rarr;</a>
+      <p class="eyebrow">{{ t.federation_news_eyebrow }}</p>
+      <h2 style="margin-top:0.25rem;">{{ t.federation_news_heading }}</h2>
+      <p>{{ t.federation_news_intro }}</p>
+      <p style="margin-top: 1rem;">
+        <a class="btn btn--outline btn--sm" href="{{ '/feed/' | relative_url }}">{{ t.section_feed }} &rarr;</a>
       </p>
     </div>
   </section>
