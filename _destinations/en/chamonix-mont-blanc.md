@@ -51,6 +51,7 @@ last_verified: '2026-12-04'
 known_routes:
 - route-haute-route
 - route-mont-buet
+- route-chamonix-cosmiques-arete
 related_destinations:
 - dest-oetztal-stubai
 - dest-julian-alps
@@ -60,6 +61,15 @@ references:
   url: https://meteofrance.com/meteo-montagne
 - title: FFCAM — Fédération Française des Clubs Alpins et de Montagne
   url: https://www.ffcam.fr/
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- mixed-climbing
+- ice-climbing
+- glacier-travel
+- alpine-rock-climbing
+- multi-pitch-alpine
+wider_alpine_notes: 'World-renowned alpine climbing center: classic glacier routes (Mont Blanc, Vallée Blanche), mixed ridges (Arête des Cosmiques), granite big walls (Grand Capucin, Dru), and Argentière waterfall ice—all distinct from ski mountaineering descents.'
 ---
 
 ## Geographic Character

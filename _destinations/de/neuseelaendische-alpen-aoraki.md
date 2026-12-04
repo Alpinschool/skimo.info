@@ -68,6 +68,14 @@ related_ids:
 - destination-de-patagonische-anden-bariloche
 - destination-de-selkirk-mountains-rogers-pass
 - destination-de-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- ice-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Bedeutendstes Alpinrevier der Südhalbkugel: stark vergletscherte Hochgipfel (Aoraki / Mount Cook 3.724 m, Mount Tasman), Eiswände und Mixed-Grate unter maritimem Wetter.'
 ---
 
 ## Vergletschertes Hochgebirge der Südhalbkugel

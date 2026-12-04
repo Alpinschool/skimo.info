@@ -64,6 +64,14 @@ related_ids:
 - destination-de-oetztaler-stubaier-alpen
 - destination-de-pirin-gebirge
 - destination-de-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- mixed-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'Traditionsreiche Kalkalpen: große Mehrseillängen-Felswände (Triglav-Nordwand), winterliche Mixed-Rinnen und Eisklettern im Tamar- und Logartal.'
 ---
 
 ## Charakteristik für das Skibergsteigen

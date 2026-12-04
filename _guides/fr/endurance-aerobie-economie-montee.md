@@ -19,6 +19,9 @@ direct_answer: Une progression durable en ski-alpinisme repose sur une large pro
 related_ids:
 - research-fr-cout-energetique-physiologie-skimo
 - article-fr-disciplines-ski-alpinisme-competition
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
 ---
 
 ## Approche polarisée de l'endurance

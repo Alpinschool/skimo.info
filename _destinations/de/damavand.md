@@ -66,6 +66,12 @@ references:
   url: https://msfi.ir/
 - title: OpenStreetMap — Mount Damavand Geographic Reference
   url: https://www.openstreetmap.org/
+alpine_activities:
+- ski-mountaineering
+- high-altitude-mountaineering
+- winter-mountaineering
+- snowfield-travel
+wider_alpine_notes: Höhenbergsteigen bis 5.609 m mit Winterakklimatisation, Windchill-Management und Steigeisen-/Pickelaufstiegen auf verharschten Vulkanflanken.
 ---
 
 ## Geografie &amp; Hinweis zur Gipfelhöhe

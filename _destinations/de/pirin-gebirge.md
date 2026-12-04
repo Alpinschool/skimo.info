@@ -66,6 +66,13 @@ related_ids:
 - destination-de-julische-alpen
 - destination-de-kackar-gebirge
 - destination-de-oetztaler-stubaier-alpen
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- technical-ridge-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Klassisches Winterbergsteigen auf dem Balkan (Koncheto-Marmorgrat, Vihren-Nordwand), winterliche Eis-/Mixed-Linien und alpines Felsklettern.
 ---
 
 ## Warum das Piringebirge Aufmerksamkeit verdient

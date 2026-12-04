@@ -65,6 +65,13 @@ related_ids:
 - destination-de-swaneti-kaukasus
 - destination-de-zard-kuh
 - destination-de-selkirk-mountains-rogers-pass
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: Klassische Tian-Shan-Gletscher- und Mixed-Gipfel (Pik Karakol 5.216 m, Djigit 5.170 m) für alpines Expeditionsbergsteigen wie abgelegenes Skibergsteigen.
 ---
 
 ## Kontinentales Skibergsteigen im Tienschan

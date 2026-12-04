@@ -19,6 +19,9 @@ direct_answer: Consistent ski mountaineering performance relies on a high volume
 related_ids:
 - research-en-skimo-energy-cost-physiology
 - article-en-understanding-ski-mountaineering-disciplines
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
 ---
 
 ## Polarized Endurance Structure

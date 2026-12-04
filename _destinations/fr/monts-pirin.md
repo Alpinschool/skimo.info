@@ -66,6 +66,13 @@ related_ids:
 - destination-fr-alpes-juliennes
 - destination-fr-monts-kackar
 - destination-fr-alpes-oetztal-stubai
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- technical-ridge-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Alpinisme hivernal des Balkans (arête de marbre du Koncheto, face nord du Vihren), lignes mixtes hivernales et escalade rocheuse alpine.
 ---
 
 ## Un massif alpin méconnu des Balkans

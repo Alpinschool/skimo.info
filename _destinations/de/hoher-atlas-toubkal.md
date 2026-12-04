@@ -68,6 +68,13 @@ related_ids:
 - destination-de-dena
 - destination-de-zard-kuh
 - destination-de-pirin-gebirge
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
+- mixed-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'Höchstes Winterbergsteiger-Massiv Nordafrikas: Steigeisen-/Pickelbesteigungen von Jebel Toubkal (4.167 m) und Ouanoukrim, vereinzelte Winterrinnen und alpine Felsgrate.'
 ---
 
 ## Dokumentiertes Skibergsteigen in Nordafrika — mit ehrlicher Einordnung

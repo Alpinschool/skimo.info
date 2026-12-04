@@ -66,6 +66,13 @@ related_ids:
 - destination-en-julian-alps
 - destination-en-kackar-mountains
 - destination-en-oetztal-stubai-alps
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- technical-ridge-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Classic Balkan winter ridge mountaineering (Koncheto marble knife-edge, Vihren North Face), localized winter ice/mixed lines, and summer marble rock climbing.
 ---
 
 ## Why Pirin Deserves International Attention

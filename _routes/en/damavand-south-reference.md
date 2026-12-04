@@ -47,6 +47,11 @@ continent: caucasus-west-asia
 discovery_categories:
 - beyond-the-alps
 - lesser-known-routes
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
+- winter-mountaineering
 ---
 
 ## Historical Corridor Overview

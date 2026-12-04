@@ -19,6 +19,10 @@ maintenance: Dry skins away from direct heat; renew adhesive before glue transfe
 tags:
 - equipment
 - locomotion
+disciplines:
+- ski-mountaineering
+- ski-touring
+- snowfield-travel
 ---
 
 ## Climbing Skins

@@ -97,6 +97,14 @@ def main() -> int:
     else:
         valid_images = set()
 
+    alpine_world_path = ROOT / "_data/disciplines/alpine_world.yml"
+    valid_disciplines = set()
+    if alpine_world_path.exists():
+        aw_data = yaml.safe_load(alpine_world_path.read_text(encoding="utf-8")) or {}
+        valid_disciplines = {d["id"] for d in aw_data.get("disciplines", []) if isinstance(d, dict) and "id" in d}
+    else:
+        errors.append("_data/disciplines/alpine_world.yml: missing expanded alpine discipline taxonomy")
+
     seen_ids = {}
     records = []
 
@@ -187,6 +195,18 @@ def main() -> int:
                     errors.append(f"{rel}: destination missing last_verified date")
                 if not fm.get("verification_status"):
                     errors.append(f"{rel}: destination missing verification_status")
+                for act in fm.get("alpine_activities") or []:
+                    if valid_disciplines and act not in valid_disciplines:
+                        errors.append(f"{rel}: unknown alpine_activities discipline '{act}'")
+
+            if coll == "_routes":
+                pact = fm.get("primary_activity")
+                if not pact or (valid_disciplines and pact not in valid_disciplines):
+                    errors.append(f"{rel}: route missing valid primary_activity '{pact}'")
+
+            for disc in fm.get("disciplines") or []:
+                if valid_disciplines and disc not in valid_disciplines:
+                    errors.append(f"{rel}: unknown discipline '{disc}' in disciplines")
 
             if fm.get("gpx_verified") is True:
                 gpx_file = fm.get("gpx_file")

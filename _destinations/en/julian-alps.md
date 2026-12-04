@@ -64,6 +64,14 @@ related_ids:
 - destination-en-oetztal-stubai-alps
 - destination-en-pirin-mountains
 - destination-en-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- mixed-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'Rich limestone alpine heritage: major multi-pitch rock walls (Triglav North Face), winter mixed gullies, and Tamar/Logarska Dolina ice climbing distinct from ski tours.'
 ---
 
 ## Why the Julian Alps Matter for Ski Mountaineering

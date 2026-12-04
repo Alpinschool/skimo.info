@@ -48,6 +48,11 @@ sources:
 continent: europe
 discovery_categories:
 - global-continents
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- glacier-travel
+- alpine-mountaineering
 ---
 
 ## Historical Corridor Overview

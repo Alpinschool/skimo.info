@@ -22,6 +22,10 @@ tags:
 related_ids:
 - equipment-fr-fixations-a-inserts
 - equipment-fr-skis-de-randonnee
+disciplines:
+- ski-mountaineering
+- ski-touring
+- technical-snow-climbing
 ---
 
 ## Un maillon déterminant

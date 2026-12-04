@@ -62,6 +62,12 @@ related_destinations:
 references:
 - title: Iran Mountaineering and Sport Climbing Federation (IMSF)
   url: https://msfi.ir/
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
+- mountain-navigation
+wider_alpine_notes: Alpinisme hivernal isolé et traversées sur plusieurs jours dans le Zagros avec infrastructures limitées et fortes perturbations hivernales.
 ---
 
 ## Aperçu géographique

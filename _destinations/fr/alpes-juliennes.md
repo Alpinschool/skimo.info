@@ -64,6 +64,14 @@ related_ids:
 - destination-fr-alpes-oetztal-stubai
 - destination-fr-monts-pirin
 - destination-fr-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- mixed-climbing
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'Riche patrimoine calcaire : grandes parois rocheuses (face nord du Triglav), goulottes mixtes hivernales et cascades de glace dans la vallée de Tamar.'
 ---
 
 ## Intérêt pour le ski-alpinisme

@@ -19,6 +19,10 @@ maintenance: Felle schonend abseits direkter Hitze trocknen; Haftschicht rechtze
 tags:
 - equipment
 - fortbewegung
+disciplines:
+- ski-mountaineering
+- ski-touring
+- snowfield-travel
 ---
 
 ## Steigfelle

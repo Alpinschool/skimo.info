@@ -61,6 +61,14 @@ related_destinations:
 references:
 - title: Iran Mountaineering and Sport Climbing Federation (IMSF)
   url: https://msfi.ir/
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- alpine-rock-climbing
+- mixed-climbing
+- glacier-travel
+- multi-pitch-alpine
+wider_alpine_notes: 'Massif majeur d''alpinisme en Iran : face nord granitique à 4 850 m (grandes voies rocheuses et mixtes) et glacier de Takht-e Soleyman, distincts des itinéraires à ski.'
 ---
 
 ## Aperçu géographique

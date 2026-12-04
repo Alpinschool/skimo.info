@@ -68,6 +68,14 @@ related_ids:
 - destination-en-patagonian-andes-bariloche
 - destination-en-selkirk-mountains-rogers-pass
 - destination-en-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- ice-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Major Southern Hemisphere alpinism arena: heavily glaciated technical peaks (Aoraki / Mount Cook 3,724 m, Mount Tasman), ice faces, and mixed ridges governed by maritime weather.'
 ---
 
 ## Glaciated Southern Hemisphere Mountaineering

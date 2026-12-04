@@ -68,6 +68,13 @@ related_ids:
 - destination-de-chamonix-mont-blanc
 - destination-de-lyngenalpen
 - destination-de-patagonische-anden-bariloche
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Historisches nordamerikanisches Alpinzentrum (Mount Sir Donald, Illecillewaet-Gletscher) mit Gletscherhochtouren, Quarzitgraten und Winter-Eis-/Mixed-Passagen.
 ---
 
 ## Referenzraum für nordamerikanisches Skibergsteigen

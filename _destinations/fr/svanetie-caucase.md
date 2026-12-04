@@ -64,6 +64,13 @@ related_ids:
 - destination-fr-monts-kackar
 - destination-fr-damavand
 - destination-fr-terskey-ala-too
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Grand secteur d''alpinisme du Grand Caucase : sommets glaciaires (Tetnuldi, Layla), objectifs mixtes et granitiques majeurs (Ouchba, Chkhara) et expéditions hivernales.'
 ---
 
 ## Caractère géographique et ski-alpinisme

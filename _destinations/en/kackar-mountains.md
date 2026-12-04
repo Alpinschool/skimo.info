@@ -64,6 +64,12 @@ related_ids:
 - destination-en-svaneti-caucasus
 - destination-en-alam-kuh
 - destination-en-pirin-mountains
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- alpine-rock-climbing
+wider_alpine_notes: Granite alpine ridges around Kaçkar Dağı (3,937 m), steep snow/mixed winter gullies, and remote Black Sea winter mountaineering.
 ---
 
 ## Two Climates on One Mountain Spine

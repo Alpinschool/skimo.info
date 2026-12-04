@@ -19,6 +19,9 @@ direct_answer: Nachhaltige Leistungsfähigkeit im Skibergsteigen beruht auf eine
 related_ids:
 - research-de-skimo-energieverbrauch-physiologie
 - article-de-wettkampfformen-im-skibergsteigen
+disciplines:
+- ski-mountaineering
+- high-altitude-mountaineering
 ---
 
 ## Polarisierte Ausdauerstruktur

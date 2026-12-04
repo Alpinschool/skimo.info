@@ -64,6 +64,13 @@ related_ids:
 - destination-de-kackar-gebirge
 - destination-de-damavand
 - destination-de-terskey-ala-too
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Bedeutendes Alpinzentrum im Großen Kaukasus: Gletscherhochtouren (Tetnuldi, Layla), anspruchsvolle Fels-/Mixed-Gipfel (Uschba, Schchara) und Winterexpeditionen.'
 ---
 
 ## Gebirgscharakter & Skitourenpotenzial

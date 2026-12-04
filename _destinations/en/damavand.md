@@ -66,6 +66,12 @@ references:
   url: https://msfi.ir/
 - title: OpenStreetMap — Mount Damavand Geographic Reference
   url: https://www.openstreetmap.org/
+alpine_activities:
+- ski-mountaineering
+- high-altitude-mountaineering
+- winter-mountaineering
+- snowfield-travel
+wider_alpine_notes: High-altitude stratovolcano mountaineering up to 5,609 m requiring winter acclimatization, wind-chill management, and crampon/ice-axe ascents on frozen volcanic snowfields.
 ---
 
 ## Geographic Overview &amp; Elevation Note

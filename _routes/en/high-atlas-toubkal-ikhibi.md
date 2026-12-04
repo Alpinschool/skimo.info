@@ -39,6 +39,11 @@ featured: true
 order: 6
 related_ids:
 - destination-en-high-atlas-toubkal
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
 ---
 
 ## Historical Route Overview

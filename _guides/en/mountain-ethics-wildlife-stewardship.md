@@ -19,6 +19,10 @@ direct_answer: Responsible ski mountaineering minimizes winter disturbance to al
 related_ids:
 - research-en-alpine-cryosphere-snowline-trends
 - article-en-what-is-ski-mountaineering
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- alpine-mountaineering
 ---
 
 ## Winter Wildlife Quiet Zones

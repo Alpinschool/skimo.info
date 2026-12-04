@@ -22,6 +22,9 @@ tags:
 related_ids:
 - equipment-de-tourenski
 - equipment-de-tourenskischuhe
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Bauarten von Pin-Bindungen

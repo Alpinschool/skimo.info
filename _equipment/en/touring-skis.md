@@ -23,6 +23,9 @@ related_ids:
 - equipment-en-pin-bindings
 - equipment-en-touring-boots
 - article-en-essential-ski-mountaineering-equipment
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Key Design Parameters

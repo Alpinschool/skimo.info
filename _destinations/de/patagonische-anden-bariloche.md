@@ -68,6 +68,13 @@ related_ids:
 - destination-de-neuseelaendische-alpen-aoraki
 - destination-de-selkirk-mountains-rogers-pass
 - destination-de-lyngenalpen
+alpine_activities:
+- ski-mountaineering
+- alpine-rock-climbing
+- alpine-mountaineering
+- mixed-climbing
+- multi-pitch-alpine
+wider_alpine_notes: Granitturm-Klettern rund um das Refugio Frey (Mehrseillängen und Winter-Mixed) sowie Gletscherhochtouren am Cerro Tronador.
 ---
 
 ## Granittürme und Lenga-Wälder auf der Südhalbkugel

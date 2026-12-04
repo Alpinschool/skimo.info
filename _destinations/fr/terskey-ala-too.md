@@ -65,6 +65,13 @@ related_ids:
 - destination-fr-svanetie-caucase
 - destination-fr-zard-kuh
 - destination-fr-monts-selkirk-rogers-pass
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: Sommets glaciaires et mixtes du Tian Shan (Pic Karakol 5 216 m, Djigit 5 170 m) dédiés tant aux expéditions alpines qu'au ski-alpinisme engagé.
 ---
 
 ## Ski-alpinisme continental dans le Tian Shan

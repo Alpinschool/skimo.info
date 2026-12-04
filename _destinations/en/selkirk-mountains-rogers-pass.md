@@ -68,6 +68,13 @@ related_ids:
 - destination-en-chamonix-mont-blanc
 - destination-en-lyngen-alps
 - destination-en-patagonian-andes-bariloche
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Historic North American alpine climbing center (Mount Sir Donald, Uto Peak, Illecillewaet Névé) combining glacier mountaineering, summer quartzite ridges, and winter ice/mixed pitches.
 ---
 
 ## North American Ski Mountaineering Benchmark

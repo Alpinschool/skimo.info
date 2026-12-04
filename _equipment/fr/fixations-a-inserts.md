@@ -22,6 +22,9 @@ tags:
 related_ids:
 - equipment-fr-skis-de-randonnee
 - equipment-fr-chaussures-ski-alpinisme
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Familles de fixations à inserts

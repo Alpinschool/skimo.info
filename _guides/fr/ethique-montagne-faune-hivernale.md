@@ -19,6 +19,10 @@ direct_answer: Un ski-alpinisme responsable protège les zones de tranquillité 
 related_ids:
 - research-fr-cryosphere-alpine-limite-neige
 - article-fr-quest-ce-que-le-ski-alpinisme
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- alpine-mountaineering
 ---
 
 ## Zones de tranquillité de la faune

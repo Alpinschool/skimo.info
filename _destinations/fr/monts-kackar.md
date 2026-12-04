@@ -64,6 +64,12 @@ related_ids:
 - destination-fr-svanetie-caucase
 - destination-fr-alam-kuh
 - destination-fr-monts-pirin
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- alpine-rock-climbing
+wider_alpine_notes: Arêtes granitiques autour du Kaçkar Dağı (3 937 m), couloirs mixtes hivernaux et alpinisme hivernal isolé dans la chaîne Pontique.
 ---
 
 ## Deux climats sur une même dorsale granitique

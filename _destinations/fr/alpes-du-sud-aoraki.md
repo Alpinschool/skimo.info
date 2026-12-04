@@ -68,6 +68,14 @@ related_ids:
 - destination-fr-andes-patagonie-bariloche
 - destination-fr-monts-selkirk-rogers-pass
 - destination-fr-chamonix-mont-blanc
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- ice-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Terrain majeur d''alpinisme de l''hémisphère Sud : sommets très glaciaires (Aoraki / Mont Cook 3 724 m, Mont Tasman), faces de glace et arêtes mixtes.'
 ---
 
 ## Ski-alpinisme glaciaire dans l'hémisphère Sud

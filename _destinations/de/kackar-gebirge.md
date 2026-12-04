@@ -64,6 +64,12 @@ related_ids:
 - destination-de-swaneti-kaukasus
 - destination-de-alam-kuh
 - destination-de-pirin-gebirge
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- winter-mountaineering
+- alpine-rock-climbing
+wider_alpine_notes: Granitgrate rund um den Kaçkar Dağı (3.937 m), steile Schnee- und Mixed-Rinnen sowie abgelegenes Winterbergsteigen im Pontischen Gebirge.
 ---
 
 ## Zwei Klimazonen an einem Gebirgskamm

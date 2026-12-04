@@ -68,6 +68,13 @@ related_ids:
 - destination-fr-chamonix-mont-blanc
 - destination-fr-alpes-de-lyngen
 - destination-fr-andes-patagonie-bariloche
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- ice-climbing
+- alpine-rock-climbing
+wider_alpine_notes: Berceau historique de l'alpinisme nord-américain (Mount Sir Donald, névé d'Illecillewaet) mêlant courses glaciaires, arêtes rocheuses et glace hivernale.
 ---
 
 ## Une référence du ski-alpinisme nord-américain

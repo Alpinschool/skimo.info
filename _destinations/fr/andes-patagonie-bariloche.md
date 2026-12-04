@@ -68,6 +68,13 @@ related_ids:
 - destination-fr-alpes-du-sud-aoraki
 - destination-fr-monts-selkirk-rogers-pass
 - destination-fr-alpes-de-lyngen
+alpine_activities:
+- ski-mountaineering
+- alpine-rock-climbing
+- alpine-mountaineering
+- mixed-climbing
+- multi-pitch-alpine
+wider_alpine_notes: Escalade granitique autour du refuge Frey (grandes voies et mixte hivernal) et alpinisme glaciaire au Cerro Tronador.
 ---
 
 ## Granite austral et forêts de lengas

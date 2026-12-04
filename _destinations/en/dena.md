@@ -61,6 +61,12 @@ related_destinations:
 references:
 - title: UNESCO — Dena Biosphere Reserve
   url: https://www.unesco.org/en/mab/dena
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- technical-ridge-climbing
+- snowfield-travel
+wider_alpine_notes: Extended 4,000 m limestone ridge traverses across over 40 peaks, steep winter snow couloirs, and multi-day winter mountaineering in the High Zagros.
 ---
 
 ## Geographic Overview

@@ -23,6 +23,9 @@ related_ids:
 - equipment-fr-fixations-a-inserts
 - equipment-fr-chaussures-ski-alpinisme
 - article-fr-equipement-essentiel-ski-alpinisme
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Paramètres de conception

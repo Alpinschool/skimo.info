@@ -58,6 +58,13 @@ references:
   url: https://www.varsom.no/en/avalanche-bulletins/forecast/Lyngen/
 - title: MET Norway — Yr.no
   url: https://www.yr.no/
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- ice-climbing
+- mixed-climbing
+- glacier-travel
+wider_alpine_notes: Arctic sea-to-summit alpine ridges (Jiehkkevárri, Store Lenangstind), maritime frozen waterfalls, and technical winter couloirs requiring ice-climbing and glacier skills.
 ---
 
 ## Geographic Character

@@ -57,6 +57,13 @@ references:
   url: https://avalanche.report/
 - title: Österreichischer Alpenverein (ÖAV)
   url: https://www.alpenverein.at/
+alpine_activities:
+- ski-mountaineering
+- glacier-travel
+- alpine-mountaineering
+- ice-climbing
+- winter-mountaineering
+wider_alpine_notes: Grandes courses glaciaires (Wildspitze, Weißkugel), cascade de glace hivernale dans les vallées de Stubai et Pitztal, et courses d'arêtes alpines.
 ---
 
 ## Caractère géographique

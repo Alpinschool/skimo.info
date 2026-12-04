@@ -22,6 +22,10 @@ tags:
 related_ids:
 - equipment-de-pin-bindungen
 - equipment-de-tourenski
+disciplines:
+- ski-mountaineering
+- ski-touring
+- technical-snow-climbing
 ---
 
 ## Warum der Schuh das System bestimmt

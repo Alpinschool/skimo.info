@@ -19,6 +19,10 @@ maintenance: Sécher les peaux hors source de chaleur directe ; réencoller avan
 tags:
 - equipment
 - locomotion
+disciplines:
+- ski-mountaineering
+- ski-touring
+- snowfield-travel
 ---
 
 ## Peaux de phoque

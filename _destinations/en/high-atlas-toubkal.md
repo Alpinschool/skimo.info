@@ -68,6 +68,13 @@ related_ids:
 - destination-en-dena
 - destination-en-zard-kuh
 - destination-en-pirin-mountains
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
+- mixed-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'North Africa''s highest winter mountaineering massif: crampon/ice-axe ascents of Jebel Toubkal (4,167 m) and Ouanoukrim, occasional winter mixed gullies, and alpine rock ridges.'
 ---
 
 ## Documented African Ski Mountaineering — With Honest Snow-Year Context

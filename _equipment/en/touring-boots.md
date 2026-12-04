@@ -22,6 +22,10 @@ tags:
 related_ids:
 - equipment-en-pin-bindings
 - equipment-en-touring-skis
+disciplines:
+- ski-mountaineering
+- ski-touring
+- technical-snow-climbing
 ---
 
 ## Why Boots Define the System

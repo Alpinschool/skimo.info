@@ -62,6 +62,12 @@ related_destinations:
 references:
 - title: Iran Mountaineering and Sport Climbing Federation (IMSF)
   url: https://msfi.ir/
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
+- mountain-navigation
+wider_alpine_notes: Abgelegenes Winterbergsteigen und mehrtägige Schneefelddurchquerungen im Zagros bei geringer Infrastruktur und intensiven Winterstürmen.
 ---
 
 ## Geografische Einordnung

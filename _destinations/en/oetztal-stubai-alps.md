@@ -57,6 +57,13 @@ references:
   url: https://avalanche.report/
 - title: Österreichischer Alpenverein (ÖAV)
   url: https://www.alpenverein.at/
+alpine_activities:
+- ski-mountaineering
+- glacier-travel
+- alpine-mountaineering
+- ice-climbing
+- winter-mountaineering
+wider_alpine_notes: Extensive glaciated mountaineering (Wildspitze, Weißkugel), winter ice climbing in the Stubai and Pitztal valleys, and classic ridge traverses alongside ski mountaineering.
 ---
 
 ## Geographic Character

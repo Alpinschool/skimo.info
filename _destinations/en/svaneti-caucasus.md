@@ -64,6 +64,13 @@ related_ids:
 - destination-en-kackar-mountains
 - destination-en-damavand
 - destination-en-terskey-ala-too
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: 'Major Greater Caucasus mountaineering hub: glaciated alpine peaks (Tetnuldi, Layla), technical granite/mixed icons (Ushba, Shkhara), and winter expedition logistics.'
 ---
 
 ## Geographic & Ski Mountaineering Character

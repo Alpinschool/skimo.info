@@ -23,6 +23,9 @@ related_ids:
 - equipment-de-pin-bindungen
 - equipment-de-tourenskischuhe
 - article-de-wichtigste-ausruestung-skibergsteigen
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Zentrale Konstruktionsmerkmale

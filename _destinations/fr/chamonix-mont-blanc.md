@@ -49,8 +49,9 @@ weather_avalanche_resources: Météo-France BERA (Mont-Blanc / Haute-Savoie), AI
 verification_status: verified
 last_verified: '2026-12-04'
 known_routes:
-- route-fr-haute-route-chamonix-zermatt
+- route-haute-route
 - route-mont-buet
+- route-chamonix-cosmiques-arete
 related_destinations:
 - dest-oetztal-stubai
 - dest-julian-alps
@@ -60,6 +61,15 @@ references:
   url: https://meteofrance.com/meteo-montagne
 - title: FFCAM — Fédération Française des Clubs Alpins et de Montagne
   url: https://www.ffcam.fr/
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- mixed-climbing
+- ice-climbing
+- glacier-travel
+- alpine-rock-climbing
+- multi-pitch-alpine
+wider_alpine_notes: 'Haut lieu mondial de l''alpinisme : grandes courses glaciaires (Mont-Blanc), arêtes mixtes (Cosmiques), parois granitiques (Grand Capucin, Drus) et cascades de glace d''Argentière — distincts des itinéraires de ski-alpinisme.'
 ---
 
 ## Caractère géographique

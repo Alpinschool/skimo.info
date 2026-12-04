@@ -39,6 +39,11 @@ featured: true
 order: 5
 related_ids:
 - destination-fr-monts-selkirk-rogers-pass
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- glacier-travel
+- ski-touring
 ---
 
 ## Présentation historique de l'itinéraire

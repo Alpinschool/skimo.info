@@ -68,6 +68,13 @@ related_ids:
 - destination-en-southern-alps-aoraki
 - destination-en-selkirk-mountains-rogers-pass
 - destination-en-lyngen-alps
+alpine_activities:
+- ski-mountaineering
+- alpine-rock-climbing
+- alpine-mountaineering
+- mixed-climbing
+- multi-pitch-alpine
+wider_alpine_notes: Granite spire climbing around Refugio Frey (classic multi-pitch and winter rock/mixed climbs) alongside Mount Tronador glacier mountaineering.
 ---
 
 ## Southern Hemisphere Granite & Lenga Forest Touring

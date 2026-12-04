@@ -61,6 +61,14 @@ related_destinations:
 references:
 - title: Iran Mountaineering and Sport Climbing Federation (IMSF)
   url: https://msfi.ir/
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- alpine-rock-climbing
+- mixed-climbing
+- glacier-travel
+- multi-pitch-alpine
+wider_alpine_notes: 'Bedeutendstes Alpinkletter-Massiv des Iran: die 4.850 m hohe Granit-Nordwand (klassische Mehrseillängen- und Mixed-Routen) sowie das Gletscherbecken von Takht-e Soleyman.'
 ---
 
 ## Geografische Einordnung

@@ -68,6 +68,13 @@ related_ids:
 - destination-fr-dena
 - destination-fr-zard-kuh
 - destination-fr-monts-pirin
+alpine_activities:
+- ski-mountaineering
+- winter-mountaineering
+- snowfield-travel
+- mixed-climbing
+- alpine-rock-climbing
+wider_alpine_notes: 'Plus haut massif d''alpinisme hivernal d''Afrique du Nord : ascensions en crampons/piolet du Toubkal (4 167 m) et de l''Ouanoukrim, goulottes hivernales et arêtes rocheuses.'
 ---
 
 ## Un ski-alpinisme africain documenté, soumis aux aléas d'enneigement

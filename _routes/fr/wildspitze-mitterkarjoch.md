@@ -45,6 +45,11 @@ sources:
 continent: europe
 discovery_categories:
 - global-continents
+primary_activity: ski-mountaineering
+disciplines:
+- ski-mountaineering
+- glacier-travel
+- technical-snow-climbing
 ---
 
 ## Caractère historique

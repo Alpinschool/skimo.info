@@ -19,6 +19,10 @@ direct_answer: Verantwortungsvolles Skibergsteigen schützt winterliche Wildruhe
 related_ids:
 - research-de-alpine-kryosphaere-schneegrenze
 - article-de-was-ist-skibergsteigen
+disciplines:
+- ski-mountaineering
+- winter-mountaineering
+- alpine-mountaineering
 ---
 
 ## Winterliche Wildruhezonen

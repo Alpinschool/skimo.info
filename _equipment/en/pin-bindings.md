@@ -22,6 +22,9 @@ tags:
 related_ids:
 - equipment-en-touring-skis
 - equipment-en-touring-boots
+disciplines:
+- ski-mountaineering
+- ski-touring
 ---
 
 ## Categories of Pin Bindings

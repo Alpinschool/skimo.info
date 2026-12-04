@@ -7,7 +7,7 @@
 ## Identity
 - Brand: SKIMO
 - Canonical Domain: https://skimo.info
-- Subject: Ski Mountaineering (SkiMo), Alpine Touring, Mountain Safety, Snow Science, Equipment, Destinations, Routes, Training & Competitions
+- Subject: Ski Mountaineering (SkiMo) — central discipline — plus The Wider Alpine World: Alpine Mountaineering, Mixed Climbing, Ice Climbing, Glacier Travel, Winter Mountaineering, Alpine Rock, Technical Equipment, Safety & Interdisciplinary Routes ("Where Disciplines Meet")
 - Languages: English (en), German (de), French (fr)
 - Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins.
 
@@ -23,6 +23,7 @@
 
 ## Core Knowledge Sections (Available in /en/, /de/, /fr/)
 - Discover Beyond the Famous Peaks (Global Discovery Engine): /en/beyond-the-peaks/, /de/jenseits-der-bekannten-gipfel/, /fr/au-dela-des-sommets-celebres/
+- The Wider Alpine World & Where Disciplines Meet: /en/alpine-world/, /de/alpine-welt/, /fr/monde-alpin/
 - Discover Ski Mountaineering: /en/discover/, /de/discover/, /fr/discover/
 - Learning Center: /en/learn/, /de/learn/, /fr/learn/
 - Equipment Reference: /en/equipment/, /de/equipment/, /fr/equipment/

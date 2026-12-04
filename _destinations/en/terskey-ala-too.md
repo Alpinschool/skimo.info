@@ -65,6 +65,13 @@ related_ids:
 - destination-en-svaneti-caucasus
 - destination-en-zard-kuh
 - destination-en-selkirk-mountains-rogers-pass
+alpine_activities:
+- ski-mountaineering
+- alpine-mountaineering
+- glacier-travel
+- mixed-climbing
+- alpine-expedition-climbing
+wider_alpine_notes: Classic Tian Shan glacier and mixed peaks (Karakol Peak 5,216 m, Djigit 5,170 m) supporting both alpine expedition climbing and remote winter touring.
 ---
 
 ## Continental Tian Shan Touring Beyond the Alps
