@@ -199,7 +199,7 @@ not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une 
 # Interactive Global Map
 section_map: Carte interactive
 map_title: Carte mondiale des destinations et itinéraires
-map_subtitle: Explorez les destinations de ski-alpinisme vérifiées et les grands itinéraires historiques des Alpes, d'Europe du Nord et d'Iran.
+map_subtitle: Explorez les destinations de ski-alpinisme vérifiées et les itinéraires documentés dans le monde — Europe, Caucase, Asie occidentale, centrale, du Sud et de l'Est, Amériques, Afrique et Océanie.
 map_filter_type: Couche
 map_type_all: Destinations & Itinéraires
 map_type_destinations: Destinations uniquement

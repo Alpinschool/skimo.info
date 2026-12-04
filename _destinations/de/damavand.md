@@ -56,7 +56,7 @@ weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain 
 verification_status: verified
 last_verified: '2026-12-04'
 known_routes:
-- route-de-damavand-suedflanke-referenz
+- route-damavand-south
 related_destinations:
 - dest-alam-kuh
 - dest-svaneti-caucasus

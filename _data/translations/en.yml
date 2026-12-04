@@ -199,7 +199,7 @@ not_found_body: The requested address does not exist on skimo.info. Choose a lan
 # Interactive Global Map
 section_map: Interactive Map
 map_title: Global Destination & Route Map
-map_subtitle: Explore verified ski mountaineering destinations and historical route corridors across Alpine, Nordic, and Iranian mountain ranges.
+map_subtitle: Explore verified ski mountaineering destinations and documented route corridors worldwide across Europe, the Caucasus, West, Central, South & East Asia, the Americas, Africa, and Oceania.
 map_filter_type: Layer
 map_type_all: Destinations & Routes
 map_type_destinations: Destinations only

@@ -131,7 +131,7 @@
       <div class="map-list" data-map-list>
         {% comment %} Server-rendered fallback cards for instant paint & no-JS accessibility {% endcomment %}
         {% for d in map_dests %}
-          {% if d.latitude and d.longitude %}
+          {% if d.status != "draft" and d.latitude and d.longitude %}
           {% assign cls_obj = classifications | where: "id", d.classification | first %}
           <article class="map-list-item">
             <div class="card__meta">
@@ -146,7 +146,7 @@
           {% endif %}
         {% endfor %}
         {% for r in map_routes %}
-          {% if r.latitude and r.longitude %}
+          {% if r.status != "draft" and r.latitude and r.longitude %}
           <article class="map-list-item">
             <div class="card__meta">
               <span class="badge badge--orange">{{ t.map_legend_route }}</span>
