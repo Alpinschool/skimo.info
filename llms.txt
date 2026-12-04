@@ -28,10 +28,13 @@
 - Mountain Safety: /en/safety/, /de/safety/, /fr/safety/
 - Destinations: /en/destinations/, /de/destinations/, /fr/destinations/
 - Route Database: /en/routes/, /de/routes/, /fr/routes/
+- Interactive Global Map: /en/map/, /de/map/, /fr/map/
 - Training & Performance: /en/training/, /de/training/, /fr/training/
 - Science & Research: /en/research/, /de/research/, /fr/research/
 - Competitions: /en/competitions/, /de/competitions/, /fr/competitions/
 - Travel & Expeditions: /en/travel/, /de/travel/, /fr/travel/
+- Community & Expansion Hub: /en/community/, /de/community/, /fr/community/
+- Multilingual Newsletter: /en/newsletter/, /de/newsletter/, /fr/newsletter/
 - Media & Photo Credits: /en/media/, /de/media/, /fr/media/
 - Multilingual Technical Glossary: /en/glossary/, /de/glossary/, /fr/glossary/
 
@@ -43,6 +46,8 @@
 
 ## Machine-Readable Discovery
 - XML Sitemap Index: https://skimo.info/sitemap.xml
+- Global Search Index: https://skimo.info/search.json
 - English Search Index: https://skimo.info/en/search.json
 - German Search Index: https://skimo.info/de/search.json
 - French Search Index: https://skimo.info/fr/search.json
+- Multilingual Map Geo-JSON Data: https://skimo.info/en/map-data.json, https://skimo.info/de/map-data.json, https://skimo.info/fr/map-data.json

@@ -11,7 +11,11 @@ International, trilingual Ski Mountaineering (SkiMo) knowledge, education, resea
 - **Three Independent Language Environments:** English, German, and French each have dedicated navigation, localized UI dictionaries (`_data/translations/{en,de,fr}.yml`), localized categories, independent search indexes, Atom feeds, and self-referencing canonical URLs.
 - **Three Independent Blogs:** `/en/blog/`, `/de/blog/`, and `/fr/blog/` each support independent publishing, categories, tags, authors, yearly/monthly archives, pagination, reading time, automatic table of contents, related articles, and optional cross-language `translation_id` links.
 - **Multilingual Collections:** `_guides`, `_equipment`, `_destinations`, `_routes`, `_research`, `_trip_reports`, `_events`, and `_glossary`—all organized by language (`en/`, `de/`, `fr/`).
-- **International SEO & GEO/AEO:** Self-referencing canonicals, strict `hreflang` (`en`, `de`, `fr`, `x-default`) only for existing translations, segmented XML sitemaps (`sitemap.xml` index + 6 child sitemaps), `robots.txt`, `llms.txt`, and validated Schema.org JSON-LD.
+- **International SEO & GEO/AEO:** Self-referencing canonicals, strict `hreflang` (`en`, `de`, `fr`, `x-default`) only for existing translations, segmented XML sitemaps (`sitemap.xml` index + 6 child sitemaps), `robots.txt`, `llms.txt`, and validated Schema.org JSON-LD (`GeoCoordinates` for verified destinations/routes).
+- **Interactive Global Destination & Route Map:** Self-hosted Leaflet 1.9.4 with OpenStreetMap and OpenTopoMap tiles (`/en/map/`, `/de/map/`, `/fr/map/`), country/mountain-range/difficulty filtering, verified WGS84 coordinates, GPX download support for verified tracks, responsive mobile UI, and embedded detail-page mini-maps.
+- **Multilingual Newsletter & Audience Engagement:** Independent EN/DE/FR subscription pages (`/en/newsletter/`, `/de/newsletter/`, `/fr/newsletter/`), language segmentation, topic preferences, mandatory double opt-in, GDPR consent management, unsubscribe/preference hooks, and zero static/client-side PII storage.
+- **Advanced Content Discovery:** Global and language-scoped multi-facet search (`/en/search/`, `/de/search/`, `/fr/search/`) filtering by language, content type, category, tag, country, mountain range, equipment type, and route difficulty, plus editor-selected featured content, recently published streams, and multi-signal related content.
+- **Professional Editorial Infrastructure & Expansion Blueprint:** Standardized front-matter schema (`content_id`, `lang`, `content_type`, `status`, `author`, `reviewer`, `date`, `last_modified_at`, `categories`, `tags`, `related_ids`, `sources`, optional `translation_id`), `_drafts/` workflow, scheduled publishing (`future: false` + daily GitHub Actions cron), automated validation (`scripts/validate-editorial.py`), and transparent future expansion registry (`/en/community/`, `/de/community/`, `/fr/community/`).
 - **GitHub Pages Compatible:** Uses only the `github-pages` gem and supported plugin `jekyll-redirect-from`; zero JavaScript framework dependencies.
 
 ## Quick Start (Local Development)
@@ -33,6 +37,9 @@ JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 ## Documentation
 
 - [Content Authoring Guide](docs/CONTENT-AUTHORING.md) — Publishing independent articles in English, German, or French, using `translation_id`, and adding collection items.
+- [Editorial Workflow & Metadata Schema](docs/EDITORIAL-WORKFLOW.md) — Git-based peer review, drafts, scheduled publication, front-matter contract, and automated validation (`scripts/validate-editorial.py`).
+- [Newsletter & Audience Integration](docs/NEWSLETTER-INTEGRATION.md) — Connecting external GDPR-compliant double opt-in email providers (Listmonk, MailerLite, Buttondown, Brevo) with EN/DE/FR segmentation.
+- [Platform Expansion Architecture](docs/ARCHITECTURE-EXPANSION.md) — Blueprint for future community contributions, interviews, verified guides, clubs, manufacturers, courses, and downloadable resources.
 - [Build & Deployment Guide](docs/DEPLOYMENT.md) — GitHub Pages configuration, DNS/CNAME setup, analytics/search-console hooks, and verification checks.
 
 ## Repository Structure

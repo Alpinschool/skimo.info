@@ -1,0 +1,42 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign modules = site.data.expansion.registry.modules %}
+
+<section aria-labelledby="expansion-modules-heading">
+  <h2 id="expansion-modules-heading">{{ t.community_contribute_heading }}</h2>
+  <div class="grid grid--3">
+    {% for mod in modules %}
+    <article class="card">
+      <div class="card__body">
+        <div class="card__meta">
+          {% if mod.status == "active" %}
+            <span class="badge">{{ t.community_active_badge }}</span>
+          {% else %}
+            <span class="badge badge--neutral">{{ t.community_planned_badge }}</span>
+          {% endif %}
+          <span class="badge badge--neutral">{{ mod.schema_type }}</span>
+        </div>
+        <h3 class="card__title">{{ mod.title[current_lang] | default: mod.title.en }}</h3>
+        <p class="card__excerpt">{{ mod.summary[current_lang] | default: mod.summary.en }}</p>
+        <div class="card__footer">
+          <code style="font-size: 0.78rem;">{{ mod.collection }}</code>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<hr>
+
+<section class="printable-checklist" aria-labelledby="resources-heading">
+  <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1rem;">
+    <h2 id="resources-heading" style="margin:0;">{{ t.community_resources_heading }}</h2>
+    <button type="button" class="btn btn--outline btn--sm" data-print-page>{{ t.community_checklist_btn }}</button>
+  </div>
+  <div class="callout callout--safety" style="margin-top:0;">
+    <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+    <p>{{ t.safety_disclaimer_body }}</p>
+  </div>
+  {{ include.checklist_html }}
+</section>
