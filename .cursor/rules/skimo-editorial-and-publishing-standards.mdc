@@ -1,0 +1,74 @@
+---
+description: Mandatory standing editorial, terminology, Persian translation, six-pass review, image rights, governance, map coverage, and SEO/GEO rules for SKIMO (skimo.info).
+alwaysApply: true
+---
+
+# SKIMO Standing Editorial & Publishing Standards
+
+These standing rules were established by the SKIMO owner (`2026-12-04`) and apply to every article, guide, destination, route, equipment profile, research summary, event, trip report, glossary entry, template, and companion Persian note associated with `https://skimo.info`.
+
+## 1. German and French Terminology
+
+- **German (`de`):** Use **Skitour** / **Skitouren** as the primary terms in page titles, SEO meta descriptions, and general touring copy. Keep **Skibergsteigen** as a secondary term used on pages specifically about the alpine mountaineering / ski-mountaineering discipline itself.
+- **French (`fr`):** Use **ski de randonnée** as the primary term in page titles, SEO meta descriptions, and general touring copy. Keep **ski-alpinisme** as a secondary term used on pages specifically about the alpine mountaineering / ski-mountaineering discipline itself.
+
+## 2. Companion Persian Translation on `kavehrs.com/notes`
+
+- Every editorial article published on `https://skimo.info` must also receive a **Persian (`fa`) translation** published as a note on `https://www.kavehrs.com/notes/`.
+- Every companion Persian note must include:
+  - A **self-referencing canonical URL** pointing to the note's own `https://www.kavehrs.com/notes/...` URL.
+  - **Reciprocal `hreflang` links** connecting `fa` with the published `en`, `de`, and/or `fr` versions on `skimo.info`.
+  - A **visible translation statement** identifying the note as a Persian translation.
+  - **Explicit source attribution** linking directly to the corresponding `skimo.info` source article.
+
+## 3. Six-Pass Persian Translation Review Gate
+
+- No Persian translation may be published until **six different agents** have independently reviewed it across six dedicated lenses:
+  1. **Natural fluency** — fluent, idiomatic Persian that reads naturally rather than like a literal translation.
+  2. **Terminology consistency** — consistent mountain, ski-touring, ski-mountaineering, and safety terminology.
+  3. **Accuracy against the source** — faithful to the `skimo.info` source with no factual drift, omissions, or fabricated claims.
+  4. **Comprehension for an Iranian reader** — clear, accessible, and readily understandable for an Iranian audience.
+  5. **Orthography, typography, and RTL formatting** — accurate Persian spelling, half-space (ZWNJ) usage, punctuation, and right-to-left formatting (keeping code, filenames, commands, and URLs unchanged).
+  6. **Tone and final proofread** — cohesive editorial voice and clean final proofread.
+- All review findings must be applied before publication.
+
+## 4. Image Rights and Quality
+
+- Every image published on `skimo.info` must be either:
+  - One of the **owner's own photographs** with copyright explicitly documented, **or**
+  - An **openly licensed photograph** under a verifiable open license only (**CC0**, **Public Domain**, **CC BY**, or **CC BY-SA**) with verified license name, license URL, photographer/author, source URL, and full attribution.
+- Register all published photographs in `_data/images.yml` with descriptive alt text matching the actual frame.
+- **High visual and technical quality** is required; never publish low-resolution, water-marked, or poorly framed imagery.
+- **No images of unclear, unverified, or restricted rights** are permitted anywhere on the site.
+- Note: The owner has not supplied personal photographs yet; until supplied, rely solely on verified open-license images.
+
+## 5. Operator Identity, Safety Review Gate, and No Invented Data
+
+- The operator of SKIMO (`https://skimo.info`) is **Kaveh Rezaei Shiraz** (`https://www.kavehrs.com`).
+- **Never invent** legal disclosures (addresses, registration numbers, phone numbers), personal credentials, institutional affiliations, expert reviewers, coordinates, elevations, GPX tracks, prices, product ratings, event dates/results, scientific DOIs, or live snow/avalanche conditions.
+- Never imply official affiliation with ISMF or any national alpine federation, and preserve complete domain independence under `https://skimo.info`.
+- **Safety external review gate:** Safety-sensitive content (and safety or difficulty-scale reference entries) that has not been reviewed by an independent, credentialed human expert must keep the explicit **`pending external review`** flag (`expert_review_status: pending_external_review`) in front matter and rendered UI until a verified credentialed reviewer signs off.
+
+## 6. Contact Pages Exclude the Federation News Feed
+
+- Contact pages (`/{en,de,fr}/contact/`) must **not** display the International Alpine Federations news feed (nor embed a federation news feed card or promo block).
+- The International Alpine Federations news feed belongs exclusively on `/feed/`.
+
+## 7. Global Map and Geographic Coverage
+
+- Global destination and interactive map coverage must include the **Caucasus, West Asia, Central Asia, and South Asia** alongside Europe, East Asia, North America, South America, Africa, and Oceania.
+- Publish **only real places** supported by **reputable sources** and **verified WGS84 coordinates** (`coordinates_verified: true` with `coordinates_source`). Never fabricate locations, coordinates, or GPX tracks.
+
+## 8. SEO, GEO, Measurement, and CI Quality Gates
+
+- **AI crawlers stay allowed:** Search, citation, grounding, and AI crawlers must remain allowed in `robots.txt` and edge/Cloudflare configuration.
+- **Measurement and indexing:** Use **cookieless, GDPR-compliant analytics** alongside **Google Search Console**, **Bing Webmaster Tools**, and **IndexNow** (submitting changed URLs after deploy). Never commit placeholder or invented tracking/verification IDs.
+- **CI quality gates must pass:** Before merging or releasing any change, all automated quality gates must pass — including `python3 scripts/validate-editorial.py`, strict production Jekyll builds (`JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter`), and any configured link, JSON-LD, `hreflang`, and performance checks.
+
+## 9. Persian Communication Formatting
+
+- When replying in Persian, format responses **right-to-left (RTL)**, including headings and lists, while keeping code, filenames, commands, and URLs unchanged.
+
+## 10. Master Specification Maintenance
+
+- Any specification-relevant change to `skimo.info` must follow `.cursor/rules/skimo-master-prompt-maintenance.mdc`: keep `SKIMO_MASTER_PROMPT.txt` (Part A strategic requirements and Part B verified implementation status strictly separated) and `docs/MASTER_PROMPT_CHANGELOG.md` synchronized whenever warranted.
