@@ -14,6 +14,9 @@ primary:
   - title: Destinations
     url: /fr/destinations/
     section: destinations
+  - title: Hors des sentiers
+    url: /fr/au-dela-des-sommets-celebres/
+    section: discovery-engine
   - title: Itinéraires
     url: /fr/routes/
     section: routes
@@ -69,6 +72,8 @@ footer:
   explore:
     heading: Explorer
     links:
+      - title: Au-delà des sommets célèbres
+        url: /fr/au-dela-des-sommets-celebres/
       - title: Carte interactive
         url: /fr/map/
       - title: Destinations

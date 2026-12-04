@@ -22,6 +22,7 @@
 - French Blog: https://skimo.info/fr/blog/ (Feed: https://skimo.info/fr/blog/feed.xml)
 
 ## Core Knowledge Sections (Available in /en/, /de/, /fr/)
+- Discover Beyond the Famous Peaks (Global Discovery Engine): /en/beyond-the-peaks/, /de/jenseits-der-bekannten-gipfel/, /fr/au-dela-des-sommets-celebres/
 - Discover Ski Mountaineering: /en/discover/, /de/discover/, /fr/discover/
 - Learning Center: /en/learn/, /de/learn/, /fr/learn/
 - Equipment Reference: /en/equipment/, /de/equipment/, /fr/equipment/

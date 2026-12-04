@@ -47,7 +47,7 @@ layout: default
         {% if page.latitude and page.longitude %}
         <div class="fact-item">
           <span class="fact-item__label">{{ t.map_coordinates }}</span>
-          <span class="fact-item__value tabular">{{ page.latitude }}&deg; N, {{ page.longitude }}&deg; E</span>
+          <span class="fact-item__value tabular">{% include format-coords.html lat=page.latitude lng=page.longitude %}</span>
         </div>
         {% endif %}
         <div class="fact-item">

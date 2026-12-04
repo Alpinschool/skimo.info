@@ -1192,3 +1192,178 @@ dialog.lightbox::backdrop {
     padding: 1.1rem;
   }
 }
+
+/* ==========================================================================
+   Global Discovery Engine, Neutral Global Hero Visual & Classification Badges
+   ========================================================================== */
+
+.hero-global-card {
+  background: rgba(8, 22, 34, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: var(--radius-lg);
+  padding: 1.35rem 1.45rem;
+  color: #f0f6fa;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.25);
+}
+
+.hero-global-card__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.85rem;
+}
+
+.hero-global-card__eyebrow {
+  margin: 0;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #8fd3f4;
+}
+
+.hero-global-card__stats {
+  font-size: 0.78rem;
+  color: rgba(240, 246, 250, 0.82);
+}
+
+.hero-global-card__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  background: rgba(12, 34, 52, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 0.9rem;
+}
+
+.hero-global-card__ranges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-global-card__ranges li {
+  font-size: 0.74rem;
+  font-weight: 600;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: #e3f0f8;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+/* Additional Editorial Classification Badge Variants */
+.badge--teal {
+  background: rgba(14, 116, 144, 0.14);
+  color: #0e5a6f;
+  border: 1px solid rgba(14, 116, 144, 0.28);
+}
+
+.badge--slate {
+  background: rgba(51, 65, 85, 0.14);
+  color: #29384d;
+  border: 1px solid rgba(51, 65, 85, 0.26);
+}
+
+.badge--muted {
+  background: rgba(100, 116, 139, 0.14);
+  color: #475569;
+  border: 1px solid rgba(100, 116, 139, 0.25);
+}
+
+[data-theme="dark"] .badge--teal {
+  background: rgba(56, 189, 248, 0.16);
+  color: #7dd3fc;
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+[data-theme="dark"] .badge--slate {
+  background: rgba(148, 163, 184, 0.18);
+  color: #cbd5e1;
+  border-color: rgba(148, 163, 184, 0.32);
+}
+
+[data-theme="dark"] .badge--muted {
+  background: rgba(148, 163, 184, 0.14);
+  color: #94a3b8;
+  border-color: rgba(148, 163, 184, 0.25);
+}
+
+/* Discovery Pipeline Strip */
+.pipeline-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 0.65rem;
+  list-style: none;
+  margin: 1.1rem 0 0;
+  padding: 0;
+}
+
+.pipeline-strip li {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 0.8rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.pipeline-strip__num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5rem;
+  height: 1.5rem;
+  flex-shrink: 0;
+  border-radius: 999px;
+  background: var(--glacier);
+  color: #ffffff;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+/* Destination Structured Field Notes Grid */
+.dest-structured-notes {
+  margin-top: 2rem;
+}
+
+.dest-details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+  margin-top: 0.85rem;
+}
+
+.dest-detail-card {
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.dest-detail-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 0.92rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--glacier);
+}
+
+.dest-detail-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+

@@ -11,15 +11,24 @@ layout: default
 {% assign mod_date = page.last_modified_at | default: page.updated %}
 {% assign reviewer_obj = nil %}
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
+{% assign cls_obj = site.data.discovery.classifications | where: "id", page.classification | first %}
+{% assign cont_obj = site.data.discovery.continents | where: "id", page.continent | first %}
+{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.country }}{% if page.range %} &middot; {{ page.range }}{% endif %}</p>
+      <p class="eyebrow">
+        {% if cont_obj %}{{ cont_obj.label[current_lang] | default: cont_obj.label.en }} &middot; {% endif %}
+        {{ page.country }}{% if page.range %} &middot; {{ page.range }}{% endif %}
+      </p>
       <h1>{{ page.title }}</h1>
+      {% if page.local_name %}<p style="margin:-0.35rem 0 0.75rem;font-size:0.95rem;color:var(--muted);"><strong>{{ t.dest_local_name }}:</strong> {{ page.local_name }}</p>{% endif %}
       {% if page.lede or page.summary %}<p class="lede">{{ page.lede | default: page.summary }}</p>{% endif %}
       <div class="page-header__meta">
-        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
+        {% if cls_obj %}<span><span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.full_title[current_lang] | default: cls_obj.label.en }}</span></span>{% endif %}
+        {% if page.last_verified %}<span><strong>{{ t.dest_last_verified }}:</strong> {% include local-date.html date=page.last_verified lang=current_lang %}</span>{% elsif mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
         {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
       </div>
@@ -40,20 +49,26 @@ layout: default
       {% endif %}
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        {% if cont_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_continent }}</span><span class="fact-item__value">{{ cont_obj.label[current_lang] | default: cont_obj.label.en }}</span></div>{% endif %}
         {% if page.country %}<div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>{% endif %}
         {% if page.range %}<div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ page.range }}</span></div>{% endif %}
+        {% if cls_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_classification }}</span><span class="fact-item__value">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span></div>{% endif %}
         {% if page.elevation %}<div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ page.elevation }}</span></div>{% endif %}
         {% if page.season %}<div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ page.season }}</span></div>{% endif %}
         {% if page.difficulty %}<div class="fact-item"><span class="fact-item__label">{{ t.route_difficulty }}</span><span class="fact-item__value">{{ page.difficulty }}</span></div>{% endif %}
         {% if page.latitude and page.longitude %}
         <div class="fact-item">
           <span class="fact-item__label">{{ t.map_coordinates }}</span>
-          <span class="fact-item__value tabular">{{ page.latitude }}&deg; N, {{ page.longitude }}&deg; E</span>
+          <span class="fact-item__value tabular">{% include format-coords.html lat=page.latitude lng=page.longitude %}</span>
         </div>
         {% endif %}
-        {% if page.huts %}<div class="fact-item"><span class="fact-item__label">Huts / Refuges</span><span class="fact-item__value">{{ page.huts }}</span></div>{% endif %}
-        {% if page.access %}<div class="fact-item"><span class="fact-item__label">Access</span><span class="fact-item__value">{{ page.access }}</span></div>{% endif %}
+        {% if page.huts %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_huts }}</span><span class="fact-item__value">{{ page.huts }}</span></div>{% endif %}
+        {% if page.access %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_access }}</span><span class="fact-item__value">{{ page.access }}</span></div>{% endif %}
       </div>
+
+      {% if cls_obj %}
+      <p style="font-size:0.84rem;color:var(--muted);margin-top:-0.5rem;margin-bottom:1.25rem;">{{ t.discovery_classification_note }}</p>
+      {% endif %}
 
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
@@ -82,6 +97,82 @@ layout: default
       {% endif %}
 
       {{ content }}
+
+      {% if page.terrain_characteristics or page.transportation or page.accommodation_guiding or page.local_organizations or page.environmental_considerations or page.safety_considerations or page.weather_avalanche_resources %}
+      <section class="dest-structured-notes" aria-labelledby="dest-field-notes-heading">
+        <h2 id="dest-field-notes-heading">{{ t.at_a_glance }} &amp; {{ t.dest_safety }}</h2>
+        <div class="dest-details-grid">
+          {% if page.terrain_characteristics %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_terrain }}</h3>
+            <p>{{ page.terrain_characteristics }}</p>
+          </div>
+          {% endif %}
+          {% if page.transportation %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_transport }}</h3>
+            <p>{{ page.transportation }}</p>
+          </div>
+          {% endif %}
+          {% if page.accommodation_guiding %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_accommodation }}</h3>
+            <p>{{ page.accommodation_guiding }}</p>
+          </div>
+          {% endif %}
+          {% if page.local_organizations %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_local_orgs }}</h3>
+            <p>{{ page.local_organizations }}</p>
+          </div>
+          {% endif %}
+          {% if page.environmental_considerations %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_environment }}</h3>
+            <p>{{ page.environmental_considerations }}</p>
+          </div>
+          {% endif %}
+          {% if page.safety_considerations %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_safety }}</h3>
+            <p>{{ page.safety_considerations }}</p>
+          </div>
+          {% endif %}
+          {% if page.weather_avalanche_resources %}
+          <div class="dest-detail-card">
+            <h3>{{ t.dest_weather_avalanche }}</h3>
+            <p>{{ page.weather_avalanche_resources }}</p>
+          </div>
+          {% endif %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if page.known_routes and page.known_routes.size > 0 %}
+      {% assign lang_routes = site.routes | where: "lang", current_lang %}
+      {% assign matched_routes = "" | split: "," %}
+      {% for rtid in page.known_routes %}
+        {% assign robj = lang_routes | where: "translation_id", rtid | first %}
+        {% if robj %}{% assign matched_routes = matched_routes | push: robj %}{% endif %}
+      {% endfor %}
+      {% if matched_routes.size > 0 %}
+      <section aria-labelledby="dest-known-routes-heading" style="margin-top:2rem;">
+        <h2 id="dest-known-routes-heading">{{ t.dest_known_routes }}</h2>
+        <div class="grid grid--2">
+          {% for mr in matched_routes %}
+          <article class="card">
+            <div class="card__body">
+              <div class="card__meta"><span class="badge badge--orange">{{ t.map_legend_route }}</span><span>{{ mr.difficulty }}</span></div>
+              <h3 class="card__title"><a href="{{ mr.url | relative_url }}">{{ mr.title }}</a></h3>
+              <p class="card__excerpt">{{ mr.summary | truncate: 120 }}</p>
+              <div class="card__footer"><a href="{{ mr.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+            </div>
+          </article>
+          {% endfor %}
+        </div>
+      </section>
+      {% endif %}
+      {% endif %}
 
       {% assign gal_ids = page.gallery_image_ids | default: page.gallery %}
       {% if gal_ids and gal_ids.size > 0 %}
@@ -119,6 +210,17 @@ layout: default
         </div>
       </section>
       {% endif %}
+
+      {% if page.references and page.references.size > 0 %}
+      <section class="references-box" aria-labelledby="dest-refs-heading">
+        <h2 id="dest-refs-heading">{{ t.dest_references }}</h2>
+        <ol>
+          {% for ref in page.references %}
+            <li>{% if ref.url %}<a href="{{ ref.url }}" rel="noopener">{{ ref.title }}</a>{% else %}{{ ref.title }}{% endif %}</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
     </div>
 
     <aside class="article-sidebar">
@@ -126,12 +228,56 @@ layout: default
       <div class="callout">
         <p class="callout__title">{{ t.section_destinations }}</p>
         <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">&larr; {{ t.section_destinations }}</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ discovery_url | relative_url }}">{{ t.discovery_nav_title }} &rarr;</a></p>
         <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a></p>
         <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
       </div>
     </aside>
   </div>
 </article>
+
+{% assign lang_dests = site.destinations | where: "lang", current_lang %}
+{% assign rec_dests = "" | split: "," %}
+{% if page.related_destinations %}
+  {% for rtid in page.related_destinations %}
+    {% assign rd = lang_dests | where: "translation_id", rtid | first %}
+    {% if rd and rd.url != page.url %}{% assign rec_dests = rec_dests | push: rd %}{% endif %}
+  {% endfor %}
+{% endif %}
+{% if rec_dests.size < 3 %}
+  {% for cand in lang_dests %}
+    {% if cand.url != page.url and cand.continent == page.continent %}
+      {% unless rec_dests contains cand %}
+        {% assign rec_dests = rec_dests | push: cand %}
+      {% endunless %}
+    {% endif %}
+  {% endfor %}
+{% endif %}
+
+{% if rec_dests.size > 0 %}
+<section class="section section--alt" aria-labelledby="dest-rec-heading">
+  <div class="wrap">
+    <p class="eyebrow">{{ t.discovery_nav_title }}</p>
+    <h2 id="dest-rec-heading">{{ t.dest_recommendations }}</h2>
+    <div class="grid grid--3">
+      {% for rd in rec_dests limit: 3 %}
+        {% assign rd_cls = site.data.discovery.classifications | where: "id", rd.classification | first %}
+        <article class="card">
+          <div class="card__body">
+            <div class="card__meta">
+              {% if rd_cls %}<span class="badge {{ rd_cls.badge_style }}">{{ rd_cls.label[current_lang] | default: rd_cls.label.en }}</span>{% endif %}
+              <span>{{ rd.country }}</span>
+            </div>
+            <h3 class="card__title"><a href="{{ rd.url | relative_url }}">{{ rd.title }}</a></h3>
+            <p class="card__excerpt">{{ rd.summary | truncate: 120 }}</p>
+            <div class="card__footer"><a href="{{ rd.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
 
 <div class="wrap">
   {% include related-content.html %}

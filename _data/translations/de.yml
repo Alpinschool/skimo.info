@@ -261,3 +261,43 @@ community_active_badge: Aktiver Ablauf
 community_resources_heading: Druckbare & herunterladbare Lernressourcen
 community_checklist_btn: Checkliste drucken
 community_contribute_heading: Beiträge über redaktionelle Prüfung
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Jenseits der bekannten Gipfel
+discovery_home_eyebrow: Globale Skibergsteiger-Entdeckungsplattform
+discovery_home_heading: Jenseits der bekannten Gipfel — Entdecken Sie Ihre nächste Gebirgsregion
+discovery_home_lede: Eine kuratierte, regelmäßig rotierende Auswahl über Kontinente hinweg — sie verbindet etablierte Alpenzentren mit aufstrebenden, weniger bekannten und abgelegenen Gebirgszügen weltweit.
+discovery_explore_cta: Jenseits der bekannten Gipfel entdecken
+discovery_all_destinations_cta: Globales Gebietsverzeichnis öffnen
+discovery_filter_continent: Kontinent / Großraum
+discovery_filter_classification: Klassifikation
+discovery_filter_season: Schneesaison
+discovery_filter_has_routes: Mit dokumentierten SKIMO-Routen
+discovery_classification_note: Die Klassifikation beschreibt internationale Bekanntheit und Dokumentationsstand — nicht die technische Schwierigkeit oder Lawinensicherheit.
+discovery_categories_heading: Redaktionelle Entdeckungskategorien
+discovery_continents_heading: Nach Kontinent & Gebirgsraum erkunden
+discovery_classifications_heading: Klassifikationssystem für Gebiete
+discovery_backlog_heading: Aktiver Forschungs-Backlog (In Prüfung)
+discovery_backlog_notice: Die unten genannten Gebiete sind interne redaktionelle Forschungskandidaten. Sie gelten erst nach Quellen-, Schnee- und Sicherheitsprüfung als bestätigte Skibergsteiger-Ziele.
+discovery_pipeline_heading: 8-stufiger Redaktions- & Forschungsablauf
+dest_local_name: Lokaler / alternativer Name
+dest_continent: Kontinent / Großraum
+dest_classification: Klassifikation
+dest_verification: Prüfstatus
+dest_last_verified: Zuletzt geprüft
+dest_terrain: Geländecharakteristik
+dest_transport: Anreise & Verkehr
+dest_accommodation: Unterkunft & Bergführung
+dest_organizations: Lokale Verbände & Vereine
+dest_environment: Umwelt- & Naturschutz
+dest_safety: Sicherheitshinweise
+dest_avalanche_resources: Wetter- & Lawinenquellen
+dest_known_routes: Dokumentierte Routen in dieser Region
+dest_similar_heading: Kontextbezogene Gebietsempfehlungen
+dest_similar_lede: Entdecken Sie vergleichbares Gelände, benachbarte Gebirgszüge und alternative Skibergsteiger-Regionen weltweit.
+dest_status_verified: Geprüftes Redaktionsprofil
+dest_status_partial: Teilgeprüft — Weitere Recherche läuft
+dest_not_verified_short: Noch nicht unabhängig verifiziert
+discovery_hero_stat_continents: 6 Kontinente abgedeckt
+discovery_hero_stat_languages: 3 unabhängige Ausgaben
+discovery_hero_stat_neutral: Global neutral · Quellenbasiert

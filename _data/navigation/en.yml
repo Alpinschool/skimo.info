@@ -14,6 +14,9 @@ primary:
   - title: Destinations
     url: /en/destinations/
     section: destinations
+  - title: Beyond the Peaks
+    url: /en/beyond-the-peaks/
+    section: discovery-engine
   - title: Routes
     url: /en/routes/
     section: routes
@@ -69,6 +72,8 @@ footer:
   explore:
     heading: Explore
     links:
+      - title: Discover Beyond the Famous Peaks
+        url: /en/beyond-the-peaks/
       - title: Interactive Map
         url: /en/map/
       - title: Destinations

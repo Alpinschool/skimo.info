@@ -2,6 +2,8 @@
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign map_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
 {% assign map_routes = site.routes | where: "lang", current_lang | sort: "order" %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
 
 <div class="callout callout--safety" style="margin-top: 0;">
   <p class="callout__title">{{ t.route_disclaimer_title }}</p>
@@ -36,6 +38,26 @@
         <option value="all">{{ t.map_type_all }}</option>
         <option value="destination">{{ t.map_type_destinations }}</option>
         <option value="route">{{ t.map_type_routes }}</option>
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-continent">{{ t.filter_continent }}</label>
+      <select id="map-filter-continent" data-map-filter="continent">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cont in continents %}
+          <option value="{{ cont.id }}">{{ cont.label[current_lang] | default: cont.label.en }}</option>
+        {% endfor %}
+      </select>
+    </div>
+
+    <div class="filter-field">
+      <label for="map-filter-classification">{{ t.filter_classification }}</label>
+      <select id="map-filter-classification" data-map-filter="classification">
+        <option value="all">{{ t.filter_all }}</option>
+        {% for cls in classifications %}
+          <option value="{{ cls.id }}">{{ cls.label[current_lang] | default: cls.label.en }}</option>
+        {% endfor %}
       </select>
     </div>
 
@@ -110,14 +132,16 @@
         {% comment %} Server-rendered fallback cards for instant paint & no-JS accessibility {% endcomment %}
         {% for d in map_dests %}
           {% if d.latitude and d.longitude %}
+          {% assign cls_obj = classifications | where: "id", d.classification | first %}
           <article class="map-list-item">
             <div class="card__meta">
               <span class="badge">{{ t.map_legend_destination }}</span>
+              {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
               <span>{{ d.country }}</span>
             </div>
             <h3><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
             <p class="map-list-item__meta">{{ d.range }} &middot; {{ d.elevation }}</p>
-            <p class="map-list-item__coords tabular">{{ d.latitude }}&deg; N, {{ d.longitude }}&deg; E</p>
+            <p class="map-list-item__coords tabular">{% include format-coords.html lat=d.latitude lng=d.longitude %}</p>
           </article>
           {% endif %}
         {% endfor %}
@@ -130,7 +154,7 @@
             </div>
             <h3><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
             <p class="map-list-item__meta">{{ r.range }} &middot; {{ r.difficulty }}</p>
-            <p class="map-list-item__coords tabular">{{ r.latitude }}&deg; N, {{ r.longitude }}&deg; E</p>
+            <p class="map-list-item__coords tabular">{% include format-coords.html lat=r.latitude lng=r.longitude %}</p>
           </article>
           {% endif %}
         {% endfor %}

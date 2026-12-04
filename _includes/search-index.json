@@ -1,4 +1,6 @@
 [{% assign target_lang = include.lang %}{% assign emitted = false %}
+{% assign cls_list = site.data.discovery.classifications %}
+{% assign cont_list = site.data.discovery.continents %}
 {% assign all_docs = site.posts | concat: site.guides | concat: site.equipment | concat: site.destinations | concat: site.routes | concat: site.research | concat: site.events | concat: site.glossary | concat: site.trip_reports %}
 {% for doc in all_docs %}
   {% if doc.status != "draft" %}
@@ -36,6 +38,9 @@
         {% assign diff_localized = diff_display %}
       {% endif %}
 
+      {% assign cls_obj = cls_list | where: "id", doc.classification | first %}
+      {% assign cont_obj = cont_list | where: "id", doc.continent | first %}
+
       {% assign has_gpx = false %}
       {% if doc.gpx_verified == true and doc.gpx_file and doc.gpx_file != "" %}{% assign has_gpx = true %}{% endif %}
 
@@ -53,6 +58,11 @@
         "category": {{ cat_slug | jsonify }},
         "category_label": {{ cat_label | jsonify }},
         "tags": {{ doc.tags | default: empty_arr | jsonify }},
+        "continent": {{ doc.continent | default: "" | jsonify }},
+        "continent_label": {{ cont_obj.label[dlang] | default: doc.continent | default: "" | jsonify }},
+        "classification": {{ doc.classification | default: "" | jsonify }},
+        "classification_label": {{ cls_obj.label[dlang] | default: "" | jsonify }},
+        "discovery_categories": {{ doc.discovery_categories | default: empty_arr | jsonify }},
         "country": {{ doc.country | default: "" | jsonify }},
         "mountain_range": {{ doc.range | default: doc.mountain_range | default: "" | jsonify }},
         "equipment_type": {{ eq_type | jsonify }},

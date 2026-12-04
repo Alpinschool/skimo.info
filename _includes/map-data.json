@@ -1,10 +1,14 @@
 [{% assign target_lang = include.lang | default: "en" %}{% assign dt = site.data.translations[target_lang] | default: site.data.translations.en %}{% assign emitted = false %}
+{% assign cls_list = site.data.discovery.classifications %}
+{% assign cont_list = site.data.discovery.continents %}
 {% assign dests = site.destinations | where: "lang", target_lang | sort: "order" %}
 {% for d in dests %}
   {% if d.status != "draft" and d.latitude and d.longitude %}
     {% assign diff_key = d.difficulty_level | default: "intermediate" %}
     {% assign diff_tkey = "meta_difficulty_" | append: diff_key | replace: "-", "_" %}
     {% assign diff_lbl = dt[diff_tkey] | default: d.difficulty %}
+    {% assign cls_obj = cls_list | where: "id", d.classification | first %}
+    {% assign cont_obj = cont_list | where: "id", d.continent | first %}
     {% if emitted %},{% endif %}{% assign emitted = true %}
     {
       "id": {{ d.content_id | default: d.slug | jsonify }},
@@ -13,6 +17,12 @@
       "title": {{ d.title | jsonify }},
       "url": {{ d.url | relative_url | jsonify }},
       "lang": {{ target_lang | jsonify }},
+      "continent": {{ d.continent | default: "" | jsonify }},
+      "continent_label": {{ cont_obj.label[target_lang] | default: d.continent | default: "" | jsonify }},
+      "classification": {{ d.classification | default: "" | jsonify }},
+      "classification_label": {{ cls_obj.label[target_lang] | default: "" | jsonify }},
+      "classification_badge": {{ cls_obj.badge_style | default: "badge--neutral" | jsonify }},
+      "discovery_categories": {{ d.discovery_categories | default: empty_arr | jsonify }},
       "country": {{ d.country | default: "" | jsonify }},
       "mountain_range": {{ d.range | default: d.mountain_range | default: "" | jsonify }},
       "region": {{ d.region | default: "" | jsonify }},
@@ -41,6 +51,7 @@
     {% assign diff_key = r.difficulty_level | default: "intermediate" %}
     {% assign diff_tkey = "meta_difficulty_" | append: diff_key | replace: "-", "_" %}
     {% assign diff_lbl = dt[diff_tkey] | default: r.difficulty %}
+    {% assign cont_obj = cont_list | where: "id", r.continent | first %}
     {% assign has_gpx = false %}
     {% if r.gpx_verified == true and r.gpx_file and r.gpx_file != "" %}{% assign has_gpx = true %}{% endif %}
     {% if emitted %},{% endif %}{% assign emitted = true %}
@@ -51,6 +62,12 @@
       "title": {{ r.title | jsonify }},
       "url": {{ r.url | relative_url | jsonify }},
       "lang": {{ target_lang | jsonify }},
+      "continent": {{ r.continent | default: "" | jsonify }},
+      "continent_label": {{ cont_obj.label[target_lang] | default: r.continent | default: "" | jsonify }},
+      "classification": "",
+      "classification_label": "",
+      "classification_badge": "",
+      "discovery_categories": {{ r.discovery_categories | default: empty_arr | jsonify }},
       "country": {{ r.country | default: "" | jsonify }},
       "mountain_range": {{ r.range | default: r.mountain_range | default: "" | jsonify }},
       "region": "",

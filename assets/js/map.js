@@ -61,6 +61,8 @@
     var listEl = app.querySelector("[data-map-list]");
     var statusEl = app.querySelector("[data-map-status]");
     var typeSelect = app.querySelector("[data-map-filter='type']");
+    var continentSelect = app.querySelector("[data-map-filter='continent']");
+    var classSelect = app.querySelector("[data-map-filter='classification']");
     var countrySelect = app.querySelector("[data-map-filter='country']");
     var rangeSelect = app.querySelector("[data-map-filter='range']");
     var diffSelect = app.querySelector("[data-map-filter='difficulty']");
@@ -87,8 +89,8 @@
     };
 
     var map = L.map(canvas, {
-      center: [44.0, 22.0],
-      zoom: 4,
+      center: [28.0, 15.0],
+      zoom: 2,
       minZoom: 2,
       scrollWheelZoom: true
     });
@@ -117,6 +119,9 @@
 
     function buildPopupHtml(item) {
       var badgeClass = item.type === "route" ? "badge badge--orange" : "badge";
+      var clsBadge = item.classification_label
+        ? " <span class='badge " + escapeHtml(item.classification_badge || "badge--neutral") + "'>" + escapeHtml(item.classification_label) + "</span>"
+        : "";
       var gpxHtml = "";
       if (item.type === "route") {
         if (item.gpx_verified && item.gpx_file) {
@@ -152,7 +157,9 @@
         badgeClass +
         "'>" +
         escapeHtml(item.type_label || (item.type === "route" ? labels.route : labels.destination)) +
-        "</span> <span>" +
+        "</span>" +
+        clsBadge +
+        " <span>" +
         escapeHtml(item.country) +
         "</span></div>" +
         "<h3 class='map-popup__title'><a href='" +
@@ -198,6 +205,8 @@
 
     function render(shouldFit) {
       var typeVal = typeSelect ? typeSelect.value : "all";
+      var continentVal = continentSelect ? continentSelect.value : "all";
+      var classVal = classSelect ? classSelect.value : "all";
       var countryVal = countrySelect ? countrySelect.value : "all";
       var rangeVal = rangeSelect ? rangeSelect.value : "all";
       var diffVal = diffSelect ? diffSelect.value : "all";
@@ -206,6 +215,8 @@
 
       var filtered = allItems.filter(function (item) {
         if (typeVal !== "all" && item.type !== typeVal) return false;
+        if (continentVal !== "all" && (item.continent || "").toLowerCase() !== continentVal.toLowerCase()) return false;
+        if (classVal !== "all" && (item.classification || "").toLowerCase() !== classVal.toLowerCase()) return false;
         if (countryVal !== "all" && item.country.toLowerCase().indexOf(countryVal.toLowerCase()) === -1) return false;
         if (rangeVal !== "all" && item.mountain_range.toLowerCase() !== rangeVal.toLowerCase()) return false;
         if (diffVal !== "all" && item.difficulty_level !== diffVal) return false;
@@ -213,6 +224,10 @@
         if (q) {
           var hay = (
             item.title +
+            " " +
+            (item.continent_label || "") +
+            " " +
+            (item.classification_label || "") +
             " " +
             item.country +
             " " +
@@ -256,6 +271,9 @@
           listEl.innerHTML = filtered
             .map(function (item) {
               var badgeClass = item.type === "route" ? "badge badge--orange" : "badge";
+              var clsBadge = item.classification_label
+                ? "<span class='badge " + escapeHtml(item.classification_badge || "badge--neutral") + "'>" + escapeHtml(item.classification_label) + "</span>"
+                : "";
               var gpxTag =
                 item.type === "route"
                   ? item.gpx_verified && item.gpx_file
@@ -272,6 +290,7 @@
                 "'>" +
                 escapeHtml(item.type_label) +
                 "</span>" +
+                clsBadge +
                 "<span>" +
                 escapeHtml(item.country) +
                 "</span>" +
@@ -345,6 +364,8 @@
 
         var params = new URLSearchParams(window.location.search);
         if (params.get("type") && typeSelect) typeSelect.value = params.get("type");
+        if (params.get("continent") && continentSelect) continentSelect.value = params.get("continent");
+        if (params.get("classification") && classSelect) classSelect.value = params.get("classification");
         if (params.get("country") && countrySelect) countrySelect.value = params.get("country");
         if (params.get("range") && rangeSelect) rangeSelect.value = params.get("range");
         if (params.get("difficulty") && diffSelect) diffSelect.value = params.get("difficulty");
@@ -363,7 +384,7 @@
         if (statusEl) statusEl.textContent = labels.empty;
       });
 
-    [typeSelect, countrySelect, rangeSelect, diffSelect].forEach(function (sel) {
+    [typeSelect, continentSelect, classSelect, countrySelect, rangeSelect, diffSelect].forEach(function (sel) {
       if (sel) sel.addEventListener("change", function () { render(true); });
     });
     if (searchInput) searchInput.addEventListener("input", function () { render(false); });
@@ -372,6 +393,8 @@
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
         if (typeSelect) typeSelect.value = "all";
+        if (continentSelect) continentSelect.value = "all";
+        if (classSelect) classSelect.value = "all";
         if (countrySelect) countrySelect.value = "all";
         if (rangeSelect) rangeSelect.value = "all";
         if (diffSelect) diffSelect.value = "all";

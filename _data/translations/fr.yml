@@ -261,3 +261,43 @@ community_active_badge: Processus actif
 community_resources_heading: Ressources pédagogiques imprimables & téléchargeables
 community_checklist_btn: Imprimer la liste
 community_contribute_heading: Contribuer via la relecture éditoriale
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Au-delà des sommets célèbres
+discovery_home_eyebrow: Moteur mondial de découverte du ski-alpinisme
+discovery_home_heading: Au-delà des sommets célèbres — Découvrez votre prochain massif
+discovery_home_lede: Une sélection éditoriale tournante à travers les continents, reliant les grands massifs alpins aux régions émergentes, méconnues et isolées du monde entier.
+discovery_explore_cta: Explorer au-delà des sommets célèbres
+discovery_all_destinations_cta: Parcourir l'annuaire mondial des destinations
+discovery_filter_continent: Continent / Région
+discovery_filter_classification: Classification
+discovery_filter_season: Saison d'enneigement
+discovery_filter_has_routes: Itinéraires documentés sur SKIMO
+discovery_classification_note: La classification indique la notoriété internationale et le niveau de documentation — jamais la difficulté technique ni la sécurité avalanche.
+discovery_categories_heading: Catégories éditoriales de découverte
+discovery_continents_heading: Explorer par continent et massif
+discovery_classifications_heading: Système de classification des destinations
+discovery_backlog_heading: Carnet de recherche éditoriale (En vérification)
+discovery_backlog_notice: Les massifs ci-dessous sont des candidats internes en cours d'étude. Ils ne sont jamais publiés comme destinations confirmées avant vérification des sources locales, de l'enneigement et de la sécurité.
+discovery_pipeline_heading: Cycle éditorial de découverte en 8 étapes
+dest_local_name: Nom local / alternatif
+dest_continent: Continent / Région
+dest_classification: Classification
+dest_verification: Statut de vérification
+dest_last_verified: Dernière vérification
+dest_terrain: Caractéristiques du terrain
+dest_transport: Transports & accès
+dest_accommodation: Hébergement & encadrement
+dest_organizations: Clubs & organisations locales
+dest_environment: Enjeux environnementaux
+dest_safety: Sécurité & vigilance
+dest_avalanche_resources: Météo & bulletins avalanche
+dest_known_routes: Itinéraires documentés dans cette région
+dest_similar_heading: Recommandations contextuelles de destinations
+dest_similar_lede: Découvrez des terrains comparables, des massifs voisins et d'autres régions de ski-alpinisme dans le monde.
+dest_status_verified: Profil éditorial vérifié
+dest_status_partial: Partiellement vérifié — Recherche en cours
+dest_not_verified_short: Non encore vérifié de manière indépendante
+discovery_hero_stat_continents: 6 continents couverts
+discovery_hero_stat_languages: 3 éditions indépendantes
+discovery_hero_stat_neutral: Neutralité géographique · Sources vérifiées

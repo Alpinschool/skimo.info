@@ -261,3 +261,43 @@ community_active_badge: Active Workflow
 community_resources_heading: Printable & Downloadable Educational Resources
 community_checklist_btn: Print checklist
 community_contribute_heading: Contribute via Editorial Review
+
+# Global Ski Mountaineering Discovery Engine
+section_discovery_engine: Discover Beyond the Famous Peaks
+discovery_home_eyebrow: Global Ski Mountaineering Discovery Engine
+discovery_home_heading: Beyond the Famous Peaks — Discover Your Next Mountain Region
+discovery_home_lede: A curated, rotating selection spanning continents—connecting established alpine hubs with emerging, lesser-known, and remote mountain ranges worldwide.
+discovery_explore_cta: Explore Beyond the Famous Peaks
+discovery_all_destinations_cta: Browse Global Destination Directory
+discovery_filter_continent: Continent / Region
+discovery_filter_classification: Classification
+discovery_filter_season: Snow Season
+discovery_filter_has_routes: Documented routes on SKIMO
+discovery_classification_note: Classification reflects international recognition and documentation status—not technical difficulty or avalanche safety.
+discovery_categories_heading: Editorial Discovery Categories
+discovery_continents_heading: Explore by Continent & Mountain Region
+discovery_classifications_heading: Destination Classification System
+discovery_backlog_heading: Active Research Backlog (Under Verification)
+discovery_backlog_notice: Regions listed below are internal editorial research candidates under investigation. They are not confirmed destinations until local sources, snow characteristics, and safety context are verified.
+discovery_pipeline_heading: 8-Stage Editorial Discovery Pipeline
+dest_local_name: Local / Alternative Name
+dest_continent: Continent / Region
+dest_classification: Classification
+dest_verification: Verification Status
+dest_last_verified: Last Verified
+dest_terrain: Terrain Characteristics
+dest_transport: Transportation
+dest_accommodation: Accommodation & Guiding
+dest_organizations: Local Organizations
+dest_environment: Environmental Considerations
+dest_safety: Safety Considerations
+dest_avalanche_resources: Weather & Avalanche Resources
+dest_known_routes: Documented Routes in This Region
+dest_similar_heading: Contextual Destination Recommendations
+dest_similar_lede: Explore comparable terrain, neighboring mountain ranges, and alternative ski mountaineering regions worldwide.
+dest_status_verified: Verified Editorial Profile
+dest_status_partial: Partially Verified — Further Research Ongoing
+dest_not_verified_short: Not yet independently verified
+discovery_hero_stat_continents: 6 Continents Covered
+discovery_hero_stat_languages: 3 Independent Editions
+discovery_hero_stat_neutral: Globally Neutral · Evidence-Based

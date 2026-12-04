@@ -45,6 +45,23 @@ VALID_DIFFICULTIES = {
     "advanced",
     "extreme",
 }
+VALID_CONTINENTS = {
+    "europe",
+    "caucasus-west-asia",
+    "central-south-asia",
+    "north-america",
+    "south-america",
+    "africa",
+    "oceania",
+}
+VALID_CLASSIFICATIONS = {
+    "established",
+    "regional",
+    "emerging",
+    "lesser_known",
+    "remote_expedition",
+    "research_area",
+}
 FORBIDDEN_DOMAINS = ["skibergsteigen.ir", "ski-mo.info"]
 
 
@@ -157,6 +174,19 @@ def main() -> int:
                 diff_lvl = fm.get("difficulty_level")
                 if diff_lvl and diff_lvl not in VALID_DIFFICULTIES:
                     errors.append(f"{rel}: invalid difficulty_level '{diff_lvl}'")
+                cont = fm.get("continent")
+                if cont and cont not in VALID_CONTINENTS:
+                    errors.append(f"{rel}: invalid continent '{cont}'")
+
+            if coll == "_destinations":
+                if fm.get("continent") not in VALID_CONTINENTS:
+                    errors.append(f"{rel}: destination missing valid continent")
+                if fm.get("classification") not in VALID_CLASSIFICATIONS:
+                    errors.append(f"{rel}: destination missing valid classification")
+                if not fm.get("last_verified"):
+                    errors.append(f"{rel}: destination missing last_verified date")
+                if not fm.get("verification_status"):
+                    errors.append(f"{rel}: destination missing verification_status")
 
             if fm.get("gpx_verified") is True:
                 gpx_file = fm.get("gpx_file")
@@ -165,9 +195,38 @@ def main() -> int:
 
             records.append((rel, fm))
 
+    # 1b. Validate Discovery Engine data files (_data/discovery/*.yml)
+    discovery_dir = ROOT / "_data/discovery"
+    if discovery_dir.exists():
+        for yfile in ("classifications.yml", "continents.yml", "categories.yml", "featured_rotation.yml", "backlog.yml"):
+            yp = discovery_dir / yfile
+            if not yp.exists():
+                errors.append(f"_data/discovery/{yfile}: missing required discovery data file")
+            else:
+                try:
+                    yaml.safe_load(yp.read_text(encoding="utf-8"))
+                except Exception as exc:
+                    errors.append(f"_data/discovery/{yfile}: YAML_ERROR: {exc}")
+        rot_path = discovery_dir / "featured_rotation.yml"
+        if rot_path.exists():
+            rot = yaml.safe_load(rot_path.read_text(encoding="utf-8")) or {}
+            dest_tids = {fm.get("translation_id") for rel, fm in records if rel.startswith("_destinations/")}
+            for tid in rot.get("featured_translation_ids", []):
+                if tid not in dest_tids:
+                    errors.append(f"_data/discovery/featured_rotation.yml: featured_translation_ids contains unknown destination '{tid}'")
+
     # 2. Validate related_ids cross-references
     id_to_lang = {fm.get("content_id"): fm.get("lang") for _, fm in records if fm.get("content_id")}
+    dest_tids_all = {fm.get("translation_id") for rel, fm in records if rel.startswith("_destinations/")}
+    route_tids_all = {fm.get("translation_id") for rel, fm in records if rel.startswith("_routes/")}
     for rel, fm in records:
+        if rel.startswith("_destinations/"):
+            for kr in fm.get("known_routes") or []:
+                if kr not in route_tids_all and kr not in id_to_lang:
+                    errors.append(f"{rel}: known_routes references unknown route '{kr}'")
+            for rd in fm.get("related_destinations") or []:
+                if rd not in dest_tids_all:
+                    errors.append(f"{rel}: related_destinations references unknown destination '{rd}'")
         rel_ids = fm.get("related_ids")
         if rel_ids is None:
             continue

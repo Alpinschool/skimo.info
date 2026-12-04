@@ -145,15 +145,17 @@
     }
   }
 
-  // 7. Generic multi-facet client-side filtering (Destinations, Routes, Equipment, Glossary)
+  // 7. Generic multi-facet client-side filtering (Destinations, Discovery Engine, Routes, Equipment, Glossary)
   document.querySelectorAll("[data-filter-root]").forEach(function (container) {
     var items = Array.prototype.slice.call(container.querySelectorAll("[data-filter-item]"));
     var selects = Array.prototype.slice.call(container.querySelectorAll("select[data-filter-key]"));
     var textInput = container.querySelector("input[data-filter-text]");
     var pills = Array.prototype.slice.call(container.querySelectorAll("button[data-filter-pill]"));
+    var keyedPills = Array.prototype.slice.call(container.querySelectorAll("button[data-filter-pill-key]"));
     var resetBtn = container.querySelector("[data-filter-reset]");
     var emptyMsg = container.querySelector("[data-filter-empty]");
     var activePill = "all";
+    var activeKeyed = {};
 
     function runFilter() {
       var q = textInput ? textInput.value.trim().toLowerCase() : "";
@@ -164,6 +166,13 @@
           var pillVal = (item.getAttribute("data-pill") || "").toLowerCase();
           if (pillVal.split("|").indexOf(activePill.toLowerCase()) === -1) match = false;
         }
+        Object.keys(activeKeyed).forEach(function (k) {
+          var v = activeKeyed[k];
+          if (v && v !== "all") {
+            var tokens = (item.getAttribute("data-" + k) || "").toLowerCase().split(/\s+/);
+            if (tokens.indexOf(v.toLowerCase()) === -1) match = false;
+          }
+        });
         selects.forEach(function (sel) {
           var key = sel.getAttribute("data-filter-key");
           var val = sel.value;
@@ -182,6 +191,31 @@
       if (emptyMsg) emptyMsg.hidden = visible > 0;
     }
 
+    // Hydrate select filters from URL query parameters (e.g. ?continent=europe&classification=emerging)
+    try {
+      var urlParams = new URLSearchParams(window.location.search);
+      var hadParam = false;
+      selects.forEach(function (sel) {
+        var key = sel.getAttribute("data-filter-key");
+        var paramVal = key ? urlParams.get(key) : null;
+        if (paramVal) {
+          var lower = paramVal.toLowerCase();
+          var matched = Array.prototype.some.call(sel.options, function (o) {
+            return o.value.toLowerCase() === lower;
+          });
+          if (matched) {
+            sel.value = lower;
+            hadParam = true;
+          }
+        }
+      });
+      if (urlParams.get("q") && textInput) {
+        textInput.value = urlParams.get("q");
+        hadParam = true;
+      }
+      if (hadParam) runFilter();
+    } catch (e) {}
+
     selects.forEach(function (sel) {
       sel.addEventListener("change", runFilter);
     });
@@ -197,6 +231,19 @@
         runFilter();
       });
     });
+    keyedPills.forEach(function (pill) {
+      pill.addEventListener("click", function () {
+        var k = pill.getAttribute("data-filter-pill-key");
+        var v = pill.getAttribute("data-filter-pill-value") || "all";
+        if (k) activeKeyed[k] = v;
+        keyedPills.forEach(function (p) {
+          if (p.getAttribute("data-filter-pill-key") === k) {
+            p.setAttribute("aria-pressed", p === pill ? "true" : "false");
+          }
+        });
+        runFilter();
+      });
+    });
     if (resetBtn) {
       resetBtn.addEventListener("click", function () {
         selects.forEach(function (sel) {
@@ -204,8 +251,12 @@
         });
         if (textInput) textInput.value = "";
         activePill = "all";
+        activeKeyed = {};
         pills.forEach(function (p) {
           p.setAttribute("aria-pressed", p.getAttribute("data-filter-pill") === "all" ? "true" : "false");
+        });
+        keyedPills.forEach(function (p) {
+          p.setAttribute("aria-pressed", p.getAttribute("data-filter-pill-value") === "all" ? "true" : "false");
         });
         runFilter();
       });

@@ -127,7 +127,7 @@
     var title = (item.title || "").toLowerCase();
     var summary = (item.summary || "").toLowerCase();
     var tagsStr = (Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "").toLowerCase();
-    var geoStr = ((item.country || "") + " " + (item.mountain_range || "")).toLowerCase();
+    var geoStr = ((item.continent_label || "") + " " + (item.classification_label || "") + " " + (item.country || "") + " " + (item.mountain_range || "")).toLowerCase();
     var catStr = ((item.category || "") + " " + (item.category_label || "") + " " + (item.equipment_label || "")).toLowerCase();
     var content = (item.content || "").toLowerCase();
     var score = 0;

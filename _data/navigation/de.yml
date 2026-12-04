@@ -14,6 +14,9 @@ primary:
   - title: Ziele
     url: /de/destinations/
     section: destinations
+  - title: Neue Gipfel
+    url: /de/jenseits-der-bekannten-gipfel/
+    section: discovery-engine
   - title: Routen
     url: /de/routes/
     section: routes
@@ -69,6 +72,8 @@ footer:
   explore:
     heading: Entdecken
     links:
+      - title: Jenseits der bekannten Gipfel
+        url: /de/jenseits-der-bekannten-gipfel/
       - title: Interaktive Karte
         url: /de/map/
       - title: Ziele & Gebirge
