@@ -1,21 +1,27 @@
 ---
+content_id: research-en-snowpack-metamorphism-weak-layers
 lang: en
+content_type: research
+status: published
 translation_id: research-snow-metamorphism
-topic: snow-science
-topic_label: Snow & Avalanche Science
 title: Snowpack Metamorphism & Persistent Weak Layer Formation
-summary: How temperature gradients inside seasonal snowpacks drive destructive (rounding) vs. constructive (faceting) crystal evolution and govern slab avalanche stability.
 description: Scientific summary of snowpack metamorphism, temperature-gradient faceting, depth hoar, surface hoar, and slab fracture mechanics.
+summary: How temperature gradients inside seasonal snowpacks drive destructive (rounding) vs. constructive (faceting) crystal evolution and govern slab avalanche stability.
 date: 2026-03-01
 last_modified_at: 2026-03-22
 author: science-desk
 reviewer: safety-review-desk
-direct_answer: "When vertical temperature gradients across a snowpack remain weak (roughly below 10 °C/m), water vapor rounds and sinters snow grains into stronger bonded layers; when gradients are strong (roughly above 10 °C/m), rapid kinetic vapor transport grows fragile, angular faceted crystals and depth hoar that form persistent weak layers."
+topic: snow-science
+topic_label: Snow & Avalanche Science
+tags:
+- research
+- snow-science
+direct_answer: When vertical temperature gradients across a snowpack remain weak (roughly below 10 °C/m), water vapor rounds and sinters snow grains into stronger bonded layers; when gradients are strong (roughly above 10 °C/m), rapid kinetic vapor transport grows fragile, angular faceted crystals and depth hoar that form persistent weak layers.
 references:
-  - title: "WSL Institute for Snow and Avalanche Research SLF — Snow Physics & Avalanches"
-    url: "https://www.slf.ch/en/"
-  - title: "EAWS — European Avalanche Warning Services Technical Standards"
-    url: "https://www.avalanches.org/"
+- title: WSL Institute for Snow and Avalanche Research SLF — Snow Physics & Avalanches
+  url: https://www.slf.ch/en/
+- title: EAWS — European Avalanche Warning Services Technical Standards
+  url: https://www.avalanches.org/
 ---
 
 ## Key Physical Mechanisms

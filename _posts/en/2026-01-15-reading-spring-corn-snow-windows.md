@@ -1,6 +1,9 @@
 ---
+content_id: article-en-reading-spring-corn-snow-windows
 lang: en
-title: "Reading Spring Corn Snow Windows: Freeze-Thaw Timing in Alpine Terrain"
+content_type: article
+status: published
+title: 'Reading Spring Corn Snow Windows: Freeze-Thaw Timing in Alpine Terrain'
 subtitle: How nocturnal radiative cooling, aspect progression, and turnaround times shape safe spring ski mountaineering.
 description: Independent English-only technical article explaining spring freeze-thaw cycles, corn snow formation, wet-snow avalanche timing, and early alpine starts.
 date: 2026-01-15
@@ -9,15 +12,15 @@ author: science-desk
 reviewer: safety-review-desk
 category: science
 tags:
-  - spring-touring
-  - corn-snow
-  - meteorology
-  - wet-snow
-direct_answer: "Safe spring corn-snow skiing depends on a strong overnight refreeze driven by clear skies and low humidity, followed by timed daytime surface softening; if nocturnal refreeze fails or surface melt penetrates deeply, wet-snow avalanche hazard rises rapidly and turnaround times must move earlier."
+- spring-touring
+- corn-snow
+- meteorology
+- wet-snow
+direct_answer: Safe spring corn-snow skiing depends on a strong overnight refreeze driven by clear skies and low humidity, followed by timed daytime surface softening; if nocturnal refreeze fails or surface melt penetrates deeply, wet-snow avalanche hazard rises rapidly and turnaround times must move earlier.
 references:
-  - title: "WSL SLF — Wet-Snow Avalanche Processes"
-    url: "https://www.slf.ch/en/"
-    note: "Physical mechanisms of meltwater percolation and loss of snowpack strength."
+- title: WSL SLF — Wet-Snow Avalanche Processes
+  url: https://www.slf.ch/en/
+  note: Physical mechanisms of meltwater percolation and loss of snowpack strength.
 ---
 
 *Note: This article is published independently in the SKIMO English Journal to examine spring freeze-thaw mechanics in detail.*

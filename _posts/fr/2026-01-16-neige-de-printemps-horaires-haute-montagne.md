@@ -1,6 +1,9 @@
 ---
+content_id: article-fr-neige-de-printemps-horaires-haute-montagne
 lang: fr
-title: "Neige de printemps en haute montagne : gérer le cycle gel-dégel et les horaires"
+content_type: article
+status: published
+title: 'Neige de printemps en haute montagne : gérer le cycle gel-dégel et les horaires'
 subtitle: Rôle du regel nocturne radiatif, ensoleillement par versant et critères de renoncement lors des courses printanières.
 description: Article francophone indépendant sur la transformation de la neige de printemps, l'importance du regel nocturne et la gestion horaire en ski-alpinisme.
 date: 2026-01-16
@@ -9,15 +12,15 @@ author: science-desk
 reviewer: safety-review-desk
 category: sciences
 tags:
-  - neige-de-printemps
-  - regel-nocturne
-  - nivologie
-  - horaires
-direct_answer: "En ski-alpinisme de printemps, la sécurité et la qualité de la neige transformée dépendent avant tout d'un bon regel nocturne par ciel dégagé, suivi d'un réchauffement progressif ; en cas d'absence de regel, le risque d'avalanche de neige humide augmente rapidement dès le matin."
+- neige-de-printemps
+- regel-nocturne
+- nivologie
+- horaires
+direct_answer: En ski-alpinisme de printemps, la sécurité et la qualité de la neige transformée dépendent avant tout d'un bon regel nocturne par ciel dégagé, suivi d'un réchauffement progressif ; en cas d'absence de regel, le risque d'avalanche de neige humide augmente rapidement dès le matin.
 references:
-  - title: "WSL SLF — Processus des avalanches de neige humide"
-    url: "https://www.slf.ch/fr/"
-    note: "Mécanismes physiques d'humidification et de perte de cohésion du manteau neigeux."
+- title: WSL SLF — Processus des avalanches de neige humide
+  url: https://www.slf.ch/fr/
+  note: Mécanismes physiques d'humidification et de perte de cohésion du manteau neigeux.
 ---
 
 *Note : Cet article est publié de manière indépendante dans le Journal français de SKIMO.*

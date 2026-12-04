@@ -1,15 +1,24 @@
 ---
+content_id: equipment-fr-peaux-couteaux-batons
 lang: fr
+content_type: equipment
+status: published
 translation_id: equip-skins-crampons-poles
+title: Peaux de phoque, couteaux & bâtons
+description: Guide technique sur les peaux de phoque, les couteaux à neige et les bâtons de ski-alpinisme.
+summary: Choix entre mohair et mixte, entretien de la colle, mise en place précoce des couteaux et critères de sélection des bâtons.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Peaux de phoque, couteaux & bâtons
-summary: Choix entre mohair et mixte, entretien de la colle, mise en place précoce des couteaux et critères de sélection des bâtons.
-description: Guide technique sur les peaux de phoque, les couteaux à neige et les bâtons de ski-alpinisme.
 use_case: Accroche à la montée en poudreuse, neige soufflée et névé gelé
 typical_weight_class: Variable selon largeur et fibres
 compatibility: Peaux taillées à 2 mm des carres ; couteaux 4 à 8 mm plus larges que le patin
 maintenance: Sécher les peaux hors source de chaleur directe ; réencoller avant transfert de colle
+tags:
+- equipment
+- locomotion
 ---
 
 ## Peaux de phoque

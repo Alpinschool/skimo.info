@@ -1,24 +1,30 @@
 ---
+content_id: article-fr-comment-debuter-le-ski-alpinisme
 lang: fr
+content_type: article
+status: published
 translation_id: article-how-to-start
-title: "Comment débuter le ski-alpinisme ?"
+title: Comment débuter le ski-alpinisme ?
 subtitle: Progression concrète depuis la maîtrise du ski hors-piste et la formation avalanche jusqu'aux premières courses en montagne.
-description: "Feuille de route pratique pour débuter le ski-alpinisme en sécurité : prérequis de ski, stages certifiés, location du matériel et choix de terrain."
+description: 'Feuille de route pratique pour débuter le ski-alpinisme en sécurité : prérequis de ski, stages certifiés, location du matériel et choix de terrain.'
 date: 2026-02-12
 last_modified_at: 2026-03-14
 author: skimo-editorial
 reviewer: safety-review-desk
 category: fondamentaux
 tags:
-  - debuter
-  - progression
-  - entrainement
-  - avalanches
-direct_answer: "Pour débuter le ski-alpinisme sereinement, consolidez d'abord votre ski contrôlé en neige non damée, suivez un stage d'initiation avalanche et randonnée encadré, louez le matériel avant d'acheter et commencez sur des itinéraires modérés sous 30° d'inclinaison."
+- debuter
+- progression
+- entrainement
+- avalanches
+direct_answer: Pour débuter le ski-alpinisme sereinement, consolidez d'abord votre ski contrôlé en neige non damée, suivez un stage d'initiation avalanche et randonnée encadré, louez le matériel avant d'acheter et commencez sur des itinéraires modérés sous 30° d'inclinaison.
+related_ids:
+- article-fr-quest-ce-que-le-ski-alpinisme
+- article-fr-equipement-essentiel-ski-alpinisme
 references:
-  - title: "Référentiels de formation des clubs alpins (FFCAM / CAS / DAV)"
-    url: "https://www.theuiaa.org/"
-    note: "Parcours progressifs recommandés pour l'apprentissage du ski de montagne."
+- title: Référentiels de formation des clubs alpins (FFCAM / CAS / DAV)
+  url: https://www.theuiaa.org/
+  note: Parcours progressifs recommandés pour l'apprentissage du ski de montagne.
 ---
 
 Aborder le ski-alpinisme comme une progression sur plusieurs saisons permet de gagner en aisance, en autonomie et en marge de sécurité sans précipitation.

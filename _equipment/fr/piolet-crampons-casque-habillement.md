@@ -1,15 +1,24 @@
 ---
+content_id: equipment-fr-piolet-crampons-casque-habillement
 lang: fr
+content_type: equipment
+status: published
 translation_id: equip-alpine-hardware-clothing
+title: Piolet, crampons, casque, sac & couches vestimentaires
+description: Aperçu du matériel alpin (piolet, crampons, casque double norme, baudrier), des sacs de randonnée et de l'habillement technique.
+summary: Matériel technique pour neige raide et glacier associé à un sac fonctionnel et à un système multicouche respirant.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: materiel-alpin
 category_label: Matériel alpin & Habillement
-title: Piolet, crampons, casque, sac & couches vestimentaires
-summary: Matériel technique pour neige raide et glacier associé à un sac fonctionnel et à un système multicouche respirant.
-description: Aperçu du matériel alpin (piolet, crampons, casque double norme, baudrier), des sacs de randonnée et de l'habillement technique.
 use_case: Neige dure, couloirs, glaciers et conditions hivernales alpines
 typical_weight_class: Selon l'objectif
 compatibility: Casques double norme (EN 12492 / EN 1077) ; crampons ajustés à la chaussure
 maintenance: Inspecter pointes, lame de piolet, coutures de baudrier et coque de casque après tout choc
+tags:
+- equipment
+- materiel-alpin
 ---
 
 ## Matériel technique d'alpinisme

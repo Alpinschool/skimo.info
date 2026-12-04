@@ -1,7 +1,10 @@
 ---
+content_id: article-en-ski-mountaineering-vs-ski-touring
 lang: en
+content_type: article
+status: published
 translation_id: article-skimo-vs-touring
-title: "Ski Mountaineering vs Ski Touring: Key Differences Explained"
+title: 'Ski Mountaineering vs Ski Touring: Key Differences Explained'
 subtitle: Understanding where ski touring, alpine touring (AT), freeride touring, and true ski mountaineering overlap and diverge.
 description: A practical comparison of ski mountaineering versus ski touring across terrain, equipment weight, mountaineering skills, and risk management.
 date: 2026-03-04
@@ -9,16 +12,20 @@ last_modified_at: 2026-03-22
 author: skimo-editorial
 category: fundamentals
 tags:
-  - skimo
-  - ski-touring
-  - terminology
-  - alpine-touring
+- skimo
+- ski-touring
+- terminology
+- alpine-touring
 editor_pick: true
-direct_answer: "Ski touring focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats."
+direct_answer: Ski touring focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats.
+related_ids:
+- article-en-what-is-ski-mountaineering
+- article-en-understanding-ski-mountaineering-disciplines
+- equipment-en-touring-skis
 references:
-  - title: "SKIMO Multilingual Technical Glossary"
-    url: "https://skimo.info/en/glossary/"
-    note: "Cross-referenced English, German, and French terminology."
+- title: SKIMO Multilingual Technical Glossary
+  url: https://skimo.info/en/glossary/
+  note: Cross-referenced English, German, and French terminology.
 ---
 
 Across English, German, and French mountain literature, the boundary between *ski touring* and *ski mountaineering* is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.

@@ -1,15 +1,21 @@
 ---
+content_id: guide-fr-technique-montee-conversions-transitions
 lang: fr
+content_type: guide
+status: published
 translation_id: guide-uphill-transitions
-guide_section: learn
 title: Technique de montée, conversions & transitions efficaces
-level: Débutant à Intermédiaire
+description: 'Guide technique de montée en ski-alpinisme : glisse des skis, usage des cales, conversions et routines de transition efficaces.'
 summary: Gestes fondamentaux pour économiser son énergie en montée, réussir des conversions propres en pente raide et gérer les transitions dans le froid.
-description: "Guide technique de montée en ski-alpinisme : glisse des skis, usage des cales, conversions et routines de transition efficaces."
 date: 2026-03-02
 last_modified_at: 2026-03-21
 author: skimo-editorial
-direct_answer: "L'efficacité à la montée repose sur une glisse fluide sans soulever les skis, une trace régulière entre 12° et 18°, un usage mesuré des cales de montée et des transitions répétées avec méthode dans le vent."
+guide_section: learn
+level: Débutant à Intermédiaire
+tags:
+- guides
+- learn
+direct_answer: L'efficacité à la montée repose sur une glisse fluide sans soulever les skis, une trace régulière entre 12° et 18°, un usage mesuré des cales de montée et des transitions répétées avec méthode dans le vent.
 ---
 
 ## Glisse &amp; choix de trace

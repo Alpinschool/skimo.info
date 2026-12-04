@@ -1,15 +1,24 @@
 ---
+content_id: guide-en-aerobic-endurance-uphill-economy
 lang: en
+content_type: guide
+status: published
 translation_id: guide-aerobic-endurance
-guide_section: training
 title: Building Aerobic Endurance & Uphill Economy for SkiMo
-level: All Levels
-summary: Structuring off-season and winter endurance training, unilateral leg strength, and cold-weather fueling for sustained vertical gain.
 description: Evidence-based ski mountaineering training guide covering aerobic base building, vertical pacing, eccentric downhill strength, recovery, and nutrition.
+summary: Structuring off-season and winter endurance training, unilateral leg strength, and cold-weather fueling for sustained vertical gain.
 date: 2026-03-04
 last_modified_at: 2026-03-20
 author: science-desk
-direct_answer: "Consistent ski mountaineering performance relies on a high volume of low-intensity aerobic base training (75–85% of total weekly endurance time), complemented by progressive uphill muscular endurance, unilateral eccentric leg strength for descents, and disciplined cold-weather hydration and carbohydrate intake."
+guide_section: training
+level: All Levels
+tags:
+- guides
+- training
+direct_answer: Consistent ski mountaineering performance relies on a high volume of low-intensity aerobic base training (75–85% of total weekly endurance time), complemented by progressive uphill muscular endurance, unilateral eccentric leg strength for descents, and disciplined cold-weather hydration and carbohydrate intake.
+related_ids:
+- research-en-skimo-energy-cost-physiology
+- article-en-understanding-ski-mountaineering-disciplines
 ---
 
 ## Polarized Endurance Structure

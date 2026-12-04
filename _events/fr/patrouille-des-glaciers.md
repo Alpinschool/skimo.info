@@ -1,13 +1,25 @@
 ---
+content_id: event-fr-patrouille-des-glaciers
 lang: fr
+content_type: event
+status: published
 translation_id: event-patrouille-des-glaciers
 title: Patrouille des Glaciers (PdG)
-format: Course glaciaire par patrouilles de 3 (biennale)
-location: Zermatt / Arolla vers Verbier, Valais, Suisse
-event_period: Tous les deux ans en avril (vérifier le calendrier officiel)
-official_note: Référence éditoriale indépendante — aucune affiliation avec l'Armée suisse ou les organisateurs.
-summary: Course historique de haute montagne en Valais reliant Zermatt ou Arolla à Verbier par des cols glaciaires de nuit en patrouilles de trois.
 description: Fiche de référence de la Patrouille des Glaciers (PdG) entre Zermatt et Verbier.
+summary: Course historique de haute montagne en Valais reliant Zermatt ou Arolla à Verbier par des cols glaciaires de nuit en patrouilles de trois.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
+format: Course glaciaire par patrouilles de 3 (biennale)
+event_period: Tous les deux ans en avril (vérifier le calendrier officiel)
+location: Zermatt / Arolla vers Verbier, Valais, Suisse
+official_note: Référence éditoriale indépendante — aucune affiliation avec l'Armée suisse ou les organisateurs.
+tags:
+- competitions
+- events
+related_ids:
+- event-fr-pierra-menta
+- route-fr-haute-route-chamonix-zermatt
 ---
 
 ## Caractère de l'épreuve

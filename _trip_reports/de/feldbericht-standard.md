@@ -1,14 +1,21 @@
 ---
+content_id: trip-report-de-feldbericht-standard
 lang: de
+content_type: trip_report
+status: published
 translation_id: tripreport-standard
 title: Feldbericht-Standard — Verhältnisse datiert und ehrlich dokumentieren
-region: Internationaler Standard
-season: Ganzjährige Referenz
-summary: Wie SKIMO geprüfte Touren- und Expeditionsberichte strukturiert, damit datierte Schneebeobachtungen niemals mit dauerhaften Verhältnissen verwechselt werden.
 description: Redaktioneller Standard für geprüfte Touren- und Expeditionsberichte auf SKIMO.
+summary: Wie SKIMO geprüfte Touren- und Expeditionsberichte strukturiert, damit datierte Schneebeobachtungen niemals mit dauerhaften Verhältnissen verwechselt werden.
 date: 2026-03-10
 last_modified_at: 2026-03-20
 author: alpine-geography-desk
+reviewer: safety-review-desk
+region: Internationaler Standard
+season: Ganzjährige Referenz
+tags:
+- trip-reports
+- expeditions
 show_safety_notice: true
 ---
 

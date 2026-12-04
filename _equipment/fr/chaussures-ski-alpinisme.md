@@ -1,15 +1,27 @@
 ---
+content_id: equipment-fr-chaussures-ski-alpinisme
 lang: fr
+content_type: equipment
+status: published
 translation_id: equip-touring-boots
+title: Chaussures de ski-alpinisme
+description: 'Référence technique sur les chaussures de ski-alpinisme : débattement en marche, normes de semelles, entretien et cramponnage.'
+summary: Équilibre entre débattement de collier, rigidité de coque, semelle crantée, compatibilité crampons et confort du chausson.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Chaussures de ski-alpinisme
-summary: Équilibre entre débattement de collier, rigidité de coque, semelle crantée, compatibilité crampons et confort du chausson.
-description: "Référence technique sur les chaussures de ski-alpinisme : débattement en marche, normes de semelles, entretien et cramponnage."
 use_case: Montée en peaux, portage, cramponnage et descente
 typical_weight_class: Carbone ultraléger à Polyvalente 2–4 boucles
 compatibility: Vérifier norme inserts (ISO 9523 / Touring) et débords crampons avant départ
 maintenance: Sécher complètement les chaussons après chaque sortie ; contrôler l'usure des inserts
+tags:
+- equipment
+- locomotion
+related_ids:
+- equipment-fr-fixations-a-inserts
+- equipment-fr-skis-de-randonnee
 ---
 
 ## Un maillon déterminant

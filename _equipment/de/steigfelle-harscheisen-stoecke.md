@@ -1,15 +1,24 @@
 ---
+content_id: equipment-de-steigfelle-harscheisen-stoecke
 lang: de
+content_type: equipment
+status: published
 translation_id: equip-skins-crampons-poles
+title: Steigfelle, Harscheisen & Stöcke
+description: Technischer Überblick über Steigfelle, Harscheisen und Stöcke für das Skibergsteigen.
+summary: Mohair vs. Mixfell, Kleberpflege, frühzeitiger Einsatz von Harscheisen auf gefrorenem Firn und Anforderungen an Tourenstöcke.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
-title: Steigfelle, Harscheisen & Stöcke
-summary: Mohair vs. Mixfell, Kleberpflege, frühzeitiger Einsatz von Harscheisen auf gefrorenem Firn und Anforderungen an Tourenstöcke.
-description: Technischer Überblick über Steigfelle, Harscheisen und Stöcke für das Skibergsteigen.
 use_case: Sicherer Halt im Aufstieg bei Pulver, Windharsch und hartem Firn
 typical_weight_class: Je nach Skibreite und Konstruktion
 compatibility: Felle ca. 2 mm innerhalb der Stahlkanten; Harscheisen ~4–8 mm breiter als die Skimitte
 maintenance: Felle schonend abseits direkter Hitze trocknen; Haftschicht rechtzeitig erneuern
+tags:
+- equipment
+- fortbewegung
 ---
 
 ## Steigfelle

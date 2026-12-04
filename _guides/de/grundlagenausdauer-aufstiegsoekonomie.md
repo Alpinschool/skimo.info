@@ -1,15 +1,24 @@
 ---
+content_id: guide-de-grundlagenausdauer-aufstiegsoekonomie
 lang: de
+content_type: guide
+status: published
 translation_id: guide-aerobic-endurance
-guide_section: training
 title: Grundlagenausdauer & Aufstiegsökonomie für SkiMo
-level: Alle Stufen
+description: 'Trainingsleitfaden für Skibergsteigen: polarisierte Ausdauerstruktur, exzentrische Kraft für die Abfahrt, Regeneration und Ernährung.'
 summary: Aufbau der aeroben Basis, abfahrtsspezifische Beinkraft sowie Flüssigkeits- und Energieversorgung bei Kälte.
-description: "Trainingsleitfaden für Skibergsteigen: polarisierte Ausdauerstruktur, exzentrische Kraft für die Abfahrt, Regeneration und Ernährung."
 date: 2026-03-04
 last_modified_at: 2026-03-20
 author: science-desk
-direct_answer: "Nachhaltige Leistungsfähigkeit im Skibergsteigen beruht auf einem hohen Anteil lockerer Grundlagenausdauer (75–85 % des Ausdauerumfangs), gezielter Kraftausdauer im Aufstieg, einbeiniger exzentrischer Beinkraft sowie konsequenter Energie- und Flüssigkeitszufuhr bei Kälte."
+guide_section: training
+level: Alle Stufen
+tags:
+- guides
+- training
+direct_answer: Nachhaltige Leistungsfähigkeit im Skibergsteigen beruht auf einem hohen Anteil lockerer Grundlagenausdauer (75–85 % des Ausdauerumfangs), gezielter Kraftausdauer im Aufstieg, einbeiniger exzentrischer Beinkraft sowie konsequenter Energie- und Flüssigkeitszufuhr bei Kälte.
+related_ids:
+- research-de-skimo-energieverbrauch-physiologie
+- article-de-wettkampfformen-im-skibergsteigen
 ---
 
 ## Polarisierte Ausdauerstruktur

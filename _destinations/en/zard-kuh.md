@@ -1,22 +1,43 @@
 ---
+content_id: destination-en-zard-kuh
 lang: en
+content_type: destination
+status: published
 translation_id: dest-zard-kuh
 title: Zard-Kuh Massif
+description: 'Ski mountaineering destination profile for Zard-Kuh in the Central Zagros Mountains of Iran: elevation, snowfall, seasonal window, access, and planning notes.'
+summary: High-snowfall sub-range of the Central Zagros offering expansive spring touring valleys, long limestone ridges above 4,000 m, and deep winter snow accumulation.
+date: 2026-03-20
+last_modified_at: 2026-03-24
+author: alpine-geography-desk
+reviewer: safety-review-desk
 country: Iran
 region: Western Iran (Chaharmahal & Bakhtiari)
 range: Central Zagros
-elevation: "ca. 4,221 m (Kolonchin)"
-season: March – April
+latitude: 32.3653
+longitude: 50.0758
+coordinates_verified: true
+coordinates_label: Kolunjin crest, Zard Kuh, Zagros (reference)
+coordinates_source: SRTM / OpenStreetMap
+elevation: ca. 4,221 m (Kolonchin)
 difficulty: Intermediate to Advanced
+difficulty_level: advanced
+season: March – April
 huts: Valley towns (Chelgerd / Kuhrang); minimal high-altitude winter refuge infrastructure
 access: Road via Shahrekord to Chelgerd (Kuhrang district); winter roads subject to heavy snowfall
-hero_image_id: zard-kuh-panoramic
+tags:
+- destinations
+- iran
+- mountain-ranges
+order: 6
+hero_image_id: zard-kuh-range
 gallery_image_ids:
-  - zard-kuh-panoramic
-  - zard-kuh-spring-snow
-summary: High-snowfall sub-range of the Central Zagros offering expansive spring touring valleys, long limestone ridges above 4,000 m, and deep winter snow accumulation.
-description: "Ski mountaineering destination profile for Zard-Kuh in the Central Zagros Mountains of Iran: elevation, snowfall, seasonal window, access, and planning notes."
-last_modified_at: 2026-03-24
+- zard-kuh-range
+- zard-kuh-crest
+- bazoft-snow
+related_ids:
+- destination-en-dena
+- destination-en-damavand
 ---
 
 ## Geographic Overview

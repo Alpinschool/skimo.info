@@ -1,20 +1,31 @@
 ---
+content_id: research-en-alpine-cryosphere-snowline-trends
 lang: en
+content_type: research
+status: published
 translation_id: research-alpine-cryosphere
-topic: climate-meteorology
-topic_label: Mountain Meteorology & Cryosphere
 title: Alpine Cryosphere Changes, Snowline Elevation & Rain-on-Snow Events
-summary: How warming winter baselines reshape glacier geometry, seasonal snowline reliability, and wet-snow avalanche dynamics across international mountain ranges.
 description: Environmental science overview of alpine glacier retreat, rising winter freezing levels, rain-on-snow instability, and adaptation for ski mountaineers.
+summary: How warming winter baselines reshape glacier geometry, seasonal snowline reliability, and wet-snow avalanche dynamics across international mountain ranges.
 date: 2026-02-12
 last_modified_at: 2026-03-18
 author: science-desk
-direct_answer: "Observed warming across high mountain regions is driving glacier thinning and retreat, higher winter freezing levels, shorter low-elevation snow seasons, and more frequent mid-winter rain-on-snow events—directly altering glacier bridge reliability and wet-snow avalanche risk."
+reviewer: safety-review-desk
+topic: climate-meteorology
+topic_label: Mountain Meteorology & Cryosphere
+tags:
+- research
+- climate-meteorology
+direct_answer: Observed warming across high mountain regions is driving glacier thinning and retreat, higher winter freezing levels, shorter low-elevation snow seasons, and more frequent mid-winter rain-on-snow events—directly altering glacier bridge reliability and wet-snow avalanche risk.
+related_ids:
+- guide-en-mountain-ethics-wildlife-stewardship
+- destination-en-chamonix-mont-blanc
+- destination-en-damavand
 references:
-  - title: "IPCC Special Report on the Ocean and Cryosphere in a Changing Climate (High Mountain Areas)"
-    url: "https://www.ipcc.ch/srocc/"
-  - title: "World Meteorological Organization (WMO) — Cryosphere & Mountain Weather"
-    url: "https://wmo.int/"
+- title: IPCC Special Report on the Ocean and Cryosphere in a Changing Climate (High Mountain Areas)
+  url: https://www.ipcc.ch/srocc/
+- title: World Meteorological Organization (WMO) — Cryosphere & Mountain Weather
+  url: https://wmo.int/
 ---
 
 ## Direct Impacts on Ski Mountaineering Terrain

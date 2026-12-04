@@ -1,5 +1,8 @@
 ---
+content_id: article-en-introduction-to-avalanche-safety
 lang: en
+content_type: article
+status: published
 translation_id: article-avalanche-safety
 title: Introduction to Avalanche Safety for Ski Mountaineers
 subtitle: Snowpack fundamentals, the five typical avalanche problems, terrain selection, and why practical training cannot be replaced by reading.
@@ -10,19 +13,19 @@ author: skimo-editorial
 reviewer: safety-review-desk
 category: safety
 tags:
-  - avalanche-safety
-  - snow-science
-  - risk-management
-  - rescue-gear
+- avalanche-safety
+- snow-science
+- risk-management
+- rescue-gear
 editor_pick: true
-direct_answer: "Avalanche safety rests on four continuous practices: reading the regional avalanche forecast before every tour, selecting terrain that matches the current danger level and avalanche problem, applying disciplined travel habits in the field, and maintaining practiced companion-rescue skills with a 457 kHz transceiver, metal shovel, and probe."
+direct_answer: 'Avalanche safety rests on four continuous practices: reading the regional avalanche forecast before every tour, selecting terrain that matches the current danger level and avalanche problem, applying disciplined travel habits in the field, and maintaining practiced companion-rescue skills with a 457 kHz transceiver, metal shovel, and probe.'
 references:
-  - title: "EAWS — European Avalanche Danger Scale & Avalanche Problems"
-    url: "https://www.avalanches.org/"
-    note: "Standardized five-level danger scale and typical avalanche problem definitions."
-  - title: "WSL Institute for Snow and Avalanche Research SLF"
-    url: "https://www.slf.ch/en/"
-    note: "Peer-reviewed snowpack physics and avalanche forecasting resources."
+- title: EAWS — European Avalanche Danger Scale & Avalanche Problems
+  url: https://www.avalanches.org/
+  note: Standardized five-level danger scale and typical avalanche problem definitions.
+- title: WSL Institute for Snow and Avalanche Research SLF
+  url: https://www.slf.ch/en/
+  note: Peer-reviewed snowpack physics and avalanche forecasting resources.
 ---
 
 <div class="callout">

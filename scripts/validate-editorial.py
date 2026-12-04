@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""
+SKIMO Editorial & Technical Metadata Validator
+Validates all content collections, drafts, coordinates, GPX references,
+image registry links, author/reviewer IDs, related_ids integrity, and
+forbidden domain references.
+"""
+
+from pathlib import Path
+import re
+import sys
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+
+COLLECTIONS = [
+    "_posts",
+    "_guides",
+    "_equipment",
+    "_destinations",
+    "_routes",
+    "_research",
+    "_trip_reports",
+    "_events",
+    "_glossary",
+]
+
+VALID_LANGS = {"en", "de", "fr"}
+VALID_STATUSES = {"draft", "review", "scheduled", "published", "archived"}
+VALID_TYPES = {
+    "article",
+    "guide",
+    "equipment",
+    "destination",
+    "route",
+    "research",
+    "trip_report",
+    "event",
+    "glossary",
+}
+VALID_DIFFICULTIES = {
+    "beginner",
+    "intermediate",
+    "intermediate-advanced",
+    "advanced",
+    "extreme",
+}
+FORBIDDEN_DOMAINS = ["skibergsteigen.ir", "ski-mo.info"]
+
+
+def parse_front_matter(path: Path):
+    text = path.read_text(encoding="utf-8")
+    m = re.match(r"^---\n(.*?)\n---\n?", text, re.S)
+    if not m:
+        return None, text
+    try:
+        data = yaml.safe_load(m.group(1))
+    except Exception as exc:
+        return f"YAML_ERROR: {exc}", text
+    return data if isinstance(data, dict) else {}, text
+
+
+def main() -> int:
+    errors = []
+    warnings = []
+
+    authors_data = yaml.safe_load((ROOT / "_data/authors/authors.yml").read_text(encoding="utf-8"))
+    if isinstance(authors_data, list):
+        valid_authors = {item["id"] for item in authors_data if isinstance(item, dict) and "id" in item}
+    elif isinstance(authors_data, dict):
+        valid_authors = set(authors_data.keys())
+    else:
+        valid_authors = set()
+
+    images_data = yaml.safe_load((ROOT / "_data/images.yml").read_text(encoding="utf-8"))
+    if isinstance(images_data, list):
+        valid_images = {item["id"] for item in images_data if isinstance(item, dict) and "id" in item}
+    elif isinstance(images_data, dict):
+        valid_images = set(images_data.keys())
+    else:
+        valid_images = set()
+
+    seen_ids = {}
+    records = []
+
+    # 1. Validate all published collections
+    for coll in COLLECTIONS:
+        coll_dir = ROOT / coll
+        if not coll_dir.exists():
+            continue
+        for md in sorted(coll_dir.rglob("*.md")):
+            rel = md.relative_to(ROOT).as_posix()
+            fm, raw = parse_front_matter(md)
+            if isinstance(fm, str):
+                errors.append(f"{rel}: {fm}")
+                continue
+            if fm is None:
+                errors.append(f"{rel}: missing YAML front matter")
+                continue
+
+            cid = fm.get("content_id")
+            lang = fm.get("lang")
+            ctype = fm.get("content_type")
+            status = fm.get("status")
+            author = fm.get("author")
+            reviewer = fm.get("reviewer")
+
+            if not cid or not isinstance(cid, str):
+                errors.append(f"{rel}: missing or invalid content_id")
+            elif cid in seen_ids:
+                errors.append(f"{rel}: duplicate content_id '{cid}' (already used in {seen_ids[cid]})")
+            else:
+                seen_ids[cid] = rel
+
+            if lang not in VALID_LANGS:
+                errors.append(f"{rel}: invalid lang '{lang}'")
+
+            if ctype not in VALID_TYPES:
+                errors.append(f"{rel}: invalid content_type '{ctype}'")
+
+            if status not in VALID_STATUSES:
+                errors.append(f"{rel}: invalid status '{status}'")
+
+            if not fm.get("title"):
+                errors.append(f"{rel}: missing title")
+
+            if not fm.get("date"):
+                errors.append(f"{rel}: missing publication date")
+
+            if not fm.get("last_modified_at"):
+                errors.append(f"{rel}: missing last_modified_at")
+
+            if author not in valid_authors:
+                errors.append(f"{rel}: unknown author '{author}'")
+
+            if reviewer and reviewer not in valid_authors:
+                errors.append(f"{rel}: unknown reviewer '{reviewer}'")
+
+            for img_field in ("hero_image_id", "card_image"):
+                img_id = fm.get(img_field)
+                if img_id and img_id not in valid_images:
+                    errors.append(f"{rel}: {img_field} '{img_id}' not found in _data/images.yml")
+
+            # Coordinates validation
+            if fm.get("coordinates_verified") is True:
+                lat = fm.get("latitude")
+                lng = fm.get("longitude")
+                if not isinstance(lat, (int, float)) or not (-90 <= lat <= 90):
+                    errors.append(f"{rel}: invalid verified latitude '{lat}'")
+                if not isinstance(lng, (int, float)) or not (-180 <= lng <= 180):
+                    errors.append(f"{rel}: invalid verified longitude '{lng}'")
+
+            # Routes & destinations specific checks
+            if coll in ("_destinations", "_routes"):
+                if fm.get("coordinates_verified") is not True:
+                    warnings.append(f"{rel}: coordinates_verified is not true")
+                diff_lvl = fm.get("difficulty_level")
+                if diff_lvl and diff_lvl not in VALID_DIFFICULTIES:
+                    errors.append(f"{rel}: invalid difficulty_level '{diff_lvl}'")
+
+            if fm.get("gpx_verified") is True:
+                gpx_file = fm.get("gpx_file")
+                if not gpx_file or not (ROOT / str(gpx_file).lstrip("/")).exists():
+                    errors.append(f"{rel}: gpx_verified is true but gpx_file '{gpx_file}' does not exist")
+
+            records.append((rel, fm))
+
+    # 2. Validate related_ids cross-references
+    id_to_lang = {fm.get("content_id"): fm.get("lang") for _, fm in records if fm.get("content_id")}
+    for rel, fm in records:
+        rel_ids = fm.get("related_ids")
+        if rel_ids is None:
+            continue
+        if not isinstance(rel_ids, list):
+            errors.append(f"{rel}: related_ids must be a list")
+            continue
+        for rid in rel_ids:
+            if rid not in id_to_lang:
+                errors.append(f"{rel}: related_ids references unknown content_id '{rid}'")
+            elif id_to_lang[rid] != fm.get("lang"):
+                errors.append(
+                    f"{rel}: related_ids '{rid}' is in language '{id_to_lang[rid]}', expected '{fm.get('lang')}'"
+                )
+
+    # 3. Validate _drafts
+    drafts_dir = ROOT / "_drafts"
+    if drafts_dir.exists():
+        for md in sorted(drafts_dir.rglob("*.md")):
+            rel = md.relative_to(ROOT).as_posix()
+            fm, _ = parse_front_matter(md)
+            if isinstance(fm, str) or fm is None:
+                errors.append(f"{rel}: invalid draft front matter")
+                continue
+            if fm.get("status") not in ("draft", "review"):
+                errors.append(f"{rel}: draft must have status 'draft' or 'review'")
+
+    # 4. Scan repository text files for forbidden domain strings
+    skip_dirs = {".git", "_site", "vendor", ".bundle", "node_modules"}
+    for path in ROOT.rglob("*"):
+        if any(part in skip_dirs for part in path.parts):
+            continue
+        if not path.is_file() or path.name == "validate-editorial.py":
+            continue
+        if path.suffix.lower() in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".ico", ".woff2", ".pdf"}:
+            continue
+        try:
+            content = path.read_text(encoding="utf-8", errors="ignore").lower()
+        except Exception:
+            continue
+        for forbidden in FORBIDDEN_DOMAINS:
+            if forbidden in content:
+                errors.append(f"{path.relative_to(ROOT).as_posix()}: contains forbidden reference '{forbidden}'")
+
+    print(f"Validated {len(records)} content items across {len(COLLECTIONS)} collections.")
+    if warnings:
+        print(f"Warnings ({len(warnings)}):")
+        for w in warnings:
+            print(f"  WARN: {w}")
+    if errors:
+        print(f"Errors ({len(errors)}):", file=sys.stderr)
+        for e in errors:
+            print(f"  ERROR: {e}", file=sys.stderr)
+        return 1
+
+    print("Editorial validation passed with 0 errors.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

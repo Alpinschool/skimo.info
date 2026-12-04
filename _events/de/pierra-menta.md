@@ -1,13 +1,26 @@
 ---
+content_id: event-de-pierra-menta
 lang: de
+content_type: event
+status: published
 translation_id: event-pierra-menta
 title: Pierra Menta (Klassisches Mehrtages-Teamrennen)
-format: 4-tägiges hochalpines Zweier-Teamrennen
-location: Arêches-Beaufort, Savoyen, Frankreich
-event_period: Jährlich im März (aktuelle Termine direkt beim Veranstalter prüfen)
-official_note: Unabhängige redaktionelle Referenz — keine Partnerschaft mit dem Veranstalter.
-summary: Seit 1986 im Beaufortain ausgetragenes viertägiges Zweier-Teamrennen mit rund 10.000 Höhenmetern über technische Grate und steile Abfahrten.
 description: Referenzprofil des legendären Skibergsteiger-Rennens Pierra Menta in Arêches-Beaufort, Frankreich.
+summary: Seit 1986 im Beaufortain ausgetragenes viertägiges Zweier-Teamrennen mit rund 10.000 Höhenmetern über technische Grate und steile Abfahrten.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
+format: 4-tägiges hochalpines Zweier-Teamrennen
+event_period: Jährlich im März (aktuelle Termine direkt beim Veranstalter prüfen)
+location: Arêches-Beaufort, Savoyen, Frankreich
+official_note: Unabhängige redaktionelle Referenz — keine Partnerschaft mit dem Veranstalter.
+tags:
+- competitions
+- events
+related_ids:
+- event-de-patrouille-des-glaciers
+- event-de-milano-cortina-2026-olympia-debuet
+- research-de-skimo-energieverbrauch-physiologie
 ---
 
 ## Renncharakter

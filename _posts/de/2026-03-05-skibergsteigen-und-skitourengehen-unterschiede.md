@@ -1,7 +1,10 @@
 ---
+content_id: article-de-skibergsteigen-und-skitourengehen-unterschiede
 lang: de
+content_type: article
+status: published
 translation_id: article-skimo-vs-touring
-title: "Skibergsteigen und Skitourengehen: Die Unterschiede"
+title: 'Skibergsteigen und Skitourengehen: Die Unterschiede'
 subtitle: Wo klassisches Skitourengehen endet, wann echtes Skibergsteigen beginnt und wie sich Alpine Touring und Freeride einordnen.
 description: Sachlicher Vergleich von Skibergsteigen und Skitourengehen anhand von Gelände, Ausrüstung, Sicherungstechnik und Risikomanagement.
 date: 2026-03-05
@@ -9,16 +12,20 @@ last_modified_at: 2026-03-22
 author: skimo-editorial
 category: grundlagen
 tags:
-  - skibergsteigen
-  - skitourengehen
-  - terminologie
-  - vergleiche
+- skibergsteigen
+- skitourengehen
+- terminologie
+- vergleiche
 editor_pick: true
-direct_answer: "Skitourengehen bezeichnet eigenständige Aufstiege und Abfahrten im verschneiten Gebirge ohne technische Kletter- oder Gletscherpassagen, während Skibergsteigen zusätzlich hochalpine Elemente wie Gletscher, ausgesetzte Grate, steile Rinnen, Steigeisen, Pickel und Seilsicherung — oder den Wettkampfsport — einschließt."
+direct_answer: Skitourengehen bezeichnet eigenständige Aufstiege und Abfahrten im verschneiten Gebirge ohne technische Kletter- oder Gletscherpassagen, während Skibergsteigen zusätzlich hochalpine Elemente wie Gletscher, ausgesetzte Grate, steile Rinnen, Steigeisen, Pickel und Seilsicherung — oder den Wettkampfsport — einschließt.
+related_ids:
+- article-de-was-ist-skibergsteigen
+- article-de-wettkampfformen-im-skibergsteigen
+- equipment-de-tourenski
 references:
-  - title: "SKIMO Mehrsprachiges Fachglossar"
-    url: "https://skimo.info/de/glossary/"
-    note: "Abgeglichene deutsch-, englisch- und französischsprachige Fachterminologie."
+- title: SKIMO Mehrsprachiges Fachglossar
+  url: https://skimo.info/de/glossary/
+  note: Abgeglichene deutsch-, englisch- und französischsprachige Fachterminologie.
 ---
 
 Im deutschen Sprachraum werden *Skitourengehen* und *Skibergsteigen* häufig synonym verwendet, beschreiben in der alpinen Ausbildungslehre jedoch unterschiedliche Anforderungsstufen. Die klare Trennung hilft bei der realistischen Tourenplanung und Ausrüstungsauswahl.

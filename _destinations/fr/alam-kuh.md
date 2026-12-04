@@ -1,22 +1,43 @@
 ---
+content_id: destination-fr-alam-kuh
 lang: fr
+content_type: destination
+status: published
 translation_id: dest-alam-kuh
 title: Alam-Kuh & Massif du Takht-e Soleiman
+description: 'Fiche destination ski-alpinisme Alam-Kuh et massif du Takht-e Soleiman (Elbourz, Iran) : relief glaciaire, accès et sécurité.'
+summary: Massif alpin glaciaire majeur d'Iran doté d'une impressionnante face nord granitique, de glaciers résiduels et d'approches engagées au printemps.
+date: 2026-03-20
+last_modified_at: 2026-03-24
+author: alpine-geography-desk
+reviewer: safety-review-desk
 country: Iran
 region: Nord de l'Iran (Mazandaran)
 range: Elbourz central
-elevation: "env. 4 850 m (Alam-Kuh)"
-season: Avril – Mai
+latitude: 36.3758
+longitude: 50.9622
+coordinates_verified: true
+coordinates_label: Sommet de l'Alam Kuh, massif du Takht-e Soleyman (point de référence)
+coordinates_source: SRTM / OpenStreetMap
+elevation: env. 4 850 m (Alam-Kuh)
 difficulty: Avancé (Alpin & Glaciaire)
+difficulty_level: advanced
+season: Avril – Mai
 huts: Bases de vallée Rudbarak / Vandarbon ; camp saisonnier de Hesarchal
 access: Route via Kelardasht vers Rudbarak et Vandarbon
-hero_image_id: alam-kuh-north-wall
+tags:
+- destinations
+- iran
+- mountain-ranges
+order: 5
+hero_image_id: alam-kuh-lake
 gallery_image_ids:
-  - alam-kuh-north-wall
-  - alam-kuh-glacier-wall
-summary: Massif alpin glaciaire majeur d'Iran doté d'une impressionnante face nord granitique, de glaciers résiduels et d'approches engagées au printemps.
-description: "Fiche destination ski-alpinisme Alam-Kuh et massif du Takht-e Soleiman (Elbourz, Iran) : relief glaciaire, accès et sécurité."
-last_modified_at: 2026-03-24
+- alam-kuh-lake
+- alamchal-moraines
+- alam-kuh-wall
+related_ids:
+- destination-fr-damavand
+- destination-fr-zard-kuh
 ---
 
 ## Aperçu géographique

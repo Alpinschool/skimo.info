@@ -1,7 +1,10 @@
 ---
+content_id: article-fr-ski-alpinisme-et-ski-de-randonnee-differences
 lang: fr
+content_type: article
+status: published
 translation_id: article-skimo-vs-touring
-title: "Ski-alpinisme et ski de randonnée : quelles différences ?"
+title: 'Ski-alpinisme et ski de randonnée : quelles différences ?'
 subtitle: Distinguer ski de randonnée classique, Alpine Touring, freetouring et véritable ski-alpinisme en haute montagne.
 description: Comparaison claire entre ski-alpinisme et ski de randonnée selon le terrain, le matériel, les techniques d'alpinisme et la gestion du risque.
 date: 2026-03-06
@@ -9,16 +12,20 @@ last_modified_at: 2026-03-22
 author: skimo-editorial
 category: fondamentaux
 tags:
-  - ski-alpinisme
-  - ski-de-randonnee
-  - terminologie
-  - comparatifs
+- ski-alpinisme
+- ski-de-randonnee
+- terminologie
+- comparatifs
 editor_pick: true
-direct_answer: "Le ski de randonnée désigne les ascensions et descentes autonomes en montagne enneigée sans passage technique d'alpinisme, tandis que le ski-alpinisme intègre des terrains glaciaires, arêtes, couloirs raides, crampons, piolet et encordement — ou la pratique compétitive."
+direct_answer: Le ski de randonnée désigne les ascensions et descentes autonomes en montagne enneigée sans passage technique d'alpinisme, tandis que le ski-alpinisme intègre des terrains glaciaires, arêtes, couloirs raides, crampons, piolet et encordement — ou la pratique compétitive.
+related_ids:
+- article-fr-quest-ce-que-le-ski-alpinisme
+- article-fr-disciplines-ski-alpinisme-competition
+- equipment-fr-skis-de-randonnee
 references:
-  - title: "Glossaire technique multilingue SKIMO"
-    url: "https://skimo.info/fr/glossary/"
-    note: "Équivalences techniques entre français, anglais et allemand."
+- title: Glossaire technique multilingue SKIMO
+  url: https://skimo.info/fr/glossary/
+  note: Équivalences techniques entre français, anglais et allemand.
 ---
 
 En français, *ski de randonnée* et *ski-alpinisme* sont souvent employés l'un pour l'autre, alors qu'ils recouvrent des degrés d'engagement et des compétences techniques distincts. Bien les différencier permet d'adapter son matériel et sa préparation.

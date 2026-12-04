@@ -1,15 +1,28 @@
 ---
+content_id: equipment-en-touring-skis
 lang: en
+content_type: equipment
+status: published
 translation_id: equip-touring-skis
+title: Touring & Ski Mountaineering Skis
+description: 'Objective technical guide to ski mountaineering and touring skis: waist width categories, wood/carbon cores, edge hold, and maintenance.'
+summary: Construction trade-offs across waist width, torsional rigidity, rocker profile, and tip notch design for uphill efficiency and variable snow descents.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Touring & Ski Mountaineering Skis
-summary: Construction trade-offs across waist width, torsional rigidity, rocker profile, and tip notch design for uphill efficiency and variable snow descents.
-description: "Objective technical guide to ski mountaineering and touring skis: waist width categories, wood/carbon cores, edge hold, and maintenance."
 use_case: Uphill travel & variable off-piste descents
 typical_weight_class: Lightweight to Mid-weight
 compatibility: Pin (tech) bindings, trimmed skins, matched ski crampons
 maintenance: Hot wax seasonally; inspect steel edges and base after rocky spring approaches
+tags:
+- equipment
+- locomotion
+related_ids:
+- equipment-en-pin-bindings
+- equipment-en-touring-boots
+- article-en-essential-ski-mountaineering-equipment
 ---
 
 ## Key Design Parameters

@@ -1,18 +1,38 @@
 ---
+content_id: destination-de-lyngenalpen
 lang: de
+content_type: destination
+status: published
 translation_id: dest-lyngen-alps
 title: Lyngenalpen (Lyngsalpene)
+description: 'Gebietsprofil Lyngenalpen in Nordnorwegen: Fjord-zu-Gipfel-Touren, Varsom-Lawinenbericht, Saison und maritim-arktisches Klima.'
+summary: Arktisches Skibergsteigen direkt vom Fjord bis zum Gipfel — geprägt von maritimem Schnee, langem arktischem Tageslicht und steilen Küstenrinnen.
+date: 2026-03-20
+last_modified_at: 2026-03-22
+author: alpine-geography-desk
+reviewer: safety-review-desk
 country: Norwegen
 region: Nordskandinavien
 range: Lyngenalpen (Troms)
-elevation: "Bis 1.834 m (Jiehkkevárri)"
-season: März – Mai
+latitude: 69.5762
+longitude: 20.2189
+coordinates_verified: true
+coordinates_label: Lyngseidet, Lyngen-Halbinsel (Referenzpunkt)
+coordinates_source: Kartverket / OpenStreetMap
+elevation: Bis 1.834 m (Jiehkkevárri)
 difficulty: Mittel bis Anspruchsvoll
+difficulty_level: intermediate-advanced
+season: März – Mai
 huts: Tallodges und Küstenhütten (kaum bewirtschaftete Hochgebirgshütten)
 access: Flug nach Tromsø, weiter per Küstenstraße und Fjordfähre (Breivikeidet–Svensby)
-summary: Arktisches Skibergsteigen direkt vom Fjord bis zum Gipfel — geprägt von maritimem Schnee, langem arktischem Tageslicht und steilen Küstenrinnen.
-description: "Gebietsprofil Lyngenalpen in Nordnorwegen: Fjord-zu-Gipfel-Touren, Varsom-Lawinenbericht, Saison und maritim-arktisches Klima."
-last_modified_at: 2026-03-22
+tags:
+- destinations
+- norwegen
+- mountain-ranges
+order: 3
+related_ids:
+- article-de-grundlagen-der-lawinenkunde
+- research-de-alpine-kryosphaere-schneegrenze
 ---
 
 ## Geografischer Charakter

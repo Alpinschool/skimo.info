@@ -1,15 +1,28 @@
 ---
+content_id: equipment-fr-skis-de-randonnee
 lang: fr
+content_type: equipment
+status: published
 translation_id: equip-touring-skis
+title: Skis de randonnée & de ski-alpinisme
+description: 'Guide objectif des skis de randonnée et de ski-alpinisme : largeurs au patin, noyaux bois/carbone, accroche et entretien.'
+summary: Compromis techniques entre largeur au patin, rigidité en torsion, rocker et géométrie de spatule pour la montée et les neiges naturelles.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: locomotion
 category_label: Locomotion
-title: Skis de randonnée & de ski-alpinisme
-summary: Compromis techniques entre largeur au patin, rigidité en torsion, rocker et géométrie de spatule pour la montée et les neiges naturelles.
-description: "Guide objectif des skis de randonnée et de ski-alpinisme : largeurs au patin, noyaux bois/carbone, accroche et entretien."
 use_case: Montée en peaux et descentes toutes neiges
 typical_weight_class: Léger à intermédiaire
 compatibility: Fixations à inserts, peaux taillées, couteaux adaptés
 maintenance: Fartage à chaud régulier ; contrôle des carres et semelles après les sorties printanières
+tags:
+- equipment
+- locomotion
+related_ids:
+- equipment-fr-fixations-a-inserts
+- equipment-fr-chaussures-ski-alpinisme
+- article-fr-equipement-essentiel-ski-alpinisme
 ---
 
 ## Paramètres de conception

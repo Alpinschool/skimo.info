@@ -1,14 +1,21 @@
 ---
+content_id: trip-report-en-field-report-standard
 lang: en
+content_type: trip_report
+status: published
 translation_id: tripreport-standard
 title: Field Report Standard — Documenting Observations Without Misleading Readers
-region: International Standard
-season: Year-Round Reference
-summary: How SKIMO structures verified trip and expedition reports so date-stamped snowpack and access observations are never mistaken for permanent conditions.
 description: Editorial framework for verified ski mountaineering trip and expedition reports on SKIMO.
+summary: How SKIMO structures verified trip and expedition reports so date-stamped snowpack and access observations are never mistaken for permanent conditions.
 date: 2026-03-10
 last_modified_at: 2026-03-20
 author: alpine-geography-desk
+reviewer: safety-review-desk
+region: International Standard
+season: Year-Round Reference
+tags:
+- trip-reports
+- expeditions
 show_safety_notice: true
 ---
 

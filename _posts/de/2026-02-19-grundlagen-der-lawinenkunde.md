@@ -1,28 +1,31 @@
 ---
+content_id: article-de-grundlagen-der-lawinenkunde
 lang: de
+content_type: article
+status: published
 translation_id: article-avalanche-safety
 title: Grundlagen der Lawinenkunde beim Skibergsteigen
 subtitle: Schneedeckenaufbau, die fünf typischen Lawinenprobleme, Hangneigung und warum Praxisausbildung unersetzlich bleibt.
-description: "Evidenzbasierte Einführung in die Lawinenkunde: Schneebrett-Entstehung, EAWS-Lawinenprobleme, Geländewahl und Grundlagen der Kameradenrettung."
+description: 'Evidenzbasierte Einführung in die Lawinenkunde: Schneebrett-Entstehung, EAWS-Lawinenprobleme, Geländewahl und Grundlagen der Kameradenrettung.'
 date: 2026-02-19
 last_modified_at: 2026-03-25
 author: skimo-editorial
 reviewer: safety-review-desk
 category: sicherheit
 tags:
-  - lawinenkunde
-  - schneekunde
-  - risikomanagement
-  - lvs
+- lawinenkunde
+- schneekunde
+- risikomanagement
+- lvs
 editor_pick: true
-direct_answer: "Wirksame Lawinenprävention basiert auf vier dauerhaften Schritten: tägliche Auswertung des regionalen Lawinenlageberichts, konsequente Geländewahl passend zu Gefahrenstufe und Lawinenproblem, diszipliniertes Verhalten im Gelände sowie regelmäßig geübte Kameradenrettung mit LVS, Metallschaufel und Sonde."
+direct_answer: 'Wirksame Lawinenprävention basiert auf vier dauerhaften Schritten: tägliche Auswertung des regionalen Lawinenlageberichts, konsequente Geländewahl passend zu Gefahrenstufe und Lawinenproblem, diszipliniertes Verhalten im Gelände sowie regelmäßig geübte Kameradenrettung mit LVS, Metallschaufel und Sonde.'
 references:
-  - title: "EAWS — Europäische Lawinengefahrenskala & Lawinenprobleme"
-    url: "https://www.avalanches.org/"
-    note: "Fünfstufige Gefahrenskala und standardisierte Lawinenprobleme."
-  - title: "WSL-Institut für Schnee- und Lawinenforschung SLF"
-    url: "https://www.slf.ch/de/"
-    note: "Wissenschaftliche Grundlagen zu Schneedecke und Lawinenbildung."
+- title: EAWS — Europäische Lawinengefahrenskala & Lawinenprobleme
+  url: https://www.avalanches.org/
+  note: Fünfstufige Gefahrenskala und standardisierte Lawinenprobleme.
+- title: WSL-Institut für Schnee- und Lawinenforschung SLF
+  url: https://www.slf.ch/de/
+  note: Wissenschaftliche Grundlagen zu Schneedecke und Lawinenbildung.
 ---
 
 <div class="callout">

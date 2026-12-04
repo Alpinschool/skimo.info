@@ -1,15 +1,24 @@
 ---
+content_id: equipment-en-avalanche-rescue-trio
 lang: en
+content_type: equipment
+status: published
 translation_id: equip-avalanche-rescue-trio
+title: Avalanche Transceiver, Shovel & Probe
+description: 'Complete technical overview of the mandatory avalanche rescue trio: 457 kHz 3-antenna transceiver, metal shovel, and rigid probe.'
+summary: Mandatory companion-rescue standards for every backcountry skier—hardware requirements, battery discipline, and regular field drills.
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
 category: rescue
 category_label: Avalanche Rescue
-title: Avalanche Transceiver, Shovel & Probe
-summary: Mandatory companion-rescue standards for every backcountry skier—hardware requirements, battery discipline, and regular field drills.
-description: "Complete technical overview of the mandatory avalanche rescue trio: 457 kHz 3-antenna transceiver, metal shovel, and rigid probe."
 use_case: Mandatory on every off-piste and ski mountaineering tour
 typical_weight_class: Standard Safety Kit
 compatibility: Universal 457 kHz international transceiver frequency
 maintenance: Check battery level before every tour (replace below manufacturer threshold); inspect probe cable and shovel locks
+tags:
+- equipment
+- rescue
 ---
 
 ## Mandatory Hardware Standards

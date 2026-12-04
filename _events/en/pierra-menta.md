@@ -1,13 +1,26 @@
 ---
+content_id: event-en-pierra-menta
 lang: en
+content_type: event
+status: published
 translation_id: event-pierra-menta
 title: Pierra Menta (Classic Multi-Stage Team Race)
-format: 4-Day Multi-Stage Alpine Team Race (Pairs)
-location: Arêches-Beaufort, Savoie, France
-event_period: Annually in March (Confirm current edition directly with organizers)
-official_note: Independent editorial reference — no affiliation with race organizers.
+description: 'Reference profile of the Pierra Menta ski mountaineering race in Arêches-Beaufort, France: format, terrain character, and historical place in La Grande Course.'
 summary: Founded in 1986 in the Beaufortain massif, Pierra Menta is one of the defining four-day alpine ski mountaineering team races, renowned for technical ridges and steep vertical totals.
-description: "Reference profile of the Pierra Menta ski mountaineering race in Arêches-Beaufort, France: format, terrain character, and historical place in La Grande Course."
+date: 2026-03-20
+last_modified_at: 2026-03-28
+author: skimo-editorial
+format: 4-Day Multi-Stage Alpine Team Race (Pairs)
+event_period: Annually in March (Confirm current edition directly with organizers)
+location: Arêches-Beaufort, Savoie, France
+official_note: Independent editorial reference — no affiliation with race organizers.
+tags:
+- competitions
+- events
+related_ids:
+- event-en-patrouille-des-glaciers
+- event-en-milano-cortina-2026-skimo-debut
+- research-en-skimo-energy-cost-physiology
 ---
 
 ## Race Character
