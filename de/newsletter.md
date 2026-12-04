@@ -14,6 +14,10 @@ description: "Unabhängiger deutschsprachiger SKIMO-Newsletter zum Skibergsteige
 
 <hr>
 
+{% include federation-news.html %}
+
+<hr>
+
 <h2>Eigenständige Sprachausgaben</h2>
 
 <p>Jede Sprachversion von SKIMO verfügt über einen eigenen Redaktionsplan und einen getrennten Verteiler. Die Anmeldung zur deutschen Ausgabe erfolgt ausschließlich für deutschsprachige Beiträge. Weitere Ausgaben:</p>

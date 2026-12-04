@@ -33,6 +33,11 @@ jobs:
         run: python3 -m pip install --quiet pyyaml
       - name: Run SKIMO Editorial & Metadata Validation
         run: python3 scripts/validate-editorial.py
+      - name: Refresh federation news feeds
+        # Public RSS/Atom snapshots for the newsletter pages. Non-fatal on
+        # individual source failures; committed fallback YAML keeps builds green.
+        run: python3 scripts/fetch-federation-feeds.py
+        continue-on-error: true
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

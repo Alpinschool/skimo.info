@@ -802,11 +802,16 @@ French supporting:
 - Clear unsubscribe process
 - Direct link to privacy documentation
 - GDPR-conscious data minimization
+- Public federation news headlines for alpine sports and institutions commonly
+  practiced alongside Ski Mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS,
+  World Climbing, ISF, IFMGA/UIAGM, UIMLA, ICAR/IKAR), refreshed at build time
+  from official RSS/Atom feeds or portal links
 
 The chosen third-party provider or backend architecture is documented before
 activation. When no backend endpoint is configured, forms remain transparently
 unconfigured and never imply that static HTML stores or transmits subscriber
-data.
+data. Federation headlines store title/link/date only and carry an explicit
+independence disclaimer.
 
 
 --------------------------------------------------------------------------------
@@ -1258,12 +1263,17 @@ Status Vocabulary:
     Status: Partially implemented / Blocked by external dependency
     Paths:  _config.yml (contact_form, newsletter.segments),
             _includes/views/contact-form.html, _includes/newsletter-form.html,
-            {en,de,fr}/{contact,newsletter}.md, assets/js/main.js,
-            docs/NEWSLETTER-INTEGRATION.md, docs/DEPLOYMENT.md
+            _includes/federation-news.html, _data/federation_feeds.yml,
+            _data/generated/federation_news.yml,
+            scripts/fetch-federation-feeds.py, {en,de,fr}/{contact,newsletter}.md,
+            assets/js/main.js, docs/NEWSLETTER-INTEGRATION.md, docs/DEPLOYMENT.md
     Notes:  Honest, GDPR-conscious static form shells with explicit consent
             checkboxes, language-segmented EN/DE/FR newsletter configuration,
-            dedicated newsletter pages, and homepage newsletter block are live.
-            Blocked only on connecting live provider credentials/endpoints
+            dedicated newsletter pages, homepage newsletter block, and a
+            build-time Federation News Feed (public RSS/Atom title+link+date
+            snapshots for ISMF/UIAA/UIAA Ice/ISF/IFMGA/UIMLA plus portal links
+            for FIS/World Climbing/ICAR) are live. Email delivery remains
+            blocked only on connecting live provider credentials/endpoints
             (Listmonk, MailerLite, Buttondown, or Brevo) with double opt-in.
 
 22. Editorial Trust & Governance Pages

@@ -14,6 +14,10 @@ description: "Independent English SKIMO ski mountaineering newsletter with topic
 
 <hr>
 
+{% include federation-news.html %}
+
+<hr>
+
 <h2>Independent Multilingual Editions</h2>
 
 <p>Each language environment on SKIMO maintains its own editorial schedule and subscriber segment. Choosing the English edition does not subscribe you to German or French dispatches. To receive dispatches in another language, visit the dedicated edition page:</p>

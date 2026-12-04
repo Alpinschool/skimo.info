@@ -800,6 +800,129 @@ dialog.lightbox::backdrop {
   gap: 0.65rem;
 }
 
+// Federation news feeds on newsletter pages
+.federation-news {
+  margin: 0.5rem 0 0.25rem;
+}
+
+.federation-news__merged {
+  list-style: none;
+  margin: 0 0 2rem;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.federation-news__item {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.federation-news__item:last-child {
+  border-bottom: 0;
+}
+
+.federation-news__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem 0.75rem;
+  margin-bottom: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.federation-news__title {
+  display: inline-block;
+  font-family: var(--serif);
+  font-size: 1.08rem;
+  line-height: 1.35;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.federation-news__title:hover {
+  color: var(--glacier);
+  text-decoration: underline;
+}
+
+.federation-news__sources-heading {
+  margin: 0 0 1rem;
+  font-size: 1.25rem;
+}
+
+.federation-news__source-card {
+  padding: 1.15rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.federation-news__source-name {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.12rem;
+  line-height: 1.25;
+}
+
+.federation-news__source-disc {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.federation-news__source-list {
+  list-style: none;
+  margin: 0.35rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.federation-news__source-list li {
+  margin: 0;
+}
+
+.federation-news__source-list a {
+  display: block;
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: var(--ink);
+  text-decoration: none;
+  line-height: 1.35;
+}
+
+.federation-news__source-list a:hover {
+  color: var(--glacier);
+  text-decoration: underline;
+}
+
+.federation-news__source-date {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+.federation-news__source-note {
+  margin: 0.25rem 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-soft);
+}
+
+.federation-news__source-link {
+  margin: auto 0 0;
+  padding-top: 0.65rem;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
 // Advanced Content Discovery Facets
 .discovery-filters {
   display: grid;

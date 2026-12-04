@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Federation News Feeds on Multilingual Newsletter Pages
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 21 (Newsletter), Part B Section 28.1 (Subsystem 21)
+- **Summary:**
+  - Added a build-time Federation News Feed to `/en/newsletter/`, `/de/newsletter/`, and `/fr/newsletter/` covering world federations and institutions related to ski mountaineering and combinable alpine sports (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, ISF, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
+  - Introduced `_data/federation_feeds.yml`, `scripts/fetch-federation-feeds.py`, generated snapshot `_data/generated/federation_news.yml`, presentation partial `_includes/federation-news.html`, and a CI refresh step in `.github/workflows/jekyll.yml` (daily schedule already present).
+  - Stores title/link/date only with an explicit independence disclaimer; portal-only cards cover federations without reliable public RSS.
+- **Reason for change:** User request to surface international federation news inside the newsletter section for the wider alpine sports ecosystem.
+- **Related implementation paths / commits:** `_data/federation_feeds.yml`, `_data/generated/federation_news.yml`, `scripts/fetch-federation-feeds.py`, `_includes/federation-news.html`, `{en,de,fr}/newsletter.md`, `_data/translations/{en,de,fr}.yml`, `_sass/_components.scss`, `.github/workflows/jekyll.yml`, `docs/NEWSLETTER-INTEGRATION.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Wordmark-Only SKIMO Branding, Root Landing & Full-Bleed Hero Redesign, Asset Cache-Busting & CSS Token Fixes
 
 - **Change type:** Both (Strategic branding update and Implementation status update)

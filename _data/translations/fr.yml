@@ -245,6 +245,17 @@ newsletter_error_email: Veuillez saisir une adresse e-mail valide.
 newsletter_error_consent: Veuillez confirmer votre consentement RGPD avant de vous inscrire.
 newsletter_error_network: La demande d'inscription n'a pas pu aboutir. Veuillez réessayer ultérieurement ou contacter la rédaction.
 newsletter_privacy_link: Confidentialité & Cookies
+federation_news_eyebrow: Fédérations alpines internationales
+federation_news_heading: Fil d'actualités des fédérations
+federation_news_intro: Titres en direct issus des fédérations et institutions mondiales liées au ski-alpinisme et aux sports alpins pratiqués en combinaison.
+federation_news_independence_title: Indépendance éditoriale
+federation_news_independence_body: Les titres proviennent de flux publics des fédérations, à titre d'information éditoriale. SKIMO est indépendant et n'est affilié à aucune de ces organisations.
+federation_news_updated_label: Instantané du fil mis à jour
+federation_news_empty: Les titres des fédérations sont temporairement indisponibles. Consultez les sites officiels ci-dessous, ou réessayez après la prochaine reconstruction planifiée du site.
+federation_news_sources_heading: Sources par fédération
+federation_news_live_badge: RSS en direct
+federation_news_portal_badge: Portail d'actualités
+federation_news_visit_source: Ouvrir la source officielle
 
 # Advanced Content Discovery
 search_filter_lang: Langue

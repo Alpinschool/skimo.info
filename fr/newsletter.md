@@ -14,6 +14,10 @@ description: "Lettre d'information francophone indépendante SKIMO dédiée au s
 
 <hr>
 
+{% include federation-news.html %}
+
+<hr>
+
 <h2>Éditions linguistiques indépendantes</h2>
 
 <p>Chaque édition linguistique de SKIMO dispose de son propre rythme éditorial et de son segment d'abonnés distinct. L'inscription à l'édition française ne vous abonne pas aux éditions anglaise ou allemande :</p>
