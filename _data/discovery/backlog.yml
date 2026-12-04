@@ -97,19 +97,6 @@ candidates:
       de: Schneereicher Pir Panjal im Kontrast zum trockenen Zanskar/Ladakh; Prüfung von Genehmigungen und Lawinenlageberichten.
       fr: Fort enneigement du Pir Panjal contrastant avec le Zanskar continental ; vérification des permis et bulletins nivologiques.
 
-  - id: cand-tavan-bogd-altai
-    name: Tavan Bogd (Altai Mountains)
-    country: Mongolia
-    continent: central-south-asia
-    mountain_range: Altai Mountains
-    target_classification: remote_expedition
-    stage: initial_research
-    local_languages_needed: [mn, ru, en]
-    research_notes:
-      en: Glaciated expedition peaks along the Mongolia–China–Russia tri-point; assessing spring window, border permits, and documented ski descents.
-      de: Vergletscherte Expeditionsgipfel im Dreiländereck Mongolei–China–Russland; Prüfung von Frühjahrsfenster, Grenzgenehmigungen und Befahrungsberichten.
-      fr: Sommets glaciaires d'expédition aux confins Mongolie–Chine–Russie ; vérification des permis frontaliers et fenêtres printanières.
-
   - id: cand-cordillera-blanca-peru
     name: Cordillera Blanca
     country: Peru
