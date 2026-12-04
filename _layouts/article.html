@@ -75,6 +75,7 @@ layout: default
         {% endif %}
       </div>
 
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>

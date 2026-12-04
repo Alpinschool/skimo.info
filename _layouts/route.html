@@ -10,6 +10,9 @@ layout: default
 {% assign mod_date = page.last_modified_at | default: page.updated %}
 {% assign reviewer_obj = nil %}
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
+{% assign aw = site.data.disciplines.alpine_world %}
+{% assign act_id = page.primary_activity | default: "ski-mountaineering" %}
+{% assign act_obj = aw.disciplines | where: "id", act_id | first %}
 
 <article>
   <header class="page-header">
@@ -18,10 +21,14 @@ layout: default
       <h1>{{ page.title }}</h1>
       {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
       <div class="page-header__meta">
+        {% if act_obj %}
+          <span><strong>{{ t.route_activity_label }}:</strong> <span class="badge {{ act_obj.badge_style }}">{{ act_obj.name[current_lang] | default: act_obj.name.en }}</span></span>
+        {% endif %}
         {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
         {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
       </div>
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>
@@ -34,6 +41,7 @@ layout: default
       </div>
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        {% if act_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.route_activity_label }}</span><span class="fact-item__value">{{ act_obj.name[current_lang] | default: act_obj.name.en }}</span></div>{% endif %}
         <div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ r_range }}</span></div>
         <div class="fact-item"><span class="fact-item__label">{{ t.route_start }}</span><span class="fact-item__value">{{ page.starting_point }}</span></div>

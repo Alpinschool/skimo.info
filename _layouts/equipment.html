@@ -16,6 +16,7 @@ layout: default
         {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
         {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
       </div>
+      {% if page.disciplines %}{% include discipline-pills.html disciplines=page.disciplines %}{% endif %}
       {% include translation-bar.html %}
     </div>
   </header>

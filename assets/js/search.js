@@ -127,6 +127,7 @@
     var title = (item.title || "").toLowerCase();
     var summary = (item.summary || "").toLowerCase();
     var tagsStr = (Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "").toLowerCase();
+    var discStr = ((Array.isArray(item.disciplines) ? item.disciplines.join(" ") : "") + " " + (item.primary_activity || "") + " " + (item.primary_activity_label || "")).toLowerCase();
     var geoStr = ((item.continent_label || "") + " " + (item.classification_label || "") + " " + (item.country || "") + " " + (item.mountain_range || "")).toLowerCase();
     var catStr = ((item.category || "") + " " + (item.category_label || "") + " " + (item.equipment_label || "")).toLowerCase();
     var content = (item.content || "").toLowerCase();
@@ -143,7 +144,7 @@
         score += 8;
         hit = true;
       }
-      if (tagsStr.indexOf(tok) !== -1 || catStr.indexOf(tok) !== -1) {
+      if (tagsStr.indexOf(tok) !== -1 || catStr.indexOf(tok) !== -1 || discStr.indexOf(tok) !== -1) {
         score += 6;
         hit = true;
       }

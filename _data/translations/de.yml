@@ -264,15 +264,22 @@ community_contribute_heading: Beiträge über redaktionelle Prüfung
 
 # Global Ski Mountaineering Discovery Engine
 section_discovery_engine: Jenseits der bekannten Gipfel
+discovery_nav_title: Jenseits der bekannten Gipfel
 discovery_home_eyebrow: Globale Skibergsteiger-Entdeckungsplattform
 discovery_home_heading: Jenseits der bekannten Gipfel — Entdecken Sie Ihre nächste Gebirgsregion
+discovery_home_title: Jenseits der bekannten Gipfel — Entdecken Sie Ihre nächste Gebirgsregion
 discovery_home_lede: Eine kuratierte, regelmäßig rotierende Auswahl über Kontinente hinweg — sie verbindet etablierte Alpenzentren mit aufstrebenden, weniger bekannten und abgelegenen Gebirgszügen weltweit.
+discovery_home_cta: Jenseits der bekannten Gipfel entdecken
 discovery_explore_cta: Jenseits der bekannten Gipfel entdecken
 discovery_all_destinations_cta: Globales Gebietsverzeichnis öffnen
 discovery_filter_continent: Kontinent / Großraum
+filter_continent: Kontinent / Großraum
 discovery_filter_classification: Klassifikation
+filter_classification: Klassifikation
 discovery_filter_season: Schneesaison
 discovery_filter_has_routes: Mit dokumentierten SKIMO-Routen
+filter_routes_available: Dokumentierte Routen
+filter_routes_yes: Mit dokumentierten Routen
 discovery_classification_note: Die Klassifikation beschreibt internationale Bekanntheit und Dokumentationsstand — nicht die technische Schwierigkeit oder Lawinensicherheit.
 discovery_categories_heading: Redaktionelle Entdeckungskategorien
 discovery_continents_heading: Nach Kontinent & Gebirgsraum erkunden
@@ -286,14 +293,20 @@ dest_classification: Klassifikation
 dest_verification: Prüfstatus
 dest_last_verified: Zuletzt geprüft
 dest_terrain: Geländecharakteristik
+dest_access: Zugang
+dest_huts: Hütten / Stützpunkte
 dest_transport: Anreise & Verkehr
 dest_accommodation: Unterkunft & Bergführung
 dest_organizations: Lokale Verbände & Vereine
+dest_local_orgs: Lokale Verbände & Vereine
 dest_environment: Umwelt- & Naturschutz
 dest_safety: Sicherheitshinweise
 dest_avalanche_resources: Wetter- & Lawinenquellen
+dest_weather_avalanche: Wetter- & Lawinenquellen
+dest_references: Quellen & Nachweise
 dest_known_routes: Dokumentierte Routen in dieser Region
 dest_similar_heading: Kontextbezogene Gebietsempfehlungen
+dest_recommendations: Kontextbezogene Gebietsempfehlungen
 dest_similar_lede: Entdecken Sie vergleichbares Gelände, benachbarte Gebirgszüge und alternative Skibergsteiger-Regionen weltweit.
 dest_status_verified: Geprüftes Redaktionsprofil
 dest_status_partial: Teilgeprüft — Weitere Recherche läuft
@@ -301,3 +314,27 @@ dest_not_verified_short: Noch nicht unabhängig verifiziert
 discovery_hero_stat_continents: 6 Kontinente abgedeckt
 discovery_hero_stat_languages: 3 unabhängige Ausgaben
 discovery_hero_stat_neutral: Global neutral · Quellenbasiert
+
+# Expanded Editorial Scope: The Wider Alpine World
+section_alpine_world: Die weitere alpine Welt
+alpine_world_eyebrow: Erweitertes Redaktionsspektrum · SkiMo im Zentrum
+alpine_world_home_title: Die weitere alpine Welt — Wo Skibergsteigen auf Alpinismus trifft
+alpine_world_home_lede: Skibergsteigen bleibt das Kernthema von SKIMO. Ergänzend dokumentieren wir eng verwandte Hochtouren-, Gletscher-, Winter-, Eis- und Mixed-Disziplinen, die im Hochgebirge direkt mit dem Skibergsteigen zusammentreffen — stets klar abgegrenzt.
+alpine_world_home_cta: Die weitere alpine Welt entdecken
+alpine_world_principle_title: Redaktionsprinzip — Klare Grenzen, vernetztes Wissen
+alpine_world_principle_body: SKIMO erklärt klassisches Bergsteigen, Mixed- oder Eisklettern nicht pauschal zu Skibergsteigen. Jede Disziplin behält eigene Normen, Ausrüstungsgrenzen und Routenkennzeichnungen, während wir aufzeigen, wo sich Technik, Gelände und Sicherheit berühren.
+where_disciplines_meet_heading: Wo sich Disziplinen treffen
+where_disciplines_meet_lede: Komplexe Hochgebirgstouren wechseln häufig zwischen Zustieg, technischem Aufstieg, Gipfelgrat und Abfahrt die Disziplin. Hier zeigen wir klar, welche Disziplin in welcher Etappe gilt.
+alpine_tiers_heading: Disziplin-Architektur rund um das Skibergsteigen
+alpine_equip_matrix_heading: Ausrüstungs-Überschneidungen & klare Grenzen der Austauschbarkeit
+alpine_equip_overlap_col: Wo sich Ausrüstung überschneidet
+alpine_equip_boundary_col: Wo Ausrüstung NICHT austauschbar ist
+alpine_equip_family_col: Ausrüstungsgruppe
+alpine_safety_framework_heading: Gemeinsamer Sicherheits- & Wissensrahmen
+alpine_safety_framework_note: Bildungsartikel auf SKIMO bieten quellenbasierte Orientierung — sie ersetzen niemals praxisorientierte Ausbildung durch staatlich geprüfte Bergführer (IVBV/DAV/ÖAV/SAC) oder aktuelle Lawinen- und Wetterberichte.
+alpine_tagged_content_heading: Interdisziplinäre Leitfäden, Ausrüstung & Routen
+route_activity_label: Hauptdisziplin
+filter_activity: Aktivität / Disziplin
+dest_alpine_activities: Weitere alpine Aktivitäten über das Skibergsteigen hinaus
+dest_alpine_activities_note: Die genannten Aktivitäten werden klar von Skibergsteiger-Routen getrennt; eine Kletter- oder Gletscherroute wird niemals als Skibergsteiger-Route bezeichnet.
+related_disciplines_label: Verknüpfte Disziplinen

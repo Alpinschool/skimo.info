@@ -1367,3 +1367,33 @@ dialog.lightbox::backdrop {
   color: var(--ink-soft);
 }
 
+/* Cross-Disciplinary Taxonomy Pills */
+.discipline-pills {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+.discipline-pills__label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  margin-right: 0.15rem;
+}
+
+.discipline-pills a.badge {
+  text-decoration: none;
+  transition: opacity 0.15s ease, transform 0.15s ease;
+}
+
+.discipline-pills a.badge:hover,
+.discipline-pills a.badge:focus-visible {
+  opacity: 0.88;
+  transform: translateY(-1px);
+}
+
+

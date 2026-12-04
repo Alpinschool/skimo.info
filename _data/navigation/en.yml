@@ -25,6 +25,9 @@ primary:
     section: blog
 
 secondary:
+  - title: The Wider Alpine World
+    url: /en/alpine-world/
+    section: alpine-world
   - title: Interactive Map
     url: /en/map/
     section: map
@@ -69,6 +72,8 @@ footer:
         url: /en/training/
       - title: Science & Research
         url: /en/research/
+      - title: The Wider Alpine World
+        url: /en/alpine-world/
   explore:
     heading: Explore
     links:

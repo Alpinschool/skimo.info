@@ -25,6 +25,9 @@ primary:
     section: blog
 
 secondary:
+  - title: Alpine Welt
+    url: /de/alpine-welt/
+    section: alpine-world
   - title: Karte
     url: /de/map/
     section: map
@@ -69,6 +72,8 @@ footer:
         url: /de/training/
       - title: Wissenschaft & Forschung
         url: /de/research/
+      - title: Die weitere alpine Welt
+        url: /de/alpine-welt/
   explore:
     heading: Entdecken
     links:

@@ -264,15 +264,22 @@ community_contribute_heading: Contribuer via la relecture éditoriale
 
 # Global Ski Mountaineering Discovery Engine
 section_discovery_engine: Au-delà des sommets célèbres
+discovery_nav_title: Au-delà des sommets célèbres
 discovery_home_eyebrow: Moteur mondial de découverte du ski-alpinisme
 discovery_home_heading: Au-delà des sommets célèbres — Découvrez votre prochain massif
+discovery_home_title: Au-delà des sommets célèbres — Découvrez votre prochain massif
 discovery_home_lede: Une sélection éditoriale tournante à travers les continents, reliant les grands massifs alpins aux régions émergentes, méconnues et isolées du monde entier.
+discovery_home_cta: Explorer au-delà des sommets célèbres
 discovery_explore_cta: Explorer au-delà des sommets célèbres
 discovery_all_destinations_cta: Parcourir l'annuaire mondial des destinations
 discovery_filter_continent: Continent / Région
+filter_continent: Continent / Région
 discovery_filter_classification: Classification
+filter_classification: Classification
 discovery_filter_season: Saison d'enneigement
 discovery_filter_has_routes: Itinéraires documentés sur SKIMO
+filter_routes_available: Itinéraires documentés
+filter_routes_yes: Avec itinéraires documentés
 discovery_classification_note: La classification indique la notoriété internationale et le niveau de documentation — jamais la difficulté technique ni la sécurité avalanche.
 discovery_categories_heading: Catégories éditoriales de découverte
 discovery_continents_heading: Explorer par continent et massif
@@ -286,14 +293,20 @@ dest_classification: Classification
 dest_verification: Statut de vérification
 dest_last_verified: Dernière vérification
 dest_terrain: Caractéristiques du terrain
+dest_access: Accès
+dest_huts: Refuges
 dest_transport: Transports & accès
 dest_accommodation: Hébergement & encadrement
 dest_organizations: Clubs & organisations locales
+dest_local_orgs: Clubs & organisations locales
 dest_environment: Enjeux environnementaux
 dest_safety: Sécurité & vigilance
 dest_avalanche_resources: Météo & bulletins avalanche
+dest_weather_avalanche: Météo & bulletins avalanche
+dest_references: Références & sources
 dest_known_routes: Itinéraires documentés dans cette région
 dest_similar_heading: Recommandations contextuelles de destinations
+dest_recommendations: Recommandations contextuelles de destinations
 dest_similar_lede: Découvrez des terrains comparables, des massifs voisins et d'autres régions de ski-alpinisme dans le monde.
 dest_status_verified: Profil éditorial vérifié
 dest_status_partial: Partiellement vérifié — Recherche en cours
@@ -301,3 +314,27 @@ dest_not_verified_short: Non encore vérifié de manière indépendante
 discovery_hero_stat_continents: 6 continents couverts
 discovery_hero_stat_languages: 3 éditions indépendantes
 discovery_hero_stat_neutral: Neutralité géographique · Sources vérifiées
+
+# Expanded Editorial Scope: The Wider Alpine World
+section_alpine_world: Le monde alpin élargi
+alpine_world_eyebrow: Périmètre éditorial élargi · Ski-alpinisme au centre
+alpine_world_home_title: Le monde alpin élargi — Là où le ski-alpinisme rencontre l'alpinisme
+alpine_world_home_lede: Le ski-alpinisme demeure l'identité centrale de SKIMO. Autour de lui, nous documentons l'alpinisme, le glaciaire, le mixte, la glace et l'hivernal là où ces disciplines se croisent en haute montagne — tout en maintenant des distinctions nettes.
+alpine_world_home_cta: Explorer le monde alpin élargi
+alpine_world_principle_title: Principe éditorial — Distinctions claires, savoirs reliés
+alpine_world_principle_body: SKIMO ne redéfinit jamais l'alpinisme, l'escalade mixte ou la cascade de glace comme du ski-alpinisme. Chaque discipline conserve ses normes, limites de matériel et étiquettes d'itinéraires, tout en éclairant leurs interactions sur le terrain.
+where_disciplines_meet_heading: Là où les disciplines se rencontrent
+where_disciplines_meet_lede: Les courses d'envergure changent souvent de discipline entre approche, ascension technique, arête sommitale et descente. Nous précisons clairement quelle discipline s'applique à chaque étape.
+alpine_tiers_heading: Architecture des disciplines autour du ski-alpinisme
+alpine_equip_matrix_heading: Recoupements matériels & limites d'interchangeabilité
+alpine_equip_overlap_col: Où l'équipement se recoupe
+alpine_equip_boundary_col: Où l'équipement n'est PAS interchangeable
+alpine_equip_family_col: Famille d'équipement
+alpine_safety_framework_heading: Cadre partagé de sécurité et de connaissances
+alpine_safety_framework_note: Les contenus éducatifs de SKIMO fournissent des repères fondés sur des sources reconnues. Ils ne remplacent jamais la formation sur le terrain (guides UIAGM, FFCAM) ni les bulletins avalanche et météo du jour.
+alpine_tagged_content_heading: Guides, équipements et itinéraires interdisciplinaires
+route_activity_label: Activité principale
+filter_activity: Activité / Discipline
+dest_alpine_activities: Autres activités alpines au-delà du ski-alpinisme
+dest_alpine_activities_note: Les activités mentionnées ci-dessous restent distinctes des itinéraires de ski-alpinisme ; une voie d'alpinisme ou de mixte n'est jamais étiquetée comme itinéraire de ski-alpinisme.
+related_disciplines_label: Disciplines associées

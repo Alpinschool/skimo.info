@@ -148,7 +148,21 @@ layout: default
       </section>
       {% endif %}
 
+      {% if page.alpine_activities and page.alpine_activities.size > 0 %}
+      <section class="dest-alpine-activities" aria-labelledby="dest-alpine-activities-heading" style="margin-top:2rem;">
+        <h2 id="dest-alpine-activities-heading">{{ t.dest_alpine_activities }}</h2>
+        <p style="font-size:0.9rem;color:var(--muted);margin-top:-0.25rem;">{{ t.dest_alpine_activities_note }}</p>
+        {% include discipline-pills.html disciplines=page.alpine_activities %}
+        {% if page.wider_alpine_notes %}
+        <div class="callout" style="margin-top:0.85rem;">
+          <p>{{ page.wider_alpine_notes }}</p>
+        </div>
+        {% endif %}
+      </section>
+      {% endif %}
+
       {% if page.known_routes and page.known_routes.size > 0 %}
+      {% assign aw = site.data.disciplines.alpine_world %}
       {% assign lang_routes = site.routes | where: "lang", current_lang %}
       {% assign matched_routes = "" | split: "," %}
       {% for rtid in page.known_routes %}
@@ -160,9 +174,14 @@ layout: default
         <h2 id="dest-known-routes-heading">{{ t.dest_known_routes }}</h2>
         <div class="grid grid--2">
           {% for mr in matched_routes %}
+          {% assign mr_act = mr.primary_activity | default: "ski-mountaineering" %}
+          {% assign mr_act_obj = aw.disciplines | where: "id", mr_act | first %}
           <article class="card">
             <div class="card__body">
-              <div class="card__meta"><span class="badge badge--orange">{{ t.map_legend_route }}</span><span>{{ mr.difficulty }}</span></div>
+              <div class="card__meta">
+                {% if mr_act_obj %}<span class="badge {{ mr_act_obj.badge_style }}">{{ mr_act_obj.name[current_lang] | default: mr_act_obj.name.en }}</span>{% else %}<span class="badge badge--orange">{{ t.map_legend_route }}</span>{% endif %}
+                <span>{{ mr.difficulty }}</span>
+              </div>
               <h3 class="card__title"><a href="{{ mr.url | relative_url }}">{{ mr.title }}</a></h3>
               <p class="card__excerpt">{{ mr.summary | truncate: 120 }}</p>
               <div class="card__footer"><a href="{{ mr.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>

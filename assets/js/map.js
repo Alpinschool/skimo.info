@@ -122,6 +122,9 @@
       var clsBadge = item.classification_label
         ? " <span class='badge " + escapeHtml(item.classification_badge || "badge--neutral") + "'>" + escapeHtml(item.classification_label) + "</span>"
         : "";
+      var actBadge = item.primary_activity_label
+        ? " <span class='badge " + escapeHtml(item.primary_activity_badge || "badge--teal") + "'>" + escapeHtml(item.primary_activity_label) + "</span>"
+        : "";
       var gpxHtml = "";
       if (item.type === "route") {
         if (item.gpx_verified && item.gpx_file) {
@@ -159,6 +162,7 @@
         escapeHtml(item.type_label || (item.type === "route" ? labels.route : labels.destination)) +
         "</span>" +
         clsBadge +
+        actBadge +
         " <span>" +
         escapeHtml(item.country) +
         "</span></div>" +
@@ -274,6 +278,9 @@
               var clsBadge = item.classification_label
                 ? "<span class='badge " + escapeHtml(item.classification_badge || "badge--neutral") + "'>" + escapeHtml(item.classification_label) + "</span>"
                 : "";
+              var actBadge = item.primary_activity_label
+                ? "<span class='badge " + escapeHtml(item.primary_activity_badge || "badge--teal") + "'>" + escapeHtml(item.primary_activity_label) + "</span>"
+                : "";
               var gpxTag =
                 item.type === "route"
                   ? item.gpx_verified && item.gpx_file
@@ -291,6 +298,7 @@
                 escapeHtml(item.type_label) +
                 "</span>" +
                 clsBadge +
+                actBadge +
                 "<span>" +
                 escapeHtml(item.country) +
                 "</span>" +

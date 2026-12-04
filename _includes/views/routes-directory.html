@@ -1,6 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] %}
 {% assign items = site.routes | where: "lang", current_lang | sort: "order" %}
+{% assign aw = site.data.disciplines.alpine_world %}
 
 <div class="callout callout--safety" style="margin-top:0;">
   <p class="callout__title">{{ t.route_disclaimer_title }}</p>
@@ -17,6 +18,21 @@
 
 <div data-filter-root>
   <div class="filter-bar">
+    <div class="filter-field">
+      <label for="route-activity">{{ t.filter_activity }}</label>
+      <select id="route-activity" data-filter-key="activity">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_a = "" | split: "," %}
+        {% for r in items %}
+          {% assign ra = r.primary_activity | default: "ski-mountaineering" %}
+          {% unless seen_a contains ra %}
+            {% assign seen_a = seen_a | push: ra %}
+            {% assign a_obj = aw.disciplines | where: "id", ra | first %}
+            <option value="{{ ra | downcase }}">{{ a_obj.name[current_lang] | default: a_obj.name.en | default: ra }}</option>
+          {% endunless %}
+        {% endfor %}
+      </select>
+    </div>
     <div class="filter-field">
       <label for="route-country">{{ t.filter_country }}</label>
       <select id="route-country" data-filter-key="country">
@@ -70,14 +86,18 @@
     {% for r in items %}
     {% assign r_range = r.range | default: r.mountain_range %}
     {% assign r_season = r.season | default: r.recommended_season %}
+    {% assign r_act = r.primary_activity | default: "ski-mountaineering" %}
+    {% assign r_act_obj = aw.disciplines | where: "id", r_act | first %}
     <article class="card" data-filter-item
+      data-activity="{{ r_act | downcase | escape }}"
       data-country="{{ r.country | downcase | escape }}"
       data-range="{{ r_range | downcase | escape }}"
       data-difficulty="{{ r.difficulty_level | default: r.difficulty | downcase | escape }}"
-      data-search="{{ r.title | escape }} {{ r_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
+      data-search="{{ r.title | escape }} {{ r_act_obj.name[current_lang] | default: r_act | escape }} {{ r_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
       <div class="card__body">
         <div class="card__meta">
-          <span class="badge">{{ r.country }}</span>
+          {% if r_act_obj %}<span class="badge {{ r_act_obj.badge_style }}">{{ r_act_obj.name[current_lang] | default: r_act_obj.name.en }}</span>{% endif %}
+          <span class="badge badge--neutral">{{ r.country }}</span>
           <span class="badge badge--orange">{{ r.difficulty }}</span>
           <span>{{ r_range }}</span>
         </div>

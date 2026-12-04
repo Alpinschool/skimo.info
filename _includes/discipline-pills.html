@@ -1,0 +1,16 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign aw = site.data.disciplines.alpine_world %}
+{% assign disc_list = include.disciplines %}
+{% assign aw_url = "/en/alpine-world/" %}
+{% if current_lang == "de" %}{% assign aw_url = "/de/alpine-welt/" %}{% elsif current_lang == "fr" %}{% assign aw_url = "/fr/monde-alpin/" %}{% endif %}
+{% if disc_list and disc_list.size > 0 %}
+<div class="discipline-pills" aria-label="{{ include.label | default: 'Connected Disciplines' }}">
+  {% if include.label %}<span class="discipline-pills__label">{{ include.label }}:</span>{% endif %}
+  {% for did in disc_list %}
+    {% assign dobj = aw.disciplines | where: "id", did | first %}
+    {% if dobj %}
+      <a class="badge {{ dobj.badge_style | default: 'badge--neutral' }}" href="{{ aw_url | append: '#disc-' | append: dobj.id | relative_url }}">{{ dobj.name[current_lang] | default: dobj.name.en }}</a>
+    {% endif %}
+  {% endfor %}
+</div>
+{% endif %}
