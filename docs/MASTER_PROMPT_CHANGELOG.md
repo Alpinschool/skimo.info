@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 21 / deployment schedule)
+- **Summary:** Changed `.github/workflows/jekyll.yml` scheduled rebuild from daily `06:00 UTC` to hourly `0 * * * *` UTC so federation RSS/Atom headlines on `/feed/` and any `future: false` scheduled content refresh about once per hour.
+- **Reason for change:** User request for hourly automatic feed updates.
+- **Related implementation paths / commits:** `.github/workflows/jekyll.yml`, `docs/NEWSLETTER-INTEGRATION.md`, `docs/EDITORIAL-WORKFLOW.md`, `README.md`
+
 ## 2026-12-04 — Public `/feed/` Federation Hub; Newsletter Forms Drafted
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)
