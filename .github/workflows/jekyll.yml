@@ -10,6 +10,12 @@ on:
     # scheduled future-dated content (future: false) within about one hour.
     - cron: "0 * * * *"
   workflow_dispatch:
+    inputs:
+      indexnow_submit_all:
+        description: "Submit all sitemap URLs to IndexNow after deploy (requires INDEXNOW_KEY secret)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: read
@@ -26,6 +32,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -49,6 +57,33 @@ jobs:
         with:
           source: ./
           destination: ./_site
+      - name: Generate IndexNow key file
+        if: github.event_name != 'pull_request'
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/submit-indexnow.py write-key --site-dir ./_site
+      - name: Collect changed URLs for IndexNow
+        if: github.event_name == 'push'
+        run: >-
+          python3 scripts/submit-indexnow.py collect-urls
+          --site-dir ./_site
+          --before "${{ github.event.before }}"
+          --after "${{ github.sha }}"
+          --output ./indexnow-urls.json
+      - name: Collect all sitemap URLs for manual IndexNow submission
+        if: github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true
+        run: >-
+          python3 scripts/submit-indexnow.py collect-urls
+          --site-dir ./_site
+          --all
+          --output ./indexnow-urls.json
+      - name: Upload IndexNow URL list
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-urls
+          path: ./indexnow-urls.json
+          retention-days: 1
       - name: Upload artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@v3
@@ -64,3 +99,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout IndexNow submitter script
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/submit-indexnow.py
+      - name: Download IndexNow URL list
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/download-artifact@v4
+        with:
+          name: indexnow-urls
+          path: .
+      - name: Ping IndexNow with changed URLs
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/submit-indexnow.py submit --urls-file ./indexnow-urls.json --verify-key-live

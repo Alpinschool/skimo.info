@@ -118,15 +118,12 @@
 <meta name="twitter:description" content="{{ meta_desc | escape }}">
 <meta name="twitter:image" content="{{ og_img_url }}">
 
-{% comment %} Search engine verification meta tags (emitted only if configured) {% endcomment %}
-{% if cfg.verification.google and cfg.verification.google != "" %}
-<meta name="google-site-verification" content="{{ cfg.verification.google | escape }}">
+{% comment %} Search engine verification meta tags (emitted only when configured) {% endcomment %}
+{% assign verify_google = cfg.verification.google | default: "" | strip %}
+{% if verify_google != "" %}
+<meta name="google-site-verification" content="{{ verify_google | escape }}">
 {% endif %}
-{% if cfg.verification.bing and cfg.verification.bing != "" %}
-<meta name="msvalidate.01" content="{{ cfg.verification.bing | escape }}">
-{% endif %}
-
-{% comment %} Configurable privacy-friendly analytics placeholder (emitted only when configured) {% endcomment %}
-{% if cfg.analytics.provider == "plausible" and cfg.analytics.script_url != "" %}
-<script defer data-domain="{{ cfg.analytics.domain | escape }}" src="{{ cfg.analytics.script_url | escape }}"></script>
+{% assign verify_bing = cfg.verification.bing | default: "" | strip %}
+{% if verify_bing != "" %}
+<meta name="msvalidate.01" content="{{ verify_bing | escape }}">
 {% endif %}
