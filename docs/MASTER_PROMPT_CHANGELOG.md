@@ -30,6 +30,19 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Resolution of All Four Baseline Audit Conflicts & Discrepancies
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 3, 4, 5, 6, 7, 8, 9, 19, 20, 21) and Part B Section 28.2 (Conflicts 1–3 and Discrepancy 4)
+- **Summary:**
+  - Updated Part B implementation statuses and marked all four conflicts/discrepancies from the baseline audit as **Resolved** following full implementation and verified production Jekyll build (`JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter`):
+    1. **Conflict 1 (Global Hero & Fallback OG Image):** Acquired, visually inspected, converted to responsive WebP (`-1800.webp` / `-960.webp`), and attributed 11 openly licensed international mountain photographs in `_data/images.yml`; switched global fallback OG image and EN/DE/FR home hero to international alpine photography (`alpine-skimo-hero`) while preserving all 12 Iranian photos in Iranian contexts; repaired broken blog `hero_image_id` references; expanded `_data/wanted_photos.yml` internationally.
+    2. **Conflict 2 (Balanced Global Destination Geography & Discovery Engine):** Expanded verified destination profiles from 7 to 14 per language (42 profiles across EN/DE/FR) covering all 6 continents (Europe, North America, South America, Africa, Oceania, Asia), added 6-tier classification, verification metadata, homepage "Discover Beyond the Famous Peaks" showcase, and continent/country/classification/region directory filters.
+    3. **Conflict 3 (Wider Alpine & Winter Disciplines + "Where Disciplines Meet"):** Updated trilingual platform positioning copy, expanded `_data/disciplines/disciplines.yml` with closely related and wider related alpine/winter disciplines, and added trilingual "Where Disciplines Meet" pages linked from navigation and homepages.
+    4. **Discrepancy 4 (Front-Matter, Template, Image-ID & Config Harmonization):** Harmonized front-matter keys and template lookups across all layouts/includes (`home`, `destination`, `route`, `article`, `blog`, `guide`, `research`, `equipment`, `event`, SEO/JSON-LD/sitemaps/search), repaired broken destination image IDs, aligned `docs/DEPLOYMENT.md` with `_config.yml`, and excluded `SKIMO_MASTER_PROMPT.txt` from `_site/` via `_config.yml`.
+- **Reason for change:** Synchronize Part B implementation status and conflict tracking with completed and build-verified conflict-resolution work.
+- **Related implementation paths / commits:** `_config.yml`, `_data/images.yml`, `_data/wanted_photos.yml`, `_data/disciplines/disciplines.yml`, `_data/navigation/{en,de,fr}.yml`, `_data/translations/{en,de,fr}.yml`, `_layouts/`, `_includes/`, `assets/images/`, `{en,de,fr}/`, `_destinations/{en,de,fr}/`, `_posts/{en,de,fr}/`, `docs/DEPLOYMENT.md`, `index.md`, `llms.txt`
+
 ## 2026-12-04 — Initial Master Specification, Repository Audit Baseline, and Continuous Maintenance Setup
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)
