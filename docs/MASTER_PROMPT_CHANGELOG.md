@@ -30,6 +30,19 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Wordmark-Only SKIMO Branding, Root Landing & Full-Bleed Hero Redesign, Asset Cache-Busting & CSS Token Fixes
+
+- **Change type:** Both (Strategic branding update and Implementation status update)
+- **Sections affected:** Part A Section 26 (Branding), Part B Section 28.1 (Subsystems 2 and 4)
+- **Summary:**
+  - Removed all custom personal logo PNG assets (`logo-color*.png`, `logo-mono*.png`, `favicon*.png`) per user direction and switched header, footer, favicon (`assets/favicon.svg`), and Schema.org publisher logo (`assets/images/skimo-wordmark.svg`) to the pure typographic **SKIMO** wordmark.
+  - Added build-timestamp cache-busting (`?v={{ site.time | date: '%s' }}`) to all CSS and JS tags in `_layouts/default.html` so Cloudflare's 4-hour edge cache and browsers never serve stale stylesheets or scripts mismatched with updated HTML.
+  - Defined previously missing CSS custom properties (`--radius-lg`, `--ink-muted`, `--font-sans`) in `_sass/_tokens.scss`, fixed the empty `src` lightbox placeholder in `_includes/lightbox.html`, and removed duplicate `[data-print-page]` listener in `assets/js/main.js`.
+  - Replaced hardcoded `damavand-mazandaran-winter` on root landing (`_layouts/landing.html`) with full-bleed `alpine-skimo-hero` photography, fixed eyebrow contrast, replaced raw `/en/`/`/de/`/`/fr/` CTA slugs with editorial CTAs, and enriched `index.md` with a 6-continent photographic destination showcase and interactive map banner.
+  - Upgraded `/en/`, `/de/`, `/fr/` homepages (`_layouts/home.html`) to a full-bleed cinematic alpine hero, updated `_data/discovery/featured_rotation.yml` so all 6 homepage discovery cards display verified mountain photography across 6 regions, and removed redundant stacked callout banners on `/{en,de,fr}/destinations/`.
+- **Reason for change:** Resolve live loading/caching/CSS bugs, remove legacy personal logo imagery in favor of pure `SKIMO` typography, and align root and language homepages with international editorial quality standards.
+- **Related implementation paths / commits:** `_layouts/{default,landing,home}.html`, `_includes/{header,footer,lightbox}.html`, `_sass/{_tokens,_layout,_components,_pages}.scss`, `assets/js/main.js`, `assets/favicon.svg`, `assets/images/skimo-wordmark.svg`, `index.md`, `{en,de,fr}/destinations.md`, `_data/discovery/featured_rotation.yml`, `_config.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Full Reconciliation of PR #2 Platform Expansion with PR #3 / PR #4 Conflict Resolution & Verified Global Photography
 
 - **Change type:** Implementation status update
