@@ -14,9 +14,4 @@ show_safety_notice: true
 description: "Explore ski mountaineering destinations across Europe, the Americas, Asia, Caucasus, Africa, and Oceania—from alpine hubs to lesser-known ranges."
 ---
 
-<section class="callout callout--answer" style="margin-bottom: 2rem;">
-  <p class="callout__title">Discover Beyond the Famous Peaks</p>
-  <p>SKIMO documents mountain regions globally without bias toward any single country or resort corridor. Every destination is explicitly tagged using a transparent 6-tier classification—<strong>Established</strong>, <strong>Regional</strong>, <strong>Emerging</strong>, <strong>Lesser-Known</strong>, <strong>Under-Documented</strong>, or <strong>Exploratory</strong>—alongside its verification status and review date.</p>
-</section>
-
 {% include views/destinations-directory.html %}

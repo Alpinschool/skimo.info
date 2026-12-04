@@ -947,6 +947,10 @@ Engineering standards:
 
 - Canonical production domain: https://skimo.info (configured via CNAME and
   _config.yml).
+- Brand logo / wordmark: SKIMO uses ONLY the typographic "SKIMO" wordmark
+  in the header and footer (`assets/favicon.svg` and
+  `assets/images/skimo-wordmark.svg` for browser icon and Schema.org
+  publisher logo); no separate personal or third-party graphic emblem is used.
 - SKIMO operates completely independently under https://skimo.info.
 - Zero links, redirects, references, assets, or dependencies involving
   skibergsteigen.ir are permitted anywhere in the repository or built site.
@@ -1034,11 +1038,14 @@ Status Vocabulary:
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
-   Paths:  CNAME, _config.yml, _data/site/config.yml, _includes/footer.html
+   Paths:  CNAME, _config.yml, _data/site/config.yml, _includes/header.html,
+           _includes/footer.html, assets/favicon.svg,
+           assets/images/skimo-wordmark.svg
    Notes:  Domain is https://skimo.info; zero references to skibergsteigen.ir
-           in repository or built _site/; footer renders exact
-           "© 2026 KavehRS.com" linking KavehRS.com to https://www.kavehrs.com/
-           across all content layouts.
+           in repository or built _site/; header and footer use ONLY the
+           typographic "SKIMO" wordmark (all legacy custom logo PNGs removed);
+           footer renders exact "© 2026 KavehRS.com" linking KavehRS.com to
+           https://www.kavehrs.com/ across all content layouts.
 
 3. Three Independent Language Editions (/en/, /de/, /fr/ & /)
    Status: Implemented and verified
@@ -1051,19 +1058,21 @@ Status Vocabulary:
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
-   Paths:  _layouts/home.html, _layouts/landing.html, _sass/_tokens.scss,
-           _sass/_layout.scss, _sass/_components.scss, _sass/_pages.scss,
-           _sass/_base.scss, _sass/_print.scss, en/index.md, de/index.md,
-           fr/index.md
+   Paths:  _layouts/default.html, _layouts/home.html, _layouts/landing.html,
+           _includes/lightbox.html, _sass/_tokens.scss, _sass/_layout.scss,
+           _sass/_components.scss, _sass/_pages.scss, _sass/_base.scss,
+           _sass/_print.scss, index.md, en/index.md, de/index.md, fr/index.md
    Notes:  Design tokens implement charcoal/snow-white palette, glacier blue
-           (#0e5470), alpine orange (#b84414), light/dark themes, and
-           self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All three
-           homepages use aligned front-matter keys (eyebrow, cta_primary,
-           cta_secondary, hero_image: alpine-skimo-hero, is_home: true) and
-           render the verified international alpine hero photo, 6-pillar grid,
-           curated "Discover Beyond the Famous Peaks" 6-card rotation showcase,
-           Wider Alpine World section, latest articles, editor picks, safety
-           callout, and multilingual newsletter block.
+           (#0e5470), alpine orange (#b84414), light/dark themes, complete
+           CSS custom properties (--radius-lg, --ink-muted, --font-sans),
+           and self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All CSS/JS
+           assets include build-timestamp cache-busting (?v=) in
+           _layouts/default.html. Both the root landing page (/) and all three
+           language homepages (/en/, /de/, /fr/) render full-bleed verified
+           international alpine photography (alpine-skimo-hero) with high-contrast
+           editorial scrims, photo-backed 6-continent destination showcases,
+           interactive map spotlight, Wider Alpine World section, latest
+           articles, editor picks, safety callout, and multilingual newsletter.
 
 5. Independent Editorial Blogs
    Status: Implemented and verified

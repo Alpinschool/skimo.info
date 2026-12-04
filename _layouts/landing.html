@@ -1,40 +1,47 @@
 ---
 layout: default
 ---
+{% assign hero_id = page.hero_image | default: "alpine-skimo-hero" %}
+{% assign hero_img = site.data.images | where: "id", hero_id | first %}
 <section class="landing-hero">
   <div class="landing-hero__bg" aria-hidden="true">
-    {% include picture.html id="damavand-mazandaran-winter" loading="eager" fetchpriority="high" sizes="100vw" %}
+    {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="100vw" %}
   </div>
+  <div class="landing-hero__scrim" aria-hidden="true"></div>
   <div class="wrap landing-hero__inner">
-    <p class="eyebrow">SKIMO.INFO &middot; EN &middot; DE &middot; FR</p>
-    <h1>{{ page.hero_title | default: "Ski Mountaineering — International Reference Platform" }}</h1>
+    <p class="eyebrow landing-hero__eyebrow">SKIMO.INFO &middot; INTERNATIONAL SKI MOUNTAINEERING PLATFORM &middot; EN &middot; DE &middot; FR</p>
+    <h1>{{ page.hero_title | default: "Discover the World of Ski Mountaineering" }}</h1>
     <p class="lede">{{ page.hero_lede }}</p>
 
     <div class="lang-gate-grid" role="navigation" aria-label="Language editions">
       <a class="lang-gate-card" href="{{ '/en/' | relative_url }}" lang="en" hreflang="en">
         <span class="lang-gate-card__code">EN &middot; English</span>
         <span class="lang-gate-card__name">English Edition</span>
-        <span class="lang-gate-card__desc">Independent English knowledge base, learning center, mountain safety, equipment, destinations, route database, science, and journal.</span>
-        <span class="lang-gate-card__cta">Enter /en/ &rarr;</span>
+        <span class="lang-gate-card__desc">Global knowledge base, learning center, avalanche safety, equipment, six-continent destinations, interactive map, science, and journal.</span>
+        <span class="lang-gate-card__cta">Explore English Edition &rarr;</span>
       </a>
 
       <a class="lang-gate-card" href="{{ '/de/' | relative_url }}" lang="de" hreflang="de">
         <span class="lang-gate-card__code">DE &middot; Deutsch</span>
         <span class="lang-gate-card__name">Deutsche Ausgabe</span>
-        <span class="lang-gate-card__desc">Eigenständige Wissensplattform für Skibergsteigen: Lernzentrum, Lawinenkunde, Ausrüstung, Ziele, Routen, Forschung und deutsches Journal.</span>
-        <span class="lang-gate-card__cta">Zu /de/ &rarr;</span>
+        <span class="lang-gate-card__desc">Eigenständige Wissensplattform für Skibergsteigen: Lernzentrum, Lawinenkunde, Ausrüstung, Gebiete weltweit, Karte, Forschung und Journal.</span>
+        <span class="lang-gate-card__cta">Deutsche Ausgabe öffnen &rarr;</span>
       </a>
 
       <a class="lang-gate-card" href="{{ '/fr/' | relative_url }}" lang="fr" hreflang="fr">
         <span class="lang-gate-card__code">FR &middot; Français</span>
         <span class="lang-gate-card__name">Édition française</span>
-        <span class="lang-gate-card__desc">Plateforme francophone indépendante dédiée au ski-alpinisme : formation, sécurité avalanche, équipement, destinations, itinéraires, science et journal.</span>
-        <span class="lang-gate-card__cta">Accéder à /fr/ &rarr;</span>
+        <span class="lang-gate-card__desc">Plateforme francophone indépendante dédiée au ski-alpinisme : formation, sécurité avalanche, équipement, massifs du monde, carte et journal.</span>
+        <span class="lang-gate-card__cta">Ouvrir l’édition française &rarr;</span>
       </a>
     </div>
+
+    {% if hero_img %}
+    <p class="hero-credit">
+      {{ hero_img.location_en }} &middot; Photo: {{ hero_img.photographer }} ({{ hero_img.license }})
+    </p>
+    {% endif %}
   </div>
 </section>
 
-<div class="wrap section">
-  {{ content }}
-</div>
+{{ content }}

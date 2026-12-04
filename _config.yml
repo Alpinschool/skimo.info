@@ -371,7 +371,7 @@ defaults:
       status: published
       permalink: /fr/glossary/:name/
 
-logo: /assets/images/logo-color.png
+logo: /assets/images/skimo-wordmark.svg
 image: /assets/images/hero/alpine-skimo-france-1800.webp
 
 # Contact & multilingual newsletter integration points.
