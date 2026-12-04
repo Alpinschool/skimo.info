@@ -56,7 +56,7 @@ secondary:
     url: /de/community/
     section: community
   - title: Newsletter
-    url: /de/newsletter/
+    url: /newsletter/
     section: newsletter
 
 footer:
@@ -115,8 +115,8 @@ footer:
         url: /de/blog/archive/
       - title: SKIMO durchsuchen
         url: /de/search/
-      - title: Newsletter (DE)
-        url: /de/newsletter/
+      - title: Newsletter
+        url: /newsletter/
       - title: Atom-Feed (DE)
         url: /de/blog/feed.xml
   governance:

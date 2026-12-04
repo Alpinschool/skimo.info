@@ -49,7 +49,7 @@
     <div class="card__body">
       {% include newsletter-form.html compact=true id_prefix="nl-contact" %}
       <p style="margin-top: 1rem; font-size: 0.88rem;">
-        <a href="{{ '/' | append: current_lang | append: '/newsletter/' | relative_url }}">{{ t.newsletter_unsubscribe_title }} &rarr;</a>
+        <a href="{{ '/newsletter/' | relative_url }}">{{ t.newsletter_unsubscribe_title }} &rarr;</a>
       </p>
     </div>
   </section>

@@ -800,6 +800,23 @@ dialog.lightbox::backdrop {
   gap: 0.65rem;
 }
 
+.newsletter-edition-grid {
+  align-items: stretch;
+}
+
+.newsletter-box--compact {
+  height: 100%;
+  padding: 1.15rem 1.2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+
+.newsletter-box--compact h3 {
+  margin: 0.35rem 0 0.55rem;
+  font-size: 1.2rem;
+}
+
 // Federation news feeds on newsletter pages
 .federation-news {
   margin: 0.5rem 0 0.25rem;
