@@ -1,14 +1,13 @@
 ---
 layout: page
 lang: de
-ref: photo-credits
-title: Bildnachweise
-lede: Jede Bergfotografie auf dieser Website, die Person, die sie gemacht hat, und die Lizenz. Platzhalter stehen extra und sind keine Fotografien.
-description: Bildnachweise und Lizenzen für SKI-MO, dazu die Skibergsteigen-Bilder, die noch fehlen.
+section: media
+translation_id: photo-credits
+title: Bildnachweise & Offene Lizenzen
+eyebrow: Quellenangaben & Gesuchte Winterfotos
+lede: Vollständiges Lizenz- und Urheberverzeichnis aller auf SKIMO veröffentlichten Fotografien sowie unsere offene Liste benötigter Winteraufnahmen.
 permalink: /de/photo-credits/
-wide: true
+description: Vollständige Wikimedia-Commons-Bildnachweise, Lizenzen und gesuchte Gebirgsfotos für SKIMO.
 ---
 
-Die Bergfotografien sind Kopien, verkleinert und als WebP gespeichert, von Dateien auf Wikimedia Commons. Die Lizenz des jeweiligen Originals gilt weiter. Die andere Dateigröße ändert die Urheberschaft nicht.
-
-{% include photo-credits.html %}
+{% include views/photo-credits-list.html %}

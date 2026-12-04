@@ -1,0 +1,42 @@
+---
+lang: de
+translation_id: article-skimo-vs-touring
+title: "Skibergsteigen und Skitourengehen: Die Unterschiede"
+subtitle: Wo klassisches Skitourengehen endet, wann echtes Skibergsteigen beginnt und wie sich Alpine Touring und Freeride einordnen.
+description: Sachlicher Vergleich von Skibergsteigen und Skitourengehen anhand von Gelände, Ausrüstung, Sicherungstechnik und Risikomanagement.
+date: 2026-03-05
+last_modified_at: 2026-03-22
+author: skimo-editorial
+category: grundlagen
+tags:
+  - skibergsteigen
+  - skitourengehen
+  - terminologie
+  - vergleiche
+editor_pick: true
+direct_answer: "Skitourengehen bezeichnet eigenständige Aufstiege und Abfahrten im verschneiten Gebirge ohne technische Kletter- oder Gletscherpassagen, während Skibergsteigen zusätzlich hochalpine Elemente wie Gletscher, ausgesetzte Grate, steile Rinnen, Steigeisen, Pickel und Seilsicherung — oder den Wettkampfsport — einschließt."
+references:
+  - title: "SKIMO Mehrsprachiges Fachglossar"
+    url: "https://skimo.info/de/glossary/"
+    note: "Abgeglichene deutsch-, englisch- und französischsprachige Fachterminologie."
+---
+
+Im deutschen Sprachraum werden *Skitourengehen* und *Skibergsteigen* häufig synonym verwendet, beschreiben in der alpinen Ausbildungslehre jedoch unterschiedliche Anforderungsstufen. Die klare Trennung hilft bei der realistischen Tourenplanung und Ausrüstungsauswahl.
+
+## Direkter Vergleich
+
+| Kriterium | Skitourengehen | Skibergsteigen (Alpin) |
+| --- | --- | --- |
+| **Typisches Gelände** | Almböden, Waldschneisen, unvergletscherte Tourengipfel | Gletscher, Hochtouren, ausgesetzte Grate, steile Couloirs |
+| **Zusätzliche Sicherungstechnik** | Meist Harscheisen und Standard-Notfallausrüstung | Häufig Steigeisen, Pickel, Gurt, Seil und Spaltenbergungs-Set |
+| **Ausrüstungsfokus** | Ausgewogenes Verhältnis von Gehkomfort und Abfahrt | Gewichtseffizienz, Robustheit und Steigeisen-Kompatibilität |
+| **Gefahrenprofil** | Lawinen, Wetterumschwung, Orientierung | Zusätzlich Spaltensturz, Eisbruch, Absturzgelände, Höhe |
+| **Hauptsaison** | Hochwinter bis Frühjahr | Häufig ausgeprägte Frühjahrssaison im Firn |
+
+## Einordnung von „Alpine Touring“ und „Freeride“
+
+Der englische Begriff **Alpine Touring (AT)** umfasst technisch nahezu das gesamte Spektrum von variantennahen Aufstiegen bis zu klassischen Skitouren. **Freetouring** bzw. **Freeride-Touren** verschieben den Fokus klar Richtung Abfahrtsleistung — mit breiteren Skiern, abfahrtsorientierten Schuhen und häufig kürzeren Aufstiegen oder teilweiser Liftunterstützung.
+
+## Warum die Unterscheidung sicherheitsrelevant ist
+
+Wer eine vergletscherte 3.500- oder 4.000-Meter-Hochtour gedanklich wie eine einfache Voralpen-Skitour plant, unterschätzt Spaltengefahr, lange Abstiegswege und objektive Risiken. Der Schritt vom Skitourengehen zum Skibergsteigen erfordert gezielte Ausbildung im Gehen mit Steigeisen, im Bremsen mit dem Pickel sowie im Anseilen und in der Spaltenbergung.

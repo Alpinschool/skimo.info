@@ -1,0 +1,23 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.trip_reports | where: "lang", current_lang %}
+
+{% if items.size > 0 %}
+<div class="grid grid--2" style="margin-top: 1.5rem;">
+  {% for rep in items %}
+  <article class="card">
+    <div class="card__body">
+      <div class="card__meta">
+        <span class="badge">{{ rep.region }}</span>
+        {% if rep.date %}{% include local-date.html date=rep.date lang=current_lang %}{% endif %}
+      </div>
+      <h3 class="card__title"><a href="{{ rep.url | relative_url }}">{{ rep.title }}</a></h3>
+      <p class="card__excerpt">{{ rep.summary }}</p>
+      <div class="card__footer">
+        <a href="{{ rep.url | relative_url }}">{{ t.read_article }} &rarr;</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% endif %}

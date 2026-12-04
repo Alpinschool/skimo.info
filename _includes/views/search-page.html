@@ -1,0 +1,41 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+
+<div data-search-app
+  data-index-lang="{{ '/' | append: current_lang | append: '/search.json' | relative_url }}"
+  data-index-all="{{ '/search.json' | relative_url }}"
+  data-no-results="{{ t.search_no_results | escape }}"
+  data-count-label="{{ t.search_results_count | escape }}"
+  data-loading-text="{{ t.search_loading | escape }}">
+
+  <div class="filter-bar">
+    <div class="filter-field" style="flex: 2 1 280px;">
+      <label for="skimo-search-q">{{ t.search }}</label>
+      <input id="skimo-search-q" type="search" data-search-input placeholder="{{ t.search_placeholder | escape }}">
+    </div>
+    <div class="filter-field">
+      <label for="skimo-search-scope">{{ t.language }}</label>
+      <select id="skimo-search-scope" data-search-scope>
+        <option value="lang">{{ t.search_scope_lang }}</option>
+        <option value="all">{{ t.search_scope_all }}</option>
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="skimo-search-type">{{ t.filter_category }}</label>
+      <select id="skimo-search-type" data-search-type>
+        <option value="all">{{ t.filter_all }}</option>
+        <option value="posts">{{ t.section_blog }}</option>
+        <option value="guides">{{ t.section_learn }}</option>
+        <option value="equipment">{{ t.section_equipment }}</option>
+        <option value="destinations">{{ t.section_destinations }}</option>
+        <option value="routes">{{ t.section_routes }}</option>
+        <option value="research">{{ t.section_research }}</option>
+        <option value="events">{{ t.section_competitions }}</option>
+        <option value="glossary">{{ t.section_glossary }}</option>
+      </select>
+    </div>
+  </div>
+
+  <p aria-live="polite" data-search-status style="font-size:0.9rem;color:var(--muted);margin-bottom:1rem;"></p>
+  <div data-search-results></div>
+</div>

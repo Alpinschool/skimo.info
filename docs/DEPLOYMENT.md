@@ -1,0 +1,42 @@
+# SKIMO Build, Deployment & Operations Guide
+
+## 1. Local Build & Preview
+
+```bash
+# Install dependencies (first run)
+bundle config set --local path 'vendor/bundle'
+bundle install
+
+# Local development server (overrides url to http://127.0.0.1:4000)
+bundle exec jekyll serve --config _config.yml,_config_dev.yml
+
+# Production build validation (matches https://skimo.info)
+JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
+```
+
+## 2. GitHub Pages Deployment
+
+SKIMO is 100% compatible with both **GitHub Actions Pages** (`.github/workflows/jekyll.yml`) and classic branch-based GitHub Pages:
+
+1. In GitHub repository **Settings → Pages**, set **Source** to **GitHub Actions** (recommended) or `main` branch `/ (root)`.
+2. Verify custom domain `skimo.info` (configured in `CNAME`) and enable **Enforce HTTPS** after DNS propagation.
+3. Confirm DNS records point `skimo.info` to GitHub Pages `A`/`AAAA` addresses and `www.skimo.info` (if desired) via CNAME to `<org>.github.io`.
+
+## 3. Configurable Integrations (`_config.yml` & `_data/site/config.yml`)
+
+No fake verification tokens, analytics IDs, or inactive third-party endpoints are shipped in production defaults. When ready to connect services:
+
+- **Search Console / Bing Verification:** Add real verification tokens to `verification.google` / `verification.bing` in `_data/site/config.yml` (`_includes/seo.html` renders the meta tags automatically when non-empty).
+- **Privacy-Friendly Analytics:** Set `analytics.provider` (`plausible` or `umami`) and `analytics.domain` in `_data/site/config.yml`, and update `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` before enabling.
+- **Contact / Newsletter Backend:** Configure a verified form endpoint in `_data/site/config.yml` (`forms.contact_endpoint`, `forms.newsletter_endpoint`) and update privacy disclosures prior to activation.
+
+## 4. Pre-Release QA Checklist
+
+Run a production build and verify:
+- Zero Liquid errors or strict front-matter failures.
+- Valid XML across `sitemap.xml`, `sitemap-*.xml`, and `/{en,de,fr}/blog/feed.xml`.
+- Valid JSON across `/search.json`, `/{en,de,fr}/search.json`, and all `<script type="application/ld+json">` blocks.
+- All canonical URLs resolve under `https://skimo.info` and self-reference per language.
+- Every `hreflang` link points to an existing built page.
+- Zero broken internal links or missing local image assets.
+- Exact footer copyright `© 2026 KavehRS.com` linking to `https://www.kavehrs.com/` on all pages.

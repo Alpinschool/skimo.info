@@ -1,0 +1,106 @@
+primary:
+  - title: Discover
+    url: /en/discover/
+    section: discover
+  - title: Learn
+    url: /en/learn/
+    section: learn
+  - title: Safety
+    url: /en/safety/
+    section: safety
+  - title: Equipment
+    url: /en/equipment/
+    section: equipment
+  - title: Destinations
+    url: /en/destinations/
+    section: destinations
+  - title: Routes
+    url: /en/routes/
+    section: routes
+  - title: Blog
+    url: /en/blog/
+    section: blog
+
+secondary:
+  - title: Training
+    url: /en/training/
+    section: training
+  - title: Science & Research
+    url: /en/research/
+    section: research
+  - title: Competitions
+    url: /en/competitions/
+    section: competitions
+  - title: Travel & Expeditions
+    url: /en/travel/
+    section: travel
+  - title: Media
+    url: /en/media/
+    section: media
+  - title: Glossary
+    url: /en/glossary/
+    section: glossary
+
+footer:
+  knowledge:
+    heading: Knowledge
+    links:
+      - title: Discover SkiMo
+        url: /en/discover/
+      - title: Learning Center
+        url: /en/learn/
+      - title: Mountain Safety
+        url: /en/safety/
+      - title: Equipment Reference
+        url: /en/equipment/
+      - title: Training & Performance
+        url: /en/training/
+      - title: Science & Research
+        url: /en/research/
+  explore:
+    heading: Explore
+    links:
+      - title: Destinations
+        url: /en/destinations/
+      - title: Route Database
+        url: /en/routes/
+      - title: Competitions
+        url: /en/competitions/
+      - title: Travel & Expeditions
+        url: /en/travel/
+      - title: Media & Galleries
+        url: /en/media/
+      - title: Technical Glossary
+        url: /en/glossary/
+  editorial:
+    heading: Journal & Search
+    links:
+      - title: English Blog
+        url: /en/blog/
+      - title: Categories
+        url: /en/blog/category/
+      - title: Tags
+        url: /en/blog/tag/
+      - title: Authors
+        url: /en/blog/author/
+      - title: Archives
+        url: /en/blog/archive/
+      - title: Search SKIMO
+        url: /en/search/
+      - title: Atom Feed (EN)
+        url: /en/blog/feed.xml
+  governance:
+    heading: Governance
+    links:
+      - title: About SKIMO
+        url: /en/about/
+      - title: Editorial & Review Policy
+        url: /en/editorial-policy/
+      - title: Photo Credits & Licenses
+        url: /en/photo-credits/
+      - title: Privacy & Cookie Policy
+        url: /en/privacy/
+      - title: Terms of Use
+        url: /en/terms/
+      - title: Contact
+        url: /en/contact/

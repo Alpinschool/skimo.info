@@ -1,0 +1,86 @@
+---
+layout: default
+---
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+
+<article>
+  <header class="page-header">
+    <div class="wrap">
+      <p class="eyebrow">{{ page.country }} &middot; {{ page.mountain_range }}</p>
+      <h1>{{ page.title }}</h1>
+      {% if page.summary %}<p class="lede">{{ page.summary }}</p>{% endif %}
+      {% include translation-bar.html %}
+    </div>
+  </header>
+
+  <div class="wrap article-layout">
+    <div class="article-prose" data-toc-content>
+      <div class="callout callout--safety">
+        <p class="callout__title">{{ t.route_disclaimer_title }}</p>
+        <p>{{ t.route_disclaimer_body }}</p>
+      </div>
+
+      <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ page.mountain_range }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_start }}</span><span class="fact-item__value">{{ page.starting_point }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ page.elevation }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_vertical }}</span><span class="fact-item__value tabular">{{ page.vertical_gain }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_distance }}</span><span class="fact-item__value tabular">{{ page.distance }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_difficulty }}</span><span class="fact-item__value">{{ page.difficulty }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_grade }}</span><span class="fact-item__value">{{ page.technical_grade }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_aspect }}</span><span class="fact-item__value">{{ page.aspect }}</span></div>
+        <div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ page.recommended_season }}</span></div>
+        <div class="fact-item">
+          <span class="fact-item__label">{{ t.route_gpx }}</span>
+          <span class="fact-item__value">
+            {% if page.gpx_file and page.gpx_file != "" %}
+              <a href="{{ page.gpx_file | relative_url }}" download>{{ t.gpx_download }}</a>
+            {% else %}
+              {{ t.no_gpx }}
+            {% endif %}
+          </span>
+        </div>
+      </div>
+
+      {% if page.required_equipment and page.required_equipment.size > 0 %}
+      <h2>{{ t.route_equipment }}</h2>
+      <ul>
+        {% for eq in page.required_equipment %}<li>{{ eq }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+
+      {{ content }}
+
+      {% if page.navigation_info %}
+      <h2>{{ t.route_navigation }}</h2>
+      <p>{{ page.navigation_info }}</p>
+      {% endif %}
+
+      {% if page.safety_notes %}
+      <h2>{{ t.route_safety }}</h2>
+      <p>{{ page.safety_notes }}</p>
+      {% endif %}
+
+      {% if page.sources and page.sources.size > 0 %}
+      <section class="references-box">
+        <h2>{{ t.route_sources }}</h2>
+        <ol>
+          {% for src in page.sources %}
+            <li>{% if src.url %}<a href="{{ src.url }}" rel="noopener">{{ src.title }}</a>{% else %}{{ src.title }}{% endif %}</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
+    </div>
+
+    <aside class="article-sidebar">
+      {% include table-of-contents.html %}
+      <div class="callout">
+        <p class="callout__title">{{ t.section_routes }}</p>
+        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">&larr; {{ t.section_routes }}</a></p>
+      </div>
+    </aside>
+  </div>
+</article>

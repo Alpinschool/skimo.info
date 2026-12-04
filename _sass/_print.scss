@@ -1,0 +1,57 @@
+// Print Stylesheet — Clean Editorial Output
+
+@media print {
+  .site-header,
+  .secondary-strip,
+  .breadcrumbs,
+  .site-footer,
+  .reading-progress,
+  .article-sidebar,
+  .share-bar,
+  .article-nav,
+  .filter-bar,
+  .filter-pills,
+  .blog-subnav,
+  .btn {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+    line-height: 1.5;
+  }
+
+  .wrap,
+  .article-layout,
+  .article-prose {
+    width: 100% !important;
+    max-width: none !important;
+    display: block !important;
+    padding: 0 !important;
+  }
+
+  a {
+    color: #000000 !important;
+    text-decoration: underline;
+  }
+
+  a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 9pt;
+  }
+
+  h1,
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+
+  figure,
+  blockquote,
+  table,
+  .callout {
+    page-break-inside: avoid;
+  }
+}

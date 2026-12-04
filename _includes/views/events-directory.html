@@ -1,0 +1,21 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.events | where: "lang", current_lang | sort: "order" %}
+
+<div class="grid grid--2" style="margin-top: 1.5rem;">
+  {% for ev in items %}
+  <article class="card">
+    <div class="card__body">
+      <div class="card__meta">
+        <span class="badge badge--orange">{{ ev.event_category }}</span>
+        <span>{{ ev.region }}</span>
+      </div>
+      <h3 class="card__title"><a href="{{ ev.url | relative_url }}">{{ ev.title }}</a></h3>
+      <p class="card__excerpt">{{ ev.summary }}</p>
+      <div class="card__footer">
+        <a href="{{ ev.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+      </div>
+    </div>
+  </article>
+  {% endfor %}
+</div>

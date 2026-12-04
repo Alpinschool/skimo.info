@@ -1,0 +1,27 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign cur_page = include.current_page | default: 1 %}
+{% assign total_pages = include.total_pages | default: 1 %}
+{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+
+{% if total_pages > 1 %}
+<nav class="pagination" aria-label="{{ t.pagination_label }}">
+  <span class="pagination__status tabular">{{ t.pagination_page }} {{ cur_page }} {{ t.pagination_of }} {{ total_pages }}</span>
+  <div class="pagination__links">
+    {% if cur_page > 1 %}
+      {% if cur_page == 2 %}
+        {% assign prev_url = base_blog %}
+      {% else %}
+        {% assign prev_num = cur_page | minus: 1 %}
+        {% assign prev_url = base_blog | append: "page/" | append: prev_num | append: "/" %}
+      {% endif %}
+      <a class="btn btn--outline btn--sm" href="{{ prev_url | relative_url }}">&larr; {{ t.pagination_prev }}</a>
+    {% endif %}
+    {% if cur_page < total_pages %}
+      {% assign next_num = cur_page | plus: 1 %}
+      {% assign next_url = base_blog | append: "page/" | append: next_num | append: "/" %}
+      <a class="btn btn--primary btn--sm" href="{{ next_url | relative_url }}">{{ t.pagination_next }} &rarr;</a>
+    {% endif %}
+  </div>
+</nav>
+{% endif %}

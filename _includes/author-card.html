@@ -1,0 +1,16 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign author_id = include.author_id | default: page.author | default: "skimo-editorial" %}
+{% assign author = site.data.authors.authors | where: "id", author_id | first %}
+{% if author %}
+<section class="author-card" aria-label="{{ t.author_bio_heading }}">
+  <div class="author-card__monogram" aria-hidden="true">{{ author.name | slice: 0, 2 | upcase }}</div>
+  <div>
+    <h2 class="author-card__name">
+      <a href="{{ '/' | append: current_lang | append: '/blog/author/#' | append: author.id | relative_url }}">{{ author.name }}</a>
+    </h2>
+    <p class="author-card__role">{{ author.role[current_lang] | default: author.role.en }}</p>
+    <p class="author-card__bio">{{ author.bio[current_lang] | default: author.bio.en }}</p>
+  </div>
+</section>
+{% endif %}

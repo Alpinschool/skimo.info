@@ -1,20 +1,79 @@
-{% assign t = site.data.ui[page.lang] %}
-{% assign home_url = site.data.translations.home[page.lang] %}
-<header class="site-header{% unless page.overlay_header %} is-solid{% endunless %}" data-header>
-  <div class="header-inner">
-    <a class="wordmark" href="{{ home_url | relative_url }}">
-      <img src="{{ '/assets/images/logo-color-256.png' | relative_url }}" width="64" height="64" alt="KAVEHRS">
-      <span>{{ t.wordmark }}</span>
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign nav = site.data.navigation[current_lang] %}
+{% assign home_url = "/" | append: current_lang | append: "/" %}
+{% if page.layout == "landing" %}{% assign home_url = "/" %}{% endif %}
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand-link" href="{{ home_url | relative_url }}">
+      <img class="brand-logo" src="{{ '/assets/images/logo-color-128.png' | relative_url }}" width="34" height="34" alt="SKIMO">
+      <span class="brand-wordmark">SKIMO</span>
     </a>
-    <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="site-nav">
-      <span class="visually-hidden">{{ t.open_menu }}</span>
-      <span aria-hidden="true">☰</span>
-    </button>
-    <div class="nav-panel" id="site-nav" data-nav-panel>
-      <nav aria-label="{{ t.primary_nav }}">
-        {% include navigation.html %}
-      </nav>
+
+    {% if nav %}
+      {% include navigation.html %}
+    {% endif %}
+
+    <div class="header-tools">
+      {% if page.layout != "landing" %}
+      <a class="icon-btn" href="{{ '/' | append: current_lang | append: '/search/' | relative_url }}" aria-label="{{ t.search }}">
+        <span aria-hidden="true">&#128269;</span>
+        <span class="search-label">{{ t.search }}</span>
+      </a>
+      {% endif %}
+
       {% include language-switcher.html %}
+
+      <button type="button" class="icon-btn" data-theme-toggle aria-pressed="false" aria-label="{{ t.theme_toggle }}" title="{{ t.theme_toggle }}">
+        <span aria-hidden="true">&#9680;</span>
+        <span class="theme-label">{{ t.theme_dark }}</span>
+      </button>
+
+      {% if nav %}
+      <button type="button" class="icon-btn nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="{{ t.open_menu }}">
+        <span>{{ t.menu }}</span>
+      </button>
+      {% endif %}
     </div>
   </div>
+
+  {% if nav and nav.secondary %}
+  <div class="secondary-strip">
+    <div class="wrap">
+      <nav aria-label="{{ t.secondary_nav }}">
+        <ul class="secondary-strip__list">
+          {% for item in nav.secondary %}
+          <li>
+            <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.section %} aria-current="page"{% endif %}>{{ item.title }}</a>
+          </li>
+          {% endfor %}
+        </ul>
+      </nav>
+    </div>
+  </div>
+  {% endif %}
+
+  {% if nav %}
+  <div id="mobile-nav-drawer" class="mobile-drawer" data-nav-drawer>
+    <div class="wrap">
+      <div class="mobile-drawer__group">
+        <p class="mobile-drawer__label">{{ t.primary_nav }}</p>
+        <ul>
+          {% for item in nav.primary %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="mobile-drawer__group">
+        <p class="mobile-drawer__label">{{ t.secondary_nav }}</p>
+        <ul>
+          {% for item in nav.secondary %}
+          <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </div>
+  {% endif %}
 </header>

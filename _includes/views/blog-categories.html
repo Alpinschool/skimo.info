@@ -1,0 +1,37 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign categories = site.data.categories[current_lang] %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+
+<nav class="blog-subnav" style="margin-bottom: 2rem;" aria-label="{{ t.blog_title }}">
+  <a href="{{ base_blog | relative_url }}">{{ t.all_articles }}</a>
+  <a href="{{ base_blog | append: 'category/' | relative_url }}" aria-current="page">{{ t.categories }}</a>
+  <a href="{{ base_blog | append: 'tag/' | relative_url }}">{{ t.tags }}</a>
+  <a href="{{ base_blog | append: 'author/' | relative_url }}">{{ t.authors }}</a>
+  <a href="{{ base_blog | append: 'archive/' | relative_url }}">{{ t.archives }}</a>
+</nav>
+
+<ul class="tag-list" style="margin-bottom: 2rem;">
+  {% for cat in categories %}
+    {% assign cat_posts = lang_posts | where: "category_slug", cat.slug %}
+    <li><a class="tag-pill" href="#{{ cat.slug }}">{{ cat.name }} ({{ cat_posts.size }})</a></li>
+  {% endfor %}
+</ul>
+
+{% for cat in categories %}
+  {% assign cat_posts = lang_posts | where: "category_slug", cat.slug %}
+  <section id="{{ cat.slug }}" style="margin-bottom: 2.75rem;">
+    <h2>{{ cat.name }}</h2>
+    <p>{{ cat.description }}</p>
+    {% if cat_posts.size > 0 %}
+      <div class="grid grid--3">
+        {% for post in cat_posts %}
+          {% include article-card.html post=post %}
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="callout">{{ t.no_articles }}</p>
+    {% endif %}
+  </section>
+{% endfor %}

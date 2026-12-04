@@ -1,0 +1,7 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+<form class="search-box" role="search" action="{{ '/' | append: current_lang | append: '/search/' | relative_url }}" method="get">
+  <label class="sr-only" for="quick-search-input">{{ t.search }}</label>
+  <input id="quick-search-input" type="search" name="q" placeholder="{{ t.search_placeholder | escape }}">
+  <button type="submit" class="btn btn--primary">{{ t.search_button }}</button>
+</form>

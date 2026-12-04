@@ -1,0 +1,16 @@
+---
+lang: en
+translation_id: gloss-slab-avalanche
+title: Slab Avalanche
+term_en: Slab avalanche
+term_de: Schneebrettlawine
+term_fr: Avalanche de plaque
+definition: An avalanche in which a cohesive layer (slab) of snow breaks away as a unified block along a buried weak layer and slides downslope, typically on slopes of 30° or steeper.
+usage_notes: Dry slab avalanches account for the vast majority of fatal backcountry skiing and ski mountaineering accidents.
+related_terms:
+  - surface-hoar
+  - avalanche-transceiver
+  - cornice
+---
+
+Read our [Introduction to Avalanche Safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}) and [Snowpack Metamorphism]({{ '/en/research/snowpack-metamorphism-weak-layers/' | relative_url }}) for deeper physical context.

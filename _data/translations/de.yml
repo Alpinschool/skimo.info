@@ -1,0 +1,167 @@
+site_tagline: Internationale Wissens-, Bildungs- und Forschungsplattform für Skibergsteigen
+site_footer_desc: Unabhängige internationale Fachplattform für Ausbildung, Bergsicherheit, Ausrüstungsgrundlagen, Gebirgsziele, Routen und Forschung im Skibergsteigen.
+skip_to_content: Zum Hauptinhalt springen
+home: Startseite
+menu: Menü
+more_sections: Mehr
+open_menu: Navigationsmenü öffnen
+close_menu: Navigationsmenü schließen
+primary_nav: Hauptnavigation
+secondary_nav: Weitere Bereiche
+breadcrumb: Navigationspfad
+language: Sprache
+switch_language: Sprache wechseln
+languages_available: Auch verfügbar auf
+theme_toggle: Farbschema umschalten
+theme_light: Hell
+theme_dark: Dunkel
+search: Suche
+search_placeholder: Artikel, Ratgeber, Ausrüstung, Ziele, Routen, Glossar durchsuchen...
+search_scope_lang: Nur Deutsch
+search_scope_all: Alle Sprachen (EN / DE / FR)
+search_button: Suchen
+search_no_results: Keine passenden Einträge gefunden. Versuchen Sie allgemeinere Begriffe aus dem Skibergsteigen.
+search_results_count: Ergebnisse
+search_loading: Suchindex wird geladen...
+
+# Blog & editorial metadata
+blog_title: SKIMO Journal
+blog_subtitle: Unabhängige deutschsprachige Fachbeiträge, Grundlagenartikel, Sicherheitsanalysen und Berichte aus dem Skibergsteigen.
+featured_article: Schwerpunktthema
+editor_picks: Redaktionsempfehlungen
+latest_articles: Aktuelle Beiträge
+all_articles: Alle Beiträge
+categories: Kategorien
+all_categories: Alle Kategorien
+tags: Schlagwörter
+authors: Autorinnen & Autoren
+archives: Archiv
+feed_subscribe: Atom-Feed (DE)
+read_article: Beitrag lesen
+read_guide: Leitfaden lesen
+view_profile: Profil ansehen
+min_read: Min. Lesezeit
+published_on: Veröffentlicht
+updated_on: Aktualisiert
+written_by: Redaktion / Autor
+reviewed_by: Fachprüfung
+category_label: Kategorie
+tags_label: Schlagwörter
+toc_heading: Inhaltsverzeichnis
+key_takeaway: Kurzantwort & Zusammenfassung
+references_heading: Quellen & Literatur
+related_heading: Weiterführende Inhalte
+author_bio_heading: Über den Beitragenden
+previous_article: Vorheriger Beitrag
+next_article: Nächster Beitrag
+share_heading: Teilen & Drucken
+copy_link: Link kopieren
+link_copied: Link kopiert
+print_page: Artikel drucken
+pagination_label: Seitennavigation
+pagination_prev: Neuere Beiträge
+pagination_next: Ältere Beiträge
+pagination_page: Seite
+pagination_of: von
+no_articles: In diesem Bereich wurden noch keine Beiträge veröffentlicht.
+editorial_sample_notice: Redaktioneller Referenzartikel — eigenständige deutschsprachige Ausgabe.
+
+# Safety & integrity notices
+safety_disclaimer_title: Hinweis zur Bergsicherheit
+safety_disclaimer_body: Skibergsteigen ist mit alpinen Gefahren durch Lawinen, Gletscher, Gelände und Wetter verbunden. Online-Artikel ersetzen weder eine qualifizierte Ausbildung noch das Üben der Kameradenrettung oder aktuelle amtliche Lawinenlageberichte.
+route_disclaimer_title: Historische Routenreferenz — kein Zustandsbericht
+route_disclaimer_body: Routenprofile dokumentieren allgemeinen geografischen und historischen Kontext. Sie sind keine aktuellen Schnee-, Gletscher- oder Lawinenlageberichte. Verlassen Sie sich bei der Navigation niemals allein auf statische Beschreibungen oder ungeprüfte Tracks.
+ismf_disclaimer: SKIMO ist eine unabhängige Publikation und steht in keiner offiziellen Verbindung zur International Ski Mountaineering Federation (ISMF) oder einem nationalen Verband.
+no_gpx: Keine verifizierte GPX-Datei hinterlegt
+gpx_download: Verifizierte GPX-Datei herunterladen
+
+# Collection labels
+section_discover: Skibergsteigen entdecken
+section_learn: Lernzentrum
+section_equipment: Ausrüstung
+section_safety: Bergsicherheit
+section_destinations: Ziele & Gebirge
+section_routes: Routendatenbank
+section_training: Training & Leistung
+section_research: Wissenschaft & Forschung
+section_competitions: Wettkämpfe
+section_travel: Reisen & Expeditionen
+section_media: Medien
+section_glossary: Fachglossar
+section_blog: Journal / Blog
+
+# Filters & directory UI
+filter_all: Alle
+filter_country: Land / Region
+filter_difficulty: Charakter / Schwierigkeit
+filter_season: Saison
+filter_category: Kategorie
+filter_search: Einträge filtern...
+reset_filters: Filter zurücksetzen
+at_a_glance: Kurzüberblick
+photo_by: Foto
+photo_license: Lizenz
+enlarge_photo: Fotografie vergrößern
+close_dialog: Schließen
+
+# Glossary
+glossary_en: Englisch (English)
+glossary_de: Deutsch
+glossary_fr: Französisch (Français)
+glossary_pronunciation: Verwendung & Hinweise
+glossary_related_terms: Verwandte Begriffe
+glossary_related_articles: Weiterführende Beiträge
+
+# Route metadata labels
+route_country: Land
+route_range: Gebirgsgruppe
+route_start: Ausgangspunkt
+route_elevation: Gipfel / Höchster Punkt
+route_vertical: Höhenmeter
+route_distance: Distanz
+route_difficulty: Schwierigkeit
+route_grade: Technischer Grad
+route_aspect: Hauptexposition
+route_season: Übliche Saison
+route_equipment: Erforderliche Ausrüstung
+route_navigation: Orientierungshinweise
+route_safety: Sicherheitshinweise
+route_sources: Quellen
+route_gpx: GPX-Anhang
+
+# Contact & newsletter
+contact_heading: Kontakt zu SKIMO
+contact_email_label: Redaktions-E-Mail
+contact_form_unconfigured: Diese statische Website speichert oder übermittelt keine Formulareingaben, solange kein externer Dienst in _config.yml eingerichtet ist. Für redaktionelle Anfragen nutzen Sie bitte direkt die oben genannte E-Mail-Adresse.
+newsletter_heading: Redaktions-Newsletter
+newsletter_intro: Für datenschutzkonforme Newsletter-Anmeldungen mit Double-Opt-in kann in _config.yml ein externer Endpunkt (z. B. Buttondown, MailerLite oder Listmonk) eingebunden werden.
+newsletter_email_label: E-Mail-Adresse
+newsletter_consent: Ich stimme dem Erhalt redaktioneller Hinweise gemäß Datenschutzerklärung zu.
+newsletter_button: Anmelden
+newsletter_unconfigured: Der Newsletter-Versand ist derzeit nicht verbunden. Es wurden keine Daten gespeichert oder übertragen.
+form_name: Vollständiger Name
+form_email: E-Mail-Adresse
+form_subject: Betreff
+form_message: Nachricht
+form_privacy_consent: Ich habe die Datenschutzerklärung gelesen und verstanden, wie meine Anfrage verarbeitet wird.
+form_send: Nachricht senden
+form_error_required: Bitte füllen Sie alle Pflichtfelder vollständig und korrekt aus.
+
+# Months (1-12)
+months:
+  - Januar
+  - Februar
+  - März
+  - April
+  - Mai
+  - Juni
+  - Juli
+  - August
+  - September
+  - Oktober
+  - November
+  - Dezember
+
+# 404
+not_found_title: Seite nicht gefunden
+not_found_body: Die aufgerufene Adresse existiert nicht auf skimo.info. Wählen Sie unten eine Sprachversion oder nutzen Sie die Suche.

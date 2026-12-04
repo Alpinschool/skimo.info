@@ -1,0 +1,18 @@
+- slug: fundamentals
+  name: Fundamentals
+  description: Core concepts, definitions, disciplines, and entry pathways into ski mountaineering.
+- slug: safety
+  name: Mountain Safety
+  description: Avalanche awareness, snowpack assessment, glacier travel, and alpine risk management.
+- slug: equipment
+  name: Equipment & Gear
+  description: Technical principles for touring skis, bindings, boots, skins, and rescue gear.
+- slug: destinations
+  name: Destinations & Routes
+  description: Mountain ranges, regional geography, seasonal windows, and access logistics.
+- slug: competitions
+  name: Competitions
+  description: ISMF race formats, rules, endurance racing, and Olympic ski mountaineering developments.
+- slug: training-science
+  name: Training & Science
+  description: Endurance physiology, biomechanics, snow science, and mountain meteorology.

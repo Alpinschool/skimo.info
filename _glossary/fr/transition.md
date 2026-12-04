@@ -1,0 +1,16 @@
+---
+lang: fr
+translation_id: gloss-transition
+title: Transition (Dépeautage / Repeautage)
+term_en: Transition
+term_de: Wechsel (Ab- / Auffellen)
+term_fr: Transition (Dépeautage / Repeautage)
+definition: "Séquence de manipulation permettant de passer de la montée en peaux au portage ou à la descente à skis : retrait ou pose des peaux, verrouillage des chaussures et fixations, et ajustement vestimentaire."
+usage_notes: En compétition, la transition s'effectue dans des zones dédiées en moins de 15 à 25 secondes ; en haute montagne, la priorité reste la fiabilité et la protection contre le froid.
+related_terms:
+  - peaux-de-phoque
+  - fixation-a-inserts
+  - portage
+---
+
+Une routine de transition maîtrisée évite de perdre une peau dans le vent et limite le refroidissement au sommet.

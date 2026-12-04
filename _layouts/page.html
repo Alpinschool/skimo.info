@@ -1,38 +1,24 @@
 ---
 layout: default
 ---
-{% assign t = site.data.ui[page.lang] %}
-{% if page.hero_image %}
-  {% assign hero_matches = site.data.images | where: "id", page.hero_image %}
-  {% assign hero = hero_matches[0] %}
-  {% if page.lang == "de" %}
-    {% assign hero_caption = hero.caption_de %}
-  {% else %}
-    {% assign hero_caption = hero.caption_en %}
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+
+<header class="page-header">
+  <div class="wrap">
+    {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+    <h1>{{ page.title }}</h1>
+    {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+    {% include translation-bar.html %}
+  </div>
+</header>
+
+<div class="wrap section">
+  {% if page.show_safety_notice %}
+  <div class="callout callout--safety">
+    <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+    <p>{{ t.safety_disclaimer_body }}</p>
+  </div>
   {% endif %}
-  <section class="page-hero">
-    <div class="page-hero__media">
-      {% assign hero_id = page.hero_image %}
-      {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="100vw" %}
-    </div>
-    <div class="page-hero__shade" aria-hidden="true"></div>
-    <div class="wrap page-hero__content">
-      <h1>{{ page.title }}</h1>
-      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
-    </div>
-    <p class="hero__credit">{{ hero_caption }} {{ t.photo_by }} {{ hero.photographer }}, <a href="{{ hero.license_url }}">{{ hero.license }}</a>.</p>
-  </section>
-{% else %}
-  <section class="page-hero page-hero--plain">
-    <div class="wrap page-hero__content">
-      <h1>{{ page.title }}</h1>
-      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
-    </div>
-  </section>
-{% endif %}
-{% include breadcrumbs.html %}
-<div class="wrap page-body">
-  <article class="prose{% if page.wide %} prose--wide{% endif %}">
-    {{ content }}
-  </article>
+  {{ content }}
 </div>

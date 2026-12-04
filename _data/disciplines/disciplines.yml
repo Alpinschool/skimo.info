@@ -1,0 +1,87 @@
+- id: alpine-skimo
+  category: backcountry
+  name:
+    en: Classic Ski Mountaineering
+    de: Klassisches Skibergsteigen
+    fr: Ski-alpinisme classique
+  summary:
+    en: Self-propelled winter and spring ascents of glaciated or technical peaks combining skiing with crampons, ice axe, rope work, and alpine route-finding.
+    de: Eigenständige Winter- und Frühjahrsbesteigungen vergletscherter oder technischer Gipfel, die Skifahren mit Steigeisen, Pickel, Seiltechnik und alpiner Routenwahl verbinden.
+    fr: Ascensions hivernales et printanières en autonomie de sommets glaciaires ou techniques, combinant ski, crampons, piolet, encordement et lecture du terrain alpin.
+
+- id: ski-touring
+  category: backcountry
+  name:
+    en: Ski Touring (Randonnée)
+    de: Skitourengehen
+    fr: Ski de randonnée
+  summary:
+    en: Backcountry travel on climbing skins across non-glaciated or moderate alpine terrain with an emphasis on efficient uphill travel and rewarding descents.
+    de: Skitouren mit Steigfellen in unvergletschertem oder gemäßigtem alpinem Gelände mit Schwerpunkt auf effizientem Aufstieg und Abfahrt.
+    fr: Parcours en montagne avec peaux de phoque sur terrain non glaciaire ou modéré, axé sur la progression en montée et le plaisir de la descente.
+
+- id: steep-skiing
+  category: backcountry
+  name:
+    en: Steep & Technical Ski Mountaineering
+    de: Steilwandskifahren
+    fr: Ski de pente raide
+  summary:
+    en: Descents of sustained slopes, couloirs, and exposed faces requiring rappels, snow-anchor skills, precise jump turns, and strict snowpack timing.
+    de: Befahrungen anhaltend steiler Hänge, Rinnen und exponierter Flanken, die Abseilen, Verankerungen, präzise Umsprungtechnik und exaktes Schneedecken-Timing verlangen.
+    fr: Descente de pentes soutenues, couloirs et faces exposées exigeant rappels, maîtrise des ancrages, virages sautés précis et choix rigoureux des conditions de neige.
+
+- id: freeride-touring
+  category: backcountry
+  name:
+    en: Freeride Touring (Freetouring)
+    de: Freeride-Touring (Freetouring)
+    fr: Ski de randonnée freeride (Freetouring)
+  summary:
+    en: Descent-oriented backcountry skiing using wider skis and stiffer boots to access powder slopes beyond lift-served boundaries via moderate skin tracks.
+    de: Abfahrtsorientiertes Tourengehen mit breiteren Ski und steiferen Schuhen, um unverspurte Hänge abseits der Liftanlagen über kürzere bis mittlere Aufstiege zu erreichen.
+    fr: Pratique orientée descente avec des skis plus larges et des chaussures rigides pour rejoindre des pentes vierges hors des domaines équipés après des montées modérées.
+
+- id: sprint
+  category: competition
+  name:
+    en: Sprint (Competition)
+    de: Sprint (Wettkampf)
+    fr: Sprint (Compétition)
+  summary:
+    en: Short, high-intensity knockout format (~3 minutes) combining skinning, diamonds/kick turns, a bootpack section, rapid transitions, and a technical slalom descent. Olympic debut format at Milano Cortina 2026.
+    de: Kurzes, hochintensives K.-o.-Format (ca. 3 Minuten) mit Fellaufstieg, Spitzkehren, Tragepassage, blitzschnellen Wechseln und technischer Slalomabfahrt. Olympische Premiere bei Milano Cortina 2026.
+    fr: Format court à élimination directe (environ 3 minutes) combinant montée en peaux, conversions, portage, transitions rapides et descente slalom. Discipline olympique à Milan-Cortina 2026.
+
+- id: vertical
+  category: competition
+  name:
+    en: Vertical Race
+    de: Vertical Race
+    fr: Vertical Race (Course verticale)
+  summary:
+    en: Pure uphill mass-start race on skins with a single continuous climb (typically 500–700 m vertical gain) and no timed descent or skin-removal transition.
+    de: Reines Aufstiegsrennen im Massenstart auf Fellen mit durchgehendem Anstieg (typisch 500–700 Höhenmeter) ohne gezeitete Abfahrt oder Fellabziehen.
+    fr: Course exclusivement en montée avec départ en masse sur peaux (généralement 500 à 700 m de dénivelé positif), sans descente chronométrée ni transition.
+
+- id: individual
+  category: competition
+  name:
+    en: Individual Race
+    de: Individual-Rennen
+    fr: Course Individuelle
+  summary:
+    en: Traditional endurance ski mountaineering race featuring multiple ascents, bootpacks, ridge traverses, and off-piste descents across natural alpine terrain.
+    de: Traditionelles Ausdauerrennen im Skibergsteigen mit mehreren Anstiegen, Tragepassagen, Gratüberquerungen und Abfahrten im freien alpinen Gelände.
+    fr: Course d'endurance traditionnelle enchaînant plusieurs montées, portages, traversées d'arêtes et descentes en terrain alpin naturel.
+
+- id: mixed-relay
+  category: competition
+  name:
+    en: Relay & Mixed Relay
+    de: Staffel & Mixed-Staffel
+    fr: Relais & Relais mixte
+  summary:
+    en: Team format in which athletes complete alternating short loops featuring climbs, bootpacks, transitions, and descents. Mixed Relay (one woman, one man) is part of the Milano Cortina 2026 Olympic program.
+    de: Teamformat, bei dem Athletinnen und Athleten abwechselnd kurze Runden mit Anstiegen, Tragepassagen, Wechseln und Abfahrten absolvieren. Die Mixed-Staffel ist Teil des olympischen Programms 2026.
+    fr: Format par équipe où les athlètes enchaînent des boucles courtes avec montées, portages, transitions et descentes. Le relais mixte (une femme, un homme) figure au programme olympique 2026.

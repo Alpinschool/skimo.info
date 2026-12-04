@@ -1,0 +1,6 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+<nav class="toc-box" data-toc-wrapper aria-label="{{ t.toc_heading }}" hidden>
+  <p class="toc-box__title">{{ t.toc_heading }}</p>
+  <ul class="toc-list" data-toc-list></ul>
+</nav>

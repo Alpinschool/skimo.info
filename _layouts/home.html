@@ -1,135 +1,94 @@
 ---
 layout: default
 ---
-{% assign home = site.data.home[page.lang] %}
-{% assign t = site.data.ui[page.lang] %}
-{% assign hero_matches = site.data.images | where: "id", home.hero_image %}
-{% assign hero = hero_matches[0] %}
-{% if page.lang == "de" %}
-  {% assign hero_caption = hero.caption_de %}
-{% else %}
-  {% assign hero_caption = hero.caption_en %}
-{% endif %}
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_posts = site.posts | where: "lang", current_lang %}
+{% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% assign lang_guides = site.guides | where: "lang", current_lang | sort: "order" %}
+{% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
 
-<section class="hero hero--3d" aria-label="{{ home.hero_title }}" data-hero-3d>
-  <div class="hero__media" data-hero-media>
-    {% assign hero_id = home.hero_image %}
-    {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="100vw" %}
-  </div>
-  <canvas class="hero__snow" data-hero-snow aria-hidden="true"></canvas>
-  <div class="hero__shade" aria-hidden="true"></div>
-  <div class="hero__content">
-    <p class="eyebrow">{{ home.eyebrow }}</p>
-    <h1 class="hero__title">{{ home.hero_title }}</h1>
-    <p class="hero__text">{{ home.hero_text }}</p>
-    <div class="hero__actions">
-      <a class="button" href="{{ home.hero_primary_url | relative_url }}">{{ home.hero_primary }}</a>
-      <a class="button button--ghost" href="{{ home.hero_secondary_url | relative_url }}">{{ home.hero_secondary }}</a>
+<section class="home-hero">
+  <div class="wrap home-hero__grid">
+    <div>
+      <p class="eyebrow">{{ page.eyebrow }}</p>
+      <h1>{{ page.hero_title }}</h1>
+      <p class="lede">{{ page.hero_lede }}</p>
+      <div class="home-hero__actions">
+        <a class="btn btn--accent" href="{{ '/' | append: current_lang | append: '/discover/' | relative_url }}">{{ page.cta_primary }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary }}</a>
+        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.blog_title }}</a>
+      </div>
     </div>
-  </div>
-  <p class="hero__credit">
-    {{ hero_caption }}
-    {{ t.photo_by }} {{ hero.photographer }},
-    <a href="{{ hero.license_url }}">{{ hero.license }}</a>.
-  </p>
-</section>
-
-<section class="section section--paper">
-  <div class="wrap prose">
-    {{ content }}
+    {% if hero_img %}
+    <figure class="home-hero__figure">
+      {% include picture.html id=page.hero_image loading="eager" fetchpriority="high" sizes="(min-width: 900px) 42vw, 100vw" %}
+      <figcaption>
+        {% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}
+        &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
+      </figcaption>
+    </figure>
+    {% endif %}
   </div>
 </section>
 
-<section class="section section--white" id="destinations">
+<div class="wrap section">
+  {% include search.html %}
+  {{ content }}
+</div>
+
+<section class="section section--alt">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">{{ home.destinations_kicker }}</p>
-      <h2>{{ home.destinations_title }}</h2>
-      <p class="lede">{{ home.destinations_intro }}</p>
-    </div>
-    <ol class="dest-list">
-      {% assign featured = site.destinations | where: "lang", page.lang | where: "featured", true | sort: "order" %}
-      {% for destination in featured %}
-        {% include destination-card.html destination=destination index=forloop.index0 lang=page.lang %}
+    <p class="eyebrow">{{ t.blog_title }}</p>
+    <h2>{{ t.latest_articles }}</h2>
+    <div class="grid grid--3">
+      {% for post in lang_posts limit: 3 %}
+        {% include article-card.html post=post %}
       {% endfor %}
-    </ol>
+    </div>
+    <p style="margin-top: 1.5rem;">
+      <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.all_articles }} &rarr;</a>
+    </p>
   </div>
 </section>
 
-<section class="section section--paper" id="experiences">
+<section class="section">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">{{ home.experiences_kicker }}</p>
-      <h2>{{ home.experiences_title }}</h2>
-    </div>
-    <ul class="rule-list">
-      {% for item in home.experiences %}
-        <li>
-          <a href="{{ item.url | relative_url }}">
-            <h3>{{ item.title }}</h3>
-            <p>{{ item.text }}</p>
-            <span>{{ t.read_more }}</span>
+    <p class="eyebrow">{{ t.section_destinations }}</p>
+    <h2>{{ page.destinations_heading | default: t.section_destinations }}</h2>
+    <div class="grid grid--4">
+      {% for dest in lang_dests limit: 4 %}
+      <article class="card">
+        {% if dest.card_image %}
+          <a class="card__media" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+            {% include picture.html id=dest.card_image sizes="(min-width: 960px) 25vw, 50vw" %}
           </a>
-        </li>
-      {% endfor %}
-    </ul>
-  </div>
-</section>
-
-<section class="section section--white">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">{{ home.why_kicker }}</p>
-      <h2>{{ home.why_title }}</h2>
-    </div>
-    <div class="reason-grid">
-      {% for reason in home.reasons %}
-        <article>
-          <h3>{{ reason.title }}</h3>
-          <p>{{ reason.text }}</p>
-        </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
-
-<section class="section section--alpine section--theater" id="photographs">
-  <div class="wrap-wide">
-    <div class="section-head wrap" style="width:auto;margin-inline:0;">
-      <p class="eyebrow eyebrow--on-alpine">{{ home.gallery_kicker }}</p>
-      <h2>{{ home.gallery_title }}</h2>
-      <p class="lede lede--on-alpine">{{ home.gallery_3d_intro }}</p>
-    </div>
-    {% assign shots = home.gallery %}
-    {% include gallery-3d.html shots=shots %}
-    <p class="gallery-note gallery-note--on-alpine">{{ home.gallery_note }} <a href="{{ site.data.translations['photo-credits'][page.lang] | relative_url }}">{{ t.credits }}</a></p>
-  </div>
-</section>
-
-<section class="section section--white">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">{{ home.travel_kicker }}</p>
-      <h2>{{ home.travel_title }}</h2>
-    </div>
-    <div class="travel-grid">
-      {% for point in home.travel_points %}
-        <article>
-          <a href="{{ point.url | relative_url }}">
-            <h3>{{ point.title }}</h3>
-            <p>{{ point.text }}</p>
+        {% else %}
+          <a class="card__media card__media--topo" href="{{ dest.url | relative_url }}" tabindex="-1" aria-hidden="true">
+            <span class="card__media-tag">{{ dest.country }}</span>
+            <span class="card__media-title">{{ dest.title }}</span>
           </a>
-        </article>
+        {% endif %}
+        <div class="card__body">
+          <div class="card__meta"><span>{{ dest.range }}</span></div>
+          <h3 class="card__title"><a href="{{ dest.url | relative_url }}">{{ dest.title }}</a></h3>
+          <p class="card__excerpt">{{ dest.summary | truncate: 115 }}</p>
+          <div class="card__footer"><a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
+        </div>
+      </article>
       {% endfor %}
     </div>
-    <p><a class="button button--ink" href="{{ home.travel_url | relative_url }}">{{ home.travel_link }}</a></p>
+    <p style="margin-top: 1.5rem;">
+      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} &rarr;</a>
+    </p>
   </div>
 </section>
 
-<section class="cta-band">
+<section class="section section--alt">
   <div class="wrap">
-    <h2>{{ home.final_title }}</h2>
-    <p>{{ home.final_text }}</p>
-    <a class="button" href="{{ home.final_url | relative_url }}">{{ home.final_button }}</a>
+    <div class="callout callout--safety">
+      <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+      <p>{{ t.safety_disclaimer_body }}</p>
+    </div>
   </div>
 </section>

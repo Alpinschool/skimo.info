@@ -1,13 +1,39 @@
-{% assign t = site.data.ui[page.lang] %}
-{% assign urls = site.data.translations[page.ref] %}
-<nav class="lang-switch" aria-label="{{ t.language }}">
-  {% if urls %}
-    <a href="{{ urls.en | relative_url }}" hreflang="en" lang="en"{% if page.lang == "en" %} aria-current="true"{% endif %}>EN</a>
-    <span aria-hidden="true">/</span>
-    <a href="{{ urls.de | relative_url }}" hreflang="de" lang="de"{% if page.lang == "de" %} aria-current="true"{% endif %}>DE</a>
-  {% else %}
-    <a href="{{ '/' | relative_url }}" hreflang="en" lang="en">EN</a>
-    <span aria-hidden="true">/</span>
-    <a href="{{ '/de/' | relative_url }}" hreflang="de" lang="de">DE</a>
-  {% endif %}
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign matched_pages = nil %}
+{% assign matched_docs = nil %}
+{% if page.translation_id %}
+  {% assign matched_pages = site.pages | where: "translation_id", page.translation_id %}
+  {% assign matched_docs = site.documents | where: "translation_id", page.translation_id %}
+{% endif %}
+
+{% assign valid_sections = "discover,learn,safety,equipment,destinations,routes,training,research,competitions,travel,media,glossary,blog,search,about,editorial-policy,privacy,terms,contact,photo-credits,events" | split: "," %}
+
+<nav class="lang-switcher" aria-label="{{ t.switch_language }}">
+  {% for lang_item in site.data.site.languages %}
+    {% assign code = lang_item.code %}
+    {% if page.layout != "landing" and code == current_lang %}
+      <span class="is-active" aria-current="true" lang="{{ code }}">{{ lang_item.short }}</span>
+    {% else %}
+      {% assign target_url = nil %}
+      {% if matched_pages %}
+        {% for p in matched_pages %}
+          {% if p.lang == code %}{% assign target_url = p.url %}{% endif %}
+        {% endfor %}
+      {% endif %}
+      {% if target_url == nil and matched_docs %}
+        {% for d in matched_docs %}
+          {% if d.lang == code %}{% assign target_url = d.url %}{% endif %}
+        {% endfor %}
+      {% endif %}
+      {% if target_url == nil %}
+        {% if page.section and valid_sections contains page.section %}
+          {% assign target_url = "/" | append: code | append: "/" | append: page.section | append: "/" %}
+        {% else %}
+          {% assign target_url = lang_item.home_url %}
+        {% endif %}
+      {% endif %}
+      <a href="{{ target_url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}" title="{{ lang_item.label }}">{{ lang_item.short }}</a>
+    {% endif %}
+  {% endfor %}
 </nav>

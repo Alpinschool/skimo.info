@@ -1,0 +1,46 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+{% assign items = site.equipment | where: "lang", current_lang | sort: "order" %}
+
+<div data-filter-root>
+  <div class="filter-bar">
+    <div class="filter-field">
+      <label for="eq-cat">{{ t.filter_category }}</label>
+      <select id="eq-cat" data-filter-key="cat">
+        <option value="all">{{ t.filter_all }}</option>
+        {% assign seen_eq = "" | split: "," %}
+        {% for item in items %}
+          {% if item.equipment_group %}
+            {% unless seen_eq contains item.equipment_group %}
+              {% assign seen_eq = seen_eq | push: item.equipment_group %}
+              <option value="{{ item.equipment_group | downcase }}">{{ item.equipment_category }}</option>
+            {% endunless %}
+          {% endif %}
+        {% endfor %}
+      </select>
+    </div>
+    <div class="filter-field">
+      <label for="eq-search">{{ t.search }}</label>
+      <input id="eq-search" type="search" data-filter-text placeholder="{{ t.filter_search }}">
+    </div>
+    <button type="button" class="btn btn--outline btn--sm" data-filter-reset>{{ t.reset_filters }}</button>
+  </div>
+
+  <div class="grid grid--3">
+    {% for item in items %}
+    <article class="card" data-filter-item
+      data-cat="{{ item.equipment_group | downcase | escape }}"
+      data-search="{{ item.title | escape }} {{ item.equipment_category | escape }} {{ item.summary | escape }}">
+      <div class="card__body">
+        <div class="card__meta"><span class="badge">{{ item.equipment_category }}</span></div>
+        <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
+        <p class="card__excerpt">{{ item.summary }}</p>
+        <div class="card__footer">
+          <a href="{{ item.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+  <p class="callout" data-filter-empty hidden>{{ t.search_no_results }}</p>
+</div>

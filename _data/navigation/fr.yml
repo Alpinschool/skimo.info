@@ -1,0 +1,106 @@
+primary:
+  - title: Découvrir
+    url: /fr/discover/
+    section: discover
+  - title: Apprendre
+    url: /fr/learn/
+    section: learn
+  - title: Sécurité
+    url: /fr/safety/
+    section: safety
+  - title: Équipement
+    url: /fr/equipment/
+    section: equipment
+  - title: Destinations
+    url: /fr/destinations/
+    section: destinations
+  - title: Itinéraires
+    url: /fr/routes/
+    section: routes
+  - title: Blog
+    url: /fr/blog/
+    section: blog
+
+secondary:
+  - title: Entraînement
+    url: /fr/training/
+    section: training
+  - title: Science & Recherche
+    url: /fr/research/
+    section: research
+  - title: Compétitions
+    url: /fr/competitions/
+    section: competitions
+  - title: Voyages & Expéditions
+    url: /fr/travel/
+    section: travel
+  - title: Médias
+    url: /fr/media/
+    section: media
+  - title: Glossaire
+    url: /fr/glossary/
+    section: glossary
+
+footer:
+  knowledge:
+    heading: Savoirs
+    links:
+      - title: Découvrir le ski-alpinisme
+        url: /fr/discover/
+      - title: Centre d'apprentissage
+        url: /fr/learn/
+      - title: Sécurité en montagne
+        url: /fr/safety/
+      - title: Référence équipement
+        url: /fr/equipment/
+      - title: Entraînement & Performance
+        url: /fr/training/
+      - title: Science & Recherche
+        url: /fr/research/
+  explore:
+    heading: Explorer
+    links:
+      - title: Destinations
+        url: /fr/destinations/
+      - title: Base d'itinéraires
+        url: /fr/routes/
+      - title: Compétitions
+        url: /fr/competitions/
+      - title: Voyages & Expéditions
+        url: /fr/travel/
+      - title: Médias & Galeries
+        url: /fr/media/
+      - title: Glossaire technique
+        url: /fr/glossary/
+  editorial:
+    heading: Journal & Recherche
+    links:
+      - title: Blog français
+        url: /fr/blog/
+      - title: Catégories
+        url: /fr/blog/category/
+      - title: Étiquettes
+        url: /fr/blog/tag/
+      - title: Auteurs
+        url: /fr/blog/author/
+      - title: Archives
+        url: /fr/blog/archive/
+      - title: Rechercher sur SKIMO
+        url: /fr/search/
+      - title: Flux Atom (FR)
+        url: /fr/blog/feed.xml
+  governance:
+    heading: Gouvernance
+    links:
+      - title: À propos de SKIMO
+        url: /fr/about/
+      - title: Charte éditoriale
+        url: /fr/editorial-policy/
+      - title: Crédits photo & Licences
+        url: /fr/photo-credits/
+      - title: Confidentialité & Cookies
+        url: /fr/privacy/
+      - title: Conditions d'utilisation
+        url: /fr/terms/
+      - title: Contact
+        url: /fr/contact/

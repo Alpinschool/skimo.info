@@ -1,0 +1,35 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] %}
+
+<div class="gallery-grid">
+  {% for img in site.data.images %}
+    {% if current_lang == "de" %}
+      {% assign cap = img.caption_de %}
+      {% assign alt = img.alt_de %}
+      {% assign loc = img.location_de %}
+    {% elsif current_lang == "fr" %}
+      {% assign cap = img.caption_fr %}
+      {% assign alt = img.alt_fr %}
+      {% assign loc = img.location_fr %}
+    {% else %}
+      {% assign cap = img.caption_en %}
+      {% assign alt = img.alt_en %}
+      {% assign loc = img.location_en %}
+    {% endif %}
+    <figure class="editorial-figure" style="margin:0;">
+      <button type="button" class="gallery-btn"
+        data-lightbox-src="{{ img.src | relative_url }}"
+        data-lightbox-alt="{{ alt | escape }}"
+        data-lightbox-caption="{{ cap | escape }} — {{ t.photo_by }} {{ img.photographer }} ({{ img.license }})">
+        {% include picture.html id=img.id sizes="(min-width: 900px) 340px, 100vw" %}
+      </button>
+      <figcaption style="display:block;">
+        <strong>{{ cap }}</strong><br>
+        <span>{{ loc }}</span> &middot;
+        <span>{{ t.photo_by }} {{ img.photographer }}</span> &middot;
+        <a href="{{ img.license_url }}" rel="noopener">{{ img.license }}</a> &middot;
+        <a href="{{ img.source_url }}" rel="noopener">Wikimedia Commons</a>
+      </figcaption>
+    </figure>
+  {% endfor %}
+</div>

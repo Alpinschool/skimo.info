@@ -1,0 +1,114 @@
+// SKIMO Design Tokens — Alpine Editorial Palette & Typography
+
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/newsreader-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Newsreader";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/newsreader-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/newsreader-latin-italic.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Newsreader";
+  font-style: italic;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/newsreader-latin-ext-italic.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/source-sans-3-latin.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../fonts/source-sans-3-latin-ext.woff2") format("woff2");
+  unicode-range: U+0100-02AF, U+0304, U+0308, U+0329, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+:root {
+  // Core editorial palette
+  --ink: #181c20;
+  --ink-soft: #384049;
+  --muted: #55606d;
+  --surface: #ffffff;
+  --snow: #f8fafb;
+  --paper: #f1f4f7;
+  --line: #d4dce3;
+  --line-strong: #b4c1cc;
+
+  // Alpine identity
+  --alpine: #0b2535;
+  --alpine-deep: #061722;
+  --glacier: #0e5470;
+  --glacier-dark: #093b50;
+  --glacier-tint: #e8f2f6;
+  --glacier-bright: #7ec3dc;
+  --orange: #b84414;
+  --orange-deep: #91340e;
+  --orange-tint: #fdf1eb;
+  --danger: #942626;
+
+  // Typography
+  --serif: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  // Layout & rhythm
+  --max-w: 1200px;
+  --max-wide: 1360px;
+  --measure: 68ch;
+  --header-h: 4.5rem;
+  --radius: 3px;
+  --shadow-sm: 0 1px 3px rgba(6, 23, 34, 0.08);
+  --shadow-md: 0 12px 32px rgba(6, 23, 34, 0.14);
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --ink: #edf2f6;
+  --ink-soft: #c5d0da;
+  --muted: #98a7b5;
+  --surface: #131a21;
+  --snow: #0e141a;
+  --paper: #0b1015;
+  --line: #26323e;
+  --line-strong: #394959;
+  --alpine: #081822;
+  --alpine-deep: #040d14;
+  --glacier: #6ec0dc;
+  --glacier-dark: #93d3e8;
+  --glacier-tint: #152633;
+  --glacier-bright: #8fd2e8;
+  --orange: #e37746;
+  --orange-deep: #f09063;
+  --orange-tint: #281912;
+  --danger: #e26d6d;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 16px 36px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
