@@ -106,7 +106,7 @@ layout: default
       </div>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% assign refs = page.references | default: page.sources %}
       {% if refs and refs.size > 0 %}

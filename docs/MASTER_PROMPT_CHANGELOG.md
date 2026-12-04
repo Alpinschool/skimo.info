@@ -33,14 +33,22 @@ Each entry must include:
 ## 2026-12-04 — Caucasus, West, Central & South Asia Map & Destination/Route Expansion + Filter Fixes
 
 - **Change type:** Implementation status update
-- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10)
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 20)
 - **Summary:**
   - Expanded verified destination profiles from 17 to 41 per language (123 files across EN/DE/FR) and verified route profiles from 7 to 13 per language (39 files), growing interactive map coverage in `/{en,de,fr}/map-data.json` from 24 to 54 coordinate-verified markers per language (`caucasus-west-asia`: 6→20 destinations, 1→5 routes across 8 countries; `central-south-asia`: 1→11 destinations, 0→2 routes across 8 countries).
   - Promoted 4 verified candidates from `_data/discovery/backlog.yml` (`cand-sabalan-iran`, `cand-aragats-armenia`, `cand-tavan-bogd-altai`, `cand-gulmarg-pir-panjal`); 6 candidates remain in backlog.
   - Fixed country substring-matching (`Iran` matching `Iraq`) in `assets/js/map.js`, difficulty substring-matching (`intermediate` matching `intermediate-advanced`) in `assets/js/main.js`, broken Damavand DE/FR `known_routes` links, missing draft guards in `_includes/views/global-map.html`, canonical `known_routes` validation in `scripts/validate-editorial.py`, and outdated map ledes/subtitles across EN/DE/FR.
-  - Verified with `python3 scripts/validate-editorial.py` (287 content items across 9 collections, 0 errors) and `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` (396 HTML, 10 XML, 8 JSON).
+  - Verified with `python3 scripts/validate-editorial.py` (371 content items across 9 collections, 0 errors) and `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` (480 HTML, 10 XML, 8 JSON; search index 371 entries: 124 EN, 124 DE, 123 FR) on merged `main`.
 - **Reason for change:** Completed regional audit, bug fixes, and verified destination/route expansion across Caucasus, West Asia, Central Asia (including Mongolian Altai), and South Asia.
 - **Related implementation paths / commits:** `_destinations/{en,de,fr}/`, `_routes/{en,de,fr}/`, `_data/discovery/backlog.yml`, `assets/js/map.js`, `assets/js/main.js`, `_includes/views/global-map.html`, `scripts/validate-editorial.py`, `{en,de,fr}/map.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 18, 20, 23)
+- **Summary:** Expanded `_glossary/{en,de,fr}/` from 12 to 40 terms per language (+84 files covering EAWS avalanche problems, avalanche/glacier rescue, equipment/bindings/skins, SAC/Toponeige scales, and multi-day/winter-room concepts), upgraded `DefinedTerm` JSON-LD with `alternateName`, `termCode`, and structured `inDefinedTermSet` plus `DefinedTermSet` on glossary hub pages, added pure-Liquid build-time glossary autolinking (`_includes/glossary-autolink.html`) across content layouts, extended glossary layout/translations with `expert_review_status: pending_external_review` badges/callouts for 19 safety and rating-scale terms, and updated verified search index counts (281 entries: 94 EN, 94 DE, 93 FR).
+- **Reason for change:** Completed planned `glossary-expansion` milestone under the SKIMO SEO/GEO roadmap while flagging avalanche, glacier-rescue, and difficulty-scale entries for independent external specialist review.
+- **Related implementation paths / commits:** `_glossary/{en,de,fr}/`, `_includes/glossary-autolink.html`, `_includes/structured-data.html`, `_includes/views/glossary-directory.html`, `_layouts/{glossary,article,guide,equipment,research,destination,route}.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_pages.scss`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 
