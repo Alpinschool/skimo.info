@@ -45,7 +45,7 @@ When a draft passes review, move it into the target collection directory (for ex
 
 SKIMO sets `future: false` in `_config.yml`. Any post or collection item dated in the future (with `status: scheduled` or `status: published`) is automatically held back by Jekyll until its publication date arrives.
 
-To publish scheduled items without manual intervention, `.github/workflows/jekyll.yml` runs a daily rebuild at `06:00 UTC` via GitHub Actions `schedule` (`cron: "0 6 * * *"`).
+To publish scheduled items without manual intervention, `.github/workflows/jekyll.yml` runs an hourly rebuild via GitHub Actions `schedule` (`cron: "0 * * * *"` UTC). This also refreshes the public federation feed hub at `/feed/`.
 
 ## 4. Git-Based Editorial Review Workflow
 

@@ -77,7 +77,7 @@ Architecture:
 3. Source catalog: `_data/federation_feeds.yml` (official websites + public RSS/Atom URLs when available).
 4. Build-time fetcher: `scripts/fetch-federation-feeds.py` writes `_data/generated/federation_news.yml` with title/link/date only (never full article HTML or subscriber data).
 5. Presentation: `_includes/federation-news.html` renders a merged chronological list plus per-source cards.
-6. CI refresh: `.github/workflows/jekyll.yml` runs the fetcher before every Jekyll build (push, PR, and daily `06:00 UTC` schedule). Individual feed failures are non-fatal; the last committed snapshot keeps the site buildable.
+6. CI refresh: `.github/workflows/jekyll.yml` runs the fetcher before every Jekyll build (push, PR, and hourly `0 * * * *` UTC schedule). Individual feed failures are non-fatal; the last committed snapshot keeps the site buildable.
 
 Editorial independence:
 
