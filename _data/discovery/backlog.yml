@@ -84,19 +84,6 @@ candidates:
       de: Steile Karstmassive mit wachsender grenzüberschreitender Skitouren-Dokumentation; Prüfung von Schneesicherheit und Rettungsstruktur.
       fr: Massifs karstiques escarpés à la documentation croissante ; évaluation de la fiabilité de l'enneigement et des secours.
 
-  - id: cand-gulmarg-pir-panjal
-    name: Pir Panjal & Zanskar Range
-    country: India
-    continent: central-south-asia
-    mountain_range: Western Himalaya
-    target_classification: emerging
-    stage: geographic_technical_review
-    local_languages_needed: [en, hi]
-    research_notes:
-      en: Deep maritime-influenced Himalayan snowfall in Pir Panjal vs. continental dry snow in Ladakh/Zanskar; verifying access permits and public avalanche advisories.
-      de: Schneereicher Pir Panjal im Kontrast zum trockenen Zanskar/Ladakh; Prüfung von Genehmigungen und Lawinenlageberichten.
-      fr: Fort enneigement du Pir Panjal contrastant avec le Zanskar continental ; vérification des permis et bulletins nivologiques.
-
   - id: cand-cordillera-blanca-peru
     name: Cordillera Blanca
     country: Peru
