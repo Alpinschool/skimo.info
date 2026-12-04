@@ -3,6 +3,10 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
+{% assign show_safety = page.safety_notice | default: page.show_safety_notice %}
 
 <article>
   <header class="page-header">
@@ -14,6 +18,15 @@ layout: default
         <span><strong>DE</strong> {{ page.term_de }}</span>
         <span><strong>FR</strong> {{ page.term_fr }}</span>
       </div>
+      {% if reviewer_obj or mod_date or page.expert_review_status == "pending_external_review" %}
+      <div class="page-header__meta">
+        {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
+        {% if page.expert_review_status == "pending_external_review" %}
+          <span class="badge badge--orange">{{ t.glossary_expert_review_pending }}</span>
+        {% endif %}
+      </div>
+      {% endif %}
       {% include translation-bar.html %}
     </div>
   </header>
@@ -25,12 +38,31 @@ layout: default
         <p>{{ page.definition }}</p>
       </div>
 
+      {% if show_safety %}
+      <div class="callout callout--safety">
+        <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
+        <p>{{ t.safety_disclaimer_body }}</p>
+      </div>
+      {% endif %}
+
       {% if page.usage_notes %}
       <h2>{{ t.glossary_pronunciation }}</h2>
       <p>{{ page.usage_notes }}</p>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
+
+      {% assign refs = page.references | default: page.sources %}
+      {% if refs and refs.size > 0 %}
+      <section class="references-box" aria-labelledby="glossary-references">
+        <h2 id="glossary-references">{{ t.references_heading }}</h2>
+        <ol>
+          {% for ref in refs %}
+            <li>{% if ref.url %}<a href="{{ ref.url }}" rel="noopener">{{ ref.title }}</a>{% else %}{{ ref.title }}{% endif %}{% if ref.note %} — {{ ref.note }}{% endif %}</li>
+          {% endfor %}
+        </ol>
+      </section>
+      {% endif %}
 
       {% if page.related_terms and page.related_terms.size > 0 %}
       <h2>{{ t.glossary_related_terms }}</h2>
@@ -51,6 +83,18 @@ layout: default
         <p class="callout__title">{{ t.section_glossary }}</p>
         <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/glossary/' | relative_url }}">&larr; {{ t.section_glossary }}</a></p>
       </div>
+      {% if page.expert_review_status == "pending_external_review" %}
+      <div class="callout">
+        <p class="callout__title">{{ t.glossary_expert_review_pending }}</p>
+        <p style="font-size:0.86rem;">{{ t.glossary_expert_review_note }}</p>
+      </div>
+      {% endif %}
     </aside>
   </div>
 </article>
+
+{% if page.related_ids and page.related_ids.size > 0 %}
+<div class="wrap">
+  {% include related-content.html %}
+</div>
+{% endif %}
