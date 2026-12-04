@@ -1,8 +1,8 @@
-name: Deploy Jekyll site to Pages
+name: Build and Deploy SKIMO to GitHub Pages
 
-# Manual only while the site is published with classic branch Pages.
-# Switch Pages Source to GitHub Actions, then re-enable the push trigger.
 on:
+  push:
+    branches: ["main"]
   workflow_dispatch:
 
 permissions:
@@ -25,6 +25,8 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Build with Jekyll
         uses: actions/jekyll-build-pages@v1
+        env:
+          JEKYLL_ENV: production
         with:
           source: ./
           destination: ./_site
