@@ -1032,16 +1032,25 @@ Status Vocabulary:
 1. Core Jekyll & GitHub Pages Architecture
    Status: Implemented and verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
-           .github/workflows/jekyll.yml, scripts/validate-editorial.py,
-           docs/DEPLOYMENT.md
+           .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
+           scripts/validate-editorial.py, scripts/validate-site-seo.py,
+           lighthouserc.json, docs/DEPLOYMENT.md
    Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
-           Pages workflow runs editorial validation (scripts/validate-editorial.py)
-           and production Jekyll build. SKIMO_MASTER_PROMPT.txt is excluded via
-           _config.yml exclude[] and verified absent from _site/. Production
-           build (JEKYLL_ENV=production bundle exec jekyll build
-           --strict_front_matter) passes with zero errors across 304 HTML
-           pages, 10 XML files, and 8 JSON files; editorial validator passes
-           with 0 errors across 197 content items in 9 collections.
+           Pages workflow runs editorial validation (scripts/validate-editorial.py),
+           writes commit-SHA asset version (_data/generated/asset_version.yml
+           from GITHUB_SHA), and runs production Jekyll build. Separate CI
+           quality-gates workflow runs editorial validation, JSON-LD/hreflang/
+           sitemap/lazy-map validation (scripts/validate-site-seo.py),
+           html-proofer (blocking for internal links/anchors, non-blocking for
+           external links), and Lighthouse CI budgets (lighthouserc.json) on
+           PR/push without adding flakiness to hourly deploys. Global default
+           last_modified_at for type: pages removed from _config.yml so pages
+           report genuine dates rather than a single global date.
+           SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
+           _config.yml exclude[]. Production build passes with zero errors
+           across 306 HTML files, 10 XML files, and 7 JSON indexes; editorial
+           validator passes with 0 errors across 197 content items in 9
+           collections.
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
@@ -1073,8 +1082,11 @@ Status Vocabulary:
            (#0e5470), alpine orange (#b84414), light/dark themes, complete
            CSS custom properties (--radius-lg, --ink-muted, --font-sans),
            and self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All CSS/JS
-           assets include build-timestamp cache-busting (?v=) in
-           _layouts/default.html. Both the root landing page (/) and all three
+           assets include commit-SHA cache-busting (?v=<12-char-sha>) in
+           _layouts/default.html (populated from GITHUB_SHA in CI into
+           _data/generated/asset_version.yml with site.github.build_revision
+           fallback) so hourly scheduled builds preserve CSS/JS caches. Both
+           the root landing page (/) and all three
            language homepages (/en/, /de/, /fr/) render full-bleed verified
            international alpine photography (alpine-skimo-hero) with high-contrast
            editorial scrims, photo-backed 6-continent destination showcases,
@@ -1157,12 +1169,16 @@ Status Vocabulary:
     Status: Implemented and verified
     Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
             _includes/views/global-map.html, _includes/map-data.json,
-            assets/js/map.js, assets/vendor/leaflet/
+            assets/js/map.js, assets/js/map-lazy.js, assets/vendor/leaflet/
     Notes:  Self-hosted Leaflet with OpenStreetMap and OpenTopoMap layers,
             localized controls, continent/classification/type filters,
             accessible list fallback, and per-page destination/route minimaps.
-            Verified 24 coordinate-checked map entries (17 destinations + 7
-            routes) per language in /{en,de,fr}/map-data.json.
+            Full map hubs (/{en,de,fr}/map/) load Leaflet eagerly; all 72
+            destination and route pages use needs_map_js: lazy to defer
+            Leaflet CSS/JS and map.js via IntersectionObserver
+            (assets/js/map-lazy.js) with a fixed-height localized placeholder
+            to prevent CLS. Verified 24 coordinate-checked map entries
+            (17 destinations + 7 routes) per language in /{en,de,fr}/map-data.json.
 
 11. Learning Center
     Status: Partially implemented
@@ -1292,35 +1308,50 @@ Status Vocabulary:
     Status: Partially implemented
     Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
-            _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
+            _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html,
+            scripts/validate-site-seo.py, .github/workflows/quality-gates.yml
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
             landing/home titles (via seo_title support and duplicate-tagline
-            guard), untruncated <=160-char meta descriptions across all 294
-            pages (including glossary definitions), truthful <lastmod> on all
-            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
-            noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
+            guard), untruncated <=160-char meta descriptions across all pages
+            (including glossary definitions), truthful <lastmod> on sitemaps
+            (global type: pages last_modified_at default removed from
+            _config.yml; paginated /blog/page/N/ URLs excluded and
+            noindex,follow on blog_page > 1), Open Graph, Twitter cards, Atom
             feeds, origin robots.txt (search/citation Allow + training-crawler
             Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
             and multilingual 404 are implemented and verified via production
-            build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
-            BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
-            WebPage. ItemList, Event (for verified dated events), and Person
-            (for verified individuals) are not yet emitted.
+            build and automated CI quality gates (scripts/validate-site-seo.py
+            verifies 580 JSON-LD blocks, canonicals, strict HTML+XML hreflang
+            reciprocity, and non-timestamp ?v= cache-busters; html-proofer
+            verifies 1,033 internal links/anchors with 0 errors). JSON-LD emits
+            Organization, WebSite, BreadcrumbList, Article, BlogPosting,
+            TouristDestination, Place, DefinedTerm, CollectionPage, WebPage.
+            ItemList, Event (for verified dated events), and Person (for
+            verified individuals) are not yet emitted.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
     Paths:  _layouts/default.html, _sass/, assets/fonts/, assets/js/main.js,
-            _includes/picture.html, _includes/lightbox.html, {en,de,fr}/privacy.md
+            assets/js/map-lazy.js, _includes/picture.html,
+            _includes/lightbox.html, {en,de,fr}/privacy.md,
+            lighthouserc.json, .github/workflows/quality-gates.yml,
+            docs/DEPLOYMENT.md
     Notes:  Skip link, ARIA landmarks/controls, keyboard-accessible mobile
             drawer, print CSS, light/dark themes, self-hosted WOFF2 fonts,
             WebP responsive images with explicit width/height on all static
             <img> tags (lightbox image instantiated lazily on open with
-            intrinsic dimensions), deferred vanilla JS, and zero tracking
-            cookies are in place. Full WCAG 2.2 AA audit, prefers-reduced-motion
-            verification, and Core Web Vitals measurement on live deployment
-            remain to be verified.
+            intrinsic dimensions), deferred vanilla JS, IntersectionObserver
+            lazy-loaded Leaflet on destination/route pages, commit-SHA ?v=
+            asset versioning, documented Cloudflare cache rules in
+            docs/DEPLOYMENT.md, and zero tracking cookies are in place.
+            Lighthouse CI (lighthouserc.json) enforces Perf >= 85, A11y/BP/SEO
+            >= 90, CLS <= 0.1, <= 50 KB script/stylesheet budgets, and 0
+            third-party requests (locally verified 97-100 Perf, 96-100 A11y,
+            100 BP/SEO, 0 CLS across 5 representative templates). Full WCAG 2.2
+            AA manual audit, prefers-reduced-motion verification, and live
+            deployment field Core Web Vitals measurement remain to be verified.
 
 25. Specification Maintenance Infrastructure
     Status: Implemented and verified

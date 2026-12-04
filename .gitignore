@@ -6,3 +6,5 @@ _site
 .bundle
 *.gem
 .DS_Store
+_data/generated/asset_version.yml
+.lighthouseci/

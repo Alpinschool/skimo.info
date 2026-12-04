@@ -220,6 +220,7 @@ map_no_results: Aucune destination ni aucun itinéraire ne correspond aux filtre
 map_attribution_note: Tuiles cartographiques par les contributeurs OpenStreetMap (ODbL) et OpenTopoMap (CC-BY-SA). Moteur cartographique Leaflet (BSD-2-Clause).
 map_no_js_notice: JavaScript est nécessaire pour la carte interactive. L'ensemble des sites vérifiés, coordonnées et liens de fiches reste accessible dans la liste ci-dessous.
 map_minimap_heading: Localisation géographique
+map_lazy_placeholder: La carte interactive se charge automatiquement à l'affichage.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Lettre d'information
