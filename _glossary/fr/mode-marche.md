@@ -36,6 +36,7 @@ tags:
 - terminology
 - equipment
 - boots
+hero_image_id: touring-boot-inserts
 ---
 
 Un débrayage fluide et un grand débattement arrière favorisent des foulées allongées et économiques dans la trace, limitant la fatigue musculaire et les frottements au talon.

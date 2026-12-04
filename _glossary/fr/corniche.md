@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: snow-cornice-ridge
 ---
 
 Conservez toujours une large marge du côté au vent des crêtes corniches, en particulier par mauvaise visibilité ou fort réchauffement.

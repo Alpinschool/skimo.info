@@ -51,6 +51,7 @@ disciplines:
 - ski-mountaineering
 - ski-touring
 - snowfield-travel
+hero_image_id: mont-buet-winter
 ---
 
 ## Caractère historique

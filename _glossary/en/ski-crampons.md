@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: ski-crampons-harscheisen
 ---
 
 Always mount ski crampons before entering steep, hard-frozen slopes where losing grip could lead to an uncontrolled slide.

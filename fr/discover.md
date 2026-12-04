@@ -8,6 +8,7 @@ eyebrow: Section A · Fondamentaux, Disciplines & Éthique
 lede: Définition du ski-alpinisme (SkiMo), évolution historique, distinctions avec le ski de randonnée et le freeride, disciplines sportives et éthique en montagne.
 permalink: /fr/discover/
 description: Qu'est-ce que le ski-alpinisme ? Histoire, différences avec le ski de randonnée, l'Alpine Touring, le freeride, la compétition, et éthique alpine.
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

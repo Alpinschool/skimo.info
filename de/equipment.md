@@ -9,6 +9,7 @@ lede: Objektive Übersicht über Tourenski, Bindungen, Schuhe, Steigfelle, Stöc
 permalink: /de/equipment/
 is_collection_page: true
 description: "Strukturierte Ausrüstungsreferenz für Skibergsteigen: Tourenski, Pin-Bindungen, Schuhe, Felle, LVS, Sonde, Schaufel, Eisgeräte, Helme, Bekleidung und Wartung."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

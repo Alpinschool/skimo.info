@@ -16,6 +16,7 @@ tags:
 - guides
 - travel
 direct_answer: Erfolgreiche mehrtägige Hüttendurchquerungen erfordern realistische Tageshöhenmeter passend zum langsamsten Teammitglied, frühzeitige Hüttenreservierungen, diszipliniertes Packgewicht sowie geplante Wetter- und Talabstiegsoptionen für jede Etappe.
+hero_image_id: haute-route-vignettes
 ---
 
 ## Zentrale Planungsschritte

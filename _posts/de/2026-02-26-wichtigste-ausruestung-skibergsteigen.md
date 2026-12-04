@@ -25,6 +25,7 @@ references:
 - title: WSL-Institut für Schnee- und Lawinenforschung SLF — Notfallausrüstung
   url: https://www.slf.ch/de/
   note: Wissenschaftlich fundierte Empfehlungen zur Kameradenrettung.
+hero_image_id: touring-skis-pack
 ---
 
 Gute Skibergsteiger-Ausrüstung entsteht durch **Systembalance**: Gewicht am Fuß kostet im Aufstieg deutlich mehr Energie als Gewicht im Rucksack, gleichzeitig darf übertriebener Leichtbau weder die Auslösezuverlässigkeit noch die Sicherheit im Ernstfall gefährden.

@@ -9,6 +9,7 @@ lede: Cadres de préparation pour les raids itinérants de refuge en refuge, l'a
 permalink: /fr/travel/
 show_safety_notice: true
 description: "Voyages et expéditions en ski-alpinisme : refuges, guides UIAGM/IFMGA, logistique de haute altitude, récits de terrain et tourisme responsable."
+hero_image_id: konstanzer-winterraum
 ---
 
 <div class="callout callout--answer">

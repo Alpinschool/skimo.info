@@ -47,6 +47,7 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+hero_image_id: avalanche-shovel
 ---
 
 Alongside the transceiver and probe, a metal avalanche shovel is mandatory on every backcountry tour. Because digging efficiently in hardened snow is physically demanding, modern companion-rescue courses teach structured "conveyor-belt" shoveling—cutting blocks downhill of the probe rather than lifting snow vertically out of a narrow pit.

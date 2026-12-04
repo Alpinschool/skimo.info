@@ -12,6 +12,7 @@ lede: >-
   l'Océanie.
 permalink: /fr/au-dela-des-sommets-celebres/
 description: "Découvrez des destinations établies, régionales, émergentes, méconnues et isolées de ski-alpinisme sur six continents avec le moteur de découverte SKIMO."
+hero_image_id: svaneti-mount-ushba
 ---
 
 {% include views/discovery-engine.html %}

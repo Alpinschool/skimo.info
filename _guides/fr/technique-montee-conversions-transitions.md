@@ -16,6 +16,7 @@ tags:
 - guides
 - learn
 direct_answer: L'efficacité à la montée repose sur une glisse fluide sans soulever les skis, une trace régulière entre 12° et 18°, un usage mesuré des cales de montée et des transitions répétées avec méthode dans le vent.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## Glisse &amp; choix de trace

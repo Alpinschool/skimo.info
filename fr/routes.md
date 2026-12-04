@@ -10,6 +10,7 @@ permalink: /fr/routes/
 is_collection_page: true
 show_safety_notice: true
 description: Base d'itinéraires de ski-alpinisme avec géographie historique, cotations techniques, matériel requis et avertissements de sécurité.
+hero_image_id: haute-route-vignettes
 ---
 
 {% include views/routes-directory.html %}

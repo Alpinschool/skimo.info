@@ -25,6 +25,7 @@ references:
 - title: WSL SLF — Recommandations sur le matériel de secours en avalanche
   url: https://www.slf.ch/fr/
   note: Références de l'Institut pour l'étude de la neige et des avalanches.
+hero_image_id: touring-skis-pack
 ---
 
 Composer son matériel de ski-alpinisme est une affaire de **cohérence d'ensemble**. Chaque gramme porté aux pieds pèse beaucoup plus dans la dépense énergétique en montée qu'un poids équivalent dans le sac, mais un allègement excessif ne doit jamais nuire à la fiabilité ni à la sécurité.

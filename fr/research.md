@@ -9,6 +9,7 @@ lede: Synthèses scientifiques fondées sur les connaissances établies en physi
 permalink: /fr/research/
 is_collection_page: true
 description: "Ressources scientifiques sur le ski-alpinisme : nivologie, recherche avalanche, météorologie de montagne, physiologie, biomécanique et climat alpin."
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 <div class="callout callout--answer">

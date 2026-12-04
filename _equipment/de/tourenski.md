@@ -26,6 +26,7 @@ related_ids:
 disciplines:
 - ski-mountaineering
 - ski-touring
+hero_image_id: touring-skis-pack
 ---
 
 ## Zentrale Konstruktionsmerkmale

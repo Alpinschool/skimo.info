@@ -45,6 +45,7 @@ tags:
 - terminology
 - glacier-safety
 - mountaineering
+hero_image_id: glacier-crevasse-alpinists
 ---
 
 Sur glacier à ski, une cordée de trois ou quatre personnes offre une marge nettement supérieure à une cordée de deux pour enrayer une chute en crevasse et organiser rapidement un [sauvetage en crevasse]({{ '/fr/glossary/sauvetage-en-crevasse/' | relative_url }}).

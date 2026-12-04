@@ -23,6 +23,7 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - alpine-mountaineering
+hero_image_id: alpine-ibex-winter
 ---
 
 ## Zones de tranquillité de la faune

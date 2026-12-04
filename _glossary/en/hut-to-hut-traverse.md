@@ -39,6 +39,7 @@ tags:
 - terminology
 - multi-day
 - planning
+hero_image_id: haute-route-vignettes
 ---
 
 Unlike day tours that return to the same valley trailhead, a hut-to-hut traverse commits a party to moving across changing massifs, snowpacks, and weather systems while managing cumulative fatigue over three to seven or more consecutive days.

@@ -9,6 +9,7 @@ lede: "Strukturierte Bildungsleitfäden vom ersten Aufstieg bis zur sicheren Bew
 permalink: /de/learn/
 show_safety_notice: true
 description: "Lernzentrum für Skibergsteigen: Einsteigerleitfäden, Aufstiegs- und Abfahrtstechnik, Wechsel, Routenwahl, Orientierung und technischer Aufbau."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

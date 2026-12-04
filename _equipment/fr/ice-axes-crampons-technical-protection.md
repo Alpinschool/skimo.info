@@ -32,6 +32,7 @@ specs:
 - label: Chaussures
   value: Chaussures SkiMo (neige/PD–AD) vs Chaussures B2/B3 & chaussons
 permalink: /fr/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Matériel dédié à chaque discipline vs équipement alpin partagé

@@ -16,6 +16,7 @@ tags:
 - guides
 - learn
 direct_answer: Uphill efficiency in ski mountaineering comes from sliding skis smoothly rather than lifting them, keeping skin tracks at a steady 12°–18° incline, using minimal heel risers on flat snow, and practicing repeatable cold-weather transition routines.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## Uphill Gliding &amp; Track Setting

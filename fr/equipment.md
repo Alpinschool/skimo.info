@@ -9,6 +9,7 @@ lede: Référence structurée sur les skis de randonnée, fixations, chaussures,
 permalink: /fr/equipment/
 is_collection_page: true
 description: "Référence matériel pour le ski-alpinisme : skis, fixations à inserts, chaussures, peaux, DVA, sonde, pelle, matériel glaciaire, casques, vêtements et entretien."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

@@ -72,6 +72,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: 'Riche patrimoine calcaire : grandes parois rocheuses (face nord du Triglav), goulottes mixtes hivernales et cascades de glace dans la vallée de Tamar.'
+hero_image_id: julian-alps-triglav
 ---
 
 ## Intérêt pour le ski-alpinisme

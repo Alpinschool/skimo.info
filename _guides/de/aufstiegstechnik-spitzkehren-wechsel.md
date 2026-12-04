@@ -16,6 +16,7 @@ tags:
 - guides
 - learn
 direct_answer: Effizientes Aufsteigen beim Skibergsteigen entsteht durch gleitendes Vorschieben statt Anheben der Ski, gleichmäßige Spurwinkel von 12°–18°, sparsamen Einsatz der Steighilfe und geübte Wechselroutinen bei Kälte.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## Gleitender Schritt &amp; Spuranlage

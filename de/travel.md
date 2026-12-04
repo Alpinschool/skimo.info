@@ -9,6 +9,7 @@ lede: Planungsrahmen für mehrtägige Hüttentouren, die Zusammenarbeit mit staa
 permalink: /de/travel/
 show_safety_notice: true
 description: "Reisen und Expeditionen im Skibergsteigen: Schutzhütten, Bergführer, Expeditionslogistik, Tourenberichte und verantwortungsvoller Wintertourismus."
+hero_image_id: konstanzer-winterraum
 ---
 
 <div class="callout callout--answer">

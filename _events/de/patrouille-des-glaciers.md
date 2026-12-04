@@ -20,6 +20,7 @@ tags:
 related_ids:
 - event-de-pierra-menta
 - route-de-haute-route-chamonix-zermatt
+hero_image_id: patrouille-des-glaciers
 ---
 
 ## Renncharakter

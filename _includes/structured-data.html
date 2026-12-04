@@ -150,7 +150,8 @@
   "@type": "Place",
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: page.summary | jsonify }},
-  "url": {{ canonical_url | jsonify }}{% if page.content_id %},
+  "url": {{ canonical_url | jsonify }}{% if sd_img_id %},
+  "image": {{ og_img_abs | jsonify }}{% endif %}{% if page.content_id %},
   "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.latitude and page.longitude %},
   "geo": {
     "@type": "GeoCoordinates",
@@ -229,7 +230,8 @@
   "@type": "WebPage",
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: page.summary | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
+  "inLanguage": {{ current_lang | jsonify }},{% if sd_img_id %}
+  "image": {{ og_img_abs | jsonify }},{% endif %}
   "url": {{ canonical_url | jsonify }}
 }
 </script>
@@ -240,7 +242,8 @@
   "@type": "CollectionPage",
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: site.description | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
+  "inLanguage": {{ current_lang | jsonify }},{% if sd_img_id %}
+  "image": {{ og_img_abs | jsonify }},{% endif %}
   "url": {{ canonical_url | jsonify }}
 }
 </script>
@@ -251,7 +254,8 @@
   "@type": "WebPage",
   "name": {{ page.title | jsonify }},
   "description": {{ page.description | default: site.description | jsonify }},
-  "inLanguage": {{ current_lang | jsonify }},
+  "inLanguage": {{ current_lang | jsonify }},{% if sd_img_id %}
+  "image": {{ og_img_abs | jsonify }},{% endif %}
   "url": {{ canonical_url | jsonify }}
 }
 </script>

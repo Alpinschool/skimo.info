@@ -72,6 +72,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: 'Traditionsreiche Kalkalpen: große Mehrseillängen-Felswände (Triglav-Nordwand), winterliche Mixed-Rinnen und Eisklettern im Tamar- und Logartal.'
+hero_image_id: julian-alps-triglav
 ---
 
 ## Charakteristik für das Skibergsteigen

@@ -33,6 +33,7 @@ specs:
 - label: Schuhkompatibilität
   value: Skitourenschuhe (Schnee/PD–AD) vs. B2-/B3-Bergstiefel & Kletterschuhe
 permalink: /de/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Disziplinspezifische Hartware versus gemeinsames Alpinmaterial

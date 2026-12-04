@@ -52,6 +52,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: glide-snow-avalanche
 ---
 
 Because glide-snow avalanches involve the full depth of the snowpack sliding on a wet ground interface (warm unfrozen soil or basal meltwater), they are rarely triggered by a single skier's weight—yet they are among the hardest hazards to time.

@@ -53,6 +53,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - alpine-mountaineering
+hero_image_id: haute-route-vignettes
 ---
 
 ## Historischer Überblick

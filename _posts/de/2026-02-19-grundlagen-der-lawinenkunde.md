@@ -26,6 +26,7 @@ references:
 - title: WSL-Institut für Schnee- und Lawinenforschung SLF
   url: https://www.slf.ch/de/
   note: Wissenschaftliche Grundlagen zu Schneedecke und Lawinenbildung.
+hero_image_id: south-tyrol-avalanche
 ---
 
 <div class="callout">

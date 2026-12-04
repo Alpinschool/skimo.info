@@ -20,6 +20,7 @@ references:
 - title: SKIMO Bereich Reisen & Expeditionen
   url: https://skimo.info/de/travel/
   note: Überblick über Hüttenlogistik und verantwortungsvollen Wintertourismus.
+hero_image_id: konstanzer-winterraum
 ---
 
 *Hinweis: Dieser Beitrag erscheint eigenständig im deutschsprachigen SKIMO Journal zur Unterstützung der Tourenplanung im Alpenraum.*

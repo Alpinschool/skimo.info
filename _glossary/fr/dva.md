@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: avalanche-transceiver
 ---
 
 Voir la fiche [DVA, pelle métallique & sonde]({{ '/fr/equipment/dva-pelle-sonde/' | relative_url }}).

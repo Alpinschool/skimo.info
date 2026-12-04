@@ -9,6 +9,7 @@ lede: Structured educational guides covering uphill efficiency, kick turns, tran
 permalink: /en/learn/
 show_safety_notice: true
 description: "SKIMO Learning Center: beginner guides, uphill and downhill technique, transitions, route selection, mountain navigation, and technical progression."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

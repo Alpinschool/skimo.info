@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: snow-cornice-ridge
 ---
 
 Give corniced ridgelines a generous margin on the windward side, especially during warm afternoons or poor visibility.

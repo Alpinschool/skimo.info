@@ -73,6 +73,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: Alpinisme hivernal des Balkans (arête de marbre du Koncheto, face nord du Vihren), lignes mixtes hivernales et escalade rocheuse alpine.
+hero_image_id: pirin-vihren-winter
 ---
 
 ## Un massif alpin méconnu des Balkans

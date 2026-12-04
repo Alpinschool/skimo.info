@@ -8,6 +8,7 @@ eyebrow: Bereich A · Grundlagen, Disziplinen & Ethik
 lede: Was Skibergsteigen (SkiMo) ausmacht, wie sich der Sport aus alpiner Fortbewegung entwickelt hat, wie er sich vom klassischen Skitourengehen abgrenzt und welche Werte am Berg gelten.
 permalink: /de/discover/
 description: Was ist Skibergsteigen? Geschichte, Abgrenzung zum Skitourengehen, Alpine Touring, Freeride, Wettkampf-SkiMo, Disziplinen und alpine Ethik.
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

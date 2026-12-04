@@ -19,6 +19,7 @@ maintenance: Check battery level before every tour (replace below manufacturer t
 tags:
 - equipment
 - rescue
+hero_image_id: avalanche-transceiver
 ---
 
 ## Mandatory Hardware Standards

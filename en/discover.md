@@ -8,6 +8,7 @@ eyebrow: Section A · Foundations
 lede: What ski mountaineering is, how it evolved from alpine travel and military patrols, how it differs from ski touring and freeriding, and the ethics that govern winter mountains.
 permalink: /en/discover/
 description: "Discover ski mountaineering: definitions, alpine history, SkiMo vs ski touring, freeride, competitive formats, mountain ethics, and beginner orientation."
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

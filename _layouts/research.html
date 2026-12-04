@@ -26,6 +26,8 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
+      {% include hero-figure.html %}
+
       {% if page.direct_answer %}
       <div class="callout callout--answer">
         <p class="callout__title">{{ t.key_takeaway }}</p>

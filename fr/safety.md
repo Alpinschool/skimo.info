@@ -9,6 +9,7 @@ lede: "Fondamentaux fondés sur les connaissances nivologiques : lecture du mant
 permalink: /fr/safety/
 show_safety_notice: true
 description: "Sécurité en ski-alpinisme : avalanches, nivologie, gestion du risque, glaciers, crevasses, météo alpine, orientation et matériel de secours."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

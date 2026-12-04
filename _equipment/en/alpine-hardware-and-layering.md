@@ -19,6 +19,7 @@ maintenance: Inspect crampon points, axe picks, harness stitching, and helmet sh
 tags:
 - equipment
 - alpine-hardware
+hero_image_id: touring-boot-crampons
 ---
 
 ## Technical Alpine Hardware

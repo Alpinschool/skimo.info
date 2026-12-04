@@ -73,6 +73,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: Klassisches Winterbergsteigen auf dem Balkan (Koncheto-Marmorgrat, Vihren-Nordwand), winterliche Eis-/Mixed-Linien und alpines Felsklettern.
+hero_image_id: pirin-vihren-winter
 ---
 
 ## Warum das Piringebirge Aufmerksamkeit verdient

@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: couloir-casserousse-winter
 ---
 
 Vor dem Einfahren stets Schneestabilität in der Rinne sowie Wächten und Erwärmung an den angrenzenden Felswänden beurteilen.

@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: avalanche-transceiver
 ---
 
 Siehe unser [Ausrüstungsprofil LVS-Gerät, Lawinenschaufel & Sonde]({{ '/de/equipment/lvs-schaufel-sonde/' | relative_url }}).

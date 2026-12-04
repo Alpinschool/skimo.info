@@ -45,6 +45,7 @@ tags:
 - terminology
 - glacier-safety
 - mountaineering
+hero_image_id: glacier-crevasse-alpinists
 ---
 
 Auf vergletscherten Skihochtouren bieten Dreier- oder Viererseilschaften deutlich höhere Haltereserven als eine Zweierseilschaft, bei der das Auffangen eines plötzlichen Spaltensturzes auf Ski höchste Aufmerksamkeit und präzise Seilspannung verlangt.

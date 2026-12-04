@@ -70,6 +70,7 @@ alpine_activities:
 - winter-mountaineering
 - alpine-rock-climbing
 wider_alpine_notes: Arêtes granitiques autour du Kaçkar Dağı (3 937 m), couloirs mixtes hivernaux et alpinisme hivernal isolé dans la chaîne Pontique.
+hero_image_id: kackar-winter
 ---
 
 ## Deux climats sur une même dorsale granitique

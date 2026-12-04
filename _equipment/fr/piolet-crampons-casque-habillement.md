@@ -19,6 +19,7 @@ maintenance: Inspecter pointes, lame de piolet, coutures de baudrier et coque de
 tags:
 - equipment
 - materiel-alpin
+hero_image_id: touring-boot-crampons
 ---
 
 ## Matériel technique d'alpinisme

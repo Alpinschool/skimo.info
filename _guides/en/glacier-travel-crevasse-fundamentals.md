@@ -18,6 +18,7 @@ tags:
 - safety
 show_safety_notice: true
 direct_answer: Glaciated ski mountaineering introduces concealed crevasse hazards beneath winter snow bridges; teams must assess snowpack coverage, rope up appropriately when bridges are uncertain, wear harnesses from the glacier edge, and maintain practiced crevasse-rescue skills.
+hero_image_id: glacier-crevasse-alpinists
 ---
 
 ## Why Skis Reduce—But Never Eliminate—Crevasse Risk

@@ -38,15 +38,7 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
-      {% if hero_img %}
-      <figure class="editorial-figure">
-        {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
-        <figcaption>
-          <span>{% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}</span>
-          <span>{{ t.photo_by }} {{ hero_img.photographer }} (<a href="{{ hero_img.license_url }}" rel="noopener">{{ hero_img.license }}</a>)</span>
-        </figcaption>
-      </figure>
-      {% endif %}
+      {% include hero-figure.html %}
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
         {% if cont_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_continent }}</span><span class="fact-item__value">{{ cont_obj.label[current_lang] | default: cont_obj.label.en }}</span></div>{% endif %}

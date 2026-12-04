@@ -30,6 +30,18 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Standing Image-Rights Policy & Site-Wide Verified Open-License Photography Expansion
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 18.1 (Editorial Media & Standing Image-Rights Standard), Part B Section 28.1 (Subsystem 19)
+- **Summary:**
+  - Formalized the standing image-rights and quality standard in Part A Section 18.1: every published image must be either an owner-supplied copyrighted photograph (`rights_type: owner_supplied`) or a verified openly licensed photograph (`rights_type: open_license` under CC0, Public domain, CC BY, or CC BY-SA) with license URL, source URL, and visible attribution, >= ~1600 px on the long edge for heroes, and no unclear-rights, watermarked, stock-preview, or AI-generated images of real places.
+  - Curated and visually verified 40 additional openly licensed Wikimedia Commons photographs (expanding `_data/images.yml` from 23 to 63 verified entries, all responsive 1800px + 960px WebP pairs) with zero owner-supplied entries assumed.
+  - Added reusable `_includes/hero-figure.html` across all content layouts (`guide`, `equipment`, `route`, `research`, `event`, `glossary`, `page`, `article`, `destination`), lazy `.card__media` rendering across directory views, `owner_supplied`-ready credit rendering in `_includes/views/photo-credits-list.html`, structured-data `"image"` emission on route/event/page JSON-LD, and automated `_data/images.yml` rights and disk-file validation in `scripts/validate-editorial.py`.
+  - Achieved 100% verified hero image coverage across all `_destinations` (51/51), `_routes` (21/21), `_posts` (23/23), `_guides` (24/24), `_equipment` (21/21), `_research` (9/9), `_events` (9/9), `_trip_reports` (3/3), and 42 editorial hubs, plus 54/120 `_glossary` pages (22 glossary concepts / 66 pages intentionally left without images pending owner-supplied photography). Documented both open-license and owner-supplied onboarding workflows in `docs/CONTENT-AUTHORING.md`.
+- **Reason for change:** Approved standing image-rights policy and comprehensive image coverage remediation across all three language editions.
+- **Related implementation paths / commits:** `_data/images.yml`, `assets/images/{destinations,routes,events,editorial,safety,research,equipment}/`, `_includes/hero-figure.html`, `_includes/views/{photo-credits-list,routes-directory,equipment-directory,guides-by-section,research-directory,events-directory,trip-reports-directory}.html`, `_includes/structured-data.html`, `_layouts/{article,destination,guide,equipment,route,research,event,glossary,page}.html`, `_sass/_components.scss`, `scripts/validate-editorial.py`, `docs/CONTENT-AUTHORING.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
 
 - **Change type:** Implementation status update

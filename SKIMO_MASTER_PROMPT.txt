@@ -690,7 +690,7 @@ exact one-to-one translations across languages.
 18. MEDIA AND COMMUNITY
 --------------------------------------------------------------------------------
 
-18.1 Editorial Media
+18.1 Editorial Media & Standing Image-Rights Standard
 SKIMO publishes and curates:
 - Licensed photo galleries with complete attribution and lightbox viewing
 - Educational diagrams and technical illustrations
@@ -699,6 +699,27 @@ SKIMO publishes and curates:
 - Dated expedition reports
 - Mountain stories and alpine history features
 - Documented community experiences
+
+Standing Image-Rights and Quality Standard:
+Every published image across articles, guides, equipment pages, destinations,
+routes, research, events, trip reports, glossary terms, and editorial hubs must
+be either:
+1. An original photograph supplied directly by the site owner who holds full
+   copyright (`rights_type: owner_supplied`, with documented copyright holder,
+   rights verification date, and attribution in `_data/images.yml`), OR
+2. An openly licensed image (`rights_type: open_license` under CC0, Public
+   domain, CC BY, or CC BY-SA) with a verified license page URL, source URL,
+   author credit, and visible attribution.
+
+Quality and integrity requirements:
+- Hero photographs must be sharp, relevant to the exact subject, watermark-free,
+  and >= ~1600 px on the long edge (encoded into responsive WebP variants).
+- Never publish images of unclear rights, scraped images, stock-agency previews,
+  NC/ND-restricted media, or AI-generated photos presented as real places or
+  equipment.
+- Where no verifiable, subject-relevant openly licensed photograph exists, leave
+  the page cleanly without an image and record it as awaiting an owner-supplied
+  photograph rather than inserting an unrelated filler image.
 
 18.2 Expandable Community Architecture
 The information architecture is prepared to grow cleanly toward future
@@ -1246,19 +1267,27 @@ Status Vocabulary:
     Status: Partially implemented
     Paths:  {en,de,fr}/media.md, {en,de,fr}/photo-credits.md,
             _data/images.yml, _data/wanted_photos.yml, _includes/picture.html,
-            _includes/lightbox.html, _includes/views/photo-credits-list.html,
-            assets/images/
-    Notes:  Responsive WebP picture pipeline, accessible modal lightbox,
-            open-license manifest, and international wanted-photos transparency
-            list are live and verified. _data/images.yml now holds 23 verified
-            openly licensed photographs: 11 international mountain photographs
-            (French Alps hero, Mont Blanc/Chamonix, Wildspitze/Ötztal, Lyngen
-            Alps, Rogers Pass/Selkirks, Mount Ushba/Svaneti, Cerro Catedral/
-            Bariloche, Jebel Toubkal/High Atlas, Terskey Alatau/Tian Shan,
-            Aoraki/Southern Alps NZ, Asahidake/Hokkaido) alongside the 12
-            retained Iranian mountain photographs. Educational diagrams,
-            videos, interviews, and future community architecture modules
-            remain to be added.
+            _includes/hero-figure.html, _includes/lightbox.html,
+            _includes/views/photo-credits-list.html, assets/images/,
+            scripts/validate-editorial.py, docs/CONTENT-AUTHORING.md
+    Notes:  Responsive WebP picture pipeline (1800px + 960px pairs), reusable
+            hero-figure rendering across all content layouts (article,
+            destination, guide, equipment, route, research, event, glossary,
+            and editorial hub pages), lazy directory card media, accessible
+            modal lightbox, unified rights-aware manifest supporting both
+            `open_license` and future `owner_supplied` entries, automated
+            rights/disk validation in `scripts/validate-editorial.py`, and
+            international wanted-photos list are live and verified.
+            `_data/images.yml` now holds 63 verified openly licensed
+            photographs (all CC0, Public domain, CC BY, or CC BY-SA from
+            Wikimedia Commons; 0 owner-supplied photos yet), providing 100%
+            hero image coverage across all 51 destinations, 21 routes, 23 blog
+            posts, 24 guides, 21 equipment pages, 9 research pages, 9 event
+            pages, 3 trip reports, and 42 editorial hubs, plus 54/120 glossary
+            entries (22 glossary concepts / 66 pages remain intentionally
+            without images awaiting owner-supplied photos). Educational
+            diagrams, videos, interviews, and future community architecture
+            modules remain to be added.
 
 20. Search & Discovery
     Status: Implemented and verified

@@ -9,6 +9,7 @@ lede: "Guides structurés de la première sortie jusqu'aux courses alpines techn
 permalink: /fr/learn/
 show_safety_notice: true
 description: "Centre de formation au ski-alpinisme : guides débutants, montée, descente, transitions, choix d'itinéraire, orientation et progression alpine."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

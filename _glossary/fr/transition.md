@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: storebjorn-transition
 ---
 
 Une routine de transition maîtrisée évite de perdre une peau dans le vent et limite le refroidissement au sommet.

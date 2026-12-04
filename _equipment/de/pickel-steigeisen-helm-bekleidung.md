@@ -19,6 +19,7 @@ maintenance: Spitzen, Haue, Gurtbandnähte und Helmschale nach Stürzen oder Ste
 tags:
 - equipment
 - hochtour-bekleidung
+hero_image_id: touring-boot-crampons
 ---
 
 ## Hochtouren-Hardware

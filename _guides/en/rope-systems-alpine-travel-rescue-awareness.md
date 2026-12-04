@@ -30,6 +30,7 @@ references:
   url: https://www.theuiaa.org/safety/safety-standards/
 - title: DAV Sicherheitsforschung — Alpine Seil- & Sicherungstechnik
   url: https://www.alpenverein.de/
+hero_image_id: crevasse-rescue-pulley
 ---
 
 ## Matching Rope Standards to Alpine Terrain

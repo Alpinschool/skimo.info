@@ -9,6 +9,7 @@ lede: In real winter mountains, ski mountaineering rarely stops where climbing b
 permalink: /en/where-disciplines-meet/
 show_safety_notice: true
 description: "Where Ski Mountaineering meets alpine mountaineering, mixed climbing, glacier travel, winter ridges, ice climbing, and expedition logistics on SKIMO."
+hero_image_id: ice-climbing-winter
 ---
 
 <div class="callout callout--answer">

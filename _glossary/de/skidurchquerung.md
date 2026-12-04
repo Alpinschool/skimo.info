@@ -39,6 +39,7 @@ tags:
 - terminology
 - multi-day
 - planning
+hero_image_id: haute-route-vignettes
 ---
 
 Im Gegensatz zu Tagestouren erfordert eine Skidurchquerung vorausschauendes Kräftemanagement über mehrere aufeinanderfolgende Etappen sowie realistische Rückzugs- und Talabstiegsoptionen bei Wetterumschwung oder steigender Lawinengefahr.

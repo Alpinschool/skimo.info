@@ -9,6 +9,7 @@ lede: Evidenzbasierte Grundlagen zu Lawinenkunde, Schneedeckenaufbau, Gebirgswet
 permalink: /de/safety/
 show_safety_notice: true
 description: "Sicherheit beim Skibergsteigen: Lawinenlagebericht, Schneekunde, Risikomanagement, Gletscherbegehung, Wetter, Orientierung und Kameradenrettung."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

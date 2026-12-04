@@ -43,6 +43,7 @@ tags:
 - terminology
 - glacier-safety
 - rescue
+hero_image_id: crevasse-rescue-pulley
 ---
 
 Zu den gängigen Bergungstechniken zählen die Lose Rolle (Mannschaftszug bzw. 2:1-System) und der Schweizer Flaschenzug (3:1, bei Bedarf verstärkt), jeweils mit geeigneter Unterlage am Spaltenrand gegen das Einschneiden des Seils.

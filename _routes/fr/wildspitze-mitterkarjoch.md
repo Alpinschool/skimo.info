@@ -50,6 +50,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - technical-snow-climbing
+hero_image_id: oetztal-wildspitze
 ---
 
 ## Caractère historique

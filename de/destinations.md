@@ -10,6 +10,7 @@ permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
 description: "Weltweite Skibergsteiger-Gebiete in Europa, Amerika, Asien, Kaukasus, Afrika und Ozeanien — von etablierten Alpenzentren bis zu wenig bekannten Gebirgen."
+hero_image_id: tre-cime-winter
 ---
 
 {% include views/destinations-directory.html %}

@@ -16,6 +16,7 @@ tags:
 - guides
 - travel
 direct_answer: Un raid en refuges réussi adapte le dénivelé quotidien au membre le moins rapide du groupe, confirme les réservations de refuges à l'avance, maîtrise strictement le poids du sac et prévoit des échappatoires vallée sur chaque étape.
+hero_image_id: haute-route-vignettes
 ---
 
 ## Étapes clés de préparation

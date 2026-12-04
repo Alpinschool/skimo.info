@@ -9,6 +9,7 @@ lede: Objective reference profiles for touring skis, pin bindings, boots, skins,
 permalink: /en/equipment/
 is_collection_page: true
 description: "Ski mountaineering equipment reference: touring skis, pin bindings, boots, skins, avalanche transceiver, probe, shovel, ice axes, crampons, and guides."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

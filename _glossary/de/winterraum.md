@@ -35,6 +35,7 @@ tags:
 - terminology
 - multi-day
 - huts
+hero_image_id: konstanzer-winterraum
 ---
 
 Winterräume ermöglichen ruhige Hochwinter- und Frühjahrs-Skitouren vor Beginn der regulären Hüttenbewirtschaftung.

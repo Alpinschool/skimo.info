@@ -44,6 +44,7 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - snowfield-travel
+hero_image_id: high-atlas-toubkal
 ---
 
 ## Présentation historique de l'itinéraire

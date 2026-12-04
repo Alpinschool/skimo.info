@@ -18,6 +18,7 @@ tags:
 - safety
 show_safety_notice: true
 direct_answer: Le ski-alpinisme sur glacier expose au risque de crevasses masquées sous des ponts de neige ; la cordée doit évaluer l'enneigement, s'encorder dès que la portance est incertaine, porter le baudrier avant d'entrer sur le glacier et maîtriser le secours en crevasse.
+hero_image_id: glacier-crevasse-alpinists
 ---
 
 ## Les skis réduisent la pression — mais ne suppriment pas le risque

@@ -9,6 +9,7 @@ lede: Evidenzbasierte Forschungszusammenfassungen zu Schneemetamorphose, Lawinen
 permalink: /de/research/
 is_collection_page: true
 description: "Wissenschaftliche Ressourcen zum Skibergsteigen: Schneekunde, Lawinenforschung, Gebirgsmeteorologie, Sportphysiologie, Biomechanik und Umweltforschung."
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 <div class="callout callout--answer">

@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: colchuck-spring-tour
 ---
 
 Die Qualität und Sicherheit von Frühjahrsfirn hängt direkt von einer klaren Strahlungsnacht und passender tageszeitlicher Planung ab.

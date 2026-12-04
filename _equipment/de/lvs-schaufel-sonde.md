@@ -19,6 +19,7 @@ maintenance: Batteriestand vor jeder Tour prüfen; Spannseil der Sonde und Schau
 tags:
 - equipment
 - notfall
+hero_image_id: avalanche-transceiver
 ---
 
 ## Technische Mindestanforderungen

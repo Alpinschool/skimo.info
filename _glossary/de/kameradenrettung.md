@@ -45,6 +45,7 @@ tags:
 - terminology
 - avalanche-safety
 - rescue
+hero_image_id: avalanche-rescue-training
 ---
 
 Der strukturierte Ablauf umfasst: Überblick verschaffen und Nachlawinengefahr prüfen, Notruf absetzen (bei mehreren Rettern parallel), LVS-Geräte auf Suchen umschalten, Signal-, Grob- und Feinsuche durchführen, punktgenau sondieren, im Schaufel-Förderband ausgraben (Atemwege zuerst freilegen) und Erste Hilfe sowie Wärmeerhalt leisten.

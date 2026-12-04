@@ -21,6 +21,7 @@ related_ids:
 - event-en-patrouille-des-glaciers
 - event-en-milano-cortina-2026-skimo-debut
 - research-en-skimo-energy-cost-physiology
+hero_image_id: pierra-menta-winter
 ---
 
 ## Race Character

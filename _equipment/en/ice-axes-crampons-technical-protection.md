@@ -33,6 +33,7 @@ specs:
 - label: Footwear Compatibility
   value: SkiMo Touring Boots (snow/PD–AD) vs. B2/B3 Alpinism & Rock Shoes
 permalink: /en/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Discipline-Specific Hardware vs. Shared Alpine Kit

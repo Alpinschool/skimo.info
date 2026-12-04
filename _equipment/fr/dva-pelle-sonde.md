@@ -19,6 +19,7 @@ maintenance: Vérifier le niveau de pile avant chaque sortie ; contrôler câble
 tags:
 - equipment
 - secours
+hero_image_id: avalanche-transceiver
 ---
 
 ## Exigences techniques

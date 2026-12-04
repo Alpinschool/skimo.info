@@ -21,6 +21,7 @@ references:
 - title: WSL SLF — Processus des avalanches de neige humide
   url: https://www.slf.ch/fr/
   note: Mécanismes physiques d'humidification et de perte de cohésion du manteau neigeux.
+hero_image_id: colchuck-spring-tour
 ---
 
 *Note : Cet article est publié de manière indépendante dans le Journal français de SKIMO.*

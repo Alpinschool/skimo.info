@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: colchuck-spring-tour
 ---
 
 Voir l'article [Neige de printemps en haute montagne : gérer le cycle gel-dégel]({{ '/fr/blog/neige-de-printemps-horaires-haute-montagne/' | relative_url }}).

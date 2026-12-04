@@ -44,6 +44,7 @@ tags:
 - terminology
 - glacier-safety
 - rescue
+hero_image_id: crevasse-rescue-pulley
 ---
 
 Les systèmes de traction les plus répandus sont le mouflage simple (démultiplication théorique 3:1) et le mouflage en boucle (2:1, dit « mariner » ou « poulie mobile »), associés à une protection de la lèvre de crevasse (bâton, sac ou piolet) pour limiter l'enfouissement de la corde dans la neige.

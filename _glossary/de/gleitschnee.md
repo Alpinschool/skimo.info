@@ -54,6 +54,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: glide-snow-avalanche
 ---
 
 Gleitschneelawinen erfassen die gesamte Schneedecke bis zum Boden und entstehen bevorzugt an steilen, glatten Grashängen oder Felsplatten, wenn die Schneedeckenbasis durch Bodenwärme oder einsickerndes Wasser befeuchtet wird.

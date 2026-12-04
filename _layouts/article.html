@@ -82,15 +82,7 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
-      {% if img_obj %}
-      <figure class="editorial-figure">
-        {% include picture.html id=img_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
-        <figcaption>
-          <span>{% if current_lang == "de" %}{{ img_obj.caption_de }}{% elsif current_lang == "fr" %}{{ img_obj.caption_fr }}{% else %}{{ img_obj.caption_en }}{% endif %}</span>
-          <span>{{ t.photo_by }} {{ img_obj.photographer }} (<a href="{{ img_obj.license_url }}" rel="noopener">{{ img_obj.license }}</a>)</span>
-        </figcaption>
-      </figure>
-      {% endif %}
+      {% include hero-figure.html %}
 
       {% if page.direct_answer %}
       <div class="callout callout--answer">
