@@ -1297,9 +1297,13 @@ Status Vocabulary:
             Dedicated DE Impressum (/de/impressum/) and FR Mentions légales
             (/fr/mentions-legales/) pages are implemented and linked from DE/FR
             governance footers and About pages, driven conditionally from
-            _data/site/config.yml operator fields. Operator legal disclosure
-            fields remain intentionally blank pending owner confirmation (no
-            fabricated legal data is displayed).
+            _data/site/config.yml operator fields. Verified operator name and
+            responsible person (Kaveh Rezaei Shiraz), personal website
+            (https://www.kavehrs.com/), email (me@kavehrs.com), and city/country
+            (Tehran, Iran) sourced from kavehrs.com are populated; unpublished
+            fields (full street postal address, postal code, phone, legal form,
+            commercial register number, VAT ID) remain intentionally blank and
+            explicitly disclosed as not yet provided.
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
     Status: Partially implemented
@@ -1321,20 +1325,23 @@ Status Vocabulary:
             Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
             and multilingual 404 are implemented and verified via production
             build. JSON-LD emits a single validated @graph on all 295 content
-            pages with stable @id nodes for Organization (conditional sameAs /
-            operator fields + verified Wikidata knowsAbout), WebSite,
-            ImageObject (open-license credit/license/source metadata),
-            BreadcrumbList, WebPage/CollectionPage/AboutPage/ContactPage/
-            SearchResultsPage (with reviewedBy/lastReviewed from front matter
-            and workTranslation/translationOfWork across EN/DE/FR),
+            pages with stable @id nodes for Organization (populated with
+            verified legalName, founder Person Kaveh Rezaei Shiraz linking to
+            https://www.kavehrs.com/, email, Tehran/Iran locality, verified
+            sameAs links from kavehrs.com, and live-verified Wikidata
+            knowsAbout), WebSite, ImageObject (open-license credit/license/
+            source metadata), BreadcrumbList, WebPage/CollectionPage/AboutPage/
+            ContactPage/SearchResultsPage (with reviewedBy/lastReviewed from
+            front matter and workTranslation/translationOfWork across EN/DE/FR),
             Article/BlogPosting/TechArticle (with citation and verified
             Wikidata about), TouristDestination, Place (routes linked to parent
             destination @id with PropertyValue specs), SportsEvent (strictly on
             confirmed dated Milano Cortina 2026 pages), DefinedTermSet and
             DefinedTerm, ItemList (27 directories), and Dataset (referencing
-            /{lang}/map-data.json). Person schema is supported for type: person
-            entries in _data/authors/authors.yml; no fabricated Person, social
-            sameAs, or legal operator data is emitted pending owner input.
+            /{lang}/map-data.json). Founder profile (kaveh-rezaei-shiraz) is
+            registered as type: person in _data/authors/authors.yml with only
+            verifiable facts from kavehrs.com (no fabricated safety/IFMGA
+            credentials and not assigned as safety reviewer).
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified

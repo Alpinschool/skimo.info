@@ -1,8 +1,9 @@
-{% assign c_id = include.id | default: "skimo-editorial" %}{% assign c_lang = include.lang | default: "en" %}{% assign c_obj = site.data.authors.authors | where: "id", c_id | first %}{% assign c_name = c_obj.name | default: "SKIMO Editorial Desk" %}{% assign c_url = "/" | append: c_lang | append: "/blog/author/#" | append: c_id | absolute_url %}{% if c_obj and c_obj.type == "person" %}{
+{% assign c_id = include.id | default: "skimo-editorial" %}{% assign c_lang = include.lang | default: "en" %}{% assign c_obj = site.data.authors.authors | where: "id", c_id | first %}{% assign c_name = c_obj.name | default: "SKIMO Editorial Desk" %}{% assign c_anchor = "/" | append: c_lang | append: "/blog/author/#" | append: c_id | absolute_url %}{% if c_obj and c_obj.type == "person" %}{% assign c_person_url = c_obj.url | default: "" | strip %}{% if c_person_url == "" %}{% assign c_person_url = c_anchor %}{% endif %}{
   "@type": "Person",
-  "@id": {{ c_url | jsonify }},
-  "name": {{ c_name | jsonify }},
-  "url": {{ c_url | jsonify }}{% assign c_job = c_obj.job_title[c_lang] | default: c_obj.job_title.en | default: "" | strip %}{% if c_job != "" %},
+  "@id": {{ c_anchor | jsonify }},
+  "name": {{ c_name | jsonify }}{% assign c_alt = c_obj.alternate_name | default: "" | strip %}{% if c_alt != "" %},
+  "alternateName": {{ c_alt | jsonify }}{% endif %},
+  "url": {{ c_person_url | jsonify }}{% assign c_job = c_obj.job_title[c_lang] | default: c_obj.job_title.en | default: "" | strip %}{% if c_job != "" %},
   "jobTitle": {{ c_job | jsonify }}{% endif %}{% assign c_cred = c_obj.credentials | default: "" | strip %}{% if c_cred != "" %},
   "hasCredential": {
     "@type": "EducationalOccupationalCredential",
@@ -16,8 +17,8 @@
   "sameAs": [{{ c_same_as }}]{% endif %}{% endif %}
 }{% else %}{
   "@type": "Organization",
-  "@id": {{ c_url | jsonify }},
+  "@id": {{ c_anchor | jsonify }},
   "name": {{ c_name | jsonify }},
-  "url": {{ c_url | jsonify }},
+  "url": {{ c_anchor | jsonify }},
   "parentOrganization": { "@id": "{{ site.url }}/#organization" }
 }{% endif %}

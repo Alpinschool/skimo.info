@@ -10,7 +10,7 @@
       <a href="{{ '/' | append: current_lang | append: '/blog/author/#' | append: author.id | relative_url }}">{{ author.name }}</a>
     </h2>
     <p class="author-card__role">{{ author.role[current_lang] | default: author.role.en }}{% if author.type == "person" and author.credentials and author.credentials != "" %} &middot; {{ author.credentials }}{% endif %}</p>
-    <p class="author-card__bio">{{ author.bio[current_lang] | default: author.bio.en }}</p>
+    <p class="author-card__bio">{{ author.bio[current_lang] | default: author.bio.en }}{% if author.type == "person" and author.url and author.url != "" %} <a href="{{ author.url }}" rel="me noopener">{{ author.url | remove: "https://" | remove: "http://" | split: "/" | first }}</a>{% endif %}</p>
   </div>
 </section>
 {% endif %}

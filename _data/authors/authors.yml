@@ -80,3 +80,31 @@
     de: Dokumentiert Gebirgsgruppen, saisonale Muster, abweichende Höhenangaben und historischen Routenkontext in europäischen, nordischen und iranischen Skibergsteiger-Regionen ohne unbestätigte tagesaktuelle Verhältnisse.
     fr: Documente les massifs, les saisons, les divergences d'altitude et le contexte historique des itinéraires dans les Alpes, en Europe du Nord et en Iran, sans publier de bulletins de conditions en direct non vérifiés.
   languages: [en, de, fr]
+
+- id: kaveh-rezaei-shiraz
+  type: person
+  name: Kaveh Rezaei Shiraz
+  alternate_name: "کاوه رضائی‌شیراز"
+  url: "https://www.kavehrs.com/"
+  job_title:
+    en: Founder & Publisher · Software Engineer & Mountaineer
+    de: Gründer & Herausgeber · Softwareentwickler & Bergsteiger
+    fr: Fondateur & Éditeur · Ingénieur logiciel & Alpiniste
+  credentials: ""
+  same_as:
+    - "https://www.kavehrs.com/"
+    - "https://github.com/kavehrs"
+    - "https://www.linkedin.com/in/kavehrs"
+    - "https://orcid.org/0000-0001-9591-7724"
+    - "https://www.instagram.com/imkavehrs"
+    - "https://twitter.com/kavehrs"
+    - "https://www.facebook.com/imkavehrs"
+  role:
+    en: Founder & Publisher of SKIMO (skimo.info)
+    de: Gründer & Herausgeber von SKIMO (skimo.info)
+    fr: Fondateur & Éditeur de SKIMO (skimo.info)
+  bio:
+    en: Software engineer, mountaineer, and publisher of SKIMO (skimo.info), based in Tehran. Publishes personal mountaineering, rock climbing, and open-source technology notes at kavehrs.com.
+    de: Softwareentwickler, Bergsteiger und Herausgeber von SKIMO (skimo.info) mit Sitz in Teheran. Veröffentlicht persönliche Bergsport- und Open-Source-Beiträge auf kavehrs.com.
+    fr: Ingénieur logiciel, alpiniste et éditeur de SKIMO (skimo.info), basé à Téhéran. Publie ses notes d'alpinisme, d'escalade et de logiciels libres sur kavehrs.com.
+  languages: [en, de, fr]

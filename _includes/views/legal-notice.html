@@ -1,29 +1,39 @@
 {% assign current_lang = page.lang | default: "de" %}
 {% assign cfg = site.data.site.config %}
 {% assign op = cfg.operator %}
-{% assign contact_email = op.email | default: "" %}
-{% if contact_email == "" %}{% assign contact_email = cfg.contact.email | default: "" %}{% endif %}
-{% assign contact_phone = op.phone | default: "" %}
-{% if contact_phone == "" %}{% assign contact_phone = cfg.contact.phone | default: "" %}{% endif %}
+{% assign contact_email = op.email | default: "" | strip %}
+{% if contact_email == "" %}{% assign contact_email = cfg.contact.email | default: "" | strip %}{% endif %}
+{% assign contact_phone = op.phone | default: "" | strip %}
+{% if contact_phone == "" %}{% assign contact_phone = cfg.contact.phone | default: "" | strip %}{% endif %}
 
+{% assign op_legal_name = op.legal_name | default: "" | strip %}
+{% assign op_legal_form = op.legal_form | default: "" | strip %}
+{% assign op_responsible = op.responsible_person | default: "" | strip %}
+{% assign op_website = op.website | default: "" | strip %}
 {% assign op_street = op.street_address | default: "" | strip %}
 {% assign op_postal = op.postal_code | default: "" | strip %}
 {% assign op_city = op.city | default: "" | strip %}
 {% assign op_country = op.country | default: "" | strip %}
+{% assign op_reg = op.registration_number | default: "" | strip %}
+{% assign op_vat = op.vat_id | default: "" | strip %}
+
 {% assign has_operator_identity = false %}
-{% if op.legal_name and op.legal_name != "" %}{% assign has_operator_identity = true %}{% endif %}
-{% if op.responsible_person and op.responsible_person != "" %}{% assign has_operator_identity = true %}{% endif %}
-{% if op_street != "" %}{% assign has_operator_identity = true %}{% endif %}
-{% if op_city != "" %}{% assign has_operator_identity = true %}{% endif %}
-{% if op_country != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% if op_legal_name != "" or op_responsible != "" %}{% assign has_operator_identity = true %}{% endif %}
+{% assign has_full_postal = false %}
+{% if op_street != "" and op_city != "" and op_country != "" %}{% assign has_full_postal = true %}{% endif %}
 
 {% if current_lang == "de" %}
-  {% unless has_operator_identity %}
+  {% if has_operator_identity == false %}
   <div class="callout">
     <p class="callout__title">Status der Anbieterkennzeichnung</p>
     <p>Die vollständigen gesetzlichen Betreiberangaben gemäß § 5 DDG und § 18 Abs. 2 MStV (Rechtsname, ladungsfähige Anschrift und inhaltlich verantwortliche Person) sind derzeit noch nicht in der Plattformkonfiguration hinterlegt und werden veröffentlicht, sobald sie vom Betreiber bestätigt wurden. Platzhalter- oder Fantasieangaben werden nicht veröffentlicht.</p>
   </div>
-  {% endunless %}
+  {% elsif has_full_postal == false %}
+  <div class="callout">
+    <p class="callout__title">Hinweis zur Anschrift</p>
+    <p>Betreiber und Kontakt sind unten verifiziert hinterlegt. Eine vollständige ladungsfähige Straßenanschrift sowie etwaige Telefon- oder Registerangaben sind derzeit nicht veröffentlicht und werden nur ergänzt, sofern sie vom Betreiber ausdrücklich bereitgestellt werden.</p>
+  </div>
+  {% endif %}
 
   <h2>Angaben zum Anbieter (§ 5 DDG)</h2>
   <dl class="fact-grid">
@@ -31,19 +41,24 @@
       <dt class="fact-item__label">Publikation / Domain</dt>
       <dd class="fact-item__value">{{ cfg.brand }} (<a href="{{ cfg.domain }}">{{ cfg.domain }}</a>)</dd>
     </div>
-    {% if op.legal_name and op.legal_name != "" %}
+    {% if op_legal_name != "" %}
     <div class="fact-item">
-      <dt class="fact-item__label">Betreiber / Rechtsträger</dt>
-      <dd class="fact-item__value">{{ op.legal_name }}{% if op.legal_form and op.legal_form != "" %} ({{ op.legal_form }}){% endif %}</dd>
+      <dt class="fact-item__label">Betreiber / Herausgeber</dt>
+      <dd class="fact-item__value">{{ op_legal_name }}{% if op_legal_form != "" %} ({{ op_legal_form }}){% endif %}</dd>
+    </div>
+    {% endif %}
+    {% if op_website != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Website des Betreibers</dt>
+      <dd class="fact-item__value"><a href="{{ op_website }}" rel="me noopener">{{ op_website }}</a></dd>
     </div>
     {% endif %}
     {% if op_street != "" or op_postal != "" or op_city != "" or op_country != "" %}
     <div class="fact-item">
-      <dt class="fact-item__label">Anschrift</dt>
+      <dt class="fact-item__label">{% if op_street != "" %}Anschrift{% else %}Sitz / Ort{% endif %}</dt>
       <dd class="fact-item__value">
-        {% if op.street_address and op.street_address != "" %}{{ op.street_address }}<br>{% endif %}
-        {% if op.postal_code and op.postal_code != "" %}{{ op.postal_code }} {% endif %}{% if op.city and op.city != "" %}{{ op.city }}{% endif %}
-        {% if op.country and op.country != "" %}<br>{{ op.country }}{% endif %}
+        {% if op_street != "" %}{{ op_street }}<br>{% endif %}
+        {% if op_postal != "" %}{{ op_postal }} {% endif %}{% if op_city != "" %}{{ op_city }}{% endif %}{% if op_city != "" and op_country != "" and op_street == "" %}, {{ op_country }}{% elsif op_country != "" %}<br>{{ op_country }}{% endif %}
       </dd>
     </div>
     {% endif %}
@@ -59,16 +74,16 @@
       <dd class="fact-item__value">{{ contact_phone }}</dd>
     </div>
     {% endif %}
-    {% if op.registration_number and op.registration_number != "" %}
+    {% if op_reg != "" %}
     <div class="fact-item">
       <dt class="fact-item__label">Registereintrag</dt>
-      <dd class="fact-item__value">{{ op.registration_number }}</dd>
+      <dd class="fact-item__value">{{ op_reg }}</dd>
     </div>
     {% endif %}
-    {% if op.vat_id and op.vat_id != "" %}
+    {% if op_vat != "" %}
     <div class="fact-item">
       <dt class="fact-item__label">Umsatzsteuer-ID</dt>
-      <dd class="fact-item__value">{{ op.vat_id }}</dd>
+      <dd class="fact-item__value">{{ op_vat }}</dd>
     </div>
     {% endif %}
     <div class="fact-item">
@@ -77,9 +92,9 @@
     </div>
   </dl>
 
-  {% if op.responsible_person and op.responsible_person != "" %}
+  {% if op_responsible != "" %}
   <h2>Verantwortlich für journalistisch-redaktionelle Inhalte (§ 18 Abs. 2 MStV)</h2>
-  <p>{{ op.responsible_person }}{% if op.city and op.city != "" %}, {{ op.city }}{% endif %}{% if op.country and op.country != "" %} ({{ op.country }}){% endif %}</p>
+  <p>{{ op_responsible }}{% if op_city != "" %}, {{ op_city }}{% endif %}{% if op_country != "" %} ({{ op_country }}){% endif %}</p>
   {% endif %}
 
   {% if op.hosting_provider and op.hosting_provider != "" %}
@@ -92,12 +107,17 @@
   <p>Alle Inhalte werden nach bestem Wissen geprüft, ersetzen jedoch weder eine zertifizierte Ausbildung im Gelände noch tagesaktuelle amtliche Lawinenlage- und Wetterberichte. Einzelheiten regeln die <a href="{{ '/de/terms/' | relative_url }}">Nutzungsbedingungen</a>, die <a href="{{ '/de/editorial-policy/' | relative_url }}">Redaktionsrichtlinien</a> sowie die <a href="{{ '/de/photo-credits/' | relative_url }}">Bildnachweise &amp; Lizenzen</a>.</p>
 
 {% elsif current_lang == "fr" %}
-  {% unless has_operator_identity %}
+  {% if has_operator_identity == false %}
   <div class="callout">
     <p class="callout__title">Statut des informations légales de l'éditeur</p>
     <p>Les coordonnées légales complètes de l'éditeur et du directeur de la publication au titre de l'article 6 III de la loi pour la confiance dans l'économie numérique (LCEN) ne sont pas encore renseignées dans la configuration du site et seront publiées dès confirmation par le propriétaire. Aucune donnée juridique fictive n'est affichée.</p>
   </div>
-  {% endunless %}
+  {% elsif has_full_postal == false %}
+  <div class="callout">
+    <p class="callout__title">Précision sur les coordonnées postales</p>
+    <p>L'éditeur, le directeur de la publication et le contact électronique sont renseignés ci-dessous. Une adresse postale complète, un numéro de téléphone ou des mentions d'immatriculation ne sont pas publiés à ce stade et ne seront ajoutés qu'en cas de communication explicite par l'éditeur.</p>
+  </div>
+  {% endif %}
 
   <h2>Éditeur du site (Art. 6 III LCEN)</h2>
   <dl class="fact-grid">
@@ -105,25 +125,30 @@
       <dt class="fact-item__label">Publication / Domaine</dt>
       <dd class="fact-item__value">{{ cfg.brand }} (<a href="{{ cfg.domain }}">{{ cfg.domain }}</a>)</dd>
     </div>
-    {% if op.legal_name and op.legal_name != "" %}
+    {% if op_legal_name != "" %}
     <div class="fact-item">
-      <dt class="fact-item__label">Éditeur / Entité juridique</dt>
-      <dd class="fact-item__value">{{ op.legal_name }}{% if op.legal_form and op.legal_form != "" %} ({{ op.legal_form }}){% endif %}</dd>
+      <dt class="fact-item__label">Éditeur</dt>
+      <dd class="fact-item__value">{{ op_legal_name }}{% if op_legal_form != "" %} ({{ op_legal_form }}){% endif %}</dd>
     </div>
     {% endif %}
-    {% if op.responsible_person and op.responsible_person != "" %}
+    {% if op_responsible != "" %}
     <div class="fact-item">
       <dt class="fact-item__label">Directeur de la publication</dt>
-      <dd class="fact-item__value">{{ op.responsible_person }}</dd>
+      <dd class="fact-item__value">{{ op_responsible }}</dd>
+    </div>
+    {% endif %}
+    {% if op_website != "" %}
+    <div class="fact-item">
+      <dt class="fact-item__label">Site de l'éditeur</dt>
+      <dd class="fact-item__value"><a href="{{ op_website }}" rel="me noopener">{{ op_website }}</a></dd>
     </div>
     {% endif %}
     {% if op_street != "" or op_postal != "" or op_city != "" or op_country != "" %}
     <div class="fact-item">
-      <dt class="fact-item__label">Adresse postale</dt>
+      <dt class="fact-item__label">{% if op_street != "" %}Adresse postale{% else %}Localisation{% endif %}</dt>
       <dd class="fact-item__value">
-        {% if op.street_address and op.street_address != "" %}{{ op.street_address }}<br>{% endif %}
-        {% if op.postal_code and op.postal_code != "" %}{{ op.postal_code }} {% endif %}{% if op.city and op.city != "" %}{{ op.city }}{% endif %}
-        {% if op.country and op.country != "" %}<br>{{ op.country }}{% endif %}
+        {% if op_street != "" %}{{ op_street }}<br>{% endif %}
+        {% if op_postal != "" %}{{ op_postal }} {% endif %}{% if op_city != "" %}{{ op_city }}{% endif %}{% if op_city != "" and op_country != "" and op_street == "" %}, {{ op_country }}{% elsif op_country != "" %}<br>{{ op_country }}{% endif %}
       </dd>
     </div>
     {% endif %}
@@ -139,16 +164,16 @@
       <dd class="fact-item__value">{{ contact_phone }}</dd>
     </div>
     {% endif %}
-    {% if op.registration_number and op.registration_number != "" %}
+    {% if op_reg != "" %}
     <div class="fact-item">
       <dt class="fact-item__label">Immatriculation (RCS / SIREN)</dt>
-      <dd class="fact-item__value">{{ op.registration_number }}</dd>
+      <dd class="fact-item__value">{{ op_reg }}</dd>
     </div>
     {% endif %}
-    {% if op.vat_id and op.vat_id != "" %}
+    {% if op_vat != "" %}
     <div class="fact-item">
       <dt class="fact-item__label">Numéro de TVA intracommunautaire</dt>
-      <dd class="fact-item__value">{{ op.vat_id }}</dd>
+      <dd class="fact-item__value">{{ op_vat }}</dd>
     </div>
     {% endif %}
     <div class="fact-item">

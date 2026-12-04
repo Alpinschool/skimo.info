@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Verified Operator Identity, Founder Person Schema & Social Links from kavehrs.com
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Populated `_data/site/config.yml` strictly with facts published on `https://www.kavehrs.com/` and `https://www.kavehrs.com/contact/`: `operator.legal_name` and `operator.responsible_person` (`Kaveh Rezaei Shiraz`), `operator.founder_id` (`kaveh-rezaei-shiraz`), `operator.website` (`https://www.kavehrs.com/`), `operator.email` (`me@kavehrs.com`), `operator.city` (`Tehran`), `operator.country` (`Iran`), and verified `social.*` / `social.same_as` URLs (GitHub, Instagram, LinkedIn, `kavehrs.com`, ORCID, X/Twitter, Facebook).
+  - Left unpublished legal/contact fields (`street_address`, `postal_code`, `phone`, `legal_form`, `registration_number`, `vat_id`) and missing social accounts (`youtube`, `mastodon`) empty.
+  - Added verified founder `type: person` entry `kaveh-rezaei-shiraz` in `_data/authors/authors.yml` (with `alternate_name`, `url`, `same_as`, and factual bio only — zero fabricated alpine/safety credentials and not assigned as a safety reviewer), linked it as `Organization.founder` and `WebSite.copyrightHolder` in `_includes/structured-data.html`, and updated `_includes/views/legal-notice.html` to reflect partial-address disclosure cleanly.
+- **Reason for change:** Owner confirmed operator identity (`Kaveh Rezaei Shiraz` / `https://www.kavehrs.com`) and authorized extracting only publicly published facts from `kavehrs.com`.
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/schema/contributor.json`, `_includes/structured-data.html`, `_includes/author-card.html`, `_includes/views/legal-notice.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Global Schema.org @graph, Verified Entity Linking & DE/FR Legal Notice Pages
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)

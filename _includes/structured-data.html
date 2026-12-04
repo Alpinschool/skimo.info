@@ -32,6 +32,11 @@
 {% assign org_email = op.email | default: "" | strip %}
 {% if org_email == "" %}{% assign org_email = cfg.contact.email | default: "" | strip %}{% endif %}
 {% assign org_legal_name = op.legal_name | default: "" | strip %}
+{% assign org_founder_id = op.founder_id | default: "" | strip %}
+{% assign org_founder_obj = nil %}
+{% if org_founder_id != "" %}
+  {% assign org_founder_obj = site.data.authors.authors | where: "id", org_founder_id | first %}
+{% endif %}
 {% assign org_street = op.street_address | default: "" | strip %}
 {% assign org_postal = op.postal_code | default: "" | strip %}
 {% assign org_city = op.city | default: "" | strip %}
@@ -182,7 +187,8 @@
         "contentUrl": {{ logo_url | jsonify }}
       },
       "publishingPrinciples": "{{ site.url }}/{{ current_lang }}/editorial-policy/"{% if org_legal_name != "" %},
-      "legalName": {{ org_legal_name | jsonify }}{% endif %}{% if org_email != "" %},
+      "legalName": {{ org_legal_name | jsonify }}{% endif %}{% if org_founder_obj and org_founder_obj.type == "person" %},
+      "founder": {% include schema/contributor.json id=org_founder_id lang=current_lang %}{% endif %}{% if org_email != "" %},
       "email": {{ org_email | jsonify }},
       "contactPoint": {
         "@type": "ContactPoint",
@@ -215,11 +221,11 @@
       "description": {{ site.description | jsonify }},
       "inLanguage": ["en", "de", "fr"],
       "publisher": { "@id": "{{ site.url }}/#organization" },
-      "copyrightHolder": {
+      "copyrightHolder": {% if org_founder_obj and org_founder_obj.type == "person" %}{ "@id": "{{ site.url }}/{{ current_lang }}/blog/author/#{{ org_founder_id }}" }{% else %}{
         "@type": "Organization",
         "name": {{ cfg.copyright_holder | default: site.title | jsonify }}{% if cfg.copyright_url and cfg.copyright_url != "" %},
         "url": {{ cfg.copyright_url | jsonify }}{% endif %}
-      },
+      }{% endif %},
       "copyrightYear": {{ cfg.copyright_year | default: "2026" | jsonify }},
       "potentialAction": {
         "@type": "SearchAction",

@@ -13,12 +13,16 @@ contact:
   address: ""
 
 social:
-  instagram: ""
+  instagram: "https://www.instagram.com/imkavehrs"
   youtube: ""
   mastodon: ""
-  github: ""
-  linkedin: ""
-  same_as: [] # Optional verified external profile / knowledge-graph URLs (leave empty until live)
+  github: "https://github.com/kavehrs"
+  linkedin: "https://www.linkedin.com/in/kavehrs"
+  same_as:
+    - "https://www.kavehrs.com/"
+    - "https://orcid.org/0000-0001-9591-7724"
+    - "https://twitter.com/kavehrs"
+    - "https://www.facebook.com/imkavehrs"
 
 # Search engine verification meta tag placeholders (leave empty until verified)
 verification:
@@ -33,17 +37,19 @@ analytics:
   script_url: ""
 
 # Operator / legal disclosure fields for DE Impressum (§ 5 DDG / § 18 Abs. 2 MStV)
-# and FR Mentions légales (Art. 6 III LCEN). Leave empty until confirmed by the owner.
-# Never fabricate legal names, addresses, register numbers, or responsible persons.
+# and FR Mentions légales (Art. 6 III LCEN). Only verified published facts are filled;
+# leave unpublished fields empty (never fabricate postal addresses, phone, or register numbers).
 operator:
-  legal_name: ""
+  legal_name: "Kaveh Rezaei Shiraz"
   legal_form: ""
-  responsible_person: ""
+  responsible_person: "Kaveh Rezaei Shiraz"
+  founder_id: "kaveh-rezaei-shiraz"
+  website: "https://www.kavehrs.com/"
   street_address: ""
   postal_code: ""
-  city: ""
-  country: ""
-  email: ""
+  city: "Tehran"
+  country: "Iran"
+  email: "me@kavehrs.com"
   phone: ""
   registration_number: ""
   vat_id: ""
