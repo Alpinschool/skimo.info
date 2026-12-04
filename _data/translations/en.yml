@@ -165,3 +165,99 @@ months:
 # 404
 not_found_title: Page not found
 not_found_body: The requested address does not exist on skimo.info. Choose a language environment below or search the platform.
+
+# Interactive Global Map
+section_map: Interactive Map
+map_title: Global Destination & Route Map
+map_subtitle: Explore verified ski mountaineering destinations and historical route corridors across Alpine, Nordic, and Iranian mountain ranges.
+map_filter_type: Layer
+map_type_all: Destinations & Routes
+map_type_destinations: Destinations only
+map_type_routes: Routes only
+map_filter_range: Mountain Range
+map_filter_gpx_only: Verified GPX only
+map_fit_bounds: Fit visible markers
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Contours)
+map_legend_destination: Destination Region
+map_legend_route: Route Reference
+map_coordinates: Verified Coordinates (WGS84)
+map_coordinates_source: Coordinate Source
+map_view_on_map: View on interactive map
+map_open_detail: Open full profile
+map_showing_count: locations shown
+map_no_results: No destinations or routes match the selected filters.
+map_attribution_note: Map tiles by OpenStreetMap contributors (ODbL) and OpenTopoMap (CC-BY-SA). Interactive engine powered by Leaflet (BSD-2-Clause).
+map_no_js_notice: JavaScript is required for the interactive map canvas. All verified locations, coordinates, and detail links remain accessible in the directory below.
+map_minimap_heading: Geographic Location
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Newsletter
+newsletter_page_title: SKIMO Multilingual Editorial Dispatch
+newsletter_page_lede: Independent English, German, and French ski mountaineering dispatches with topic preferences, mandatory double opt-in, and GDPR-first privacy.
+newsletter_segment_badge: English Edition (EN)
+newsletter_name_label: First name (optional)
+newsletter_topics_heading: Topic preferences (optional)
+newsletter_topic_safety: Mountain Safety, Avalanche & Snow Science
+newsletter_topic_routes: Destinations, Mountain Ranges & Route Profiles
+newsletter_topic_equipment: Equipment Guides & Gear Principles
+newsletter_topic_training: Training, Physiology & Competitions
+newsletter_topic_journal: Editorial Journal Highlights
+newsletter_doi_title: Mandatory Double Opt-In
+newsletter_doi_body: After submitting, your email provider sends a confirmation link. You are only added to the English list once you explicitly confirm your address.
+newsletter_gdpr_consent: I consent to receiving the English-language SKIMO newsletter on my selected topics via double opt-in. I know I can withdraw consent or unsubscribe at any time.
+newsletter_unsubscribe_title: Unsubscribe & Preference Management
+newsletter_unsubscribe_body: Every dispatch includes a one-click unsubscribe link and preference controls. Because SKIMO stores zero subscriber data in static site files, unsubscribe requests are processed directly by the connected email service or via our editorial privacy contact.
+newsletter_unsubscribe_btn: Manage preferences / Unsubscribe
+newsletter_submitting: Submitting your request...
+newsletter_success_doi: Almost done — please check your inbox and click the confirmation link to complete double opt-in.
+newsletter_error_email: Please enter a valid email address.
+newsletter_error_consent: Please confirm GDPR consent before subscribing.
+newsletter_error_network: Subscription request could not be completed. Please try again later or contact the editorial desk.
+newsletter_privacy_link: Privacy & Cookie Policy
+
+# Advanced Content Discovery
+search_filter_lang: Language
+search_lang_current: English (current)
+search_lang_all: All languages (EN / DE / FR)
+search_lang_en: English (EN)
+search_lang_de: German (DE)
+search_lang_fr: French (FR)
+search_filter_type: Content Type
+search_filter_category: Category
+search_filter_tag: Tag
+search_filter_country: Country
+search_filter_range: Mountain Range
+search_filter_equipment: Equipment Type
+search_filter_difficulty: Difficulty
+search_sort_label: Sort by
+search_sort_relevance: Relevance
+search_sort_recent: Most recent
+search_sort_title: Title (A–Z)
+search_featured_heading: Editor-Selected Featured Content
+search_recent_heading: Recently Published & Updated
+search_active_filters: Active filters
+search_clear_all: Clear all filters
+search_type_trip_reports: Trip Reports
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Content ID
+meta_status: Status
+meta_status_published: Published
+meta_status_draft: Draft
+meta_status_review: In Review
+meta_status_archived: Archived
+meta_content_type: Content Type
+meta_difficulty_beginner: Beginner
+meta_difficulty_intermediate: Intermediate
+meta_difficulty_intermediate_advanced: Intermediate to Advanced
+meta_difficulty_advanced: Advanced
+meta_difficulty_extreme: Extreme
+
+# Community & Expansion Hub
+section_community: Community & Resources
+community_planned_badge: Planned Module
+community_active_badge: Active Workflow
+community_resources_heading: Printable & Downloadable Educational Resources
+community_checklist_btn: Print checklist
+community_contribute_heading: Contribute via Editorial Review

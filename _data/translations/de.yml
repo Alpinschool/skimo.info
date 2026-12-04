@@ -165,3 +165,99 @@ months:
 # 404
 not_found_title: Seite nicht gefunden
 not_found_body: Die aufgerufene Adresse existiert nicht auf skimo.info. Wählen Sie unten eine Sprachversion oder nutzen Sie die Suche.
+
+# Interactive Global Map
+section_map: Interaktive Karte
+map_title: Globale Ziel- & Routenkarte
+map_subtitle: Erkunden Sie verifizierte Skibergsteigen-Regionen und historische Routenkorridore in den Alpen, Nordeuropa und im Iran.
+map_filter_type: Ebene
+map_type_all: Ziele & Routen
+map_type_destinations: Nur Ziele
+map_type_routes: Nur Routen
+map_filter_range: Gebirgsgruppe
+map_filter_gpx_only: Nur verifizierte GPX
+map_fit_bounds: Sichtbare Marker einpassen
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Höhenlinien)
+map_legend_destination: Gebirgsziel
+map_legend_route: Routenreferenz
+map_coordinates: Verifizierte Koordinaten (WGS84)
+map_coordinates_source: Koordinatenquelle
+map_view_on_map: Auf interaktiver Karte zeigen
+map_open_detail: Vollständiges Profil öffnen
+map_showing_count: Einträge angezeigt
+map_no_results: Keine Ziele oder Routen entsprechen den gewählten Filtern.
+map_attribution_note: Kartenkacheln von OpenStreetMap-Mitwirkenden (ODbL) und OpenTopoMap (CC-BY-SA). Kartenengine Leaflet (BSD-2-Clause).
+map_no_js_notice: Für die interaktive Kartenansicht ist JavaScript erforderlich. Alle verifizierten Orte, Koordinaten und Profillinks stehen in der folgenden Übersicht bereit.
+map_minimap_heading: Geografische Lage
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Newsletter
+newsletter_page_title: Mehrsprachiger SKIMO Redaktions-Newsletter
+newsletter_page_lede: Eigenständige deutsch-, englisch- und französischsprachige Ausgaben mit Themenauswahl, verpflichtendem Double-Opt-in und DSGVO-konformem Datenschutz.
+newsletter_segment_badge: Deutsche Ausgabe (DE)
+newsletter_name_label: Vorname (optional)
+newsletter_topics_heading: Themenpräferenzen (optional)
+newsletter_topic_safety: Bergsicherheit, Lawinen- & Schneekunde
+newsletter_topic_routes: Ziele, Gebirgsgruppen & Routenprofile
+newsletter_topic_equipment: Ausrüstung & Materialkunde
+newsletter_topic_training: Training, Sportwissenschaft & Wettkampf
+newsletter_topic_journal: Höhepunkte aus dem SKIMO Journal
+newsletter_doi_title: Verpflichtendes Double-Opt-in
+newsletter_doi_body: Nach der Anmeldung sendet der Versanddienst einen Bestätigungslink. Ihre Adresse wird erst nach ausdrücklicher Bestätigung in den deutschsprachigen Verteiler aufgenommen.
+newsletter_gdpr_consent: Ich willige ein, den deutschsprachigen SKIMO-Newsletter zu meinen gewählten Themen im Double-Opt-in-Verfahren zu erhalten. Ein Widerruf bzw. eine Abmeldung ist jederzeit möglich.
+newsletter_unsubscribe_title: Abmeldung & Präferenzen verwalten
+newsletter_unsubscribe_body: Jede Ausgabe enthält einen direkten Abmeldelink. Da SKIMO keinerlei Abonnentendaten in statischen Website-Dateien speichert, erfolgt die Abmeldung unmittelbar über den angebundenen Versanddienst oder über unseren Datenschutz-Kontakt.
+newsletter_unsubscribe_btn: Einstellungen verwalten / Abmelden
+newsletter_submitting: Anfrage wird übermittelt...
+newsletter_success_doi: Fast geschafft — bitte prüfen Sie Ihr Postfach und klicken Sie auf den Bestätigungslink für das Double-Opt-in.
+newsletter_error_email: Bitte geben Sie eine gültige E-Mail-Adresse ein.
+newsletter_error_consent: Bitte bestätigen Sie vor der Anmeldung Ihre DSGVO-Einwilligung.
+newsletter_error_network: Die Anmeldung konnte derzeit nicht verarbeitet werden. Bitte versuchen Sie es später erneut oder kontaktieren Sie die Redaktion.
+newsletter_privacy_link: Datenschutz & Cookies
+
+# Advanced Content Discovery
+search_filter_lang: Sprache
+search_lang_current: Deutsch (aktuell)
+search_lang_all: Alle Sprachen (EN / DE / FR)
+search_lang_en: Englisch (EN)
+search_lang_de: Deutsch (DE)
+search_lang_fr: Französisch (FR)
+search_filter_type: Inhaltstyp
+search_filter_category: Kategorie
+search_filter_tag: Schlagwort
+search_filter_country: Land
+search_filter_range: Gebirgsgruppe
+search_filter_equipment: Ausrüstungstyp
+search_filter_difficulty: Schwierigkeit
+search_sort_label: Sortierung
+search_sort_relevance: Relevanz
+search_sort_recent: Neueste zuerst
+search_sort_title: Titel (A–Z)
+search_featured_heading: Redaktionell ausgewählte Inhalte
+search_recent_heading: Zuletzt veröffentlicht & aktualisiert
+search_active_filters: Aktive Filter
+search_clear_all: Alle Filter zurücksetzen
+search_type_trip_reports: Tourenberichte
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Inhalts-ID
+meta_status: Status
+meta_status_published: Veröffentlicht
+meta_status_draft: Entwurf
+meta_status_review: In Prüfung
+meta_status_archived: Archiviert
+meta_content_type: Inhaltstyp
+meta_difficulty_beginner: Einstieg
+meta_difficulty_intermediate: Mittel
+meta_difficulty_intermediate_advanced: Mittel bis Anspruchsvoll
+meta_difficulty_advanced: Anspruchsvoll
+meta_difficulty_extreme: Extrem
+
+# Community & Expansion Hub
+section_community: Community & Ressourcen
+community_planned_badge: Geplantes Modul
+community_active_badge: Aktiver Ablauf
+community_resources_heading: Druckbare & herunterladbare Lernressourcen
+community_checklist_btn: Checkliste drucken
+community_contribute_heading: Beiträge über redaktionelle Prüfung

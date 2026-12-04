@@ -22,6 +22,9 @@ primary:
     section: blog
 
 secondary:
+  - title: Carte
+    url: /fr/map/
+    section: map
   - title: Entraînement
     url: /fr/training/
     section: training
@@ -40,6 +43,12 @@ secondary:
   - title: Glossaire
     url: /fr/glossary/
     section: glossary
+  - title: Communauté
+    url: /fr/community/
+    section: community
+  - title: Newsletter
+    url: /fr/newsletter/
+    section: newsletter
 
 footer:
   knowledge:
@@ -60,6 +69,8 @@ footer:
   explore:
     heading: Explorer
     links:
+      - title: Carte interactive
+        url: /fr/map/
       - title: Destinations
         url: /fr/destinations/
       - title: Base d'itinéraires
@@ -72,6 +83,8 @@ footer:
         url: /fr/media/
       - title: Glossaire technique
         url: /fr/glossary/
+      - title: Communauté & Ressources
+        url: /fr/community/
   editorial:
     heading: Journal & Recherche
     links:
@@ -87,6 +100,8 @@ footer:
         url: /fr/blog/archive/
       - title: Rechercher sur SKIMO
         url: /fr/search/
+      - title: Lettre d'information (FR)
+        url: /fr/newsletter/
       - title: Flux Atom (FR)
         url: /fr/blog/feed.xml
   governance:

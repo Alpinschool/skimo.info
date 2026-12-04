@@ -1,0 +1,75 @@
+[{% assign target_lang = include.lang | default: "en" %}{% assign dt = site.data.translations[target_lang] | default: site.data.translations.en %}{% assign emitted = false %}
+{% assign dests = site.destinations | where: "lang", target_lang | sort: "order" %}
+{% for d in dests %}
+  {% if d.status != "draft" and d.latitude and d.longitude %}
+    {% assign diff_key = d.difficulty_level | default: "intermediate" %}
+    {% assign diff_tkey = "meta_difficulty_" | append: diff_key | replace: "-", "_" %}
+    {% assign diff_lbl = dt[diff_tkey] | default: d.difficulty %}
+    {% if emitted %},{% endif %}{% assign emitted = true %}
+    {
+      "id": {{ d.content_id | default: d.slug | jsonify }},
+      "type": "destination",
+      "type_label": {{ dt.map_legend_destination | jsonify }},
+      "title": {{ d.title | jsonify }},
+      "url": {{ d.url | relative_url | jsonify }},
+      "lang": {{ target_lang | jsonify }},
+      "country": {{ d.country | default: "" | jsonify }},
+      "mountain_range": {{ d.range | default: d.mountain_range | default: "" | jsonify }},
+      "region": {{ d.region | default: "" | jsonify }},
+      "elevation": {{ d.elevation | default: "" | jsonify }},
+      "vertical_gain": "",
+      "distance": "",
+      "difficulty": {{ d.difficulty | default: "" | jsonify }},
+      "difficulty_level": {{ diff_key | jsonify }},
+      "difficulty_label": {{ diff_lbl | jsonify }},
+      "season": {{ d.season | default: "" | jsonify }},
+      "starting_point": "",
+      "summary": {{ d.summary | default: d.description | strip_html | strip_newlines | jsonify }},
+      "latitude": {{ d.latitude }},
+      "longitude": {{ d.longitude }},
+      "coordinates_verified": {{ d.coordinates_verified | default: false | jsonify }},
+      "coordinates_label": {{ d.coordinates_label | default: "" | jsonify }},
+      "coordinates_source": {{ d.coordinates_source | default: "" | jsonify }},
+      "gpx_file": "",
+      "gpx_verified": false
+    }
+  {% endif %}
+{% endfor %}
+{% assign routes = site.routes | where: "lang", target_lang | sort: "order" %}
+{% for r in routes %}
+  {% if r.status != "draft" and r.latitude and r.longitude %}
+    {% assign diff_key = r.difficulty_level | default: "intermediate" %}
+    {% assign diff_tkey = "meta_difficulty_" | append: diff_key | replace: "-", "_" %}
+    {% assign diff_lbl = dt[diff_tkey] | default: r.difficulty %}
+    {% assign has_gpx = false %}
+    {% if r.gpx_verified == true and r.gpx_file and r.gpx_file != "" %}{% assign has_gpx = true %}{% endif %}
+    {% if emitted %},{% endif %}{% assign emitted = true %}
+    {
+      "id": {{ r.content_id | default: r.slug | jsonify }},
+      "type": "route",
+      "type_label": {{ dt.map_legend_route | jsonify }},
+      "title": {{ r.title | jsonify }},
+      "url": {{ r.url | relative_url | jsonify }},
+      "lang": {{ target_lang | jsonify }},
+      "country": {{ r.country | default: "" | jsonify }},
+      "mountain_range": {{ r.range | default: r.mountain_range | default: "" | jsonify }},
+      "region": "",
+      "elevation": {{ r.elevation | default: "" | jsonify }},
+      "vertical_gain": {{ r.vertical_gain | default: "" | jsonify }},
+      "distance": {{ r.distance | default: "" | jsonify }},
+      "difficulty": {{ r.difficulty | default: "" | jsonify }},
+      "difficulty_level": {{ diff_key | jsonify }},
+      "difficulty_label": {{ diff_lbl | jsonify }},
+      "season": {{ r.season | default: r.recommended_season | default: "" | jsonify }},
+      "starting_point": {{ r.starting_point | default: "" | jsonify }},
+      "summary": {{ r.summary | default: r.description | strip_html | strip_newlines | jsonify }},
+      "latitude": {{ r.latitude }},
+      "longitude": {{ r.longitude }},
+      "coordinates_verified": {{ r.coordinates_verified | default: false | jsonify }},
+      "coordinates_label": {{ r.coordinates_label | default: "" | jsonify }},
+      "coordinates_source": {{ r.coordinates_source | default: "" | jsonify }},
+      "gpx_file": {% if has_gpx %}{{ r.gpx_file | relative_url | jsonify }}{% else %}""{% endif %},
+      "gpx_verified": {{ has_gpx | jsonify }}
+    }
+  {% endif %}
+{% endfor %}]

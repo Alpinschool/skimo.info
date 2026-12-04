@@ -165,3 +165,99 @@ months:
 # 404
 not_found_title: Page introuvable
 not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une édition linguistique ci-dessous ou lancez une recherche.
+
+# Interactive Global Map
+section_map: Carte interactive
+map_title: Carte mondiale des destinations et itinéraires
+map_subtitle: Explorez les destinations de ski-alpinisme vérifiées et les grands itinéraires historiques des Alpes, d'Europe du Nord et d'Iran.
+map_filter_type: Couche
+map_type_all: Destinations & Itinéraires
+map_type_destinations: Destinations uniquement
+map_type_routes: Itinéraires uniquement
+map_filter_range: Massif
+map_filter_gpx_only: Traces GPX vérifiées uniquement
+map_fit_bounds: Ajuster aux marqueurs visibles
+map_layer_osm: OpenStreetMap
+map_layer_topo: OpenTopoMap (Courbes de niveau)
+map_legend_destination: Destination
+map_legend_route: Référence d'itinéraire
+map_coordinates: Coordonnées vérifiées (WGS84)
+map_coordinates_source: Source des coordonnées
+map_view_on_map: Voir sur la carte interactive
+map_open_detail: Ouvrir la fiche complète
+map_showing_count: emplacements affichés
+map_no_results: Aucune destination ni aucun itinéraire ne correspond aux filtres sélectionnés.
+map_attribution_note: Tuiles cartographiques par les contributeurs OpenStreetMap (ODbL) et OpenTopoMap (CC-BY-SA). Moteur cartographique Leaflet (BSD-2-Clause).
+map_no_js_notice: JavaScript est nécessaire pour la carte interactive. L'ensemble des sites vérifiés, coordonnées et liens de fiches reste accessible dans la liste ci-dessous.
+map_minimap_heading: Localisation géographique
+
+# Multilingual Newsletter & Engagement
+section_newsletter: Lettre d'information
+newsletter_page_title: Lettre éditoriale multilingue SKIMO
+newsletter_page_lede: Éditions indépendantes en français, anglais et allemand avec préférences thématiques, double opt-in obligatoire et conformité RGPD.
+newsletter_segment_badge: Édition française (FR)
+newsletter_name_label: Prénom (facultatif)
+newsletter_topics_heading: Préférences thématiques (facultatif)
+newsletter_topic_safety: Sécurité en montagne, avalanches & nivologie
+newsletter_topic_routes: Destinations, massifs & fiches d'itinéraires
+newsletter_topic_equipment: Guides d'équipement & matériel
+newsletter_topic_training: Entraînement, physiologie & compétitions
+newsletter_topic_journal: Sélection du Journal SKIMO
+newsletter_doi_title: Double opt-in obligatoire
+newsletter_doi_body: Après soumission, le prestataire d'envoi vous transmet un lien de confirmation. Votre inscription à l'édition française n'est activée qu'après validation explicite.
+newsletter_gdpr_consent: J'accepte de recevoir la lettre éditoriale SKIMO en français sur mes thèmes sélectionnés via double opt-in. Je peux retirer mon consentement ou me désinscrire à tout moment.
+newsletter_unsubscribe_title: Désinscription & gestion des préférences
+newsletter_unsubscribe_body: Chaque envoi comporte un lien de désinscription en un clic. SKIMO ne stockant aucune donnée d'abonné dans les fichiers statiques du site, la désinscription s'effectue directement auprès du prestataire configuré ou via notre contact confidentialité.
+newsletter_unsubscribe_btn: Gérer mes préférences / Me désinscrire
+newsletter_submitting: Envoi de la demande en cours...
+newsletter_success_doi: Presque terminé — vérifiez votre messagerie et cliquez sur le lien de confirmation pour valider le double opt-in.
+newsletter_error_email: Veuillez saisir une adresse e-mail valide.
+newsletter_error_consent: Veuillez confirmer votre consentement RGPD avant de vous inscrire.
+newsletter_error_network: La demande d'inscription n'a pas pu aboutir. Veuillez réessayer ultérieurement ou contacter la rédaction.
+newsletter_privacy_link: Confidentialité & Cookies
+
+# Advanced Content Discovery
+search_filter_lang: Langue
+search_lang_current: Français (actuel)
+search_lang_all: Toutes les langues (EN / DE / FR)
+search_lang_en: Anglais (EN)
+search_lang_de: Allemand (DE)
+search_lang_fr: Français (FR)
+search_filter_type: Type de contenu
+search_filter_category: Catégorie
+search_filter_tag: Étiquette
+search_filter_country: Pays
+search_filter_range: Massif
+search_filter_equipment: Type d'équipement
+search_filter_difficulty: Difficulté
+search_sort_label: Trier par
+search_sort_relevance: Pertinence
+search_sort_recent: Plus récents
+search_sort_title: Titre (A–Z)
+search_featured_heading: Sélection de la rédaction
+search_recent_heading: Récemment publiés & mis à jour
+search_active_filters: Filtres actifs
+search_clear_all: Effacer tous les filtres
+search_type_trip_reports: Récits de sortie
+
+# Editorial Infrastructure & Metadata
+meta_content_id: Identifiant
+meta_status: Statut
+meta_status_published: Publié
+meta_status_draft: Brouillon
+meta_status_review: En relecture
+meta_status_archived: Archivé
+meta_content_type: Type de contenu
+meta_difficulty_beginner: Débutant
+meta_difficulty_intermediate: Intermédiaire
+meta_difficulty_intermediate_advanced: Intermédiaire à avancé
+meta_difficulty_advanced: Avancé
+meta_difficulty_extreme: Extrême
+
+# Community & Expansion Hub
+section_community: Communauté & Ressources
+community_planned_badge: Module prévu
+community_active_badge: Processus actif
+community_resources_heading: Ressources pédagogiques imprimables & téléchargeables
+community_checklist_btn: Imprimer la liste
+community_contribute_heading: Contribuer via la relecture éditoriale

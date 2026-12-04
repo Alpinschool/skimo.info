@@ -3,17 +3,26 @@ layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign hero_id = page.hero_image_id | default: page.hero_image %}
 {% assign hero_img = nil %}
-{% if page.hero_image %}
-  {% assign hero_img = site.data.images | where: "id", page.hero_image | first %}
+{% if hero_id %}
+  {% assign hero_img = site.data.images | where: "id", hero_id | first %}
 {% endif %}
+{% assign mod_date = page.last_modified_at | default: page.updated %}
+{% assign reviewer_obj = nil %}
+{% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
 
 <article>
   <header class="page-header">
     <div class="wrap">
-      <p class="eyebrow">{{ page.location | default: page.country }}</p>
+      <p class="eyebrow">{{ page.country }}{% if page.range %} &middot; {{ page.range }}{% endif %}</p>
       <h1>{{ page.title }}</h1>
-      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+      {% if page.lede or page.summary %}<p class="lede">{{ page.lede | default: page.summary }}</p>{% endif %}
+      <div class="page-header__meta">
+        {% if mod_date %}<span><strong>{{ t.updated_on }}:</strong> {% include local-date.html date=mod_date lang=current_lang %}</span>{% endif %}
+        {% if reviewer_obj %}<span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>{% endif %}
+        {% if page.content_id %}<span><strong>{{ t.meta_content_id }}:</strong> <code>{{ page.content_id }}</code></span>{% endif %}
+      </div>
       {% include translation-bar.html %}
     </div>
   </header>
@@ -22,7 +31,7 @@ layout: default
     <div class="article-prose" data-toc-content>
       {% if hero_img %}
       <figure class="editorial-figure">
-        {% include picture.html id=page.hero_image loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
+        {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
         <figcaption>
           <span>{% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}</span>
           <span>{{ t.photo_by }} {{ hero_img.photographer }} (<a href="{{ hero_img.license_url }}" rel="noopener">{{ hero_img.license }}</a>)</span>
@@ -30,30 +39,58 @@ layout: default
       </figure>
       {% endif %}
 
-      {% if page.facts and page.facts.size > 0 %}
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
-        {% for fact in page.facts %}
+        {% if page.country %}<div class="fact-item"><span class="fact-item__label">{{ t.route_country }}</span><span class="fact-item__value">{{ page.country }}</span></div>{% endif %}
+        {% if page.range %}<div class="fact-item"><span class="fact-item__label">{{ t.route_range }}</span><span class="fact-item__value">{{ page.range }}</span></div>{% endif %}
+        {% if page.elevation %}<div class="fact-item"><span class="fact-item__label">{{ t.route_elevation }}</span><span class="fact-item__value tabular">{{ page.elevation }}</span></div>{% endif %}
+        {% if page.season %}<div class="fact-item"><span class="fact-item__label">{{ t.route_season }}</span><span class="fact-item__value">{{ page.season }}</span></div>{% endif %}
+        {% if page.difficulty %}<div class="fact-item"><span class="fact-item__label">{{ t.route_difficulty }}</span><span class="fact-item__value">{{ page.difficulty }}</span></div>{% endif %}
+        {% if page.latitude and page.longitude %}
         <div class="fact-item">
-          <span class="fact-item__label">{{ fact.label }}</span>
-          <span class="fact-item__value">{{ fact.value }}</span>
+          <span class="fact-item__label">{{ t.map_coordinates }}</span>
+          <span class="fact-item__value tabular">{{ page.latitude }}&deg; N, {{ page.longitude }}&deg; E</span>
         </div>
-        {% endfor %}
+        {% endif %}
+        {% if page.huts %}<div class="fact-item"><span class="fact-item__label">Huts / Refuges</span><span class="fact-item__value">{{ page.huts }}</span></div>{% endif %}
+        {% if page.access %}<div class="fact-item"><span class="fact-item__label">Access</span><span class="fact-item__value">{{ page.access }}</span></div>{% endif %}
       </div>
-      {% endif %}
 
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
         <p>{{ t.safety_disclaimer_body }}</p>
       </div>
 
+      {% if page.latitude and page.longitude %}
+      <section class="minimap-section" aria-labelledby="dest-map-heading">
+        <div class="minimap-header">
+          <h2 id="dest-map-heading">{{ t.map_minimap_heading }}</h2>
+          <a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+        </div>
+        <div class="minimap-canvas"
+          data-skimo-minimap
+          data-lat="{{ page.latitude }}"
+          data-lng="{{ page.longitude }}"
+          data-title="{{ page.title | escape }}"
+          data-type="destination"
+          data-coord-label="{{ page.coordinates_label | default: '' | escape }}"
+          data-osm-url="{{ site.map.osm_tile_url }}"
+          data-topo-url="{{ site.map.topo_tile_url }}"></div>
+        <p class="map-attribution-bar">
+          {{ page.coordinates_label }}{% if page.coordinates_source %} &middot; {{ t.map_coordinates_source }}: {{ page.coordinates_source }}{% endif %}. {{ t.map_attribution_note }}
+        </p>
+      </section>
+      {% endif %}
+
       {{ content }}
 
-      {% if page.gallery and page.gallery.size > 0 %}
+      {% assign gal_ids = page.gallery_image_ids | default: page.gallery %}
+      {% if gal_ids and gal_ids.size > 0 %}
       <section aria-labelledby="dest-gallery-heading">
         <h2 id="dest-gallery-heading">{{ t.section_media }}</h2>
         <div class="gallery-grid">
-          {% for g in page.gallery %}
-            {% assign gimg = site.data.images | where: "id", g.id | first %}
+          {% for g in gal_ids %}
+            {% assign gid = g.id | default: g %}
+            {% assign gimg = site.data.images | where: "id", gid | first %}
             {% if gimg %}
               {% if current_lang == "de" %}
                 {% assign gcap = gimg.caption_de %}
@@ -70,7 +107,7 @@ layout: default
                   data-lightbox-src="{{ gimg.src | relative_url }}"
                   data-lightbox-alt="{{ galt | escape }}"
                   data-lightbox-caption="{{ gcap | escape }} — {{ t.photo_by }} {{ gimg.photographer }} ({{ gimg.license }})">
-                  {% include picture.html id=g.id sizes="(min-width: 900px) 360px, 100vw" %}
+                  {% include picture.html id=gid sizes="(min-width: 900px) 360px, 100vw" %}
                 </button>
                 <figcaption>
                   <span>{{ gcap }}</span>
@@ -90,7 +127,12 @@ layout: default
         <p class="callout__title">{{ t.section_destinations }}</p>
         <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">&larr; {{ t.section_destinations }}</a></p>
         <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
       </div>
     </aside>
   </div>
 </article>
+
+<div class="wrap">
+  {% include related-content.html %}
+</div>
