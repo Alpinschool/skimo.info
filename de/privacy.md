@@ -22,7 +22,11 @@ SKIMO (`https://skimo.info`) wird als statische Website betrieben, ohne personen
 
 ## Kontakt- &amp; Newsletter-Formulare
 
-Da auf dieser statischen Plattform zum Start kein eigenes Formular-Backend betrieben wird, erheben die Formulare auf dieser Website keine personenbezogenen Daten im Hintergrund. Direkte E-Mail-Anfragen werden ausschließlich zur Bearbeitung des jeweiligen Anliegens genutzt.
+Da auf dieser statischen Plattform zum Start kein eigenes Formular-Backend betrieben wird, erheben, speichern oder übertragen die Formulare auf dieser Website keine personenbezogenen Daten — und Abonnentendaten werden niemals in statischen Repository-Dateien oder im Browser gespeichert. Sobald ein externer E-Mail-Dienst (z. B. Listmonk, MailerLite, Buttondown oder Brevo) in `_config.yml` angebunden wird, erfolgen Anmeldungen sprachgetrennt (`en`, `de`, `fr`) mit verpflichtendem Double-Opt-in, freiwilliger Themenauswahl und direkter Abmeldemöglichkeit. Direkte E-Mail-Anfragen werden ausschließlich zur Bearbeitung des jeweiligen Anliegens genutzt.
+
+## Interaktive Kartenkacheln (OpenStreetMap &amp; OpenTopoMap)
+
+Auf der [Interaktiven Karte]({{ '/de/map/' | relative_url }}) sowie auf einzelnen Ziel- und Routenprofilen lädt die lokal eingebundene Kartenengine Leaflet Kartenkacheln von OpenStreetMap (`tile.openstreetmap.org`) oder OpenTopoMap (`opentopomap.org`). Dabei übermittelt Ihr Browser technisch notwendige Verbindungsdaten (insbesondere IP-Adresse und User-Agent) an die jeweiligen Kachelserver gemäß deren Datenschutzhinweisen. Es werden keine Drittanbieter-Skript-CDNs eingebunden und keine Tracking-Cookies gesetzt.
 
 ## Statisches Hosting &amp; Serverprotokolle
 

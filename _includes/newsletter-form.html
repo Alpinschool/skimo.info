@@ -1,0 +1,122 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign cfg = site.data.site.config %}
+{% assign nl = site.newsletter %}
+{% assign seg = nl.segments[current_lang] %}
+{% assign nl_endpoint = seg.endpoint | default: "" %}
+{% assign nl_list_id = seg.list_id | default: "" %}
+{% assign nl_configured = false %}
+{% if nl_endpoint != "" %}{% assign nl_configured = true %}{% endif %}
+{% assign compact = include.compact | default: false %}
+{% assign uid = include.id_prefix | default: "nl" %}
+
+<section class="newsletter-box{% if compact %} newsletter-box--compact{% endif %}" aria-labelledby="{{ uid }}-heading">
+  <div class="card__meta">
+    <span class="badge">{{ t.newsletter_segment_badge }}</span>
+    <span class="badge badge--neutral">Double Opt-In</span>
+    <span class="badge badge--neutral">GDPR</span>
+  </div>
+  <h2 id="{{ uid }}-heading">{{ t.newsletter_heading }}</h2>
+  <p>{{ t.newsletter_intro }}</p>
+
+  {% unless nl_configured %}
+  <div class="callout" style="margin: 1rem 0;">
+    <p>{{ t.newsletter_unconfigured }}</p>
+  </div>
+  {% endunless %}
+
+  <form class="form-stack newsletter-form"
+    method="post"
+    action="{{ nl_endpoint | default: '#' }}"
+    data-newsletter-form
+    data-configured="{{ nl_configured }}"
+    data-provider="{{ nl.provider | default: '' | escape }}"
+    data-lang="{{ current_lang }}"
+    data-msg-email="{{ t.newsletter_error_email | escape }}"
+    data-msg-consent="{{ t.newsletter_error_consent | escape }}"
+    data-msg-unconfigured="{{ t.newsletter_unconfigured | escape }}"
+    data-msg-submitting="{{ t.newsletter_submitting | escape }}"
+    data-msg-success="{{ t.newsletter_success_doi | escape }}"
+    data-msg-network="{{ t.newsletter_error_network | escape }}"
+    novalidate>
+
+    <input type="hidden" name="language" value="{{ current_lang }}">
+    <input type="hidden" name="double_opt_in" value="true">
+    {% if nl_list_id != "" %}
+    <input type="hidden" name="list_id" value="{{ nl_list_id | escape }}">
+    {% endif %}
+
+    {% comment %} Accessible honeypot field for automated bot filtering without CAPTCHA trackers {% endcomment %}
+    <div class="sr-only" aria-hidden="true">
+      <label for="{{ uid }}-website">Website</label>
+      <input id="{{ uid }}-website" name="website_url" type="text" tabindex="-1" autocomplete="off">
+    </div>
+
+    <div class="grid grid--2">
+      <div class="form-field">
+        <label for="{{ uid }}-email">{{ t.newsletter_email_label }} *</label>
+        <input id="{{ uid }}-email" name="email" type="email" required autocomplete="email" inputmode="email">
+      </div>
+      <div class="form-field">
+        <label for="{{ uid }}-name">{{ t.newsletter_name_label }}</label>
+        <input id="{{ uid }}-name" name="first_name" type="text" autocomplete="given-name">
+      </div>
+    </div>
+
+    <fieldset class="newsletter-topics">
+      <legend>{{ t.newsletter_topics_heading }}</legend>
+      <div class="newsletter-topics__grid">
+        <label class="form-checkbox">
+          <input type="checkbox" name="topics[]" value="safety" checked>
+          <span>{{ t.newsletter_topic_safety }}</span>
+        </label>
+        <label class="form-checkbox">
+          <input type="checkbox" name="topics[]" value="routes" checked>
+          <span>{{ t.newsletter_topic_routes }}</span>
+        </label>
+        <label class="form-checkbox">
+          <input type="checkbox" name="topics[]" value="equipment">
+          <span>{{ t.newsletter_topic_equipment }}</span>
+        </label>
+        <label class="form-checkbox">
+          <input type="checkbox" name="topics[]" value="training">
+          <span>{{ t.newsletter_topic_training }}</span>
+        </label>
+        <label class="form-checkbox">
+          <input type="checkbox" name="topics[]" value="journal" checked>
+          <span>{{ t.newsletter_topic_journal }}</span>
+        </label>
+      </div>
+    </fieldset>
+
+    <label class="form-checkbox">
+      <input type="checkbox" name="gdpr_consent" value="accepted" required>
+      <span>{{ t.newsletter_gdpr_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">{{ t.newsletter_privacy_link }}</a>)</span>
+    </label>
+
+    <p class="form-status" data-form-status hidden role="status" aria-live="polite"></p>
+
+    <div class="newsletter-actions">
+      <button type="submit" class="btn btn--primary">{{ t.newsletter_button }}</button>
+      {% if nl.unsubscribe_url and nl.unsubscribe_url != "" %}
+        <a class="btn btn--outline btn--sm" href="{{ nl.unsubscribe_url }}" rel="noopener">{{ t.newsletter_unsubscribe_btn }}</a>
+      {% endif %}
+    </div>
+  </form>
+
+  {% unless compact %}
+  <div class="grid grid--2" style="margin-top: 2rem;">
+    <div class="callout callout--answer" style="margin: 0;">
+      <p class="callout__title">{{ t.newsletter_doi_title }}</p>
+      <p>{{ t.newsletter_doi_body }}</p>
+    </div>
+    <div class="callout" style="margin: 0;">
+      <p class="callout__title">{{ t.newsletter_unsubscribe_title }}</p>
+      <p>{{ t.newsletter_unsubscribe_body }}</p>
+      {% if cfg.contact.email and cfg.contact.email != "" %}
+      <p style="margin-top: 0.5rem;"><strong>{{ t.contact_email_label }}:</strong> <a href="mailto:{{ cfg.contact.email }}">{{ cfg.contact.email }}</a></p>
+      {% endif %}
+    </div>
+  </div>
+  {% endunless %}
+</section>
