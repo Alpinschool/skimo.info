@@ -42,6 +42,14 @@ Each entry must include:
 - **Reason for change:** User request for a federation news feed hub, with newsletter subscription deferred to draft.
 - **Related implementation paths / commits:** `feed.md`, `_drafts/en/newsletter-subscription.md`, `_data/federation_feeds.yml`, `_data/generated/federation_news.yml`, `scripts/fetch-federation-feeds.py`, `_includes/federation-news.html`, `_data/navigation/{en,de,fr}.yml`, `_layouts/{home,article}.html`, `_includes/views/contact-form.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_components.scss`, `.github/workflows/jekyll.yml`, `docs/NEWSLETTER-INTEGRATION.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
+## 2026-12-04 — Origin robots training Disallows + paginated blog noindex
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 23)
+- **Summary:** Origin `robots.txt` now explicitly Allows search/citation bots and Disallows foundation-model training crawlers (GPTBot, Google-Extended, ClaudeBot, CCBot, Bytespider, Meta-ExternalAgent, Applebot-Extended). Paginated journal pages (`blog_page > 1`) emit `noindex, follow` via `_includes/seo.html` and front matter on `{en,de,fr}/blog/page/2/`.
+- **Reason for change:** Close remaining discoverability gaps after live re-audit of `skimo.info` (thin paginated indexability + training-crawler policy parity with kavehrs.com).
+- **Related implementation paths / commits:** `robots.txt`, `_includes/seo.html`, `{en,de,fr}/blog/page/2/index.md`
+
 ## 2026-12-04 — Wordmark-Only SKIMO Branding, Root Landing & Full-Bleed Hero Redesign, Asset Cache-Busting & CSS Token Fixes
 
 - **Change type:** Both (Strategic branding update and Implementation status update)

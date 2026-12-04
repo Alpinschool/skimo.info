@@ -1299,10 +1299,12 @@ Status Vocabulary:
             landing/home titles (via seo_title support and duplicate-tagline
             guard), untruncated <=160-char meta descriptions across all 294
             pages (including glossary definitions), truthful <lastmod> on all
-            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded,
-            Open Graph, Twitter cards, Atom feeds, robots.txt, llms.txt, and
-            multilingual 404 are implemented and verified via production build.
-            JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
+            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
+            noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
+            feeds, origin robots.txt (search/citation Allow + training-crawler
+            Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
+            and multilingual 404 are implemented and verified via production
+            build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
             BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
             WebPage. ItemList, Event (for verified dated events), and Person
             (for verified individuals) are not yet emitted.
