@@ -12,6 +12,7 @@ term_en: Ski crampons
 term_de: Harscheisen
 term_fr: Couteaux (à neige)
 definition: U-förmige gezahnte Metallbügel, die unter der Bindung eingesetzt werden und auf hart gefrorenem Firn oder Harsch zusätzlichen Halt bieten, wenn Steigfelle allein durchrutschen.
+description: "Harscheisen für Tourenbindungen: gezahnte Metallbügel unter der Bindung für sicheren Halt im Aufstieg auf hart gefrorenem Firn oder Harsch."
 usage_notes: Müssen zur jeweiligen Bindungsaufnahme passen und rund 4–8 mm breiter sein als die Skimittelbreite.
 related_terms:
 - steigfelle

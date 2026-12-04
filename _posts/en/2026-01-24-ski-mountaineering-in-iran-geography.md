@@ -6,7 +6,7 @@ status: published
 translation_id: article-iran-skimo-geography
 title: 'Ski Mountaineering in Iran: A Geographic Overview'
 subtitle: Continental snowpacks, 4,000 m to 5,600 m relief across the Alborz and Zagros ranges, and logistical realities for international ski mountaineers.
-description: Objective geographic overview of ski mountaineering in Iran—covering the Alborz (Damavand, Alam-Kuh) and Zagros (Zard-Kuh, Dena) ranges, seasonality, and safety logistics.
+description: "Objective geographic overview of ski mountaineering in Iran: Alborz (Damavand, Alam-Kuh) and Zagros (Zard-Kuh, Dena) ranges, seasonality, and safety."
 date: 2026-01-24
 last_modified_at: 2026-03-08
 author: alpine-geography-desk

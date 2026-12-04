@@ -8,7 +8,7 @@ eyebrow: Section D · Evidence-Based Alpine Risk Management
 lede: Core principles of avalanche awareness, snowpack stratification, mountain weather, glacier hazards, emergency planning, and companion rescue.
 permalink: /en/safety/
 show_safety_notice: true
-description: "Evidence-based ski mountaineering safety: avalanche terrain, snow science, weather, navigation, glacier crevasse hazards, emergency planning, and rescue equipment."
+description: "Evidence-based ski mountaineering safety: avalanche terrain, snow science, weather, navigation, crevasse hazards, emergency planning, and rescue gear."
 ---
 
 <div class="callout callout--answer">

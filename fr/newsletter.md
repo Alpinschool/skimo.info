@@ -7,7 +7,7 @@ title: Lettre éditoriale SKIMO (Français)
 eyebrow: Segmentation linguistique · Double opt-in · RGPD
 lede: "Abonnez-vous indépendamment à l'édition francophone de la lettre SKIMO : sécurité en montagne, destinations, itinéraires historiques, équipement et synthèses scientifiques."
 permalink: /fr/newsletter/
-description: Lettre d'information francophone indépendante SKIMO dédiée au ski-alpinisme avec choix de thèmes, double opt-in obligatoire, désinscription en un clic et conformité RGPD.
+description: "Lettre d'information francophone indépendante SKIMO dédiée au ski-alpinisme : choix de thèmes, double opt-in, désinscription en un clic et conformité RGPD."
 ---
 
 {% include newsletter-form.html id_prefix="nl-fr" %}

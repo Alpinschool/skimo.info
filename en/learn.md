@@ -8,7 +8,7 @@ eyebrow: Section B · Technical Progression
 lede: Structured educational guides covering uphill efficiency, kick turns, transitions, downhill control in variable snow, route selection, navigation, and advanced alpine movement.
 permalink: /en/learn/
 show_safety_notice: true
-description: "SKIMO Learning Center: beginner guides, uphill and downhill techniques, transitions, route selection, mountain navigation, and technical ski mountaineering progression."
+description: "SKIMO Learning Center: beginner guides, uphill and downhill technique, transitions, route selection, mountain navigation, and technical progression."
 ---
 
 <div class="callout callout--answer">

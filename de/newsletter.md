@@ -7,7 +7,7 @@ title: SKIMO Redaktions-Newsletter (Deutsch)
 eyebrow: Sprachgetrennter Versand · Double-Opt-in · DSGVO
 lede: Abonnieren Sie eigenständig die deutschsprachige Ausgabe des SKIMO-Newsletters zu Bergsicherheit, Gebirgszielen, Routenprofilen, Ausrüstung und Forschung.
 permalink: /de/newsletter/
-description: Unabhängiger deutschsprachiger SKIMO-Newsletter zum Skibergsteigen mit Themenauswahl, verpflichtendem Double-Opt-in, direkter Abmeldung und DSGVO-konformer Architektur.
+description: "Unabhängiger deutschsprachiger SKIMO-Newsletter zum Skibergsteigen mit Themenauswahl, Double-Opt-in, direkter Abmeldung und DSGVO-konformer Architektur."
 ---
 
 {% include newsletter-form.html id_prefix="nl-de" %}

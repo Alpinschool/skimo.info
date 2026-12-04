@@ -40,6 +40,7 @@ coordinates_source: IGN France / GeoNames
 gpx_verified: false
 gpx_file: ''
 summary: Grande classique d'alpinisme mixte à l'Aiguille du Midi — clairement classée en escalade mixte et course d'arête (et NON en ski-alpinisme) dans le même bassin glaciaire que la Vallée Blanche.
+description: "Classique d'alpinisme mixte à l'Aiguille du Midi — classée en escalade mixte et arête (et non en ski-alpinisme) dans le bassin de la Vallée Blanche."
 required_equipment:
 - Corde dynamique EN 892 (50 m à simple ou rappel)
 - Crampons acier 12 pointes & piolet technique Type 2 (T)

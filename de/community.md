@@ -7,7 +7,7 @@ title: Community, Mitwirkung & Ausbauarchitektur
 eyebrow: Offenes Redaktionsökosystem & Lernressourcen
 lede: Wie Skibergsteiger, Forschende und Bergprofis zu SKIMO beitragen können — samt transparenter Architektur für künftige Verzeichnisse, Kurse und druckbare Checklisten.
 permalink: /de/community/
-description: Mitwirkungsmöglichkeiten bei SKIMO, druckbare Tourenplanungs-Checkliste sowie offene Ausbauarchitektur für geprüfte Bergführer, Alpenvereine, Interviews, Herstellerprofile und Lernkurse.
+description: "Mitwirkung bei SKIMO, druckbare Tourenplanungs-Checkliste sowie Ausbauarchitektur für Bergführer, Alpenvereine, Interviews, Herstellerprofile und Kurse."
 ---
 
 <p>SKIMO ist als langlebige, statische Fachplattform auf offenen Standards konzipiert. Statt ungeprüfter Benutzerkonten, Buchungssysteme oder erfundener Verzeichnisse folgt jedes Erweiterungsmodul dokumentierten Metadatenschemata, redaktioneller Fachprüfung und klarer Quellenprüfung.</p>

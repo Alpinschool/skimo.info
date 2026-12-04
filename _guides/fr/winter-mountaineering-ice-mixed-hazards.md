@@ -22,6 +22,7 @@ title: Alpinisme hivernal, dangers glace & mixte, exposition au froid et décisi
 eyebrow: Cadre partagé de sécurité · Alpinisme hivernal et technique
 lede: Repères fondés sur des sources reconnues concernant les dangers objectifs en glace et mixte, la prévention de l'hypothermie et des gelures, la météo alpine, la navigation hivernale et la prise de décision.
 summary: 'Référence sécurité partagée pour skieurs-alpinistes et alpinistes hivernaux : glace et mixte, froid, prévisions météo, navigation en jour blanc et critères de renoncement.'
+description: "Référence sécurité partagée pour skieurs-alpinistes et alpinistes hivernaux : glace, mixte, froid, météo alpine, jour blanc et critères de renoncement."
 direct_answer: Alpinisme hivernal, cascade de glace et ski-alpinisme partagent des dangers objectifs majeurs — pentes avalancheuses surplombantes, variations thermiques rapides, jour blanc et grand froid — exigeant des critères de renoncement stricts et une formation terrain encadrée.
 safety_notice: true
 permalink: /fr/guides/winter-mountaineering-ice-mixed-hazards/

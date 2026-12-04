@@ -12,6 +12,7 @@ term_en: Pin binding / Tech binding
 term_de: Pin-Bindung / Tech-Bindung
 term_fr: Fixation à inserts / Low Tech
 definition: Système de fixation de ski-alpinisme dont la butée avant comporte deux ergots métalliques s'engageant directement dans les inserts latéraux de la chaussure de randonnée.
+description: "Fixation à inserts (low-tech) : fixation de ski-alpinisme à deux ergots avant s'engageant directement dans les inserts latéraux de la chaussure."
 usage_notes: Inventée par Fritz Barthel dans les années 1980, elle a transformé le ski-alpinisme par son gain de poids et son axe de rotation naturel à la montée.
 related_terms:
 - couteaux

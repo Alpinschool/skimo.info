@@ -9,7 +9,7 @@ lede: Erkunden Sie verifizierte Skibergsteigen-Regionen und historische Routenko
 permalink: /de/map/
 needs_map_js: true
 is_collection_page: true
-description: Interaktive globale Skibergsteigen-Karte auf Basis von Leaflet und OpenStreetMap mit verifizierten Ziel- und Routenmarkern, Länder-, Gebirgsgruppen- und Schwierigkeitsfiltern sowie GPS-Koordinaten.
+description: "Interaktive globale Skibergsteigen-Karte mit Leaflet und OpenStreetMap: verifizierte Ziel- und Routenmarker, Länder-, Gebirgsgruppen- und Schwierigkeitsfilter."
 ---
 
 {% include views/global-map.html %}

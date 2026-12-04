@@ -6,7 +6,7 @@ status: published
 translation_id: dest-pirin-mountains
 title: Pirin Mountains (Vihren & Bansko)
 local_name: Пирин (Pirin)
-description: 'Ski mountaineering profile of Bulgaria''s Pirin Mountains: alpine marble ridges around Vihren and Banderitsa, UNESCO Pirin National Park rules, and PSS/BEFSA safety resources.'
+description: "Ski mountaineering profile of Bulgaria's Pirin Mountains: alpine ridges around Vihren and Banderitsa, UNESCO Pirin National Park, and PSS/BEFSA safety."
 summary: Compact alpine marble-and-granite massif in southwestern Bulgaria featuring glacial cirques, classic couloirs around Vihren (2,914 m) and Todorka, and active local ski mountaineering.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

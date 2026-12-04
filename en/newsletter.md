@@ -7,7 +7,7 @@ title: SKIMO Editorial Newsletter (English)
 eyebrow: Language-Segmented Dispatch · Double Opt-In · GDPR
 lede: Subscribe independently to the English-language SKIMO editorial dispatch—covering mountain safety, new destinations, historical route profiles, equipment fundamentals, and research summaries.
 permalink: /en/newsletter/
-description: Independent English-language SKIMO ski mountaineering newsletter with topic preferences, mandatory double opt-in, one-click unsubscribe, and GDPR-first privacy architecture.
+description: "Independent English SKIMO ski mountaineering newsletter with topic preferences, mandatory double opt-in, one-click unsubscribe, and GDPR privacy."
 ---
 
 {% include newsletter-form.html id_prefix="nl-en" %}

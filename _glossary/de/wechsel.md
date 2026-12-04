@@ -12,6 +12,7 @@ term_en: Transition
 term_de: Wechsel (Ab- / Auffellen)
 term_fr: Transition (Dépeautage / Repeautage)
 definition: Der systematische Umbau zwischen Aufstieg auf Fellen, Tragepassage zu Fuß und Abfahrt — inklusive Ab- oder Auffellen, Verriegeln von Schuh und Bindung sowie Anpassen der Bekleidung.
+description: "Wechsel (Transition) beim Skibergsteigen: systematischer Umbau zwischen Aufstieg auf Fellen, Tragepassage zu Fuß und Abfahrt inklusive Materialcheck."
 usage_notes: Im Wettkampf-SkiMo finden Wechsel in normierten Zonen in unter 15–25 Sekunden statt; im Hochgebirge haben Kälteschutz und Sorgfalt Vorrang.
 related_terms:
 - steigfelle

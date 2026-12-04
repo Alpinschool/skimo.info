@@ -5,7 +5,7 @@ content_type: route
 status: published
 translation_id: route-selkirk-asulkan-valley
 title: Asulkan Valley & Hut Ski Tour (Rogers Pass)
-description: 'Historical reference route profile for the Asulkan Valley & Hut ski tour in Rogers Pass, Canada: elevation gain, Parks Canada winter permit rules, avalanche paths, and glacier notes.'
+description: "Historical route profile for the Asulkan Valley & Hut ski tour in Rogers Pass, Canada: vertical gain, Parks Canada winter permits, and glacier notes."
 summary: Classic Columbia Mountains ski tour following the forested Asulkan Brook corridor up to the ACC Asulkan Cabin and glaciated moraine bowls under Parks Canada Winter Permit rules.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

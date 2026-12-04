@@ -6,7 +6,7 @@ status: published
 translation_id: dest-hokkaido-daisetsuzan
 title: Daisetsuzan & Centre d'Hokkaido
 local_name: 大雪山 / 旭岳 (Asahidake)
-description: "Fiche géographique structurée pour le parc national de Daisetsuzan et l'Asahidake (Hokkaido, Japon) : poudreuse sibérienne, relief volcanique, orientation par jour blanc et ski de printemps."
+description: "Fiche ski-alpinisme du parc national de Daisetsuzan et de l'Asahidake (Hokkaido, Japon) : poudreuse sibérienne, volcanisme, jour blanc et ski de printemps."
 summary: Massif volcanique subarctique du centre d'Hokkaido réputé pour sa neige poudreuse sibérienne, ses forêts de bouleaux, ses fumerolles actives et ses longues courses de printemps.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

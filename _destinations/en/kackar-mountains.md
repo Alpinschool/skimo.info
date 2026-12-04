@@ -6,7 +6,7 @@ status: published
 translation_id: dest-kackar-mountains
 title: Kaçkar Mountains (Eastern Pontic Range)
 local_name: Kaçkar Dağları
-description: 'Ski mountaineering profile for Turkey''s Kaçkar Mountains: maritime vs. continental Pontic snowpacks, Ayder and Yaylalar access, national park context, and safety considerations.'
+description: "Ski mountaineering profile for Turkey's Kaçkar Mountains: Pontic snowpack contrasts, Ayder and Yaylalar access, national park rules, and mountain safety."
 summary: Granitic coastal-alpine spine rising sharply above the Black Sea to 3,937 m, pairing deep maritime northern storms with sunnier, drier southern valleys around Yaylalar.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

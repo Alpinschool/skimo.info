@@ -12,6 +12,7 @@ term_en: Climbing skins
 term_de: Steigfelle
 term_fr: Peaux de phoque
 definition: Adhesive textile strips attached to the base of touring skis whose directional plush (mohair, nylon, or blend) lets the ski slide forward uphill while gripping backward on snow.
+description: "Climbing skins for touring skis: adhesive mohair, nylon, or blended plush strips that glide forward uphill while gripping backward on snow."
 usage_notes: Historically made from sealskin (hence French "peaux de phoque"); modern skins use woven mohair and/or synthetic nylon fibers with hot-melt or hybrid adhesive backings.
 related_terms:
 - ski-crampons

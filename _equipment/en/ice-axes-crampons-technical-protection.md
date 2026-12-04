@@ -21,6 +21,7 @@ disciplines:
 translation_id: equip-ice-axes-crampons-protection
 title: 'Ice Axes, Crampons, Boots & Technical Protection: SkiMo vs. Alpinism'
 summary: Where ice axes, crampons, footwear, harnesses, ropes, and ice protection overlap between Ski Mountaineering and Alpine/Mixed Climbing—and where they are strictly NOT interchangeable.
+description: "Where ice axes, crampons, boots, harnesses, ropes, and ice screws overlap between ski mountaineering and alpine/mixed climbing—and where they do not."
 direct_answer: Ultralight ski-mountaineering hardware (aluminum crampons, Type 1 straight axes, static 6 mm rappel cords) optimizes spring snow efficiency but cannot safely substitute for steel technical crampons, Type 2 ice tools, or EN 892 dynamic ropes on ice, rock, or mixed climbs.
 specs:
 - label: Ice Axe Standards

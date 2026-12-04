@@ -6,7 +6,7 @@ status: published
 translation_id: dest-julian-alps
 title: Julian Alps (Triglav & Sella Nevea)
 local_name: Julijske Alpe / Alpi Giulie
-description: 'Ski mountaineering guide to the Julian Alps (Slovenia and Italy): Adriatic snowpack, Komna and Kanin terrain, Triglav National Park rules, and ARSO/AINEVA avalanche bulletins.'
+description: "Ski mountaineering guide to the Julian Alps (Slovenia and Italy): Adriatic snowpack, Komna and Kanin terrain, Triglav rules, and ARSO/AINEVA bulletins."
 summary: Steep limestone and karst massif straddling Slovenia and northeastern Italy, receiving heavy Adriatic snowfall and offering classic ski tours from Komna Plateau to Kanin and Triglav.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'
