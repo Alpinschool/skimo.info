@@ -143,6 +143,12 @@
         lightbox.close();
       });
     }
+    if (lbImg) {
+      lightbox.addEventListener("close", function () {
+        lbImg.src = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1' height='1'/%3E";
+        lbImg.alt = "";
+      });
+    }
   }
 
   // 7. Generic multi-facet client-side filtering (Destinations, Discovery Engine, Routes, Equipment, Glossary)
@@ -359,13 +365,6 @@
             if (submitBtn) submitBtn.disabled = false;
           });
       }
-    });
-  });
-
-  // 10. Print button for printable educational checklists
-  document.querySelectorAll("[data-print-page]").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      window.print();
     });
   });
 })();

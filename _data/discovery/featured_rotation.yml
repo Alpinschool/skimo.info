@@ -6,13 +6,13 @@
 active_cycle: "2026-winter-global-01"
 last_reviewed: "2026-12-04"
 
-# Curated cross-continent mix (6 slots: 1 established + 1 regional + 2 emerging + 2 lesser-known/remote)
+# Curated cross-continent mix (6 photo-backed slots across Caucasus, Central Asia, North America, Africa, East Asia, Oceania)
 featured_translation_ids:
   - dest-svaneti-caucasus
   - dest-terskey-ala-too
   - dest-selkirk-rogers-pass
   - dest-high-atlas-toubkal
-  - dest-pirin-mountains
+  - dest-hokkaido-daisetsuzan
   - dest-southern-alps-aoraki
 
 # Balanced secondary showcase rotation (for future seasonal switch)

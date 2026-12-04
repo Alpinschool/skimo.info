@@ -27,7 +27,28 @@ layout: default
 {% endif %}
 {% assign aw = site.data.disciplines.alpine_world %}
 
-<section class="home-hero">
+<section class="home-hero{% if hero_img %} home-hero--photo{% endif %}">
+  {% if hero_img %}
+  <div class="home-hero__bg" aria-hidden="true">
+    {% include picture.html id=page.hero_image loading="eager" fetchpriority="high" sizes="100vw" %}
+  </div>
+  <div class="home-hero__scrim" aria-hidden="true"></div>
+  <div class="wrap home-hero__content">
+    <p class="eyebrow home-hero__eyebrow">{{ page.eyebrow }}</p>
+    <h1>{{ page.hero_title }}</h1>
+    <p class="lede">{{ page.hero_lede }}</p>
+    <div class="home-hero__actions">
+      <a class="btn btn--accent" href="{{ page.cta_primary_url | default: discovery_url | relative_url }}">{{ page.cta_primary | default: t.discovery_nav_title }} &rarr;</a>
+      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
+    </div>
+    <p class="hero-credit">
+      {% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}
+      &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
+    </p>
+  </div>
+  {% else %}
   <div class="wrap home-hero__grid">
     <div>
       <p class="eyebrow">{{ page.eyebrow }}</p>
@@ -40,18 +61,9 @@ layout: default
         <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
       </div>
     </div>
-    {% if hero_img %}
-    <figure class="home-hero__figure">
-      {% include picture.html id=page.hero_image loading="eager" fetchpriority="high" sizes="(min-width: 900px) 42vw, 100vw" %}
-      <figcaption>
-        {% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}
-        &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
-      </figcaption>
-    </figure>
-    {% else %}
-      {% include hero-global-visual.html %}
-    {% endif %}
+    {% include hero-global-visual.html %}
   </div>
+  {% endif %}
 </section>
 
 <div class="wrap section">
