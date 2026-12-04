@@ -1,0 +1,1431 @@
+================================================================================
+SKIMO — AUTHORITATIVE MASTER SPECIFICATION & IMPLEMENTATION REFERENCE
+================================================================================
+
+Project:           SKIMO
+Canonical Domain:  https://skimo.info
+Repository:        https://github.com/Alpinschool/skimo.info
+Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
+Languages:         English (/en/), German (/de/), French (/fr/)
+Document Role:     Single authoritative strategic specification and live
+                   implementation-status reference for SKIMO.
+Last Reviewed:     2026-12-04
+
+--------------------------------------------------------------------------------
+HOW TO USE THIS DOCUMENT
+--------------------------------------------------------------------------------
+
+This document is organized into three strictly separated parts:
+
+- PART A — STRATEGIC SPECIFICATION (Sections 1–27)
+  Defines the approved long-term identity, scope, editorial standards,
+  architecture, features, and quality requirements of SKIMO. Requirements in
+  Part A remain authoritative regardless of whether a given feature is already
+  built or still planned.
+
+- PART B — IMPLEMENTATION STATUS & REPOSITORY AUDIT (Section 28)
+  Records the verified actual state of the repository and deployed site using
+  explicit lifecycle statuses, file paths, and documented conflicts between
+  existing repository artifacts and Part A.
+
+- PART C — GOVERNANCE & CONTINUOUS MAINTENANCE PROTOCOL (Section 29)
+  Defines how this specification is kept synchronized with approved project
+  changes via Cursor Project Rules, automated change-detection hooks, and the
+  master specification changelog (docs/MASTER_PROMPT_CHANGELOG.md).
+
+Never conflate a strategic requirement (Part A) with an implemented feature
+(Part B). Never remove an approved requirement simply because it has not yet
+been built, and never mark a planned or partial feature as implemented.
+
+
+================================================================================
+PART A — STRATEGIC SPECIFICATION
+================================================================================
+
+
+--------------------------------------------------------------------------------
+1. VISION, IDENTITY, AND POSITIONING
+--------------------------------------------------------------------------------
+
+1.1 Core Identity
+SKIMO is an independent international platform with Ski Mountaineering at its
+core, embracing the wider world of alpine and winter mountain disciplines.
+
+1.2 Mission
+SKIMO promotes, documents, explains, and advances Ski Mountaineering worldwide
+through:
+- Education and structured skill progression
+- Technical mountain and skiing knowledge
+- International destination discovery
+- Structured route documentation
+- Objective equipment information
+- Evidence-based mountain safety
+- Training and athletic performance
+- Snow, cryosphere, and sports science research
+- Competition and event coverage
+- Expedition preparation and field documentation
+- International mountain culture
+- Regional and local mountain knowledge
+
+1.3 Positioning and Editorial Focus
+- SKIMO is built to serve as a credible, durable international reference for
+  Ski Mountaineering and related alpine disciplines.
+- Ski Mountaineering remains the platform's central editorial identity.
+- Related alpine and winter disciplines enrich the platform's depth and
+  real-world mountain relevance while keeping Ski Mountaineering unmistakably
+  primary.
+- SKIMO operates with full editorial independence from the International Ski
+  Mountaineering Federation (ISMF), national alpine federations, commercial
+  resorts, and equipment manufacturers.
+
+
+--------------------------------------------------------------------------------
+2. GLOBAL GEOGRAPHIC COVERAGE
+--------------------------------------------------------------------------------
+
+2.1 International Scope
+SKIMO represents the true geographic diversity of Ski Mountaineering across
+all relevant mountain environments worldwide, covering both iconic,
+well-documented ranges and lesser-known, underdocumented regions.
+
+Research and documentation span nine global macro-regions:
+- Europe
+- Caucasus and West Asia
+- Central Asia
+- South Asia
+- East Asia
+- North America
+- South America
+- Africa
+- Oceania
+
+2.2 Reference Mountain Ranges for Ongoing Research
+The following mountain ranges serve as structured research starting points
+rather than an exhaustive list:
+
+- Europe:
+  European Alps, Dolomites, Pyrenees, Apennines, Carpathians, Scandinavian
+  Mountains, Balkan Mountains, Dinaric Alps, Julian Alps, Rila and Pirin
+  Mountains, Pindus Mountains.
+
+- Caucasus and West Asia:
+  Greater Caucasus, Lesser Caucasus, Svaneti, Kazbegi, Armenian Highlands,
+  Anatolian mountain regions, Eastern Anatolia, Pontic Mountains, Taurus
+  Mountains, Alborz, Zagros.
+
+- Central and South Asia:
+  Hindu Kush, Karakoram, Himalaya, Pamir, Tian Shan, Altai, Kunlun.
+
+- East Asia:
+  Japanese Alps, Hokkaido mountain ranges, Changbai/Paektu region, and other
+  documented East Asian winter mountain ranges.
+
+- North America:
+  Canadian Rockies, American Rockies, Alaska Range, Coast Mountains, Columbia
+  Mountains, Selkirk Mountains, Cascade Range, Sierra Nevada, Wasatch Range,
+  San Juan Mountains.
+
+- South America:
+  Andes, Patagonian Andes, Central Andes, Southern Andes.
+
+- Africa:
+  Atlas Mountains, High Atlas, Drakensberg, and other verified high-altitude
+  mountain environments with documented winter/snow ski activity.
+
+- Oceania:
+  Southern Alps of New Zealand, New Zealand alpine regions, Australian Alps.
+
+2.3 Balanced Representation of Iran
+- Iran is a legitimate and valuable part of the global Ski Mountaineering
+  landscape.
+- Relevant Iranian mountain regions to research and document include:
+  Alborz, Central Alborz, Damavand region, Zagros, Dena, Sabalan, and Sahand.
+- Iranian destinations are held to the exact same editorial, geographic,
+  sourcing, and verification standards as every other country.
+- Iran's coverage is natural and proportionate to available evidence and
+  editorial value: the geographic strategy neither prioritizes Iran
+  automatically nor excludes it.
+
+2.4 Evidence Requirement for Destination Qualification
+A mountain or range qualifies as a documented Ski Mountaineering destination
+only when credible evidence confirms actual Ski Mountaineering activity. The
+presence of seasonal snow or suitability for general mountaineering alone is
+insufficient to classify a location as a documented Ski Mountaineering
+destination.
+
+
+--------------------------------------------------------------------------------
+3. GLOBAL SKI MOUNTAINEERING DISCOVERY ENGINE
+--------------------------------------------------------------------------------
+
+3.1 Permanent Discovery Feature
+International destination discovery is one of SKIMO's defining editorial
+pillars. The platform maintains a permanent discovery section across all three
+editions:
+- English: "Discover Beyond the Famous Peaks"
+- German:  "Entdecken jenseits der berühmten Gipfel"
+- French:  "Explorer au-delà des sommets célèbres"
+
+This section introduces readers to:
+- Lesser-known Ski Mountaineering destinations
+- Underrepresented mountain ranges
+- Emerging regional destinations
+- Remote mountain environments
+- Documented local Ski Mountaineering areas
+- Compelling routes outside famous Alpine centers
+- Regions with credible yet underdocumented Ski Mountaineering activity
+
+3.2 Discovery Categories
+Editorial discovery collections and thematic filters support categories such as:
+- Hidden Ski Mountaineering Destinations
+- Beyond the Alps
+- Underrated Mountain Regions
+- Emerging SkiMo Destinations
+- Remote Mountain Adventures
+- Lesser-Known SkiMo Routes
+- Discover New Mountain Regions
+- Ski Mountaineering Around the World
+
+3.3 Six-Tier Destination Classification System
+Every destination entry carries one of six explicit recognition and
+documentation classifications:
+1. Established Destination
+2. Regional Destination
+3. Lesser-Known Destination
+4. Emerging Destination
+5. Remote Expedition Region
+6. Research Area
+
+These classifications communicate public recognition and documentation
+maturity only; they never indicate avalanche safety, objective hazard level,
+or technical skiing difficulty.
+
+3.4 Multilingual Destination Research Methodology
+Destination research draws from authoritative and diverse primary sources:
+- National and regional mountaineering organizations
+- Ski Mountaineering federations
+- Alpine clubs
+- Local mountain guides and established guiding organizations
+- Peer-reviewed scientific and geographic publications
+- Government cartographic and geographic resources
+- Credible mountain journalism and guidebooks
+- Documented expedition reports
+- Local-language sources in appropriate regional languages rather than relying
+  exclusively on English-language material
+
+3.5 Destination Profile Schema
+Where reliable, verified information exists, destination profiles include:
+1.  Destination name
+2.  Local and alternative names
+3.  Country
+4.  Continent
+5.  Mountain range
+6.  Geographic location
+7.  Verified coordinates (latitude / longitude)
+8.  Elevation range (noting survey discrepancies transparently when relevant)
+9.  Seasonal characteristics
+10. Documented Ski Mountaineering activity
+11. Terrain characteristics
+12. Known routes
+13. Difficulty (only when verified)
+14. Access and logistics
+15. Local mountain resources (clubs, forecasting services, huts, rescue context)
+16. Safety and environmental considerations
+17. Images and full image credits (photographer, license, source URL)
+18. References
+19. Verification status
+20. Last reviewed date
+21. Related destinations and content
+
+Missing fields are left unpopulated or marked pending verification; data is
+never invented.
+
+3.6 Internal Discovery Research Backlog Workflow
+Candidate destinations progress through an eight-stage internal workflow:
+1. Candidate identified
+2. Initial research
+3. Source verification
+4. Geographic and technical review
+5. Editorial drafting
+6. Review and approval
+7. Publication
+8. Periodic review
+
+Unverified candidates remain in the internal research backlog and are never
+published publicly as confirmed destinations.
+
+3.7 Geographic Diversity Principles
+Editorial curation balances:
+- Intercontinental and regional geographic diversity
+- Country and mountain-range variety
+- Representation across established, lesser-known, and emerging destinations
+- Reliability and verifiability of available sources
+- Editorial relevance and seasonal freshness
+
+Selection avoids both artificial country quotas and thinly supported entries.
+
+
+--------------------------------------------------------------------------------
+4. WIDER ALPINE AND WINTER MOUNTAINEERING SCOPE
+--------------------------------------------------------------------------------
+
+4.1 Relationship Between Core and Related Disciplines
+Ski Mountaineering remains the primary discipline across SKIMO. To reflect the
+technical reality of winter mountains, SKIMO also covers relevant adjacent
+disciplines with clear taxonomic boundaries.
+
+Closely related disciplines:
+- Alpine Mountaineering
+- Mixed Climbing
+- Winter Mountaineering
+- Glacier Travel
+- Snowfield Travel
+- Ski Touring
+- High-Altitude Mountaineering
+- Technical Snow Climbing
+- Ice Climbing
+- Alpine Rock Climbing
+- Alpine Expedition Climbing
+
+Wider related mountain activities:
+- Multi-pitch Alpine Climbing
+- Big Wall Climbing in alpine environments
+- Technical Ridge Climbing
+- Winter Rock Climbing
+- Expedition Mountaineering
+- Mountain Navigation
+- Technical Rescue and Mountain Safety
+
+4.2 Dedicated Editorial Section: "Where Disciplines Meet"
+SKIMO maintains a dedicated cross-disciplinary editorial section:
+- English: "Where Disciplines Meet"
+- German:  "Wo sich Disziplinen begegnen"
+- French:  "À la croisée des disciplines"
+
+This section documents authentic multidisciplinary mountain practice, such as:
+- Ski Mountaineering combined with Mixed Climbing
+- Ski Mountaineering combined with Glacier Travel
+- Ski Mountaineering combined with Technical Snow Climbing
+- Ski approaches followed by Alpine Rock Climbing
+- Winter expeditions combining Ice Climbing and Ski Mountaineering
+- High-altitude objectives requiring both skiing and traditional mountaineering
+  skills
+
+4.3 Taxonomic Precision
+Each discipline is clearly defined, accurately labeled, and distinguished from
+Ski Mountaineering. Related alpine activities are never mislabeled as Ski
+Mountaineering; their practical interfaces and shared skill sets are explained
+explicitly.
+
+
+--------------------------------------------------------------------------------
+5. HOMEPAGE AND VISUAL IDENTITY
+--------------------------------------------------------------------------------
+
+5.1 Visual Direction
+SKIMO presents a refined international alpine editorial aesthetic defined by:
+- High-resolution, licensed mountain photography with transparent credits
+- Editorial serif display typography paired with legible geometric/humanist
+  sans-serif body typography
+- Charcoal and snow-white structural foundation
+- Glacier blue primary accent and restrained alpine orange secondary accent
+- Clear typographic and spatial hierarchy
+- Fully responsive layout across mobile, tablet, and desktop viewports
+- Accessible keyboard and screen-reader navigation
+- Consistent, reusable design-system components and tokens
+
+5.2 Language Homepage Architecture
+Each language homepage (/en/, /de/, /fr/) provides structured entry into the
+full platform through sixteen editorial zones:
+1.  International Ski Mountaineering introduction
+2.  Featured destinations
+3.  Lesser-known destination discovery
+4.  Explore by continent and mountain range
+5.  Interactive global map
+6.  Latest and featured articles
+7.  Learning Center
+8.  Equipment and techniques
+9.  Mountain safety
+10. Science and research
+11. Competitions and events
+12. Routes and expeditions
+13. Where Disciplines Meet
+14. Interviews and community stories
+15. Newsletter subscription interface
+16. Editorial trust and governance information
+
+5.3 Recurring Homepage Discovery Showcase
+Each language homepage features a recurring discovery module:
+- English: "Beyond the Famous Peaks — Discover Your Next Mountain Region"
+- German:  "Jenseits der berühmten Gipfel — Entdecke deine nächste Bergregion"
+- French:  "Au-delà des sommets célèbres — Découvrez votre prochaine région de montagne"
+
+This module rotates a balanced mix of established, lesser-known, and emerging
+destinations rather than permanently highlighting only the same well-known
+centers.
+
+5.4 Global Hero Photography Standard
+Default global hero photography reflects SKIMO's broad international alpine
+identity. Iranian mountain photography is represented naturally within
+Iranian destination profiles, regional features, and relevant editorial
+contexts rather than serving as the default global hero image.
+
+
+--------------------------------------------------------------------------------
+6. THREE INDEPENDENT LANGUAGE EDITIONS
+--------------------------------------------------------------------------------
+
+6.1 First-Class Trilingual Architecture
+SKIMO publishes three independent, first-class language editions:
+- English: /en/
+- German:  /de/
+- French:  /fr/
+
+A clean multilingual landing page at the root (/) provides direct entry to all
+three editions without forced redirects that harm crawlability or user choice.
+
+6.2 Per-Edition Capabilities
+Every language edition independently supports:
+- Dedicated localized homepage
+- Localized primary, secondary, and footer navigation
+- Independent editorial blog
+- Localized categories and tags
+- Destination profiles and directory
+- Route profiles and directory
+- Multilingual technical glossary
+- Language-scoped and cross-language search
+- Author and editorial desk profiles
+- Yearly/monthly archives
+- Blog pagination
+- Language-specific RSS/Atom feed
+- Localized SEO metadata and Open Graph locales
+
+6.3 Publishing Independence and Translation Linking
+- Publishing an article or reference item in one language never requires
+  simultaneous translations in the other two languages.
+- Translation group identifiers (translation_id) are assigned exclusively when
+  genuine, human-authored equivalent translations exist across languages.
+- Language switchers link directly to an existing equivalent translation when
+  one is published; otherwise they direct visitors cleanly to the target
+  language's corresponding section or homepage without generating broken links.
+- Every page emits a self-referencing canonical URL and accurate hreflang
+  annotations for existing translations across en, de, fr, and x-default.
+
+
+--------------------------------------------------------------------------------
+7. INDEPENDENT EDITORIAL BLOGS
+--------------------------------------------------------------------------------
+
+Each language operates an independent editorial journal (/en/blog/, /de/blog/,
+/fr/blog/) supporting:
+- Featured articles
+- Latest articles
+- Localized categories
+- Tags
+- Author profiles and biographies
+- Reviewer attribution where applicable (especially safety-sensitive content)
+- Chronological archives
+- Pagination
+- Search
+- Related content recommendations
+- Estimated reading time
+- Automatic table of contents
+- Breadcrumbs
+- Social sharing / link copying
+- Print-optimized stylesheets
+- Language-scoped previous and next article navigation
+- Structured sources and references
+- Publication dates and last-updated dates
+
+All published editorial articles are written natively or professionally
+localized; unfinished machine translations are never published as final
+editorial content.
+
+
+--------------------------------------------------------------------------------
+8. DESTINATION AND ROUTE DATABASE
+--------------------------------------------------------------------------------
+
+8.1 Structured Destination Directory
+The destination database is structured for continuous global expansion and
+supports discovery and filtering by:
+- Continent
+- Country
+- Mountain range
+- Region
+- Destination classification (six-tier taxonomy)
+- Discipline
+- Season
+- Terrain characteristics
+- Verified difficulty (where reliable data exists)
+
+8.2 Structured Route Database
+Each route profile supports:
+1.  Unique ID
+2.  Route name
+3.  Destination link
+4.  Mountain range
+5.  Country
+6.  Associated discipline
+7.  Elevation
+8.  Ascent and descent information (vertical gain/loss, distance)
+9.  Difficulty and technical grade
+10. Technical characteristics (aspect, slope character, glacier/rope needs)
+11. Recommended season
+12. Access and starting point
+13. Safety considerations
+14. Source references
+15. GPX availability (verified tracks only)
+16. Verification status
+17. Last verification date
+
+8.3 Geographic Integrity
+GPS coordinates, elevation figures, GPX tracks, and route parameters are
+published only when verified against credible sources. Historical route
+profiles are always clearly distinguished from live snowpack, weather, and
+avalanche conditions.
+
+
+--------------------------------------------------------------------------------
+9. INTERACTIVE GLOBAL MAP
+--------------------------------------------------------------------------------
+
+SKIMO includes a responsive interactive global map built with Leaflet and
+OpenStreetMap (or an equivalent open-license mapping solution) featuring:
+- Worldwide destination markers
+- Verified route markers
+- Country filters
+- Mountain-range filters
+- Destination classification filters and visual differentiation (established,
+  lesser-known, emerging, remote expedition, and research destinations)
+- Difficulty filters where verified data exists
+- Localized UI labels and popups in English, German, and French
+- Destination preview cards with direct links to destination profiles
+- Touch- and mobile-friendly map interaction
+- Accessible list-based alternative providing equivalent discovery without
+  requiring canvas/pointer interaction
+
+All map tile providers and cartographic data licenses and attribution notices
+are strictly honored.
+
+
+--------------------------------------------------------------------------------
+10. LEARNING CENTER
+--------------------------------------------------------------------------------
+
+The Learning Center provides structured educational progression covering:
+- Ski Mountaineering fundamentals
+- Beginner introduction and orientation
+- Uphill skinning and downhill ski techniques
+- Efficient transitions
+- Steep skiing techniques
+- Mixed climbing fundamentals
+- Ice climbing fundamentals
+- Glacier travel
+- Technical snow climbing
+- Mountain navigation
+- Mountain judgment and decision-making
+- Expedition preparation
+- Technical skill progression pathways
+- Proper equipment use
+- Related alpine disciplines
+
+
+--------------------------------------------------------------------------------
+11. EQUIPMENT DATABASE
+--------------------------------------------------------------------------------
+
+The equipment reference covers:
+- Touring and SkiMo skis
+- Bindings (pin/tech, race, hybrid)
+- Ski touring and SkiMo boots
+- Climbing skins
+- Poles
+- Avalanche safety equipment (transceiver, metal shovel, probe, airbags)
+- Technical mountain clothing and layering
+- Helmets
+- Goggles and eye protection
+- Ice axes
+- Crampons (boot and ski crampons)
+- Ropes and harnesses
+- Glacier travel and crevasse-rescue hardware
+- Technical climbing protection
+- Expedition equipment
+
+Where verified information exists, entries document specifications, weights,
+intended use, system compatibility, advantages, limitations, manufacturer
+references, objective reviews, and structured comparisons. Specifications are
+never invented, and independent product testing is claimed only when genuinely
+performed and documented.
+
+
+--------------------------------------------------------------------------------
+12. MOUNTAIN SAFETY
+--------------------------------------------------------------------------------
+
+The Mountain Safety hub provides structured, evidence-based educational
+material covering:
+- Avalanche awareness
+- Snowpack and terrain assessment
+- Mountain weather interpretation
+- Navigation in alpine and poor-visibility terrain
+- Emergency planning and communication
+- Glacier hazards
+- Crevasse awareness and rescue principles
+- Ice and mixed climbing hazards
+- Rope systems for alpine ski travel
+- Companion and organized rescue awareness
+- Cold exposure management
+- Hypothermia awareness
+- Risk management frameworks
+- Technical decision-making in winter terrain
+
+All safety-critical content is grounded in recognized alpine safety standards
+(such as EAWS, SLF, and national alpine club curricula), explicitly
+referenced, reviewed before publication, and clearly distinguished from
+certified in-person mountain instruction and live local avalanche bulletins.
+
+
+--------------------------------------------------------------------------------
+13. TRAINING AND PERFORMANCE
+--------------------------------------------------------------------------------
+
+The Training and Performance section covers:
+- Aerobic endurance development
+- Strength and muscular durability
+- Technical efficiency and movement skills
+- Structured training plan principles
+- Recovery and load management
+- Mountain and endurance nutrition
+- Applied sports performance research
+- Competition preparation
+- Discipline-specific physical preparation
+
+Guidance relies on credible sports science research and avoids unsubstantiated
+medical, health, or performance claims.
+
+
+--------------------------------------------------------------------------------
+14. SCIENCE AND RESEARCH
+--------------------------------------------------------------------------------
+
+The Science and Research section synthesizes peer-reviewed knowledge across:
+- Snow science and snowpack metamorphism
+- Avalanche research
+- Mountain meteorology
+- Human physiology and performance at altitude and in cold environments
+- Equipment engineering research
+- Environmental and climate change in mountain regions
+- Glaciology
+- Mountain ecology and winter wildlife conservation
+- Peer-reviewed scientific publications
+- Applied technical studies
+
+Every summary provides accurate bibliographic references, institutional
+attributions, and publication details without fabricating DOIs or findings.
+
+
+--------------------------------------------------------------------------------
+15. COMPETITIONS AND EVENTS
+--------------------------------------------------------------------------------
+
+Competitions and Events coverage includes:
+- International Ski Mountaineering competitions (including ISMF formats and
+  Olympic context)
+- Major championships
+- World Cup circuits
+- National and regional competitions
+- Community and alpine club events
+- Event calendars
+- Official results summaries
+- Historical race profiles and heritage
+- Competition rules, equipment standards, and race formats
+
+Competitive Ski Mountaineering is kept clearly distinct from recreational and
+backcountry Ski Mountaineering. Unverified event dates, locations, or race
+results are never published.
+
+
+--------------------------------------------------------------------------------
+16. TRAVEL AND EXPEDITIONS
+--------------------------------------------------------------------------------
+
+Travel and Expeditions covers:
+- Expedition planning frameworks
+- Destination preparation
+- Regional access and logistics
+- Responsible mountain travel
+- Local guiding context and certification systems
+- Mountain access considerations
+- Seasonal windows and climate patterns
+- Cultural awareness and local mountain communities
+- Environmental stewardship
+- High-altitude expedition preparation
+
+Content describes historical and structural travel realities and never implies
+that current access, border conditions, or mountain travel are presently safe
+without current authoritative information.
+
+
+--------------------------------------------------------------------------------
+17. MULTILINGUAL GLOSSARY
+--------------------------------------------------------------------------------
+
+SKIMO maintains a synchronized English, German, and French technical glossary
+supporting:
+- Canonical term names
+- Cross-language equivalents and translations
+- Clear, precise definitions
+- Regional and alternative terminology
+- Related concepts
+- Contextual usage examples
+- Direct links to relevant articles, guides, and safety references
+
+The glossary respects regional alpine conventions (for example, DACH vs.
+French vs. North American usage) and explicitly explains concepts that lack
+exact one-to-one translations across languages.
+
+
+--------------------------------------------------------------------------------
+18. MEDIA AND COMMUNITY
+--------------------------------------------------------------------------------
+
+18.1 Editorial Media
+SKIMO publishes and curates:
+- Licensed photo galleries with complete attribution and lightbox viewing
+- Educational diagrams and technical illustrations
+- Videos (embedded responsibly with privacy protection)
+- Interviews with mountaineers, researchers, guides, and athletes
+- Dated expedition reports
+- Mountain stories and alpine history features
+- Documented community experiences
+
+18.2 Expandable Community Architecture
+The information architecture is prepared to grow cleanly toward future
+authorized capabilities:
+- Structured community contributions
+- Verified mountain guide profiles
+- Alpine clubs and associations directory
+- Community event submissions
+- Standardized trip reports
+- Named expert contributions
+- Educational courses directory
+- Manufacturer reference profiles
+- Educational downloads (checklists, reference cards)
+
+18.3 Integrity and Backend Boundaries
+User accounts, user reviews, commercial partnerships, and professional guide
+profiles are never fabricated. Any future interactive booking, payment, or
+authenticated user-account system requires explicit project authorization and
+dedicated, secure backend infrastructure beyond static GitHub Pages hosting.
+
+
+--------------------------------------------------------------------------------
+19. EDITORIAL AND CONTENT MANAGEMENT
+--------------------------------------------------------------------------------
+
+19.1 Content Metadata Model
+The structured front-matter and data model supports:
+1.  Unique ID
+2.  Content type
+3.  Language (en, de, fr)
+4.  Title
+5.  Description
+6.  Publication date
+7.  Updated date (last_modified_at)
+8.  Author
+9.  Reviewer (where applicable)
+10. Categories
+11. Tags
+12. Translation group ID (translation_id)
+13. Related content
+14. Source references
+15. Editorial status
+16. Featured image
+17. Image credit
+18. Geographic relationships (continent, country, mountain range, destination)
+19. Associated discipline
+20. Verification status
+
+19.2 Editorial Workflow
+Content operations support:
+- Draft authoring
+- Editorial and technical review
+- Formal approval prior to publication
+- Publication workflow
+- Scheduled publication where technically supported by the build pipeline
+- Versioned Git-based editorial management
+
+The static Jekyll / GitHub Pages publishing architecture is always described
+accurately as a Git-backed static site generator rather than a dynamic CMS.
+
+
+--------------------------------------------------------------------------------
+20. SEARCH AND DISCOVERY
+--------------------------------------------------------------------------------
+
+SKIMO provides fast, multilingual client-side search across:
+- Articles (blog posts)
+- Destinations
+- Routes
+- Equipment
+- Glossary terms
+- Authors
+- Events
+- Related disciplines
+
+Search and discovery views support filtering by:
+- Language
+- Content type
+- Country
+- Continent
+- Mountain range
+- Category
+- Tag
+- Destination classification
+- Discipline
+- Verified difficulty
+
+Discovery components surface related, latest, and featured content. Content
+is labeled as "popular" only when backed by real, verified usage data.
+
+
+--------------------------------------------------------------------------------
+21. NEWSLETTER
+--------------------------------------------------------------------------------
+
+SKIMO provides integration-ready newsletter interfaces in English, German, and
+French supporting:
+- Explicit language preference selection (EN / DE / FR)
+- Explicit affirmative GDPR consent
+- Double opt-in workflow (via connected backend provider)
+- Clear unsubscribe process
+- Direct link to privacy documentation
+- GDPR-conscious data minimization
+
+The chosen third-party provider or backend architecture is documented before
+activation. When no backend endpoint is configured, forms remain transparently
+unconfigured and never imply that static HTML stores or transmits subscriber
+data.
+
+
+--------------------------------------------------------------------------------
+22. EDITORIAL TRUST AND GOVERNANCE
+--------------------------------------------------------------------------------
+
+All three language editions provide complete editorial and legal governance
+documentation:
+- About SKIMO
+- Mission and vision
+- Editorial policy
+- Fact-checking policy
+- Corrections policy
+- Sources and references policy
+- Author guidelines
+- Expert review guidelines
+- Privacy policy
+- Terms of use
+- Contact information
+- Cookie policy (where applicable)
+
+SKIMO strictly prohibits fabricating qualifications, affiliations,
+endorsements, scientific findings, route verifications, live mountain
+conditions, product test results, or commercial partnerships.
+
+
+--------------------------------------------------------------------------------
+23. INTERNATIONAL SEO, STRUCTURED DATA, AND AI DISCOVERABILITY
+--------------------------------------------------------------------------------
+
+23.1 Technical SEO Standards
+- Unique localized titles and meta descriptions on every indexable page
+- Self-referencing canonical URLs under https://skimo.info
+- Strict reciprocal hreflang annotations (en, de, fr, x-default) emitted only
+  for published translations
+- Complete Open Graph and social card metadata
+- Localized metadata and language attributes (html lang, og:locale)
+- Segmented XML sitemap index and child sitemaps
+- Multilingual xhtml:link alternates in XML sitemaps
+- Clean robots.txt referencing the sitemap index
+- Per-language RSS/Atom feeds
+- Visible and structured breadcrumbs
+- Accurate, descriptive image alt text
+- Semantic internal linking across hubs, collections, and glossary
+- Helpful multilingual 404 error page (noindex)
+- Clean redirect management (jekyll-redirect-from)
+
+23.2 Schema.org JSON-LD
+Structured data uses accurate, verified properties across appropriate types:
+- Organization
+- WebSite
+- WebPage
+- Article
+- BlogPosting
+- BreadcrumbList
+- Person (emitted only for verified real individuals)
+- CollectionPage
+- ItemList
+- Event (emitted only when verified event dates and details exist)
+- Place
+- TouristDestination
+- DefinedTerm
+
+23.3 GEO / AEO and AI Discoverability
+Content is structured for clarity for both human readers and answer engines:
+- Clear definitions and answer-first summaries
+- Informative, question-oriented section headings where natural
+- Semantic HTML5 landmarks and heading hierarchy
+- Structured technical tables and metadata
+- Transparent authorship, review attribution, publication/update dates, and
+  authoritative references
+- Optional llms.txt maintained strictly as a supplementary discovery aid
+  alongside accessible HTML and structured data
+
+SKIMO never promises guaranteed search rankings, AI indexing, or citations.
+
+
+--------------------------------------------------------------------------------
+24. ACCESSIBILITY, PERFORMANCE, AND PRIVACY
+--------------------------------------------------------------------------------
+
+24.1 Accessibility (Target: WCAG 2.2 AA)
+- Full keyboard operability and logical focus order
+- Screen-reader landmarks, ARIA labels, and live regions where appropriate
+- Accessible, labeled forms and error messaging
+- High-visibility focus states
+- Sufficient foreground/background color contrast in light and dark themes
+- Respect for prefers-reduced-motion
+- Descriptive image alt text accurately reflecting frame content
+- Responsive, scalable typography
+- Semantic HTML5 structure
+
+24.2 Performance
+- Modern compressed image formats (WebP) with responsive srcset and sizes
+- Native lazy loading for below-the-fold media and eager priority for hero media
+- Minimal, dependency-light vanilla JavaScript (deferred)
+- Modular, compressed SCSS/CSS with self-hosted WOFF2 fonts
+- Zero unnecessary third-party scripts or trackers
+- Strong Core Web Vitals performance where achievable on static hosting
+
+24.3 Privacy
+- GDPR-conscious data minimization by default
+- Zero advertising or behavioral tracking cookies
+- Explicit consent prior to any newsletter or analytics data processing
+- Real analytics or search-console verification IDs added only when authorized
+  and verified (never placeholder or invented IDs)
+
+
+--------------------------------------------------------------------------------
+25. TECHNICAL ARCHITECTURE
+--------------------------------------------------------------------------------
+
+SKIMO preserves its Jekyll and GitHub Pages static architecture unless a
+documented, approved technical requirement justifies a migration.
+
+Core technology stack:
+- Jekyll (GitHub Pages compatible via github-pages gem)
+- Liquid templating
+- Semantic HTML5
+- Modular SCSS / CSS with design tokens
+- Vanilla JavaScript (zero heavy frontend frameworks)
+- Markdown content files with structured YAML front matter
+- Structured YAML data registries under _data/
+- GitHub Pages whitelisted plugins only (e.g., jekyll-redirect-from)
+
+Engineering standards:
+- Reusable layouts (_layouts/), modular includes (_includes/), partitioned
+  multilingual collections (_posts/, _guides/, _destinations/, _routes/,
+  _equipment/, _research/, _trip_reports/, _events/, _glossary/), centralized
+  data files (_data/), and SCSS design tokens (_sass/_tokens.scss).
+- Maintainable, accessible, strictly validated builds
+  (JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter).
+
+
+--------------------------------------------------------------------------------
+26. BRANDING, DOMAIN INDEPENDENCE, AND ATTRIBUTION
+--------------------------------------------------------------------------------
+
+- Canonical production domain: https://skimo.info (configured via CNAME and
+  _config.yml).
+- SKIMO operates completely independently under https://skimo.info.
+- Zero links, redirects, references, assets, or dependencies involving
+  skibergsteigen.ir are permitted anywhere in the repository or built site.
+- Mandatory footer attribution across every page and all language editions
+  (EN, DE, FR, root landing, and 404):
+  Exact visible text: © 2026 KavehRS.com
+  Required link target on "KavehRS.com": https://www.kavehrs.com/
+
+
+--------------------------------------------------------------------------------
+27. DEPLOYMENT AND QUALITY ASSURANCE
+--------------------------------------------------------------------------------
+
+27.1 Build and Deployment Process
+- Deployed via GitHub Pages using .github/workflows/jekyll.yml (GitHub Actions
+  Pages workflow on push to main and manual workflow_dispatch) with
+  JEKYLL_ENV=production.
+- Documentation for local preview, production build validation, DNS/HTTPS
+  configuration, and integration activation is maintained in docs/DEPLOYMENT.md.
+
+27.2 Quality Assurance Scope
+Pre-release and post-change verification covers all 18 operational areas:
+1.  All three language editions (/en/, /de/, /fr/)
+2.  Root multilingual landing page (/)
+3.  Primary, secondary, mobile, and footer navigation
+4.  Independent language blogs (categories, tags, authors, archives, pagination)
+5.  Multilingual search indexes and client-side search UX
+6.  Destination and route directories
+7.  Directory and search filters
+8.  Interactive global map and list fallback (once implemented)
+9.  Language switcher accuracy and non-broken fallbacks
+10. Canonical URLs and reciprocal hreflang links
+11. XML sitemap index and child sitemaps
+12. Per-language Atom/RSS feeds
+13. Valid JSON-LD structured data
+14. Internal and external link integrity
+15. Responsive layout across viewport sizes
+16. Accessibility fundamentals (keyboard, contrast, semantics, alt text)
+17. Newsletter and contact form integration states
+18. Custom 404 error page
+
+QA always inspects generated production build output (_site/) and live
+deployment behavior where applicable, never relying solely on source files.
+Deployment success is reported only after explicit verification.
+
+
+================================================================================
+PART B — IMPLEMENTATION STATUS & REPOSITORY AUDIT
+================================================================================
+
+Status Vocabulary:
+- Implemented and verified           : Built, present in repository, and
+                                       verified against specification.
+- Implemented but not fully verified : Built in repository; requires full
+                                       production build / browser / live QA.
+- Partially implemented              : Core foundation exists; additional
+                                       features, data, or fixes required.
+- Planned                            : Approved in Part A; not yet built.
+- Blocked by external dependency     : Requires external service, credentials,
+                                       or verified third-party data/provider.
+- Deprecated                         : Superseded and scheduled for removal.
+- Requires review                    : Existing artifact conflicts with Part A
+                                       or contains structural inconsistencies
+                                       requiring an editorial/technical fix.
+
+--------------------------------------------------------------------------------
+28. CURRENT IMPLEMENTATION STATUS (AUDIT DATE: 2026-12-04, BASE COMMIT: 0f29b0a)
+--------------------------------------------------------------------------------
+
+28.1 Subsystem Status Matrix
+
+1. Core Jekyll & GitHub Pages Architecture
+   Status: Implemented but not fully verified
+   Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
+           .github/workflows/jekyll.yml, docs/DEPLOYMENT.md
+   Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
+           Pages workflow configured for main. Note: SKIMO_MASTER_PROMPT.txt
+           should be added to _config.yml exclude[] in a future site PR so it
+           is not copied into _site/.
+
+2. Branding, Domain Independence & Footer Attribution
+   Status: Implemented and verified
+   Paths:  CNAME, _config.yml, _data/site/config.yml, _includes/footer.html
+   Notes:  Domain is https://skimo.info; zero references to skibergsteigen.ir
+           in repository; footer renders exact "© 2026 KavehRS.com" linking
+           KavehRS.com to https://www.kavehrs.com/ across all layouts.
+
+3. Three Independent Language Editions (/en/, /de/, /fr/ & /)
+   Status: Implemented but not fully verified
+   Paths:  index.md, en/, de/, fr/, _data/site/languages.yml,
+           _data/navigation/{en,de,fr}.yml, _data/translations/{en,de,fr}.yml,
+           _includes/language-switcher.html, _includes/translation-bar.html
+   Notes:  All three editions have independent homepages, hubs, navigation,
+           categories, search JSON, Atom feeds, and translation_id switcher
+           logic with safe section/home fallback.
+
+4. Homepage & Visual Identity
+   Status: Partially implemented / Requires review
+   Paths:  _layouts/home.html, _layouts/landing.html, _sass/_tokens.scss,
+           _sass/_layout.scss, _sass/_components.scss, _sass/_pages.scss,
+           _sass/_base.scss, _sass/_print.scss, en/index.md, de/index.md,
+           fr/index.md
+   Notes:  Design tokens implement charcoal/snow-white palette, glacier blue
+           (#0e5470), alpine orange (#b84414), light/dark themes, and
+           self-hosted Newsreader + Source Sans 3 WOFF2 fonts.
+           Gaps & conflicts:
+           - See Conflict 28.2.1 (Damavand used as global fallback & EN hero).
+           - de/index.md and fr/index.md use front-matter keys (hero_eyebrow,
+             hero_cta_primary_label, etc.) that do not match _layouts/home.html
+             (page.eyebrow, page.cta_primary, page.cta_secondary,
+             page.hero_image), leaving hero CTAs/eyebrows/images incomplete.
+           - Homepage currently renders hero, search, pillar cards, latest
+             articles, 4 destinations, and safety callout; missing sections for
+             Beyond the Famous Peaks discovery showcase, continent/range
+             explorer, interactive map, Where Disciplines Meet, interviews/
+             community stories, and homepage newsletter block.
+
+5. Independent Editorial Blogs
+   Status: Implemented but not fully verified
+   Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
+           {en,de,fr}/blog/, _data/categories/{en,de,fr}.yml,
+           _data/authors/authors.yml, _includes/article-card.html,
+           _includes/author-card.html, _includes/reading-time.html,
+           _includes/table-of-contents.html, _includes/related-content.html,
+           _includes/pagination.html, _includes/atom-feed.xml
+   Notes:  Currently contains 8 EN posts, 8 DE posts, 7 FR posts, plus
+           category, tag, author, archive, page/2 pagination, and Atom feeds.
+           Note: docs/CONTENT-AUTHORING.md lists category / last_modified_at /
+           hero_image_id while _layouts/article.html reads category_slug /
+           updated / card_image (front-matter convention requires alignment).
+
+6. Global Geographic Coverage & Destination Database
+   Status: Partially implemented / Requires review
+   Paths:  _destinations/{en,de,fr}/, _layouts/destination.html,
+           _includes/views/destinations-directory.html,
+           {en,de,fr}/destinations.md
+   Notes:  7 destinations per language currently exist: Chamonix–Mont Blanc,
+           Ötztal & Stubai Alps, Lyngen Alps, Damavand, Alam Kuh, Zard Kuh,
+           Dena.
+           Gaps & inconsistencies:
+           - See Conflict 28.2.2 (4 of 7 seed destinations are in Iran; zero
+             coverage yet in North America, South America, Africa, Oceania,
+             Caucasus, Central/South/East Asia).
+           - Six-tier destination classification taxonomy, continent/season/
+             discipline/terrain filters, verification status, last reviewed
+             date, and verified coordinates are not yet implemented.
+           - Field-name mismatches exist between destination files
+             (hero_image_id, gallery_image_ids, region, range) and templates
+             (_layouts/destination.html expects hero_image, gallery;
+             destinations-directory.html filters on region_group).
+
+7. Global Ski Mountaineering Discovery Engine ("Discover Beyond the Famous Peaks")
+   Status: Planned
+   Paths:  None yet (current {en,de,fr}/discover.md covers SkiMo discipline
+           fundamentals rather than the international destination discovery
+           engine).
+   Notes:  Permanent discovery section, discovery categories, 6-tier
+           classification filters, and 8-stage internal research backlog are
+           approved in Part A (Section 3) and pending implementation.
+
+8. Wider Alpine & Winter Mountaineering Scope ("Where Disciplines Meet")
+   Status: Planned
+   Paths:  _data/disciplines/disciplines.yml (currently SkiMo-only: 4
+           backcountry SkiMo styles + 4 ISMF race formats)
+   Notes:  See Conflict 28.2.3. Wider alpine/winter disciplines and the
+           "Where Disciplines Meet" section are approved in Part A (Section 4)
+           and pending implementation.
+
+9. Route Database
+   Status: Partially implemented / Requires review
+   Paths:  _routes/{en,de,fr}/, _layouts/route.html,
+           _includes/views/routes-directory.html, {en,de,fr}/routes.md
+   Notes:  4 routes per language currently exist (Chamonix–Zermatt Haute
+           Route, Mont Buet via Bérard, Wildspitze via Mitterkarjoch, Damavand
+           South Reference), with country/difficulty/text filtering and safety
+           disclaimers.
+           Gaps & inconsistencies:
+           - Missing route IDs, destination links, discipline tags,
+             verification status, and last verification dates.
+           - Field-name mismatches exist between route files (range, season,
+             equipment, navigation) and _layouts/route.html (mountain_range,
+             recommended_season, required_equipment, navigation_info).
+
+10. Interactive Global Map (Leaflet / OpenStreetMap)
+    Status: Planned
+    Paths:  None yet
+    Notes:  Approved in Part A (Section 9). Requires verified destination and
+            route coordinates, Leaflet/OSM integration with attribution,
+            localized controls, classification styling, and accessible list
+            alternative.
+
+11. Learning Center
+    Status: Partially implemented
+    Paths:  _guides/{en,de,fr}/ (5 guides per language), _layouts/guide.html,
+            {en,de,fr}/learn.md, _includes/views/guides-by-section.html
+    Notes:  Covers uphill/transitions, aerobic endurance, hut-to-hut planning,
+            glacier travel, and mountain ethics. Needs expansion for beginner
+            pathway, steep skiing, mixed/ice/technical snow climbing,
+            navigation, mountain judgment, expedition prep, and related
+            alpine disciplines.
+
+12. Equipment Database
+    Status: Partially implemented
+    Paths:  _equipment/{en,de,fr}/ (6 profiles per language),
+            _layouts/equipment.html, _includes/views/equipment-directory.html,
+            {en,de,fr}/equipment.md
+    Notes:  Covers touring skis, pin bindings, boots, skins/crampons/poles,
+            avalanche rescue trio, and alpine hardware/layering. Expandable to
+            structured per-category specs, compatibility, helmets/goggles,
+            glacier/climbing/expedition gear, and comparisons.
+
+13. Mountain Safety
+    Status: Partially implemented
+    Paths:  {en,de,fr}/safety.md, safety guides/posts,
+            _data/authors/authors.yml (safety-review-desk)
+    Notes:  Core avalanche and glacier safety guides/articles and consistent
+            safety disclaimers exist. Needs deeper coverage of weather,
+            navigation, emergency planning, ice/mixed hazards, rope systems,
+            cold exposure/hypothermia, and decision-making frameworks.
+
+14. Training & Performance
+    Status: Partially implemented
+    Paths:  {en,de,fr}/training.md, aerobic endurance guide, physiology
+            research summary
+    Notes:  Foundational endurance hub and guide exist; strength, technical
+            skills, training plans, recovery, nutrition, competition prep, and
+            discipline-specific preparation require expansion.
+
+15. Science & Research
+    Status: Partially implemented
+    Paths:  _research/{en,de,fr}/ (3 entries per language),
+            _layouts/research.html, _includes/views/research-directory.html,
+            {en,de,fr}/research.md
+    Notes:  Covers snowpack metamorphism/weak layers, SkiMo energy cost
+            physiology, and alpine cryosphere/snowline trends. Expandable to
+            meteorology, equipment research, glaciology, and mountain ecology.
+
+16. Competitions & Events
+    Status: Partially implemented
+    Paths:  _events/{en,de,fr}/ (3 entries per language: Milano Cortina 2026,
+            Patrouille des Glaciers, Pierra Menta), _layouts/event.html,
+            _includes/views/events-directory.html, {en,de,fr}/competitions.md
+    Notes:  Clearly separates competitive from recreational SkiMo. Event
+            calendars, verified results archives, and Schema.org Event JSON-LD
+            (when verified dates exist) remain to be expanded.
+
+17. Travel, Expeditions & Trip Reports
+    Status: Partially implemented
+    Paths:  {en,de,fr}/travel.md, _trip_reports/{en,de,fr}/ (1 framework entry
+            per language), _includes/views/trip-reports-directory.html
+    Notes:  Foundational travel hub and trip-report framework exist; regional
+            logistics, local guiding context, cultural/environmental guidance,
+            and high-altitude expedition preparation require expansion.
+
+18. Multilingual Technical Glossary
+    Status: Partially implemented
+    Paths:  _glossary/{en,de,fr}/ (12 terms per language),
+            _layouts/glossary.html, _includes/views/glossary-directory.html,
+            {en,de,fr}/glossary.md
+    Notes:  Functional trilingual glossary with DefinedTerm JSON-LD; can be
+            expanded with additional alpine/winter terms, regional terminology
+            notes, contextual examples, and deeper article cross-links.
+
+19. Media, Photography & Community Architecture
+    Status: Partially implemented
+    Paths:  {en,de,fr}/media.md, {en,de,fr}/photo-credits.md,
+            _data/images.yml, _data/wanted_photos.yml, _includes/picture.html,
+            _includes/lightbox.html, _includes/views/photo-credits-list.html,
+            assets/images/
+    Notes:  Responsive WebP picture pipeline, accessible modal lightbox,
+            open-license manifest, and wanted-photos transparency exist.
+            All 12 currently licensed photos depict Iranian ranges; global
+            mountain photography, educational diagrams, videos, interviews,
+            and future community architecture modules remain to be added.
+
+20. Search & Discovery
+    Status: Partially implemented
+    Paths:  search.json, {en,de,fr}/search.json, {en,de,fr}/search.md,
+            _includes/search.html, _includes/search-index.json,
+            _includes/views/search-page.html, assets/js/search.js
+    Notes:  Client-side JSON search works across language or all-language
+            scopes with content-type filter across 9 collections. Does not yet
+            index authors or related disciplines, nor support multi-facet
+            filtering by continent, country, mountain range, category, tag,
+            destination classification, discipline, or verified difficulty.
+
+21. Newsletter & Contact Forms
+    Status: Partially implemented / Blocked by external dependency
+    Paths:  _config.yml (contact_form, newsletter),
+            _includes/views/contact-form.html, assets/js/main.js,
+            {en,de,fr}/contact.md
+    Notes:  Honest, GDPR-conscious static form shells exist on contact pages
+            with explicit consent checkboxes and unconfigured-endpoint
+            safeguards. Blocked on selecting and connecting an external
+            newsletter provider with double opt-in and unsubscribe handling.
+            Homepage newsletter placement and EN/DE/FR language preference
+            selector remain to be added. Note: docs/DEPLOYMENT.md references
+            forms.* in _data/site/config.yml while templates read
+            site.contact_form / site.newsletter in _config.yml.
+
+22. Editorial Trust & Governance Pages
+    Status: Implemented but not fully verified
+    Paths:  {en,de,fr}/{about,editorial-policy,privacy,terms,contact,
+            photo-credits}.md
+    Notes:  Comprehensive governance policies exist in all three languages,
+            including editorial independence, fact-checking, corrections,
+            sources, author/review guidelines, privacy/cookies, and terms.
+            Operator legal disclosure fields in _data/site/config.yml remain
+            intentionally blank pending owner confirmation.
+
+23. International SEO, Sitemaps, JSON-LD & AI Discoverability
+    Status: Partially implemented
+    Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
+            sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
+            _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
+    Notes:  Canonicals, strict hreflang, Open Graph, Twitter cards, segmented
+            sitemaps, Atom feeds, robots.txt, llms.txt, and multilingual 404
+            are implemented. JSON-LD emits Organization, WebSite,
+            BreadcrumbList, Article, BlogPosting, TouristDestination, Place,
+            DefinedTerm, CollectionPage, WebPage. ItemList, Event (for
+            verified dated events), and Person (for verified individuals) are
+            not yet emitted.
+
+24. Accessibility, Performance & Privacy
+    Status: Implemented but not fully verified
+    Paths:  _layouts/default.html, _sass/, assets/fonts/, assets/js/main.js,
+            _includes/picture.html, {en,de,fr}/privacy.md
+    Notes:  Skip link, ARIA landmarks/controls, keyboard-accessible mobile
+            drawer, print CSS, light/dark themes, self-hosted WOFF2 fonts,
+            WebP responsive images, deferred vanilla JS, and zero tracking
+            cookies are in place. Full WCAG 2.2 AA audit, prefers-reduced-motion
+            verification, and Core Web Vitals measurement on live deployment
+            remain to be verified.
+
+25. Specification Maintenance Infrastructure
+    Status: Implemented and verified
+    Paths:  SKIMO_MASTER_PROMPT.txt,
+            .cursor/rules/skimo-master-prompt-maintenance.mdc,
+            .cursor/hooks.json,
+            .cursor/hooks/check-master-prompt-sync.py,
+            docs/MASTER_PROMPT_CHANGELOG.md
+    Notes:  Authoritative specification, always-applied Cursor rule, automated
+            change-detection hook, and specification changelog established.
+
+--------------------------------------------------------------------------------
+28.2 Identified Conflicts & Discrepancies Requiring Resolution
+--------------------------------------------------------------------------------
+
+The repository audit identified the following conflicts between existing
+repository artifacts and Part A (Strategic Specification). These are preserved
+transparently here so future website development resolves them deliberately:
+
+CONFLICT 1 — Default Global Hero & Fallback OG Image Uses Iranian Photography
+- Strategic requirement (Section 5.4): Iranian mountain photography must be
+  represented naturally in relevant editorial contexts rather than serving as
+  the default global hero image.
+- Current repository state:
+  * _config.yml sets global fallback `image:` to
+    `/assets/images/destinations/damavand/south-face-2010-1800.webp`.
+  * en/index.md sets `hero_image: damavand-winter-cone`.
+  * assets/images/hero/ contains only Damavand imagery, and all 12 images in
+    _data/images.yml depict Iranian mountains.
+- Required future resolution: Acquire and attribute openly licensed
+  international alpine hero photography for the global hero and fallback OG
+  image while retaining Damavand imagery on Iranian destination and regional
+  pages.
+
+CONFLICT 2 — Disproportionate Seed Destination Geography
+- Strategic requirement (Sections 2.3 & 3.7): Iran receives natural,
+  proportionate representation alongside broad global mountain coverage; the
+  platform neither automatically prioritizes nor excludes Iran.
+- Current repository state: 4 of 7 seed destinations per language are in Iran
+  (Damavand, Alam Kuh, Zard Kuh, Dena) vs. 3 in Europe and 0 across the
+  Americas, Caucasus, Central/South/East Asia, Africa, and Oceania;
+  _data/wanted_photos.yml lists only Iranian mountains.
+- Required future resolution: Expand verified destination profiles and
+  licensed photography across underrepresented global macro-regions to
+  establish balanced international coverage.
+
+CONFLICT 3 — Discipline Scope Expansion Beyond SkiMo-Only Copy
+- Strategic requirement (Sections 1.1 & 4): SKIMO centers on Ski
+  Mountaineering while explicitly embracing wider alpine and winter mountain
+  disciplines and featuring "Where Disciplines Meet".
+- Current repository state: _config.yml, index.md, llms.txt, about pages, and
+  _data/disciplines/disciplines.yml currently frame SKIMO exclusively around
+  Ski Mountaineering and ISMF competition formats.
+- Required future resolution: Update positioning copy, discipline taxonomy,
+  and navigation/editorial hubs to integrate related alpine disciplines and
+  "Where Disciplines Meet" while keeping Ski Mountaineering clearly central.
+
+DISCREPANCY 4 — Existing Front-Matter & Config Key Mismatches
+- Observed mismatches in existing templates/content/docs (not modified during
+  documentation setup):
+  * de/index.md & fr/index.md (`hero_eyebrow`, `hero_cta_primary_label`) vs.
+    _layouts/home.html (`eyebrow`, `cta_primary`, `cta_secondary`, `hero_image`).
+  * _destinations/* (`hero_image_id`, `gallery_image_ids`, `region`) vs.
+    _layouts/destination.html (`hero_image`, `gallery`) and
+    _includes/views/destinations-directory.html (`region_group`).
+  * _routes/* (`range`, `season`, `equipment`, `navigation`) vs.
+    _layouts/route.html (`mountain_range`, `recommended_season`,
+    `required_equipment`, `navigation_info`).
+  * docs/CONTENT-AUTHORING.md (`category`, `last_modified_at`, `hero_image_id`)
+    vs. _layouts/article.html (`category_slug`, `updated`, `card_image`).
+  * docs/DEPLOYMENT.md (`forms.contact_endpoint` in _data/site/config.yml) vs.
+    _includes/views/contact-form.html (`site.contact_form.endpoint` in
+    _config.yml).
+  * _config.yml `exclude:` does not yet list `SKIMO_MASTER_PROMPT.txt`.
+- Required future resolution: Harmonize field names and add
+  `SKIMO_MASTER_PROMPT.txt` to `_config.yml` `exclude:` in a dedicated website
+  engineering task.
+
+
+================================================================================
+PART C — GOVERNANCE & CONTINUOUS MAINTENANCE PROTOCOL
+================================================================================
+
+--------------------------------------------------------------------------------
+29. SYNCHRONIZATION RULES, AUTOMATION, AND LIMITATIONS
+--------------------------------------------------------------------------------
+
+29.1 Authoritative Maintenance Mechanism
+Synchronization between the codebase and SKIMO_MASTER_PROMPT.txt operates via
+three coordinated components:
+1. Permanent Cursor Project Rule:
+   `.cursor/rules/skimo-master-prompt-maintenance.mdc` (alwaysApply: true)
+   Guides every Cursor Agent conversation to inspect applicable sections
+   before work, keep Part A and Part B separate, and synchronize after
+   relevant changes.
+2. Automated Change-Detection Hook:
+   `.cursor/hooks.json` + `.cursor/hooks/check-master-prompt-sync.py`
+   Uses official Cursor `afterFileEdit` and `stop` command hooks to detect
+   specification-relevant project changes, ignore cosmetic/unrelated edits and
+   self-edits, prevent infinite loops, and emit a `followup_message` asking
+   the Agent to review and synchronize SKIMO_MASTER_PROMPT.txt when warranted.
+3. Specification Changelog:
+   `docs/MASTER_PROMPT_CHANGELOG.md`
+   Records every significant change to SKIMO_MASTER_PROMPT.txt with date,
+   summary, affected sections, rationale, related paths/commits, and change
+   classification (strategic requirement, implementation status, or both).
+
+29.2 Change-Classification Decision Matrix
+Evaluate actual changes before editing SKIMO_MASTER_PROMPT.txt:
+
+- New major feature                   -> Update Part A (if newly authorized)
+                                         and Part B implementation status.
+- New language edition                -> Update Section 6 (Language
+                                         Architecture) and Part B.
+- New content type or collection      -> Update Section 19 (Content Model)
+                                         and Part B.
+- New destination discovery feature   -> Update Sections 2, 3, and Part B.
+- New map capability                  -> Update Section 9 and Part B.
+- New external integration            -> Update relevant integration/privacy
+                                         sections (e.g., 21, 24, 25) and Part B.
+- Major design-system change          -> Update Section 5 and Part B.
+- Major SEO or structured-data change -> Update Section 23 and Part B.
+- Security or privacy policy change   -> Update Sections 22, 24, and Part B.
+- New deployment architecture         -> Update Sections 25, 27, and Part B.
+- Minor typo correction               -> No master prompt update required.
+- Small isolated CSS fix              -> No strategic update required.
+- Refactoring without behavior change -> Update only if architectural
+                                         requirements or documented status/
+                                         paths materially change.
+- Proposed feature not yet approved   -> Do NOT record in Part A as an
+                                         approved requirement.
+- Feature removed by approved decision-> Update Part A requirement and Part B
+                                         status; record rationale in changelog.
+
+29.3 Documented Limitations of the Automated Hook Mechanism
+- Hooks execute only in trusted Cursor workspaces where `.cursor/hooks.json`
+  command hooks are enabled and `python3` and `git` are available.
+- The hook uses deterministic path and diff-size heuristics; it cannot
+  independently verify whether an edit was formally approved by project
+  stakeholders. Human and Agent judgment remains authoritative.
+- To prevent silent file mutations and infinite recursion, the hook never
+  edits repository files directly; it records ephemeral per-session state
+  under the OS temporary directory and triggers at most one review follow-up
+  per Agent stop cycle (`loop_limit: 2`, script guard `loop_count >= 1`, and
+  change-fingerprint deduplication).
+- Edits performed outside Cursor (for example, manual commits or GitHub web
+  UI edits) do not trigger Cursor hooks; developers can run
+  `python3 .cursor/hooks/check-master-prompt-sync.py --check` manually or
+  review SKIMO_MASTER_PROMPT.txt during pull-request review.
