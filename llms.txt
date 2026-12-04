@@ -36,7 +36,7 @@
 - Competitions: /en/competitions/, /de/competitions/, /fr/competitions/
 - Travel & Expeditions: /en/travel/, /de/travel/, /fr/travel/
 - Community & Expansion Hub: /en/community/, /de/community/, /fr/community/
-- Multilingual Newsletter: /en/newsletter/, /de/newsletter/, /fr/newsletter/
+- Federation Feed Hub: /feed/
 - Media & Photo Credits: /en/media/, /de/media/, /fr/media/
 - Multilingual Technical Glossary: /en/glossary/, /de/glossary/, /fr/glossary/
 

@@ -1,0 +1,100 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign feed_data = site.data.generated.federation_news %}
+{% if feed_data == nil %}
+  {% assign feed_data = site.data.federation_news %}
+{% endif %}
+
+<section class="federation-news" aria-labelledby="federation-news-heading">
+  <div class="section-head" style="margin-bottom:1rem;">
+    <div>
+      <p class="eyebrow">{{ t.federation_news_eyebrow }}</p>
+      <h2 id="federation-news-heading" style="margin-top:0;margin-bottom:0.4rem;">{{ t.federation_news_heading }}</h2>
+      <p style="max-width:70ch;color:var(--ink-soft);margin:0;">{{ t.federation_news_intro }}</p>
+    </div>
+  </div>
+
+  <div class="callout callout--answer" style="margin:0 0 1.5rem;">
+    <p class="callout__title">{{ t.federation_news_independence_title }}</p>
+    <p>
+      {% if feed_data and feed_data.disclaimer %}
+        {{ feed_data.disclaimer[current_lang] | default: feed_data.disclaimer.en }}
+      {% else %}
+        {{ t.federation_news_independence_body }}
+      {% endif %}
+    </p>
+    {% if feed_data and feed_data.generated_at %}
+    <p style="margin:0.65rem 0 0;font-size:0.86rem;color:var(--muted);">
+      {{ t.federation_news_updated_label }}:
+      <time datetime="{{ feed_data.generated_at }}">{{ feed_data.generated_at | date: "%Y-%m-%d %H:%M UTC" }}</time>
+    </p>
+    {% endif %}
+  </div>
+
+  {% if feed_data and feed_data.merged and feed_data.merged.size > 0 %}
+  <ol class="federation-news__merged">
+    {% for item in feed_data.merged %}
+    <li class="federation-news__item">
+      <div class="federation-news__meta">
+        <span class="badge">{{ item.source_name }}</span>
+        {% if item.published_display and item.published_display != "" %}
+        <time datetime="{{ item.published_at }}">{{ item.published_display }}</time>
+        {% endif %}
+      </div>
+      <a class="federation-news__title" href="{{ item.url }}" rel="noopener noreferrer" target="_blank">{{ item.title }}</a>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}
+  <div class="callout" style="margin:0 0 1.5rem;">
+    <p>{{ t.federation_news_empty }}</p>
+  </div>
+  {% endif %}
+
+  {% if feed_data and feed_data.sources %}
+  <h3 class="federation-news__sources-heading">{{ t.federation_news_sources_heading }}</h3>
+  <div class="grid grid--3 federation-news__sources">
+    {% for source in feed_data.sources %}
+    {% assign source_full = source.full_name[current_lang] | default: source.full_name.en | default: source.name %}
+    {% assign source_disc = source.discipline[current_lang] | default: source.discipline.en %}
+    {% assign source_note = source.note[current_lang] | default: source.note.en %}
+    {% assign source_link = source.news_url | default: source.website %}
+    <article class="federation-news__source-card">
+      <div class="card__meta">
+        <span class="badge badge--neutral">{{ source.name }}</span>
+        {% if source.status == "ok" %}
+        <span class="badge">{{ t.federation_news_live_badge }}</span>
+        {% else %}
+        <span class="badge badge--muted">{{ t.federation_news_portal_badge }}</span>
+        {% endif %}
+      </div>
+      <h4 class="federation-news__source-name">{{ source_full }}</h4>
+      {% if source_disc and source_disc != "" %}
+      <p class="federation-news__source-disc">{{ source_disc }}</p>
+      {% endif %}
+
+      {% if source.items and source.items.size > 0 %}
+      <ul class="federation-news__source-list">
+        {% for item in source.items limit: 3 %}
+        <li>
+          <a href="{{ item.url }}" rel="noopener noreferrer" target="_blank">{{ item.title }}</a>
+          {% if item.published_display and item.published_display != "" %}
+          <span class="federation-news__source-date">{{ item.published_display }}</span>
+          {% endif %}
+        </li>
+        {% endfor %}
+      </ul>
+      {% elsif source_note and source_note != "" %}
+      <p class="federation-news__source-note">{{ source_note }}</p>
+      {% endif %}
+
+      {% if source_link and source_link != "" %}
+      <p class="federation-news__source-link">
+        <a href="{{ source_link }}" rel="noopener noreferrer" target="_blank">{{ t.federation_news_visit_source }} →</a>
+      </p>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+</section>

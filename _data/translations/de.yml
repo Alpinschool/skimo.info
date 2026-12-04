@@ -223,6 +223,7 @@ map_minimap_heading: Geografische Lage
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter
+section_feed: Verbands-Newsfeed
 newsletter_page_title: Mehrsprachiger SKIMO Redaktions-Newsletter
 newsletter_page_lede: Eigenständige deutsch-, englisch- und französischsprachige Ausgaben mit Themenauswahl, verpflichtendem Double-Opt-in und DSGVO-konformem Datenschutz.
 newsletter_segment_badge: Deutsche Ausgabe (DE)
@@ -245,6 +246,17 @@ newsletter_error_email: Bitte geben Sie eine gültige E-Mail-Adresse ein.
 newsletter_error_consent: Bitte bestätigen Sie vor der Anmeldung Ihre DSGVO-Einwilligung.
 newsletter_error_network: Die Anmeldung konnte derzeit nicht verarbeitet werden. Bitte versuchen Sie es später erneut oder kontaktieren Sie die Redaktion.
 newsletter_privacy_link: Datenschutz & Cookies
+federation_news_eyebrow: Internationale alpine Verbände
+federation_news_heading: Verbands-Nachrichtenfeed
+federation_news_intro: Aktuelle Schlagzeilen von Weltverbänden und Institutionen, die mit dem Skibergsteigen und eng verwandten alpinen Sportarten verbunden sind.
+federation_news_independence_title: Redaktionelle Unabhängigkeit
+federation_news_independence_body: Schlagzeilen stammen aus öffentlichen Verbands-Feeds zur redaktionellen Orientierung. SKIMO ist unabhängig und nicht mit diesen Organisationen verbunden.
+federation_news_updated_label: Feed-Stand aktualisiert
+federation_news_empty: Verbands-Schlagzeilen sind vorübergehend nicht verfügbar. Bitte die jeweiligen Verbandswebsites unten prüfen oder den nächsten geplanten Site-Rebuild abwarten.
+federation_news_sources_heading: Quellen nach Verband
+federation_news_live_badge: Live-RSS
+federation_news_portal_badge: News-Portal
+federation_news_visit_source: Offizielle Quelle öffnen
 
 # Advanced Content Discovery
 search_filter_lang: Sprache

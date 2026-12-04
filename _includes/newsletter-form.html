@@ -1,4 +1,4 @@
-{% assign current_lang = page.lang | default: "en" %}
+{% assign current_lang = include.force_lang | default: page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign cfg = site.data.site.config %}
 {% assign nl = site.newsletter %}
@@ -9,14 +9,16 @@
 {% if nl_endpoint != "" %}{% assign nl_configured = true %}{% endif %}
 {% assign compact = include.compact | default: false %}
 {% assign uid = include.id_prefix | default: "nl" %}
+{% assign heading_tag = "h2" %}
+{% if compact %}{% assign heading_tag = "h3" %}{% endif %}
 
-<section class="newsletter-box{% if compact %} newsletter-box--compact{% endif %}" aria-labelledby="{{ uid }}-heading">
+<section class="newsletter-box{% if compact %} newsletter-box--compact{% endif %}" aria-labelledby="{{ uid }}-heading" lang="{{ current_lang }}">
   <div class="card__meta">
     <span class="badge">{{ t.newsletter_segment_badge }}</span>
     <span class="badge badge--neutral">Double Opt-In</span>
     <span class="badge badge--neutral">GDPR</span>
   </div>
-  <h2 id="{{ uid }}-heading">{{ t.newsletter_heading }}</h2>
+  <{{ heading_tag }} id="{{ uid }}-heading">{{ t.newsletter_heading }}</{{ heading_tag }}>
   <p>{{ t.newsletter_intro }}</p>
 
   {% unless nl_configured %}

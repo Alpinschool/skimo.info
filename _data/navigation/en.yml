@@ -55,9 +55,9 @@ secondary:
   - title: Community
     url: /en/community/
     section: community
-  - title: Newsletter
-    url: /en/newsletter/
-    section: newsletter
+  - title: Federation Feed
+    url: /feed/
+    section: feed
 
 footer:
   knowledge:
@@ -115,8 +115,8 @@ footer:
         url: /en/blog/archive/
       - title: Search SKIMO
         url: /en/search/
-      - title: Newsletter (EN)
-        url: /en/newsletter/
+      - title: Federation Feed
+        url: /feed/
       - title: Atom Feed (EN)
         url: /en/blog/feed.xml
   governance:

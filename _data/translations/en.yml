@@ -223,6 +223,7 @@ map_minimap_heading: Geographic Location
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter
+section_feed: Federation Feed
 newsletter_page_title: SKIMO Multilingual Editorial Dispatch
 newsletter_page_lede: Independent English, German, and French ski mountaineering dispatches with topic preferences, mandatory double opt-in, and GDPR-first privacy.
 newsletter_segment_badge: English Edition (EN)
@@ -245,6 +246,17 @@ newsletter_error_email: Please enter a valid email address.
 newsletter_error_consent: Please confirm GDPR consent before subscribing.
 newsletter_error_network: Subscription request could not be completed. Please try again later or contact the editorial desk.
 newsletter_privacy_link: Privacy & Cookie Policy
+federation_news_eyebrow: International Alpine Federations
+federation_news_heading: Federation News Feed
+federation_news_intro: Live headlines from world federations and institutions connected to ski mountaineering and the wider alpine sports that can be practiced alongside it.
+federation_news_independence_title: Editorial Independence
+federation_news_independence_body: Headlines are fetched from public federation feeds for editorial awareness. SKIMO is independent and not affiliated with these organizations.
+federation_news_updated_label: Feed snapshot updated
+federation_news_empty: Federation headlines are temporarily unavailable. Please check the individual federation websites below, or try again after the next scheduled site rebuild.
+federation_news_sources_heading: Sources by Federation
+federation_news_live_badge: Live RSS
+federation_news_portal_badge: News portal
+federation_news_visit_source: Open official source
 
 # Advanced Content Discovery
 search_filter_lang: Language

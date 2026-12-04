@@ -1,6 +1,8 @@
 # Multilingual Newsletter & Audience Engagement Integration
 
-SKIMO provides independent, language-segmented newsletter subscription interfaces for English (`/en/newsletter/`), German (`/de/newsletter/`), and French (`/fr/newsletter/`), plus embedded subscription modules on each language's contact page.
+The public federation headline hub lives at `/feed/`. Legacy newsletter URLs (`/newsletter/`, `/en/newsletter/`, `/de/newsletter/`, `/fr/newsletter/`) permanently redirect there.
+
+EN / DE / FR newsletter subscription forms are currently **unpublished drafts** in `_drafts/en/newsletter-subscription.md` and must stay disabled until an external mailing provider endpoint is configured. Do not re-publish subscription UI on contact pages or the public feed hub while the draft remains inactive.
 
 ## Privacy & Security Guarantee
 
@@ -63,3 +65,22 @@ Each form sends standard `multipart/form-data` (or HTML form POST when `provider
 
 - Every dispatched email must include an RFC 8058 `List-Unsubscribe` header and a localized one-click unsubscribe link.
 - Setting `newsletter.unsubscribe_url` and `newsletter.manage_preferences_url` automatically surfaces direct preference-management and unsubscribe buttons inside every localized newsletter form.
+
+## Federation News Feeds on Newsletter Pages
+
+The public `/feed/` hub displays a curated **Federation News Feed** for alpine sports and institutions commonly practiced alongside ski mountaineering (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR).
+
+Architecture:
+
+1. Shared public page: `feed.md` → `/feed/` (with `redirect_from` for former newsletter URLs).
+2. Draft subscription forms: `_drafts/en/newsletter-subscription.md` (not published in production builds).
+3. Source catalog: `_data/federation_feeds.yml` (official websites + public RSS/Atom URLs when available).
+4. Build-time fetcher: `scripts/fetch-federation-feeds.py` writes `_data/generated/federation_news.yml` with title/link/date only (never full article HTML or subscriber data).
+5. Presentation: `_includes/federation-news.html` renders a merged chronological list plus per-source cards.
+6. CI refresh: `.github/workflows/jekyll.yml` runs the fetcher before every Jekyll build (push, PR, and daily `06:00 UTC` schedule). Individual feed failures are non-fatal; the last committed snapshot keeps the site buildable.
+
+Editorial independence:
+
+- SKIMO is not affiliated with these federations.
+- Sources without a reliable public RSS feed appear as portal links only (currently FIS, World Climbing, and ICAR).
+- Password-protected / “Protected:” feed titles are filtered out automatically.

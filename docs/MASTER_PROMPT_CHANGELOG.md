@@ -30,6 +30,18 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Public `/feed/` Federation Hub; Newsletter Forms Drafted
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 21 (Newsletter), Part B Section 28.1 (Subsystem 21)
+- **Summary:**
+  - Published a dedicated Federation Feed Hub at `/feed/` aggregating public alpine federation headlines (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR), with redirects from `/newsletter/` and the former `/en|/de|/fr/newsletter/` URLs.
+  - Moved EN/DE/FR newsletter subscription forms into `_drafts/en/newsletter-subscription.md` (unpublished) and removed live signup CTAs from homepage/contact surfaces until a mailing provider is connected.
+  - Introduced `_data/federation_feeds.yml`, `scripts/fetch-federation-feeds.py`, generated snapshot `_data/generated/federation_news.yml`, presentation partial `_includes/federation-news.html`, and a CI refresh step in `.github/workflows/jekyll.yml`.
+  - Stores title/link/date only with an explicit independence disclaimer; portal-only cards cover federations without reliable public RSS; ISF/Skyrunning intentionally excluded.
+- **Reason for change:** User request for a federation news feed hub, with newsletter subscription deferred to draft.
+- **Related implementation paths / commits:** `feed.md`, `_drafts/en/newsletter-subscription.md`, `_data/federation_feeds.yml`, `_data/generated/federation_news.yml`, `scripts/fetch-federation-feeds.py`, `_includes/federation-news.html`, `_data/navigation/{en,de,fr}.yml`, `_layouts/{home,article}.html`, `_includes/views/contact-form.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_components.scss`, `.github/workflows/jekyll.yml`, `docs/NEWSLETTER-INTEGRATION.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Origin robots training Disallows + paginated blog noindex
 
 - **Change type:** Implementation status update

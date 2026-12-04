@@ -1,0 +1,320 @@
+generated_at: '2026-12-04T11:31:45Z'
+generator: scripts/fetch-federation-feeds.py
+disclaimer:
+  en: Headlines are fetched from public federation feeds for editorial awareness. SKIMO is independent
+    and not affiliated with these organizations.
+  de: Schlagzeilen stammen aus öffentlichen Verbands-Feeds zur redaktionellen Orientierung. SKIMO ist
+    unabhängig und nicht mit diesen Organisationen verbunden.
+  fr: Les titres proviennent de flux publics des fédérations, à titre d'information éditoriale. SKIMO
+    est indépendant et n'est affilié à aucune de ces organisations.
+stats:
+  sources_total: 8
+  sources_with_items: 5
+  items_total: 17
+merged:
+- source_id: uiaa-ice
+  source_name: UIAA Ice Climbing
+  title: Brno prepares for second event in continental season
+  url: https://iceclimbing.sport/brno26-preview/
+  published_at: '2026-12-03T13:54:21+00:00'
+  published_display: '2026-12-03'
+- source_id: ismf
+  source_name: ISMF
+  title: Lithuanian Athletes Make Their Mark at the ISMF Youth Camp
+  url: https://ismf-ski.com/lithuanian-athletes-make-their-mark-at-the-ismf-youth-camp/
+  published_at: '2026-12-03T10:33:02+00:00'
+  published_display: '2026-12-03'
+- source_id: ismf
+  source_name: ISMF
+  title: Join ITA Monthly Webinar on 09/12 – Youth Athletes’ Questions Answered – Straight Talk on Clean
+    Sport
+  url: https://ismf-ski.com/join-ita-monthly-webinar-on-09-12-youth-athletes-questions-answered-straight-talk-on-clean-sport/
+  published_at: '2026-12-02T13:39:32+00:00'
+  published_display: '2026-12-02'
+- source_id: ismf
+  source_name: ISMF
+  title: ISMF and FICS Announce Partnership to Support Athletes at World Cup Events
+  url: https://ismf-ski.com/ismf-and-fics-announce-partnership-to-support-athletes-at-world-cup-events/
+  published_at: '2026-12-02T11:03:32+00:00'
+  published_display: '2026-12-02'
+- source_id: ismf
+  source_name: ISMF
+  title: 'Anna Gibson: A Journey Across Mountain Sports'
+  url: https://ismf-ski.com/anna-gibson-a-journey-across-mountain-sports/
+  published_at: '2026-11-30T15:28:10+00:00'
+  published_display: '2026-11-30'
+- source_id: uiaa-ice
+  source_name: UIAA Ice Climbing
+  title: Dolf and Beck triumph at UIAA Ice Climbing season opener in Zilina
+  url: https://iceclimbing.sport/dolf-and-beck-triumph-at-uiaa-ice-climbing-season-opener-in-zilina/
+  published_at: '2026-11-30T14:22:30+00:00'
+  published_display: '2026-11-30'
+- source_id: uiaa
+  source_name: UIAA
+  title: 'Internship: UIAA Safety Commission 2027'
+  url: https://www.theuiaa.org/internship-uiaa-safety-commission-2027/?utm_source=rss&utm_medium=rss&utm_campaign=internship-uiaa-safety-commission-2027
+  published_at: '2026-11-26T10:09:59+00:00'
+  published_display: '2026-11-26'
+- source_id: uiaa-ice
+  source_name: UIAA Ice Climbing
+  title: Continental champions headline UIAA Ice Climbing season opener in Zilina
+  url: https://iceclimbing.sport/continental-champions-headline-uiaa-ice-climbing-season-opener-in-zilina/
+  published_at: '2026-11-24T14:54:52+00:00'
+  published_display: '2026-11-24'
+- source_id: ifmga
+  source_name: IFMGA / UIAGM
+  title: Climbing event 2027 - Bern
+  url: https://www.ifmga.net/news/climbing-event-2027-bern
+  published_at: '2026-11-19T19:18:00+00:00'
+  published_display: '2026-11-19'
+- source_id: uiaa
+  source_name: UIAA
+  title: UIAA creates global access catalogue – Member associations invited to contribute
+  url: https://www.theuiaa.org/uiaa-creates-global-access-catalogue-member-associations-invited-to-contribute/?utm_source=rss&utm_medium=rss&utm_campaign=uiaa-creates-global-access-catalogue-member-associations-invited-to-contribute
+  published_at: '2026-11-18T08:56:46+00:00'
+  published_display: '2026-11-18'
+- source_id: uiaa
+  source_name: UIAA
+  title: Universal Supply Chain North America announced as Presenting Partner of the UIAA Mountain Protection
+    Award
+  url: https://www.theuiaa.org/universal-supply-chain-north-america-announced-as-presenting-partner-of-the-uiaa-mountain-protection-award/?utm_source=rss&utm_medium=rss&utm_campaign=universal-supply-chain-north-america-announced-as-presenting-partner-of-the-uiaa-mountain-protection-award
+  published_at: '2026-11-16T11:57:32+00:00'
+  published_display: '2026-11-16'
+- source_id: uiaa
+  source_name: UIAA
+  title: 'Namah Ropes product safety recall: Lynx 8.4 mm Dynamic Climbing Rope'
+  url: https://www.theuiaa.org/namah-ropes-lynx/?utm_source=rss&utm_medium=rss&utm_campaign=namah-ropes-lynx
+  published_at: '2026-11-11T13:45:01+00:00'
+  published_display: '2026-11-11'
+- source_id: uimla
+  source_name: UIMLA
+  title: UIMLA General Assembly 2026. High Tatras. Slovakia
+  url: https://uimla.org/news/uimla-general-assembly-2026-high-tatras-slovakia/
+  published_at: '2026-11-08T21:38:31+00:00'
+  published_display: '2026-11-08'
+- source_id: ifmga
+  source_name: IFMGA / UIAGM
+  title: Digital IFMGA Mountain Guide Licenses
+  url: https://www.ifmga.net/professional-mountain-guide/digital-license
+  published_at: '2026-10-09T13:26:03+00:00'
+  published_display: '2026-10-09'
+- source_id: ifmga
+  source_name: IFMGA / UIAGM
+  title: 52. IFMGA Ski Championships 2027 - Oberstdorf
+  url: https://www.ifmga.net/52-bergfuehrer-meisterschaften
+  published_at: '2026-10-09T09:01:18+00:00'
+  published_display: '2026-10-09'
+- source_id: uimla
+  source_name: UIMLA
+  title: Progress toward new UIMLA affiliations
+  url: https://uimla.org/uimla/uimla-international-visits-progress-toward-new-affiliations/
+  published_at: '2025-12-16T18:34:27+00:00'
+  published_display: '2025-12-16'
+sources:
+- id: ismf
+  name: ISMF
+  full_name:
+    en: International Ski Mountaineering Federation
+    de: International Ski Mountaineering Federation
+    fr: Fédération internationale de ski-alpinisme
+  discipline:
+    en: Ski mountaineering
+    de: Skibergsteigen
+    fr: Ski-alpinisme
+  website: https://ismf-ski.com/
+  news_url: https://ismf-ski.com/
+  feed: https://ismf-ski.com/feed/
+  note: {}
+  status: ok
+  items:
+  - title: Lithuanian Athletes Make Their Mark at the ISMF Youth Camp
+    url: https://ismf-ski.com/lithuanian-athletes-make-their-mark-at-the-ismf-youth-camp/
+    published_at: '2026-12-03T10:33:02+00:00'
+    published_display: '2026-12-03'
+  - title: Join ITA Monthly Webinar on 09/12 – Youth Athletes’ Questions Answered – Straight Talk on Clean
+      Sport
+    url: https://ismf-ski.com/join-ita-monthly-webinar-on-09-12-youth-athletes-questions-answered-straight-talk-on-clean-sport/
+    published_at: '2026-12-02T13:39:32+00:00'
+    published_display: '2026-12-02'
+  - title: ISMF and FICS Announce Partnership to Support Athletes at World Cup Events
+    url: https://ismf-ski.com/ismf-and-fics-announce-partnership-to-support-athletes-at-world-cup-events/
+    published_at: '2026-12-02T11:03:32+00:00'
+    published_display: '2026-12-02'
+  - title: 'Anna Gibson: A Journey Across Mountain Sports'
+    url: https://ismf-ski.com/anna-gibson-a-journey-across-mountain-sports/
+    published_at: '2026-11-30T15:28:10+00:00'
+    published_display: '2026-11-30'
+- id: uiaa
+  name: UIAA
+  full_name:
+    en: International Climbing and Mountaineering Federation
+    de: Internationale Vereinigung der Bergsteigerverbände
+    fr: Union internationale des associations d'alpinisme
+  discipline:
+    en: Mountaineering & alpine climbing
+    de: Alpinismus & Bergsteigen
+    fr: Alpinisme & escalade alpine
+  website: https://www.theuiaa.org/
+  news_url: https://www.theuiaa.org/
+  feed: https://www.theuiaa.org/feed/
+  note: {}
+  status: ok
+  items:
+  - title: 'Internship: UIAA Safety Commission 2027'
+    url: https://www.theuiaa.org/internship-uiaa-safety-commission-2027/?utm_source=rss&utm_medium=rss&utm_campaign=internship-uiaa-safety-commission-2027
+    published_at: '2026-11-26T10:09:59+00:00'
+    published_display: '2026-11-26'
+  - title: UIAA creates global access catalogue – Member associations invited to contribute
+    url: https://www.theuiaa.org/uiaa-creates-global-access-catalogue-member-associations-invited-to-contribute/?utm_source=rss&utm_medium=rss&utm_campaign=uiaa-creates-global-access-catalogue-member-associations-invited-to-contribute
+    published_at: '2026-11-18T08:56:46+00:00'
+    published_display: '2026-11-18'
+  - title: Universal Supply Chain North America announced as Presenting Partner of the UIAA Mountain Protection
+      Award
+    url: https://www.theuiaa.org/universal-supply-chain-north-america-announced-as-presenting-partner-of-the-uiaa-mountain-protection-award/?utm_source=rss&utm_medium=rss&utm_campaign=universal-supply-chain-north-america-announced-as-presenting-partner-of-the-uiaa-mountain-protection-award
+    published_at: '2026-11-16T11:57:32+00:00'
+    published_display: '2026-11-16'
+  - title: 'Namah Ropes product safety recall: Lynx 8.4 mm Dynamic Climbing Rope'
+    url: https://www.theuiaa.org/namah-ropes-lynx/?utm_source=rss&utm_medium=rss&utm_campaign=namah-ropes-lynx
+    published_at: '2026-11-11T13:45:01+00:00'
+    published_display: '2026-11-11'
+- id: uiaa-ice
+  name: UIAA Ice Climbing
+  full_name:
+    en: UIAA Ice Climbing
+    de: UIAA Eisklettern
+    fr: Escalade sur glace UIAA
+  discipline:
+    en: Competition ice climbing
+    de: Wettkampf-Eisklettern
+    fr: Escalade sur glace de compétition
+  website: https://iceclimbing.sport/
+  news_url: https://iceclimbing.sport/
+  feed: https://iceclimbing.sport/feed/
+  note: {}
+  status: ok
+  items:
+  - title: Brno prepares for second event in continental season
+    url: https://iceclimbing.sport/brno26-preview/
+    published_at: '2026-12-03T13:54:21+00:00'
+    published_display: '2026-12-03'
+  - title: Dolf and Beck triumph at UIAA Ice Climbing season opener in Zilina
+    url: https://iceclimbing.sport/dolf-and-beck-triumph-at-uiaa-ice-climbing-season-opener-in-zilina/
+    published_at: '2026-11-30T14:22:30+00:00'
+    published_display: '2026-11-30'
+  - title: Continental champions headline UIAA Ice Climbing season opener in Zilina
+    url: https://iceclimbing.sport/continental-champions-headline-uiaa-ice-climbing-season-opener-in-zilina/
+    published_at: '2026-11-24T14:54:52+00:00'
+    published_display: '2026-11-24'
+- id: fis
+  name: FIS
+  full_name:
+    en: International Ski and Snowboard Federation
+    de: Internationaler Ski- und Snowboardverband
+    fr: Fédération internationale de ski et de snowboard
+  discipline:
+    en: Alpine skiing & freeride
+    de: Ski alpin & Freeride
+    fr: Ski alpin & freeride
+  website: https://www.fis-ski.com/
+  news_url: https://www.fis-ski.com/
+  feed: null
+  note:
+    en: No public RSS feed currently published; open the FIS newsroom for official updates.
+    de: Derzeit kein öffentlicher RSS-Feed; aktuelle Meldungen über die FIS-Newsroom-Seite.
+    fr: Aucun flux RSS public publié actuellement ; consulter la salle de presse FIS.
+  status: portal_only
+  items: []
+- id: world-climbing
+  name: World Climbing
+  full_name:
+    en: World Climbing (formerly IFSC)
+    de: World Climbing (ehemals IFSC)
+    fr: World Climbing (anciennement IFSC)
+  discipline:
+    en: Sport climbing
+    de: Sportklettern
+    fr: Escalade sportive
+  website: https://www.worldclimbing.com/
+  news_url: https://www.worldclimbing.com/
+  feed: null
+  note:
+    en: No public RSS feed currently published; open World Climbing for official updates.
+    de: Derzeit kein öffentlicher RSS-Feed; aktuelle Meldungen über World Climbing.
+    fr: Aucun flux RSS public publié actuellement ; consulter World Climbing.
+  status: portal_only
+  items: []
+- id: ifmga
+  name: IFMGA / UIAGM
+  full_name:
+    en: International Federation of Mountain Guides Associations
+    de: Internationale Vereinigung der Bergführerverbände
+    fr: Fédération internationale des associations de guides de montagne
+  discipline:
+    en: Mountain guiding standards
+    de: Bergführer-Standards
+    fr: Standards des guides de montagne
+  website: https://www.ifmga.net/
+  news_url: https://www.ifmga.net/
+  feed: https://www.ifmga.net/news?format=feed
+  note: {}
+  status: ok
+  items:
+  - title: Climbing event 2027 - Bern
+    url: https://www.ifmga.net/news/climbing-event-2027-bern
+    published_at: '2026-11-19T19:18:00+00:00'
+    published_display: '2026-11-19'
+  - title: Digital IFMGA Mountain Guide Licenses
+    url: https://www.ifmga.net/professional-mountain-guide/digital-license
+    published_at: '2026-10-09T13:26:03+00:00'
+    published_display: '2026-10-09'
+  - title: 52. IFMGA Ski Championships 2027 - Oberstdorf
+    url: https://www.ifmga.net/52-bergfuehrer-meisterschaften
+    published_at: '2026-10-09T09:01:18+00:00'
+    published_display: '2026-10-09'
+- id: uimla
+  name: UIMLA
+  full_name:
+    en: Union of International Mountain Leader Associations
+    de: Union of International Mountain Leader Associations
+    fr: Union internationale des associations de leaders de montagne
+  discipline:
+    en: Mountain leadership
+    de: Bergführungsausbildung
+    fr: Encadrement en montagne
+  website: https://www.uimla.org/
+  news_url: https://www.uimla.org/
+  feed: https://www.uimla.org/feed/
+  note: {}
+  status: ok
+  items:
+  - title: UIMLA General Assembly 2026. High Tatras. Slovakia
+    url: https://uimla.org/news/uimla-general-assembly-2026-high-tatras-slovakia/
+    published_at: '2026-11-08T21:38:31+00:00'
+    published_display: '2026-11-08'
+  - title: Progress toward new UIMLA affiliations
+    url: https://uimla.org/uimla/uimla-international-visits-progress-toward-new-affiliations/
+    published_at: '2025-12-16T18:34:27+00:00'
+    published_display: '2025-12-16'
+  - title: UIMLA joins the United Nations Tourism Organization (UN Tourism)
+    url: https://uimla.org/uimla/uimla-joins-the-united-nations-tourism-organization-un-tourism/
+    published_at: '2025-11-11T18:53:26+00:00'
+    published_display: '2025-11-11'
+- id: icar
+  name: ICAR / IKAR
+  full_name:
+    en: International Commission for Alpine Rescue
+    de: Internationale Kommission für Alpines Rettungswesen
+    fr: Commission internationale de sauvetage alpin
+  discipline:
+    en: Mountain rescue
+    de: Alpine Rettung
+    fr: Secours en montagne
+  website: https://www.alpine-rescue.org/
+  news_url: https://www.alpine-rescue.org/
+  feed: null
+  note:
+    en: No reliable public RSS feed currently available; open ICAR for recommendations and news.
+    de: Derzeit kein zuverlässiger öffentlicher RSS-Feed; aktuelle Hinweise über die ICAR-Website.
+    fr: Aucun flux RSS public fiable actuellement ; consulter ICAR pour les actualités et recommandations.
+  status: portal_only
+  items: []
