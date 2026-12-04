@@ -1,5 +1,5 @@
-site_tagline: Internationale Wissens-, Bildungs- und Forschungsplattform für Skibergsteigen
-site_footer_desc: Unabhängige internationale Fachplattform für Ausbildung, Bergsicherheit, Ausrüstungsgrundlagen, Gebirgsziele, Routen und Forschung im Skibergsteigen.
+site_tagline: Internationale Referenzplattform für Skibergsteigen & Winteralpinismus
+site_footer_desc: Unabhängige internationale Fachplattform mit Skibergsteigen im Kern und weiter Perspektive auf Winter- und Hochalpinismus, Bergsicherheit, Ausrüstung, weltweite Gebirgsziele, Routen und Forschung.
 skip_to_content: Zum Hauptinhalt springen
 home: Startseite
 menu: Menü
@@ -92,7 +92,9 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: Alle
+filter_continent: Kontinent
 filter_country: Land / Region
+filter_classification: Einordnung
 filter_difficulty: Charakter / Schwierigkeit
 filter_season: Saison
 filter_category: Kategorie
@@ -103,6 +105,34 @@ photo_by: Foto
 photo_license: Lizenz
 enlarge_photo: Fotografie vergrößern
 close_dialog: Schließen
+
+# Discovery engine & wider alpine disciplines
+discover_beyond_eyebrow: Entdecken jenseits der berühmten Gipfel
+discover_beyond_heading: Aufstrebende, regionale & wenig bekannte Gebirgsregionen
+discover_beyond_lede: Ausgewogene internationale Gebietsprofile jenseits klassischer Alpenzentren — für aufstrebende, regionale und selten dokumentierte Gebirge weltweit.
+where_disciplines_meet: Wo sich Disziplinen begegnen
+where_disciplines_meet_lede: Wie sich Skibergsteigen in der Praxis mit Hochalpinismus, Gletscherbegehung, Mixed-Gelände, Wintergraten und alpiner Sicherheit verbindet.
+discipline_cat_backcountry: Kernbereich Alpines Skibergsteigen
+discipline_cat_competition: Wettkampf-Skibergsteigen
+discipline_cat_closely_related: Eng verwandte Alpin- & Winterdisziplinen
+discipline_cat_wider_related: Weitere Bergsportdisziplinen
+
+# Destination, equipment & event metadata labels
+dest_elevation: Höhenlage
+dest_season: Übliche Saison
+dest_difficulty: Charakter
+dest_huts: Hütten & Unterkünfte
+dest_access: Zugang
+dest_classification: Einordnung
+dest_verification: Prüfstatus
+dest_last_reviewed: Zuletzt geprüft
+equip_weight: Gewichtsklasse
+equip_use_case: Einsatzbereich
+equip_compatibility: Kompatibilität
+equip_maintenance: Pflege & Wartung
+event_period: Zeitraum
+event_location: Austragungsort
+event_format: Format
 
 # Glossary
 glossary_en: Englisch (English)

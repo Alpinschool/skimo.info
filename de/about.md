@@ -5,14 +5,14 @@ section: about
 translation_id: about
 title: Über SKIMO
 eyebrow: Vertrauen, Autorität & Redaktionelle Governance
-lede: Eine unabhängige internationale Wissens-, Bildungs-, Forschungs- und Publikationsplattform für Skibergsteigen auf Englisch, Deutsch und Französisch.
+lede: Eine unabhängige internationale Plattform mit Skibergsteigen im Kern und weitem Blick auf verwandte alpine und winterliche Bergsportdisziplinen auf Englisch, Deutsch und Französisch.
 permalink: /de/about/
-description: "Über SKIMO (skimo.info): Mission, Vision, dreisprachige redaktionelle Unabhängigkeit und Qualitätsstandards im Skibergsteigen."
+description: "Über SKIMO (skimo.info): Mission, Vision, alpiner Winter-Kontext, globale Gebirgsentdeckung und dreisprachige redaktionelle Unabhängigkeit."
 ---
 
 ## Mission
 
-SKIMO verfolgt das Ziel, eine verlässliche, unabhängige digitale Referenz für das Skibergsteigen aufzubauen. Anders als kommerzielle Skigebietsportale oder werbefinanzierte Produktblogs stehen strukturierte Ausbildung, evidenzbasierte Sicherheit im Gebirge, objektive Materialkunde, sachliche Gebiets- und Routendokumentation sowie sport- und schneewissenschaftliche Einordnung im Mittelpunkt.
+SKIMO verfolgt das Ziel, eine verlässliche, unabhängige digitale Referenz mit Skibergsteigen im Kern aufzubauen und zugleich die angrenzende Welt des Winter- und Hochalpinismus — Hochtouren, Winterbergsteigen, Mixed- und Eisklettern, Gletscherbegehung, alpine Grate und technische Bergsicherheit — organisch einzubeziehen. Anders als kommerzielle Skigebietsportale oder werbefinanzierte Produktblogs stehen strukturierte Ausbildung, evidenzbasierte Sicherheit im Gebirge, objektive Materialkunde, ausgewogene weltweite Gebietsentdeckung (von etablierten Alpenzentren bis zu aufstrebenden und wenig bekannten Gebirgen) sowie sport- und schneewissenschaftliche Einordnung im Mittelpunkt.
 
 ## Vision
 

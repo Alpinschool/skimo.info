@@ -22,6 +22,9 @@ primary:
     section: blog
 
 secondary:
+  - title: Where Disciplines Meet
+    url: /en/where-disciplines-meet/
+    section: discover
   - title: Training
     url: /en/training/
     section: training
@@ -47,6 +50,8 @@ footer:
     links:
       - title: Discover SkiMo
         url: /en/discover/
+      - title: Where Disciplines Meet
+        url: /en/where-disciplines-meet/
       - title: Learning Center
         url: /en/learn/
       - title: Mountain Safety

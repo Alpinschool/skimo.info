@@ -22,6 +22,9 @@ primary:
     section: blog
 
 secondary:
+  - title: Wo sich Disziplinen begegnen
+    url: /de/wo-sich-disziplinen-begegnen/
+    section: discover
   - title: Training
     url: /de/training/
     section: training
@@ -47,6 +50,8 @@ footer:
     links:
       - title: Skibergsteigen entdecken
         url: /de/discover/
+      - title: Wo sich Disziplinen begegnen
+        url: /de/wo-sich-disziplinen-begegnen/
       - title: Lernzentrum
         url: /de/learn/
       - title: Bergsicherheit

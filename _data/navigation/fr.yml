@@ -22,6 +22,9 @@ primary:
     section: blog
 
 secondary:
+  - title: À la croisée des disciplines
+    url: /fr/a-la-croisee-des-disciplines/
+    section: discover
   - title: Entraînement
     url: /fr/training/
     section: training
@@ -47,6 +50,8 @@ footer:
     links:
       - title: Découvrir le ski-alpinisme
         url: /fr/discover/
+      - title: À la croisée des disciplines
+        url: /fr/a-la-croisee-des-disciplines/
       - title: Centre d'apprentissage
         url: /fr/learn/
       - title: Sécurité en montagne

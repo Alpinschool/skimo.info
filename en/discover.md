@@ -23,6 +23,8 @@ The late twentieth century introduced lightweight pin ("tech") bindings, articul
 
 ## Disciplines and Styles
 
+SKIMO places Ski Mountaineering at its core while embracing the wider world of alpine and winter mountain disciplines—because real winter climbs routinely cross between ski travel, glacier work, mixed terrain, steep snow, and technical ridges. Explore real-world crossovers in [Where Disciplines Meet]({{ '/en/where-disciplines-meet/' | relative_url }}).
+
 {% include views/disciplines-grid.html %}
 
 ## Ski Mountaineering vs. Ski Touring vs. Freeride

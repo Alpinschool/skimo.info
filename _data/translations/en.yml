@@ -1,5 +1,5 @@
-site_tagline: International Ski Mountaineering Knowledge, Education & Research Platform
-site_footer_desc: Independent international reference platform for ski mountaineering education, alpine safety, equipment principles, destinations, routes, and mountain research.
+site_tagline: International Ski Mountaineering & Alpine Winter Reference Platform
+site_footer_desc: Independent international platform with Ski Mountaineering at its core, embracing alpine and winter mountain education, safety, equipment, global destinations, routes, and mountain science.
 skip_to_content: Skip to main content
 home: Home
 menu: Menu
@@ -92,7 +92,9 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: All
+filter_continent: Continent
 filter_country: Country / Region
+filter_classification: Classification
 filter_difficulty: Character / Difficulty
 filter_season: Season
 filter_category: Category
@@ -103,6 +105,34 @@ photo_by: Photograph by
 photo_license: License
 enlarge_photo: Enlarge photograph
 close_dialog: Close
+
+# Discovery engine & wider alpine disciplines
+discover_beyond_eyebrow: Discover Beyond the Famous Peaks
+discover_beyond_heading: Emerging, Regional & Lesser-Known Mountain Regions
+discover_beyond_lede: Balanced international destination profiles extending beyond classic alpine hubs into emerging, regional, and under-documented ranges worldwide.
+where_disciplines_meet: Where Disciplines Meet
+where_disciplines_meet_lede: How ski mountaineering connects organically with alpine climbing, glacier travel, mixed terrain, winter ridges, and mountain safety.
+discipline_cat_backcountry: Core Backcountry SkiMo
+discipline_cat_competition: Competitive SkiMo
+discipline_cat_closely_related: Closely Related Alpine & Winter
+discipline_cat_wider_related: Wider Mountain Disciplines
+
+# Destination, equipment & event metadata labels
+dest_elevation: Elevation
+dest_season: Typical Season
+dest_difficulty: Character
+dest_huts: Huts & Refuges
+dest_access: Access
+dest_classification: Classification
+dest_verification: Verification Status
+dest_last_reviewed: Last Reviewed
+equip_weight: Weight Class
+equip_use_case: Primary Use Case
+equip_compatibility: Compatibility
+equip_maintenance: Maintenance
+event_period: Period
+event_location: Location
+event_format: Format
 
 # Glossary
 glossary_en: English

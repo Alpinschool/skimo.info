@@ -1,11 +1,16 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign filter_cat = include.category %}
 <div class="grid grid--2" style="margin-top: 1.25rem;">
   {% for d in site.data.disciplines.disciplines %}
     {% if filter_cat == nil or d.category == filter_cat %}
+      {% assign cat_key = "discipline_cat_" | append: d.category %}
+      {% assign cat_label = t[cat_key] | default: d.category %}
     <article class="card">
       <div class="card__body">
-        <div class="card__meta"><span class="badge{% if d.category == 'competition' %} badge--orange{% endif %}">{{ d.category }}</span></div>
+        <div class="card__meta">
+          <span class="badge{% if d.category == 'competition' %} badge--orange{% elsif d.category == 'wider_related' %} badge--neutral{% endif %}">{{ cat_label }}</span>
+        </div>
         <h3 class="card__title">{{ d.name[current_lang] | default: d.name.en }}</h3>
         <p class="card__excerpt" style="margin-bottom:0;">{{ d.summary[current_lang] | default: d.summary.en }}</p>
       </div>

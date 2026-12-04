@@ -85,3 +85,91 @@
     en: Team format in which athletes complete alternating short loops featuring climbs, bootpacks, transitions, and descents. Mixed Relay (one woman, one man) is part of the Milano Cortina 2026 Olympic program.
     de: Teamformat, bei dem Athletinnen und Athleten abwechselnd kurze Runden mit Anstiegen, Tragepassagen, Wechseln und Abfahrten absolvieren. Die Mixed-Staffel ist Teil des olympischen Programms 2026.
     fr: Format par équipe où les athlètes enchaînent des boucles courtes avec montées, portages, transitions et descentes. Le relais mixte (une femme, un homme) figure au programme olympique 2026.
+
+- id: alpine-mountaineering
+  category: closely_related
+  name:
+    en: Alpine Mountaineering
+    de: Hochalpinismus / Hochtouren
+    fr: Alpinisme classique & haute montagne
+  summary:
+    en: Ascent of glaciated and rocky peaks combining snow, ice, and rock movement, route-finding, weather judgement, and rope systems—often sharing winter and spring approaches with ski mountaineering.
+    de: Besteigung vergletscherter und felsiger Gipfel mit kombinierter Schnee-, Eis- und Felsbewegung, Routenwahl, Wetterbeurteilung und Seiltechnik — häufig im direkten Verbund mit Skihochtouren.
+    fr: Ascension de sommets glaciaires et rocheux mêlant neige, glace et rocher, lecture d'itinéraire, gestion météo et encordement, partageant souvent approches et sommets avec le ski-alpinisme.
+
+- id: winter-mountaineering
+  category: closely_related
+  name:
+    en: Winter Mountaineering
+    de: Winteralpinismus
+    fr: Alpinisme hivernal
+  summary:
+    en: High-mountain climbing under winter cold, short daylight, wind-affected snowpacks, and storm exposure where ski approaches frequently reduce trail-breaking effort and exit time.
+    de: Bergsteigen unter winterlichen Bedingungen mit Kälte, kurzen Tagen, windbeeinflusster Schneedecke und Sturmexposition, bei dem Skizustiege oft das Spuren und den Abstieg erleichtern.
+    fr: Alpinisme en conditions hivernales — froid intense, journées courtes, neige travaillée par le vent — où l'approche à skis facilite progression et repli.
+
+- id: mixed-climbing
+  category: closely_related
+  name:
+    en: Mixed Climbing
+    de: Mixed-Klettern
+    fr: Escalade mixte
+  summary:
+    en: Technical progression across linked rock, frozen turf, snow, and thin ice using crampons and ice tools—encountered directly on steep alpine couloirs, ridges, and dry-to-ice summit finishes.
+    de: Technische Kletterei über wechselnden Fels, gefrorenen Schnee und dünnes Eis mit Steigeisen und Eisgeräten — unmittelbar relevant in steilen Rinnen, an Graten und bei technischen Gipfelausstiegen.
+    fr: Progression technique alternant rocher, neige compacte et glace fine en crampons et piolets, rencontrée dans les couloirs raides, arêtes et sorties sommitales techniques.
+
+- id: glacier-snowfield-travel
+  category: closely_related
+  name:
+    en: Glacier & Snowfield Travel
+    de: Gletscher- & Firnbegehung
+    fr: Progression glaciaire & névés
+  summary:
+    en: Roped movement across crevassed glaciers, serac zones, and firm spring snowfields—requiring crevasse-rescue readiness, self-arrest skills, and disciplined timing around freeze-thaw cycles.
+    de: Angeseilte Fortbewegung über spaltenreiche Gletscher, Serac-Zonen und harte Firnhänge — einschließlich Spaltenbergung, Bremsen mit dem Pickel und tageszeitlicher Zeitplanung.
+    fr: Déplacement encordé sur glaciers crevassés, zones de séracs et névés durs, exigeant maîtrise du secours en crevasse, arrêt au piolet et gestion horaire du regel.
+
+- id: technical-snow-ice
+  category: closely_related
+  name:
+    en: Technical Snow & Ice Climbing
+    de: Steileis- & Eiswandklettern
+    fr: Escalade sur glace & neige raide
+  summary:
+    en: Steep snow-face climbing, waterfall ice, and alpine ice faces using front-pointing, ice screws, and belay anchors—closely linked to technical ski-mountaineering couloirs and winter approaches.
+    de: Klettern in steilen Schnee- und Eisflanken sowie Wasserfalleis mit Frontalzackentechnik, Eisschrauben und Standplatzbau — eng verbunden mit anspruchsvollen Steilrinnen und Winterzustiegen.
+    fr: Progression en face de neige raide, goulotte et cascade de glace avec cramponnage pointes avant, broches et relais, étroitement liée aux couloirs techniques à ski.
+
+- id: high-altitude-expedition
+  category: closely_related
+  name:
+    en: High-Altitude & Expedition Mountaineering
+    de: Höhenbergsteigen & Expeditionsalpinismus
+    fr: Alpinisme de haute altitude & expéditions
+  summary:
+    en: Multi-day and high-elevation ascents above 4,500–5,500 m requiring acclimatization planning, cold-injury prevention, logistics, and conservative margin management on remote peaks and ranges.
+    de: Mehrtägige Besteigungen und Hochlagen über 4.500–5.500 m mit Akklimatisationsplanung, Kälteschutz, Expeditionslogistik und großzügigen Sicherheitsreserven in abgelegenen Gebirgen.
+    fr: Ascensions de plusieurs jours et sommets de haute altitude au-delà de 4 500–5 500 m exigeant acclimatation, prévention du froid, logistique autonome et marges de sécurité élevées.
+
+- id: alpine-rock-ridge
+  category: wider_related
+  name:
+    en: Alpine Rock, Multi-Pitch & Technical Ridge Climbing
+    de: Alpines Felsklettern, Mehrseillängen & Technische Grate
+    fr: Escalade alpine, grandes voies & arêtes techniques
+  summary:
+    en: Long rock routes, exposed arêtes, and alpine big walls where route-finding, trad protection, rapid belay transitions, and weather awareness build transferable judgement for technical winter terrain.
+    de: Lange alpine Felsrouten, exponierte Grate und große Wände, die Routenfindung, mobile Absicherung, zügigen Standplatzbau und Wettergespür für anspruchsvolles Wintergelände schulen.
+    fr: Grandes voies rocheuses, arêtes aériennes et parois alpines développant lecture d'itinéraire, pose de protections, efficacité aux relais et jugement météo transposables en hiver.
+
+- id: navigation-rescue-safety
+  category: wider_related
+  name:
+    en: Mountain Navigation, Technical Rescue & Safety Systems
+    de: Orientierung im Gebirge, Technische Bergrettung & Sicherheitssysteme
+    fr: Orientation en montagne, secours technique & systèmes de sécurité
+  summary:
+    en: Topographic navigation in whiteouts, avalanche companion rescue, crevasse hauling systems, improvised bivouacs, and structured group risk management across all winter and alpine disciplines.
+    de: Karten- und Geländenavigation bei schlechter Sicht, Lawinenkameradenrettung, Spaltenbergungssysteme, Notbiwaks und strukturiertes Risikomanagement über alle alpinen Disziplinen hinweg.
+    fr: Orientation topographique par visibilité réduite, secours en avalanche, mouflage en crevasse, bivouac d'urgence et gestion collective du risque dans l'ensemble des disciplines alpines.

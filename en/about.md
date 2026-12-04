@@ -5,16 +5,16 @@ section: about
 translation_id: about
 title: About SKIMO
 eyebrow: Trust, Authority & Governance
-lede: An independent international knowledge, education, research, and editorial platform dedicated to Ski Mountaineering across English, German, and French.
+lede: An independent international platform with Ski Mountaineering at its core, embracing the wider world of alpine and winter mountain disciplines across English, German, and French.
 permalink: /en/about/
 redirect_from:
   - /about/
-description: "About SKIMO (skimo.info): mission, vision, multilingual editorial independence, and commitment to accurate, evidence-based ski mountaineering knowledge."
+description: "About SKIMO (skimo.info): mission, vision, wider alpine winter discipline scope, global mountain discovery, and multilingual editorial independence."
 ---
 
 ## Mission
 
-SKIMO exists to build a durable, independent digital reference for Ski Mountaineering. Rather than functioning as a commercial resort directory or product affiliate blog, SKIMO focuses on clear educational progression, evidence-based mountain safety, objective equipment fundamentals, honest geographic and route documentation, sports science, and coverage of international ski mountaineering culture and competition.
+SKIMO exists to build a durable, independent digital reference with Ski Mountaineering at its core while embracing the wider world of alpine and winter mountain disciplines—including alpine mountaineering, winter mountaineering, mixed climbing, glacier travel, technical snow and ice climbing, alpine ridges, and mountain safety. Rather than functioning as a commercial resort directory or product affiliate blog, SKIMO focuses on clear educational progression, evidence-based mountain safety, objective equipment fundamentals, balanced global geographic discovery (from established alpine hubs to emerging and lesser-known ranges), sports science, and coverage of international mountain culture and competition.
 
 ## Vision
 

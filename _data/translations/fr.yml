@@ -1,5 +1,5 @@
-site_tagline: Plateforme internationale de savoir, formation et recherche dédiée au ski-alpinisme
-site_footer_desc: Plateforme de référence indépendante consacrée à la formation, à la sécurité en montagne, à l'équipement, aux destinations, aux itinéraires et à la science du ski-alpinisme.
+site_tagline: Plateforme internationale de ski-alpinisme et d'alpinisme hivernal
+site_footer_desc: "Plateforme de référence indépendante centrée sur le ski-alpinisme et ouverte aux disciplines alpines et hivernales : formation, sécurité en montagne, matériel, destinations mondiales, itinéraires et recherche."
 skip_to_content: Aller au contenu principal
 home: Accueil
 menu: Menu
@@ -92,7 +92,9 @@ section_blog: Journal / Blog
 
 # Filters & directory UI
 filter_all: Tous
+filter_continent: Continent
 filter_country: Pays / Région
+filter_classification: Classification
 filter_difficulty: Caractère / Difficulté
 filter_season: Saison
 filter_category: Catégorie
@@ -103,6 +105,34 @@ photo_by: Photographie
 photo_license: Licence
 enlarge_photo: Agrandir la photographie
 close_dialog: Fermer
+
+# Discovery engine & wider alpine disciplines
+discover_beyond_eyebrow: Explorer au-delà des sommets célèbres
+discover_beyond_heading: Massifs émergents, régionaux et méconnus
+discover_beyond_lede: Fiches géographiques internationales équilibrées au-delà des grands pôles alpins, vers des chaînes émergentes, régionales et peu documentées dans le monde.
+where_disciplines_meet: À la croisée des disciplines
+where_disciplines_meet_lede: Comment le ski-alpinisme s'articule naturellement avec l'alpinisme classique, la progression glaciaire, le terrain mixte, les arêtes hivernales et la sécurité en montagne.
+discipline_cat_backcountry: Ski-alpinisme de montagne (cœur)
+discipline_cat_competition: Ski-alpinisme de compétition
+discipline_cat_closely_related: Disciplines alpines et hivernales connexes
+discipline_cat_wider_related: Disciplines de montagne élargies
+
+# Destination, equipment & event metadata labels
+dest_elevation: Altitude
+dest_season: Saison habituelle
+dest_difficulty: Caractère
+dest_huts: Refuges & hébergement
+dest_access: Accès
+dest_classification: Classification
+dest_verification: Statut de vérification
+dest_last_reviewed: Dernière révision
+equip_weight: Catégorie de poids
+equip_use_case: Usage principal
+equip_compatibility: Compatibilité
+equip_maintenance: Entretien
+event_period: Période
+event_location: Lieu
+event_format: Format
 
 # Glossary
 glossary_en: Anglais (English)
