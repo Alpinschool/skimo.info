@@ -21,6 +21,7 @@ title: Rope Systems for Alpine Ski Travel, Technical Descents & Rescue Awareness
 eyebrow: Shared Safety Framework · Rope Craft & Rescue Awareness
 lede: Understanding EN 892 dynamic ropes versus lightweight static glacier and rappel lines, anchor mechanics across snow, ice, and rock, and the boundary between conceptual reading and certified rescue instruction.
 summary: Technical overview of rope categories, alpine belay and rappel principles, snow/ice anchors, and crevasse-rescue awareness across Ski Mountaineering and Alpinism.
+description: "Technical overview of rope categories, alpine belay and rappel principles, snow and ice anchors, and crevasse-rescue basics for skimo and alpinism."
 direct_answer: 'Rope selection depends strictly on fall potential: EN 892 dynamic ropes are required whenever a lead climb or high-factor fall is possible, whereas ultralight static cords are restricted to controlled rappels and specific glacier-travel systems.'
 safety_notice: true
 permalink: /en/guides/rope-systems-alpine-travel-rescue-awareness/

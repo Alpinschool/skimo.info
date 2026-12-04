@@ -40,6 +40,7 @@ coordinates_source: IGN France / GeoNames
 gpx_verified: false
 gpx_file: ''
 summary: Klassischer hochalpiner Mixed-Grat an der Aiguille du Midi — klar als Mixed- & Gratkletterroute (NICHT als Skibergsteiger-Route) im selben Gletscherbecken wie die Vallée-Blanche-Skiabfahrten dokumentiert.
+description: "Hochalpiner Mixed-Grat an der Aiguille du Midi — als Mixed- und Gratkletterroute (keine Skibergsteiger-Route) im Becken der Vallée Blanche dokumentiert."
 required_equipment:
 - Dynamisches EN-892-Alpinseil (50 m Einfach- oder Halbseil)
 - 12-zackige Stahlsteigeisen & technischer Typ-2-(T)-Pickel

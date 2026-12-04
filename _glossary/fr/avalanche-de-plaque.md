@@ -12,6 +12,7 @@ term_en: Slab avalanche
 term_de: Schneebrettlawine
 term_fr: Avalanche de plaque
 definition: Avalanche dans laquelle une couche cohésive de neige (la plaque) se rompt d'un bloc le long d'une couche fragile enfouie et glisse dans la pente, principalement dès 30° d'inclinaison.
+description: "Avalanche de plaque : rupture en bloc d'une couche cohésive de neige sur une couche fragile enfouie, survenant surtout dès 30° d'inclinaison."
 usage_notes: Les avalanches de plaque sèche représentent la grande majorité des accidents mortels en ski de montagne.
 related_terms:
 - givre-de-surface

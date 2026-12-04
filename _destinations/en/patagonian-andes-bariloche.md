@@ -6,7 +6,7 @@ status: published
 translation_id: dest-patagonian-andes-bariloche
 title: Patagonian Andes — Bariloche & Nahuel Huapi
 local_name: Cordillera Patagónica / San Carlos de Bariloche
-description: 'Ski mountaineering profile for Bariloche and the Patagonian Andes, Argentina: Refugio Frey granite couloirs, Club Andino Bariloche huts, CIAV avalanche bulletins, and AAGM/IFMGA guides.'
+description: "Ski mountaineering profile for Bariloche and the Patagonian Andes: Refugio Frey couloirs, Club Andino Bariloche huts, CIAV bulletins, and AAGM/IFMGA guides."
 summary: South America's premier hut-connected ski mountaineering hub around Bariloche and Refugio Frey, blending granite spires, lenga beech forests, and Southern Hemisphere winter-spring touring.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

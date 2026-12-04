@@ -7,7 +7,7 @@ title: Community, Contributions & Platform Expansion
 eyebrow: Open Editorial Ecosystem & Educational Resources
 lede: How ski mountaineers, researchers, and mountain professionals contribute to SKIMO—plus our transparent architecture for future directories, courses, and printable field resources.
 permalink: /en/community/
-description: SKIMO community contribution pathways, printable pre-tour safety checklist, and transparent roadmap for verified guide profiles, club directories, interviews, manufacturer standards, and courses.
+description: "SKIMO community contribution pathways, printable pre-tour safety checklist, and roadmap for verified guides, clubs, interviews, manufacturers, and courses."
 ---
 
 <p>SKIMO is engineered as a durable, static, open-standards knowledge platform. Rather than deploying unverified user accounts, booking gateways, or fabricated directories, every contribution and expansion module follows documented metadata schemas, editorial peer review, and strict factual verification.</p>

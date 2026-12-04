@@ -6,7 +6,7 @@ status: published
 translation_id: dest-high-atlas-toubkal
 title: High Atlas — Toubkal Massif
 local_name: جبل توبقال / Adrar n Tubqal
-description: 'Ski mountaineering profile for Morocco''s High Atlas and Jebel Toubkal (4,167 m): documented winter/spring ski ascents, snow-year variability, CAF refuges, licensed guides, and safety.'
+description: "Ski mountaineering profile for Morocco's High Atlas and Jebel Toubkal (4,167 m): winter/spring ascents, snow variability, CAF refuges, and licensed guides."
 summary: North Africa's highest mountain massif (4,167 m), offering documented winter-spring ski mountaineering above CAF refuges at 3,207 m during favorable snow years.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

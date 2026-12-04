@@ -6,7 +6,7 @@ status: published
 translation_id: dest-southern-alps-aoraki
 title: Southern Alps — Aoraki / Tasman Glacier
 local_name: Kā Tiritiri o te Moana / Aoraki
-description: 'Ski mountaineering profile for New Zealand''s Southern Alps (Aoraki / Tasman Glacier): spring glacier touring, DOC/NZAC huts, NZ Avalanche Advisory, and NZMGA/IFMGA standards.'
+description: "Ski mountaineering profile for New Zealand's Southern Alps (Aoraki / Tasman Glacier): spring glacier touring, DOC/NZAC huts, and NZMGA/IFMGA standards."
 summary: Heavily glaciated Southern Hemisphere alpine range centered on the Tasman and Murchison névés, featuring high DOC/NZAC huts, spring glacier traverses, and fierce Tasman Sea weather.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

@@ -12,6 +12,7 @@ term_en: Corn snow / Spring firn
 term_de: Firn (Frühjahrsfirn)
 term_fr: Neige de printemps / Moquette
 definition: Grobkörniger, abgerundeter Altschnee, der im Frühjahr durch wiederholtes Auftauen am Tag und klares nächtliches Durchfrieren entsteht und bei oberflächlich leicht angetauter Schicht hervorragend zu befahren ist.
+description: "Firn im Skibergsteigen: grobkörniger Altschnee aus Frühjahrstauen und Nachtfrost, ideal zu befahren bei leicht angetauter Oberfläche auf festem Grund."
 usage_notes: In der Glaziologie bezeichnet „Firn“ darüber hinaus mehrjährigen, körnigen Schnee im Übergang zu Gletschereis.
 related_terms:
 - harscheisen

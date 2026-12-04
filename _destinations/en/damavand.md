@@ -5,7 +5,7 @@ content_type: destination
 status: published
 translation_id: dest-damavand
 title: Mount Damavand
-description: 'Structured ski mountaineering destination profile for Mount Damavand (Central Alborz, Iran): altitude, elevation survey range, seasonal window, access, and high-altitude risks.'
+description: "Ski mountaineering profile for Mount Damavand (Central Alborz, Iran): elevation survey range, seasonal window, access, volcanic hazards, and altitude risks."
 summary: Asia's highest stratovolcano and the highest summit in the Middle East—offering vast spring ski-mountaineering slopes shaped by altitude, fierce summit winds, and sulfur vents.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

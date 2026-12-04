@@ -11,10 +11,7 @@ lede: >-
   Mixed- und Eisklettern, Winterbergsteigen, Seilsysteme und jene Etappen, an
   denen sich Disziplinen im Hochgebirge begegnen.
 permalink: /de/alpine-welt/
-description: >-
-  Entdecken Sie die Verbindung zwischen Skibergsteigen, Hochtouren,
-  Gletscherbegehung, Mixed- und Eisklettern, Winterbergsteigen, klaren
-  Ausrüstungsgrenzen und gemeinsamen Sicherheitsgrundlagen.
+description: "Wie Skibergsteigen mit Hochtouren, Gletscherbegehung, Mixed- und Eisklettern zusammenhängt — inklusive klarer Ausrüstungsgrenzen und Sicherheitsgrundlagen."
 ---
 
 {% include views/alpine-world.html %}

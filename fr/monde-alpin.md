@@ -11,10 +11,7 @@ lede: >-
   mixte, cascade de glace, alpinisme hivernal, systèmes de corde et les étapes
   où les disciplines se croisent en haute montagne.
 permalink: /fr/monde-alpin/
-description: >-
-  Explorez les liens entre ski-alpinisme, alpinisme, glacier, escalade mixte,
-  cascade de glace, alpinisme hivernal, limites d'interchangeabilité du matériel
-  et cadre partagé de sécurité en montagne.
+description: "Liens entre ski-alpinisme, alpinisme, glacier, escalade mixte, cascade de glace, limites d'interchangeabilité du matériel et sécurité partagée en montagne."
 ---
 
 {% include views/alpine-world.html %}

@@ -1272,21 +1272,29 @@ Status Vocabulary:
     Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
-    Notes:  Canonicals, strict hreflang, Open Graph, Twitter cards, segmented
-            sitemaps, Atom feeds, robots.txt, llms.txt, and multilingual 404
-            are implemented. JSON-LD emits Organization, WebSite,
-            BreadcrumbList, Article, BlogPosting, TouristDestination, Place,
-            DefinedTerm, CollectionPage, WebPage. ItemList, Event (for
-            verified dated events), and Person (for verified individuals) are
-            not yet emitted.
+    Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
+            pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
+            sitemaps, skipping noindex/draft alternates), distinct concise
+            landing/home titles (via seo_title support and duplicate-tagline
+            guard), untruncated <=160-char meta descriptions across all 294
+            pages (including glossary definitions), truthful <lastmod> on all
+            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded,
+            Open Graph, Twitter cards, Atom feeds, robots.txt, llms.txt, and
+            multilingual 404 are implemented and verified via production build.
+            JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
+            BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
+            WebPage. ItemList, Event (for verified dated events), and Person
+            (for verified individuals) are not yet emitted.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
     Paths:  _layouts/default.html, _sass/, assets/fonts/, assets/js/main.js,
-            _includes/picture.html, {en,de,fr}/privacy.md
+            _includes/picture.html, _includes/lightbox.html, {en,de,fr}/privacy.md
     Notes:  Skip link, ARIA landmarks/controls, keyboard-accessible mobile
             drawer, print CSS, light/dark themes, self-hosted WOFF2 fonts,
-            WebP responsive images, deferred vanilla JS, and zero tracking
+            WebP responsive images with explicit width/height on all static
+            <img> tags (lightbox image instantiated lazily on open with
+            intrinsic dimensions), deferred vanilla JS, and zero tracking
             cookies are in place. Full WCAG 2.2 AA audit, prefers-reduced-motion
             verification, and Core Web Vitals measurement on live deployment
             remain to be verified.

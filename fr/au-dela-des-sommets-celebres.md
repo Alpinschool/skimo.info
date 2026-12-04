@@ -11,10 +11,7 @@ lede: >-
   Caucase, l'Asie occidentale et centrale, les Amériques, l'Afrique du Nord et
   l'Océanie.
 permalink: /fr/au-dela-des-sommets-celebres/
-description: >-
-  Découvrez des destinations établies, régionales, émergentes, méconnues et
-  isolées de ski-alpinisme sur six continents grâce au moteur mondial de
-  découverte SKIMO.
+description: "Découvrez des destinations établies, régionales, émergentes, méconnues et isolées de ski-alpinisme sur six continents avec le moteur de découverte SKIMO."
 ---
 
 {% include views/discovery-engine.html %}

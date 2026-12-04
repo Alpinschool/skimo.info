@@ -5,7 +5,7 @@ content_type: route
 status: published
 translation_id: route-haute-route
 title: Chamonix–Zermatt Haute Route (Classic Glaciated Corridor)
-description: 'Historical route reference for the classic Chamonix–Zermatt Haute Route ski mountaineering traverse: elevation, difficulty, required glacier gear, and safety notes.'
+description: "Historical route profile for the Chamonix–Zermatt Haute Route ski mountaineering traverse: elevation, difficulty, glacier gear, and safety caveats."
 summary: Historic multi-day ski mountaineering traverse linking the Mont Blanc Massif to Zermatt across staffed alpine refuges and glaciated high passes.
 date: 2026-03-20
 last_modified_at: 2026-03-28

@@ -22,6 +22,7 @@ title: Winterbergsteigen, Eis- & Mixed-Gefahren, Kälteschutz & Entscheidungsfin
 eyebrow: Gemeinsamer Sicherheitsrahmen · Winter- & technischer Alpinismus
 lede: Quellenbasierte Sicherheitsgrundlagen zu objektiven Gefahren beim Eis- und Mixed-Klettern, Hypothermie- und Erfrierungsprävention, Bergwetterprognosen, Winternavigation und strukturierter Entscheidungsfindung.
 summary: Übergreifender Sicherheitsleitfaden für Skibergsteiger und Winteralpinisten zu Eis-/Mixed-Gefahren, Kälteexposition, Bergwetter, Whiteout-Navigation und Umkehrkriterien.
+description: "Sicherheitsleitfaden für Skibergsteiger und Winteralpinisten zu Eis-/Mixed-Gefahren, Kälteexposition, Bergwetter, Whiteout-Navigation und Umkehrkriterien."
 direct_answer: Winterbergsteigen, Eisklettern und Skibergsteigen teilen zentrale objektive Gefahren — Lawinenhänge oberhalb von Kletterlinien, rasche Temperaturwechsel, Whiteout und starke Auskühlung. Verlässliche Umkehrkriterien und fundierte Praxisausbildung bleiben unverzichtbar.
 safety_notice: true
 permalink: /de/guides/winter-mountaineering-ice-mixed-hazards/

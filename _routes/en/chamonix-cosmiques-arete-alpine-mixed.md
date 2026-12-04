@@ -40,6 +40,7 @@ coordinates_source: IGN France / GeoNames
 gpx_verified: false
 gpx_file: ''
 summary: Classic high-altitude alpine mixed ridge on the Aiguille du Midi—explicitly documented as Mixed Climbing / Technical Ridge Climbing (NOT a Ski Mountaineering route) in the same glacial basin as the Vallée Blanche ski descents.
+description: "Classic alpine mixed ridge on the Aiguille du Midi—documented as Mixed & Technical Ridge Climbing (not a ski mountaineering route) near Vallée Blanche."
 required_equipment:
 - EN 892 dynamic alpine rope (50 m single or half ropes)
 - Full steel 12-point crampons & Type 2 (T) ice axe/tool

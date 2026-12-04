@@ -12,6 +12,7 @@ term_en: Couloir
 term_de: Couloir / Steilrinne
 term_fr: Couloir
 definition: Gorge étroite et raide remplie de neige ou de glace encadrée par des parois rocheuses, souvent gravie en crampons puis descendue à skis en ski-alpinisme technique.
+description: "Couloir en ski-alpinisme : gorge étroite et raide enneigée ou glacée entre parois rocheuses, souvent gravie en crampons puis descendue à skis."
 usage_notes: Les couloirs concentrent neige soufflée, coulées et chutes de pierres, accentuant l'effet piège de terrain.
 related_terms:
 - portage

@@ -6,7 +6,7 @@ status: published
 translation_id: dest-julian-alps
 title: Alpes juliennes (Triglav & Sella Nevea)
 local_name: Julijske Alpe / Alpi Giulie
-description: 'Profil ski-alpinisme des Alpes juliennes (Slovénie et Italie) : enneigement adriatique, plateaux de Komna et Kanin, parc national du Triglav et bulletins ARSO/AINEVA.'
+description: "Profil ski-alpinisme des Alpes juliennes (Slovénie et Italie) : neige adriatique, plateaux de Komna et Kanin, parc du Triglav et bulletins ARSO/AINEVA."
 summary: Massif calcaire et karstique à cheval entre la Slovénie et l'Italie du Nord-Est, marqué par un fort enneigement adriatique du plateau de Komna au Kanin et au Triglav.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

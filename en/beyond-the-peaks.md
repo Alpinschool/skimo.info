@@ -10,10 +10,7 @@ lede: >-
   destinations beyond mainstream alpine hotspots—spanning Europe, the Caucasus
   and West Asia, Central Asia, North and South America, North Africa, and Oceania.
 permalink: /en/beyond-the-peaks/
-description: >-
-  Discover established, regional, emerging, lesser-known, and remote ski
-  mountaineering destinations across six continents through SKIMO's Global
-  Ski Mountaineering Discovery Engine.
+description: "Discover established, regional, emerging, lesser-known, and remote ski mountaineering destinations across six continents on SKIMO's discovery platform."
 ---
 
 {% include views/discovery-engine.html %}

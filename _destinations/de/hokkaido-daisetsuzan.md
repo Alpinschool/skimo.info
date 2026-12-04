@@ -6,7 +6,7 @@ status: published
 translation_id: dest-hokkaido-daisetsuzan
 title: Daisetsuzan & Zentral-Hokkaido
 local_name: 大雪山 / 旭岳 (Asahidake)
-description: "Strukturiertes Gebietsprofil für den Daisetsuzan-Nationalpark und den Asahidake (Hokkaido, Japan): sibirischer Pulverschnee, Vulkangelände, Whiteout-Navigation und Frühjahrsskitouren."
+description: "Gebietsprofil Daisetsuzan-Nationalpark und Asahidake (Hokkaido, Japan): sibirischer Pulverschnee, Vulkangelände, Whiteout-Navigation und Frühjahrstouren."
 summary: Subarktisches Vulkanmassiv in Zentral-Hokkaido, bekannt für anhaltenden sibirischen Pulverschnee, lichte Birkenwälder, aktive Fumarolen und lange Frühjahrstouren.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

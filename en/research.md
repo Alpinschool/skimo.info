@@ -8,7 +8,7 @@ eyebrow: Section H · Snow Science, Meteorology & Physiology
 lede: Evidence-based research summaries across snowpack physics, avalanche dynamics, mountain meteorology, sports physiology, biomechanics, equipment mechanics, and alpine climate trends.
 permalink: /en/research/
 is_collection_page: true
-description: "Scientific and technical ski mountaineering resources: snow science, avalanche research, mountain meteorology, endurance physiology, biomechanics, and environmental science."
+description: "Scientific ski mountaineering resources: snow science, avalanche research, mountain meteorology, endurance physiology, biomechanics, and climate."
 ---
 
 <div class="callout callout--answer">

@@ -4,6 +4,7 @@ lang: en
 is_home: true
 translation_id: home
 title: SKIMO
+seo_title: "SKIMO — Ski Mountaineering Knowledge, Safety & Routes"
 eyebrow: International Ski Mountaineering Platform · English Edition
 hero_title: Discover the World of Ski Mountaineering
 hero_lede: >-
@@ -16,10 +17,10 @@ cta_secondary: Mountain Safety
 hero_image: alpine-skimo-hero
 destinations_heading: Featured Mountain Destinations
 permalink: /en/
+last_modified_at: 2026-12-04
 description: >-
-  Discover the world of Ski Mountaineering on SKIMO: established and hidden
-  mountain destinations across six continents, routes, safety, equipment,
-  sports science, and an independent English journal.
+  Explore ski mountaineering worldwide on SKIMO: global destinations across six
+  continents, routes, avalanche safety, equipment, science, and English journal.
 ---
 
 <section aria-labelledby="pillars-heading">

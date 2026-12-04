@@ -6,6 +6,7 @@ section: home
 translation_id: home
 title: SKIMO — Internationale Plattform für Skibergsteigen
 permalink: /de/
+last_modified_at: 2026-12-04
 eyebrow: Internationale Skibergsteiger-Plattform · Deutsche Ausgabe
 hero_title: Entdecken Sie die Welt des Skibergsteigens
 hero_lede: >-
@@ -18,9 +19,8 @@ cta_secondary: Bergsicherheit
 hero_image: alpine-skimo-hero
 destinations_heading: Gebirgsregionen im Fokus
 description: >-
-  Entdecken Sie die Welt des Skibergsteigens auf SKIMO: etablierte und verborgene
-  Gebirgsregionen auf sechs Kontinenten, Routen, Lawinenkunde, Ausrüstung,
-  Wissenschaft und eigenständiges deutsches Journal.
+  Skibergsteigen weltweit auf SKIMO: Gebirgsregionen auf sechs Kontinenten,
+  Routen, Lawinenkunde, Ausrüstung, Forschung und deutsches Journal.
 ---
 
 <section aria-labelledby="pillars-heading-de">
