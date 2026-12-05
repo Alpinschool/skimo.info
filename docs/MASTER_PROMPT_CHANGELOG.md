@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — IndexNow write-key tolerates read-only Jekyll `_site/`
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 23)
+- **Summary:** `scripts/indexnow_key.py` `ensure_key_file_in_site` no longer fails when `actions/jekyll-build-pages` leaves a committed `<key>.txt` already present and root-owned/read-only in `_site/` (PermissionError on overwrite). Correct existing content is accepted as success.
+- **Reason for change:** Post-merge `jekyll.yml` deploy on `main` failed at Generate IndexNow key file; hotfix so Pages can publish the public key + WebSub hub feeds.
+- **Related implementation paths / commits:** `scripts/indexnow_key.py`, `scripts/submit-indexnow.py`, `scripts/test_search_pings.py`
+
 ## 2026-12-05 — Committed public IndexNow key (no secret required)
 
 - **Change type:** Both (Strategic requirement clarification and Implementation status update)

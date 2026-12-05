@@ -1640,10 +1640,12 @@ Status Vocabulary:
             (`scripts/submit-indexnow.py`, `scripts/indexnow_key.py`,
             `.github/workflows/jekyll.yml`) use a committed public key file
             (`18c2ecb3af70154ef88ef681434e729d.txt` at repo/site root; optional
-            `INDEXNOW_KEY` env override). Status: Implemented but not fully
-            verified until the next production Pages deploy serves
-            `https://skimo.info/18c2ecb3af70154ef88ef681434e729d.txt` and a
-            live IndexNow/WebSub run is observed. Scheduled search pings
+            `INDEXNOW_KEY` env override). `ensure_key_file_in_site` accepts an
+            already-correct Jekyll-copied key under a read-only `_site/` (fix
+            for post-#23 PermissionError on overwrite). Status: Implemented
+            but not fully verified until a green production Pages deploy
+            serves `https://skimo.info/18c2ecb3af70154ef88ef681434e729d.txt`
+            and a live IndexNow/WebSub run is observed. Scheduled search pings
             (`.github/workflows/search-pings.yml` + `scripts/search_pings.py`)
             share the same key resolution; WebSub hub is declared in
             `_includes/atom-feed.xml`. Google delivery for feeds is WebSub
