@@ -936,8 +936,8 @@ commercial partnerships.
 - Localized metadata and language attributes (html lang, og:locale)
 - Segmented XML sitemap index and child sitemaps
 - Multilingual xhtml:link alternates in XML sitemaps
-- Clean robots.txt referencing the sitemap index and allowing search and AI
-  crawlers
+- Clean robots.txt referencing the sitemap index and openly allowing search
+  engine crawlers and AI search, citation, user-agent, and model-training bots
 - Per-language RSS/Atom feeds
 - Visible and structured breadcrumbs
 - Accurate, descriptive image alt text
@@ -973,6 +973,9 @@ Content is structured for clarity for both human readers and answer engines:
 - Structured technical tables and metadata
 - Transparent authorship, review attribution, publication/update dates, and
   authoritative references
+- Open-access crawler policy in robots.txt explicitly allowing major search,
+  AI retrieval/citation, user-triggered AI agent, and foundation-model bots,
+  kept aligned with llms.txt and Cloudflare edge bot settings
 - Optional llms.txt maintained strictly as a supplementary discovery aid
   alongside accessible HTML and structured data
 
@@ -1407,7 +1410,7 @@ Status Vocabulary:
             continent, classification, difficulty, and alpine-activity facets.
 
 21. Newsletter & Contact Forms
-    Status: Requires review
+    Status: Partially implemented
     Paths:  _config.yml (contact_form, newsletter.segments),
             _includes/views/contact-form.html, _includes/newsletter-form.html,
             _includes/federation-news.html, _data/federation_feeds.yml,
@@ -1420,10 +1423,9 @@ Status Vocabulary:
             plus portal links for FIS/World Climbing/ICAR (legacy newsletter
             URLs redirect here). EN/DE/FR newsletter subscription forms are
             drafted/unpublished in `_drafts/` until a mailing provider endpoint
-            is connected (Blocked by external dependency). Discrepancy on main:
-            `_includes/views/contact-form.html` still renders a Federation News
-            Feed promo card on `/{en,de,fr}/contact/`, which conflicts with
-            Part A Sections 21 and 22 (Discrepancy 5).
+            is connected (Blocked by external dependency). Contact pages no
+            longer embed the Federation News Feed card (Discrepancy 5
+            resolved); the feed remains exclusively on `/feed/`.
 
 22. Editorial Trust & Governance Pages
     Status: Partially implemented
@@ -1438,7 +1440,7 @@ Status Vocabulary:
             unconfirmed legal address/registration data is invented.
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
-    Status: Requires review
+    Status: Partially implemented
     Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, _data/site/config.yml,
@@ -1457,15 +1459,26 @@ Status Vocabulary:
             date) and all 6 segmented sitemaps (global type: pages
             last_modified_at default removed from _config.yml; drafts and
             paginated /blog/page/N/ URLs excluded, with noindex,follow on
-            blog_page > 1), Open Graph, Twitter cards, Atom feeds, llms.txt,
-            and multilingual 404 are implemented and verified via production
-            build and automated CI quality gates (scripts/validate-site-seo.py
-            verifies JSON-LD blocks, canonicals, strict HTML+XML hreflang
-            reciprocity, and non-timestamp ?v= cache-busters; html-proofer
-            verifies internal links/anchors with 0 errors; Lighthouse CI
-            enforces Perf/A11y/SEO/CLS budgets). JSON-LD emits Organization,
-            WebSite, BreadcrumbList, Article, BlogPosting, TouristDestination,
-            Place, DefinedTerm (with alternateName, termCode, and structured
+            blog_page > 1), Open Graph, Twitter cards, Atom feeds, origin
+            robots.txt (open-access policy explicitly allowing search, AI
+            search/citation, user-triggered, and foundation-model crawlers
+            including Googlebot, Bingbot, Google-Extended, GPTBot,
+            OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+            Claude-User, PerplexityBot, Perplexity-User, Applebot,
+            Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent,
+            cohere-ai, Bytespider, DuckAssistBot, MistralAI-User, etc.,
+            resolving Discrepancy 6), aligned llms.txt, and multilingual 404
+            are implemented and verified via production build and automated CI
+            quality gates (scripts/validate-site-seo.py verifies JSON-LD
+            blocks, canonicals, strict HTML+XML hreflang reciprocity, and
+            non-timestamp ?v= cache-busters; html-proofer verifies internal
+            links/anchors with 0 errors; Lighthouse CI enforces Perf/A11y/SEO/
+            CLS budgets). Cloudflare edge bot/AI-crawler settings (Managed
+            robots.txt, Block AI bots / AI Crawl Control) are external to this
+            repository and require owner verification in the Cloudflare
+            dashboard. JSON-LD emits Organization, WebSite, BreadcrumbList,
+            Article, BlogPosting, TouristDestination, Place, DefinedTerm (with
+            alternateName, termCode, and structured
             inDefinedTermSet), DefinedTermSet (on glossary hubs),
             CollectionPage, WebPage; ItemList, Event (verified dates), and
             Person (verified individuals) are not yet emitted. Search-engine
@@ -1478,13 +1491,9 @@ Status Vocabulary:
             GitHub Actions secret (Blocked by external dependency for live
             activation). Cookieless Cloudflare Web Analytics is already active
             on live https://skimo.info via Cloudflare Proxy edge injection
-            (see Subsystem 24). Remaining discrepancies on main: (a)
-            `robots.txt` currently disallows AI training crawlers (GPTBot,
-            Google-Extended, ClaudeBot, etc.), conflicting with the approved
-            Part A Section 23.3 policy that AI crawlers stay allowed
-            (Discrepancy 6); (b) owner-side Google Search Console / Bing
-            Webmaster Tools verification + sitemap submission and live
-            IndexNow activation via `INDEXNOW_KEY` remain pending.
+            (see Subsystem 24). Remaining owner-side gaps: Google Search
+            Console / Bing Webmaster Tools verification + sitemap submission
+            and live IndexNow activation via `INDEXNOW_KEY`.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
@@ -1583,21 +1592,25 @@ DISCREPANCY 4 — Existing Front-Matter & Config Key Mismatches
   with _config.yml (`contact_form.endpoint` / `newsletter.endpoint`); and added
   `SKIMO_MASTER_PROMPT.txt` to `_config.yml` `exclude:`.
 
-Open discrepancies on main against 2026-12-04 standing Part A decisions:
+Open discrepancies against 2026-12-04 standing Part A decisions:
 
 DISCREPANCY 5 — Contact Pages Still Include Federation News Feed Card
-- Status: Requires review (open on main)
-- Details: `_includes/views/contact-form.html` currently renders a Federation
-  News Feed section linking to `/feed/` on `/{en,de,fr}/contact/`, conflicting
-  with Part A Sections 21 and 22 (Contact pages must not show the International
-  Alpine Federations news feed).
+- Status: RESOLVED (2026-12-05)
+- Resolution: `_includes/views/contact-form.html` no longer renders a
+  Federation News Feed card or promo on `/{en,de,fr}/contact/`; the
+  International Alpine Federations news feed remains exclusively on `/feed/`
+  (aligned with Part A Sections 21 and 22).
 
 DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
-- Status: Requires review (open on main)
-- Details: `robots.txt` currently includes `Disallow: /` rules for GPTBot,
-  Google-Extended, ClaudeBot, anthropic-ai, CCBot, Bytespider,
-  Meta-ExternalAgent, and Applebot-Extended, conflicting with the standing
-  Part A Section 23.3 policy that AI crawlers stay allowed.
+- Status: RESOLVED (2026-12-05)
+- Resolution: Origin `robots.txt` now explicitly `Allow: /` for search engines,
+  AI search/citation bots, user-triggered AI agents, and foundation-model /
+  dataset crawlers (including GPTBot, Google-Extended, ClaudeBot,
+  anthropic-ai, CCBot, Bytespider, Meta-ExternalAgent, Applebot-Extended, and
+  related documented agents), with aligned `llms.txt` policy text and
+  Cloudflare dashboard verification notes in `docs/DEPLOYMENT.md`, matching
+  Part A Section 23.3 and the standing SEO/GEO rule that AI crawlers stay
+  allowed.
 
 DISCREPANCY 7 — Operator Metadata Pending on Main
 - Status: Requires review (open on main)
@@ -1605,8 +1618,7 @@ DISCREPANCY 7 — Operator Metadata Pending on Main
   confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22). DE/FR
   primary terminology alignment (Part A Section 6.4: Skitour/Skitouren/
   Skitourengehen and ski de randonnée/ski de rando) is implemented on hubs,
-  key pages, equipment/guides, destinations, and ski routes in this branch.
-
+  key pages, equipment/guides, destinations, and ski routes.
 
 
 ================================================================================

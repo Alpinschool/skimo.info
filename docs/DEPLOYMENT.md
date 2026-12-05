@@ -31,12 +31,20 @@ No fake verification tokens, analytics IDs, secret keys, or inactive third-party
 - **IndexNow (Instant Indexing for Bing / Copilot / ChatGPT Search):** Generate a random 32-character hex key (e.g., `openssl rand -hex 16`) and store it in GitHub repository **Settings → Secrets and variables → Actions** as `INDEXNOW_KEY` (never commit the key to the public repository). During CI builds (`.github/workflows/jekyll.yml`), `scripts/submit-indexnow.py` automatically writes `_site/<INDEXNOW_KEY>.txt` at the site root without logging the key, and after GitHub Pages deployment on `push` to `main`, verifies the key file and pings `https://api.indexnow.org/indexnow` with only the changed/removed indexable URLs (hourly scheduled rebuilds skip IndexNow). A manual `workflow_dispatch` option (`indexnow_submit_all: true`) is available for a one-time full-sitemap submission.
 - **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.segments.*`) and update privacy disclosures prior to activation.
 
-## 4. Pre-Release QA Checklist
+## 4. Crawler Policy & Cloudflare Edge Alignment
+
+Origin `robots.txt` openly allows all search engine crawlers, AI search/citation bots, user-triggered AI agents, and foundation-model crawlers (aligned with `llms.txt` and `SKIMO_MASTER_PROMPT.txt` Section 23). Because edge-level CDN controls cannot be modified from this repository, the site owner must verify in the **Cloudflare dashboard** that edge settings do not conflict with origin `robots.txt`:
+
+- **Managed `robots.txt`:** Keep disabled (or aligned) so Cloudflare does not prepend `Disallow` rules over the repository's `robots.txt`.
+- **Block AI bots / AI Crawl Control & Bot Fight Mode:** Ensure verified search and AI crawlers/agents are allowed rather than blocked or challenged.
+
+## 5. Pre-Release QA Checklist
 
 Run a production build and verify:
 - Zero Liquid errors or strict front-matter failures.
 - Valid XML across `sitemap.xml`, `sitemap-*.xml`, and `/{en,de,fr}/blog/feed.xml`.
 - Valid JSON across `/search.json`, `/{en,de,fr}/search.json`, and all `<script type="application/ld+json">` blocks.
+- Consistent `robots.txt` (open search & AI crawler access + `Sitemap:` directive) and `llms.txt`.
 - All canonical URLs resolve under `https://skimo.info` and self-reference per language.
 - Every `hreflang` link points to an existing built page.
 - Zero broken internal links or missing local image assets.
