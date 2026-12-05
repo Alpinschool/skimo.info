@@ -30,6 +30,41 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Re-merge main (#11/#14/#15/#16/#20) into Caucasus–Asia Map PR
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 10, 19, 21) and Section 28.2 (Discrepancy 5)
+- **Summary:**
+  - Merged latest `origin/main` (DE/FR Skitouren terminology #16, commit-SHA cache-busting / lazy Leaflet / quality gates #14, open AI crawler policy #11, Schema/@graph + Impressum #15, open-license photography expansion #20) into the Caucasus/West/Central/South Asia map expansion branch.
+  - Kept both sides' intents: 54 map markers/language with country/difficulty filter hardening + geographic map ledes; Skitouren / ski de randonnée DE/FR map titles; lazy minimaps + CI quality gates; resolved Discrepancy 5 wording; honest hero coverage note (51/123 destinations, 21/39 routes with verified heroes; new profiles use topo-card fallback).
+  - Fixed non-HTTPS reference URLs on Aragats and Pamir destination pages so html-proofer passes.
+  - Re-verified: editorial 389 items / 0 errors; production build 500 HTML / 10 XML / 8 JSON; `validate-site-seo.py` 0 errors (162 lazy-minimap pages); html-proofer internal links 0 errors; search 389 (130/130/129); map markers 54/lang.
+- **Reason for change:** Clear post-merge conflicts on PR #22 after the owner-approved merge queue landed sibling PRs on `main`.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_data/translations/{de,fr}.yml`, `{de,fr}/map.md`, `_destinations/{en,de,fr}/{aragats-armenia,pamir-tajikistan}.md`, `assets/js/{map,map-lazy}.js`, `.github/workflows/quality-gates.yml`
+
+## 2026-12-05 — Merge main (#18/#19/#21) into Caucasus–Asia Map PR and Resync Combined Counts
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 11, 12, 20, 21) and Section 28.2 (Discrepancy 5)
+- **Summary:**
+  - Merged latest `origin/main` (PRs #18 contact federation-card removal, #19 beginner/equipment SEO/GEO clusters, #21 standing editorial/publishing standards) into the Caucasus/West/Central/South Asia map expansion branch.
+  - Kept both sides' destination/route/map expansion notes and both changelog intents; marked Discrepancy 5 resolved after PR #18 removed the Contact-page Federation News Feed card.
+  - Synced combined verified counts after re-validation: 14 guides/language (was 8), expanded equipment profile bodies (still 7 profiles/language), 389 content items, 498 HTML / 10 XML / 8 JSON, search index 389 entries (130 EN, 130 DE, 129 FR), and unchanged map coverage of 54 markers/language (41 destinations + 13 routes).
+- **Reason for change:** Resolve merge conflicts with newly merged `main` work while preserving map expansion and editorial-standards intents, then re-verify production build counts.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_guides/{en,de,fr}/`, `_equipment/{en,de,fr}/`, `_includes/views/contact-form.html`, `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`
+
+## 2026-12-04 — Caucasus, West, Central & South Asia Map & Destination/Route Expansion + Filter Fixes
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 20)
+- **Summary:**
+  - Expanded verified destination profiles from 17 to 41 per language (123 files across EN/DE/FR) and verified route profiles from 7 to 13 per language (39 files), growing interactive map coverage in `/{en,de,fr}/map-data.json` from 24 to 54 coordinate-verified markers per language (`caucasus-west-asia`: 6→20 destinations, 1→5 routes across 8 countries; `central-south-asia`: 1→11 destinations, 0→2 routes across 8 countries).
+  - Promoted 4 verified candidates from `_data/discovery/backlog.yml` (`cand-sabalan-iran`, `cand-aragats-armenia`, `cand-tavan-bogd-altai`, `cand-gulmarg-pir-panjal`); 6 candidates remain in backlog.
+  - Fixed country substring-matching (`Iran` matching `Iraq`) in `assets/js/map.js`, difficulty substring-matching (`intermediate` matching `intermediate-advanced`) in `assets/js/main.js`, broken Damavand DE/FR `known_routes` links, missing draft guards in `_includes/views/global-map.html`, canonical `known_routes` validation in `scripts/validate-editorial.py`, and outdated map ledes/subtitles across EN/DE/FR.
+  - Initially verified at 371 content items / 480 HTML on prior `main`; after merging PRs #18/#19/#21, re-verified at 389 content items / 498 HTML (see 2026-12-05 entry).
+- **Reason for change:** Completed regional audit, bug fixes, and verified destination/route expansion across Caucasus, West Asia, Central Asia (including Mongolian Altai), and South Asia.
+- **Related implementation paths / commits:** `_destinations/{en,de,fr}/`, `_routes/{en,de,fr}/`, `_data/discovery/backlog.yml`, `assets/js/map.js`, `assets/js/main.js`, `_includes/views/global-map.html`, `scripts/validate-editorial.py`, `{en,de,fr}/map.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-05 — Re-merge main (#11/#14/#15/#16) into Image-Coverage Branch
 
 - **Change type:** Implementation status update

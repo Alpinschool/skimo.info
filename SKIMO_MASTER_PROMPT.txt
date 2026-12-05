@@ -1170,9 +1170,11 @@ Status Vocabulary:
            report genuine dates rather than a single global date.
            SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
            _config.yml exclude[]. Production build passes with zero errors
-           across 408 HTML files, 10 XML files, and 7 JSON indexes; editorial
-           validator passes with 0 errors across 299 content items in 9
-           collections.
+           across 500 HTML pages, 10 XML files, and 8 JSON files; editorial
+           validator passes with 0 errors across 389 content items in 9
+           collections (including strict canonical `translation_id` validation
+           on `known_routes`). Counts re-verified after merging latest main
+           (#11/#14/#15/#16/#20) into the Caucasus–Asia map expansion.
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
@@ -1245,21 +1247,31 @@ Status Vocabulary:
            _includes/views/destinations-directory.html,
            _data/discovery/{continents,classifications,categories,backlog,
            featured_rotation}.yml, {en,de,fr}/destinations.md
-   Notes:  Expanded to 17 verified destination profiles per language (51 files
+   Notes:  Expanded to 41 verified destination profiles per language (123 files
            across EN, DE, FR) spanning all 6 continents and 8 macro-regions:
-           Europe (Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
-           Julian Alps, Pirin Mountains), Caucasus & West Asia (Svaneti,
-           Kaçkar Mountains, plus Damavand, Alam Kuh, Zard Kuh, Dena),
-           Central & South Asia (Terskey Ala-Too / Tian Shan), East Asia
-           (Daisetsuzan / Central Hokkaido), North America (Selkirk Mountains /
-           Rogers Pass), South America (Patagonian Andes / Bariloche), Africa
-           (High Atlas / Toubkal), and Oceania (Southern Alps / Aoraki). All 17
-           profiles carry verified WGS84 coordinates, Leaflet minimaps, 6-tier
-           classification, structured field notes, references, alpine_activities,
-           and reciprocal EN/DE/FR hreflang; 14 of 17 carry verified WebP
-           photographs (with clean topo-card fallback for the remaining 3).
-           Caucasus, West Asia, and Central Asia are represented; South Asia
-           candidates remain in the verified research backlog.
+           Europe (5: Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
+           Julian Alps, Pirin Mountains), Caucasus & West Asia (20 across 8
+           countries: Georgia [Svaneti, Kazbegi/Kazbek, Bakhmaro], Russia
+           [Elbrus/Baksan, Krasnaya Polyana/Aibga], Armenia [Aragats],
+           Azerbaijan [Shahdag], Turkey [Kaçkar, Aladağlar, Ararat & Süphan,
+           Erciyes, Palandöken], Iran [Damavand, Alam Kuh, Zard Kuh, Dena,
+           Sabalan, Central Alborz/Dizin-Shemshak], Lebanon [Mount Lebanon /
+           Cedars–Qurnat as Sawda'], Iraq [Halgurd / Kurdistan]), Central &
+           South Asia (11 across 8 countries: Kazakhstan [Ile-Alatau/Almaty,
+           Ridder/Kazakh Altai], Kyrgyzstan [Terskey Ala-Too, Suusamyr Valley],
+           Uzbekistan [Chimgan & Beldersay], Tajikistan [Pamir/Murghob & Vanj],
+           Mongolia [Tavan Bogd/Khüiten], Pakistan [Karakoram/Shimshal &
+           Naltar], India [Gulmarg/Pir Panjal, Manali/Lahaul], Nepal [Mera
+           Peak/Hinku Valley]), East Asia (1: Daisetsuzan/Central Hokkaido),
+           North America (1: Selkirk Mountains/Rogers Pass), South America (1:
+           Patagonian Andes/Bariloche), Africa (1: High Atlas/Toubkal), and
+           Oceania (1: Southern Alps/Aoraki). All 41 profiles carry verified
+           WGS84 coordinates, Leaflet minimaps, 6-tier classification,
+           structured field notes, references, alpine_activities, and
+           reciprocal EN/DE/FR hreflang; 14 of 41 carry verified WebP
+           photographs (with clean topo-card fallback for the remaining 27).
+           Fixed Damavand DE/FR `known_routes` links to canonical
+           `route-damavand-south`.
 
 7. Global Ski Mountaineering Discovery Engine ("Discover Beyond the Famous Peaks")
    Status: Implemented and verified
@@ -1271,8 +1283,10 @@ Status Vocabulary:
            docs/DESTINATION-DISCOVERY.md
    Notes:  Permanent trilingual Discovery Engine hubs, curated homepage
            rotation showcase, 6-tier classification taxonomy, discovery
-           categories, 8-stage international research backlog, and multi-facet
-           destination directory filters are live and verified.
+           categories, 8-stage international research backlog (4 candidates
+           promoted to verified destinations: Sabalan, Aragats, Tavan Bogd,
+           Gulmarg/Pir Panjal; 6 candidates remain in backlog.yml), and
+           multi-facet destination directory filters are live and verified.
 
 8. Wider Alpine & Winter Mountaineering Scope ("The Wider Alpine World" & "Where Disciplines Meet")
    Status: Implemented and verified
@@ -1291,50 +1305,60 @@ Status Vocabulary:
    Status: Partially implemented
    Paths:  _routes/{en,de,fr}/, _layouts/route.html,
            _includes/views/routes-directory.html, {en,de,fr}/routes.md
-   Notes:  Expanded to 7 verified routes per language (21 files: Chamonix–
+   Notes:  Expanded to 13 verified routes per language (39 files: Chamonix–
            Zermatt Haute Route, Mont Buet via Bérard, Wildspitze via
            Mitterkarjoch, Damavand South Reference, Chamonix Cosmiques Arête
-           Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley),
+           Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley,
+           plus 6 Caucasus/West/South Asia routes: Kazbek Gergeti Glacier,
+           Elbrus South Reference, Aragats North Summit, Mount Süphan East
+           Flank, Mount Apharwat Ridge/Gulmarg, and Mera Peak North Glacier),
            with verified WGS84 coordinates, Leaflet minimaps, content_ids,
            destination cross-links, alpine_activities, verification dates, and
            filters. Expandable to additional global routes and verified GPX.
 
 10. Interactive Global Map (Leaflet / OpenStreetMap)
-    Status: Partially implemented
+    Status: Implemented and verified
     Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
             _includes/views/global-map.html, _includes/map-data.json,
-            assets/js/map.js, assets/js/map-lazy.js, assets/vendor/leaflet/
+            assets/js/map.js, assets/js/map-lazy.js, assets/js/main.js,
+            assets/vendor/leaflet/
     Notes:  Self-hosted Leaflet with OpenStreetMap and OpenTopoMap layers,
-            localized controls, continent/classification/type filters,
-            accessible list fallback, and per-page destination/route minimaps.
-            Full map hubs (/{en,de,fr}/map/) load Leaflet eagerly; all 72
-            destination and route pages use needs_map_js: lazy to defer
-            Leaflet CSS/JS and map.js via IntersectionObserver
-            (assets/js/map-lazy.js) with a fixed-height localized placeholder
-            to prevent CLS. Verified 24 coordinate-checked map entries
-            (17 destinations + 7 routes) per language in /{en,de,fr}/map-data.json
-            using real places, reputable sources, and verified WGS84
-            coordinates. Caucasus, West Asia, and Central Asia are plotted;
-            South Asia verified markers remain to be added from the research
-            backlog.
+            localized controls, continent/classification/type/country/
+            difficulty filters, accessible list fallback, and per-page
+            destination/route minimaps. Full map hubs (/{en,de,fr}/map/) load
+            Leaflet eagerly; destination and route pages use needs_map_js: lazy
+            (collection defaults in _config.yml) to defer Leaflet CSS/JS and
+            map.js via IntersectionObserver (assets/js/map-lazy.js) with a
+            fixed-height localized placeholder to prevent CLS. Verified 54
+            coordinate-checked map entries (41 destinations + 13 routes) per
+            language in /{en,de,fr}/map-data.json (25 in Caucasus & West Asia,
+            13 in Central & South Asia). Hardened country/difficulty filter
+            matching in assets/js/map.js and assets/js/main.js to
+            exact/slash-token semantics, added draft guards in
+            _includes/views/global-map.html, and updated global map
+            ledes/subtitles across EN/DE/FR.
 
 11. Learning Center
     Status: Partially implemented
-    Paths:  _guides/{en,de,fr}/ (8 guides per language), _layouts/guide.html,
+    Paths:  _guides/{en,de,fr}/ (14 guides per language), _layouts/guide.html,
             {en,de,fr}/learn.md, _includes/views/guides-by-section.html
-    Notes:  Expanded to 8 guides per language covering uphill/transitions,
+    Notes:  Expanded to 14 guides per language: original 8 (uphill/transitions,
             aerobic endurance, hut-to-hut planning, glacier travel, mountain
             ethics, rope systems & rescue awareness, winter mountaineering
-            ice/mixed hazards, and where disciplines meet (SkiMo/mixed/glacier).
+            ice/mixed hazards, where disciplines meet) plus 6 beginner and
+            equipment SEO/GEO cluster guides from PR #19 (ski touring for
+            beginners, equipment checklist, rent vs buy, choosing courses,
+            setup/compatibility, and uphill skiing at resorts).
 
 12. Equipment Database
     Status: Partially implemented
     Paths:  _equipment/{en,de,fr}/ (7 profiles per language),
             _layouts/equipment.html, _includes/views/equipment-directory.html,
             {en,de,fr}/equipment.md
-    Notes:  Expanded to 7 profiles per language including touring skis, pin
-            bindings, boots, skins/crampons/poles, avalanche rescue trio,
-            alpine hardware/layering, and ice axes/crampons/technical protection.
+    Notes:  Maintains 7 profiles per language (touring skis, pin bindings,
+            boots, skins/crampons/poles, avalanche rescue trio, alpine
+            hardware/layering, ice axes/crampons/technical protection) with
+            substantially expanded trilingual body content from PR #19.
 
 13. Mountain Safety
     Status: Partially implemented
@@ -1417,29 +1441,34 @@ Status Vocabulary:
             international wanted-photos list are live and verified.
             `_data/images.yml` now holds 63 verified openly licensed
             photographs (all CC0, Public domain, CC BY, or CC BY-SA from
-            Wikimedia Commons; 0 owner-supplied photos yet), providing 100%
-            hero image coverage across all 51 destinations, 21 routes, 23 blog
-            posts, 21 equipment pages, 9 research pages, 9 event pages, 3 trip
-            reports, and 42 editorial hubs; 39/42 guides (15 of 18 beginner/
-            equipment-cluster guides from the merged beginner SEO cluster
-            received verified heroes; 3 resort-uphill guides intentionally
-            remain without images); plus 54/120 glossary entries (22 glossary
-            concepts / 66 pages remain intentionally without images awaiting
-            owner-supplied photos, including resort-piste uphill skinning). Educational
-            diagrams, videos, interviews, and future community architecture
-            modules remain to be added.
+            Wikimedia Commons; 0 owner-supplied photos yet). After the
+            Caucasus/West/Central/South Asia map expansion, verified hero
+            coverage is 51/123 destinations and 21/39 routes (the prior 17
+            destinations × 3 langs and 7 routes × 3 langs retain heroes; the
+            newly added 24 destinations × 3 and 6 routes × 3 use clean
+            topo-card fallback pending geographically accurate open-license
+            or owner-supplied photography). Full hero coverage remains for 23
+            blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
+            trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
+            beginner/equipment-cluster guides received verified heroes; 3
+            resort-uphill guides intentionally remain without images); plus
+            54/120 glossary entries (22 glossary concepts / 66 pages remain
+            intentionally without images awaiting owner-supplied photos,
+            including resort-piste uphill skinning). Educational diagrams,
+            videos, interviews, and future community architecture modules
+            remain to be added.
 
 20. Search & Discovery
     Status: Implemented and verified
     Paths:  search.json, {en,de,fr}/search.json, {en,de,fr}/search.md,
             _includes/search.html, _includes/search-index.json,
             _includes/views/search-page.html, assets/js/search.js
-    Notes:  Client-side multi-facet JSON search verified valid (281 entries
-            across languages: 94 EN, 94 DE, 93 FR) supporting content-type,
+    Notes:  Client-side multi-facet JSON search verified valid (389 entries
+            across languages: 130 EN, 130 DE, 129 FR) supporting content-type,
             continent, classification, difficulty, and alpine-activity facets.
 
 21. Newsletter & Contact Forms
-    Status: Partially implemented
+    Status: Partially implemented / Blocked by external dependency
     Paths:  _config.yml (contact_form, newsletter.segments),
             _includes/views/contact-form.html, _includes/newsletter-form.html,
             _includes/federation-news.html, _data/federation_feeds.yml,
@@ -1454,7 +1483,8 @@ Status Vocabulary:
             drafted/unpublished in `_drafts/` until a mailing provider endpoint
             is connected (Blocked by external dependency). Contact pages no
             longer embed the Federation News Feed card (Discrepancy 5
-            resolved); the feed remains exclusively on `/feed/`.
+            resolved via PR #18); the feed remains exclusively on `/feed/`.
+            Newsletter signup remains blocked pending a mailing provider.
 
 22. Editorial Trust & Governance Pages
     Status: Implemented but not fully verified
@@ -1651,9 +1681,9 @@ Resolved discrepancies against 2026-12-04 standing Part A decisions:
 DISCREPANCY 5 — Contact Pages Still Include Federation News Feed Card
 - Status: RESOLVED (2026-12-05)
 - Resolution: `_includes/views/contact-form.html` no longer renders a
-  Federation News Feed card or promo on `/{en,de,fr}/contact/`; the
-  International Alpine Federations news feed remains exclusively on `/feed/`
-  (aligned with Part A Sections 21 and 22).
+  Federation News Feed card or promo on `/{en,de,fr}/contact/` (PR #18);
+  the International Alpine Federations news feed remains exclusively on
+  `/feed/` (aligned with Part A Sections 21 and 22).
 
 DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
 - Status: RESOLVED (2026-12-05)

@@ -201,7 +201,7 @@ not_found_body: Die aufgerufene Adresse existiert nicht auf skimo.info. Wählen 
 # Interactive Global Map
 section_map: Interaktive Karte
 map_title: Globale Skitouren- & Routenkarte
-map_subtitle: Erkunden Sie verifizierte Skitouren- und Skibergsteiger-Regionen sowie historische Routenkorridore auf sechs Kontinenten.
+map_subtitle: Erkunden Sie verifizierte Skitouren- und Skibergsteiger-Regionen sowie dokumentierte Routenkorridore in Europa, Kaukasus & Westasien, Zentral-, Süd- & Ostasien, Amerika, Afrika und Ozeanien.
 map_filter_type: Ebene
 map_type_all: Ziele & Routen
 map_type_destinations: Nur Ziele

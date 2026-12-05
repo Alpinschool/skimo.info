@@ -201,7 +201,7 @@ not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une 
 # Interactive Global Map
 section_map: Carte interactive
 map_title: Carte mondiale de ski de randonnée & itinéraires
-map_subtitle: Explorez les massifs vérifiés de ski de randonnée et de ski-alpinisme ainsi que les itinéraires historiques sur six continents.
+map_subtitle: Explorez les massifs vérifiés de ski de randonnée et de ski-alpinisme ainsi que les itinéraires documentés en Europe, Caucase, Asie occidentale, centrale, du Sud et de l'Est, Amériques, Afrique et Océanie.
 map_filter_type: Couche
 map_type_all: Destinations & Itinéraires
 map_type_destinations: Destinations uniquement

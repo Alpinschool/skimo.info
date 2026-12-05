@@ -298,8 +298,8 @@ def main() -> int:
     for rel, fm in records:
         if rel.startswith("_destinations/"):
             for kr in fm.get("known_routes") or []:
-                if kr not in route_tids_all and kr not in id_to_lang:
-                    errors.append(f"{rel}: known_routes references unknown route '{kr}'")
+                if kr not in route_tids_all:
+                    errors.append(f"{rel}: known_routes references unknown route translation_id '{kr}'")
             for rd in fm.get("related_destinations") or []:
                 if rd not in dest_tids_all:
                     errors.append(f"{rel}: related_destinations references unknown destination '{rd}'")

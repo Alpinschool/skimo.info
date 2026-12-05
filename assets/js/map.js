@@ -221,7 +221,13 @@
         if (typeVal !== "all" && item.type !== typeVal) return false;
         if (continentVal !== "all" && (item.continent || "").toLowerCase() !== continentVal.toLowerCase()) return false;
         if (classVal !== "all" && (item.classification || "").toLowerCase() !== classVal.toLowerCase()) return false;
-        if (countryVal !== "all" && item.country.toLowerCase().indexOf(countryVal.toLowerCase()) === -1) return false;
+        if (countryVal !== "all") {
+          var targetCountry = countryVal.toLowerCase();
+          var countryTokens = String(item.country || "")
+            .split("/")
+            .map(function (p) { return p.trim().toLowerCase(); });
+          if (countryTokens.indexOf(targetCountry) === -1) return false;
+        }
         if (rangeVal !== "all" && item.mountain_range.toLowerCase() !== rangeVal.toLowerCase()) return false;
         if (diffVal !== "all" && item.difficulty_level !== diffVal) return false;
         if (gpxOnly && !(item.gpx_verified && item.gpx_file)) return false;
