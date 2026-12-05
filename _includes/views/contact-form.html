@@ -3,53 +3,40 @@
 {% assign cfg = site.data.site.config %}
 {% assign contact_configured = false %}
 {% if site.contact_form.endpoint and site.contact_form.endpoint != "" %}{% assign contact_configured = true %}{% endif %}
-<div class="grid grid--2">
-  <section class="card">
-    <div class="card__body">
-      <h2>{{ t.contact_heading }}</h2>
-      {% if cfg.contact.email and cfg.contact.email != "" %}
-      <p><strong>{{ t.contact_email_label }}:</strong> <a href="mailto:{{ cfg.contact.email }}">{{ cfg.contact.email }}</a></p>
-      {% endif %}
-      {% unless contact_configured %}
-      <div class="callout">
-        <p>{{ t.contact_form_unconfigured }}</p>
+<section class="card" style="max-width: 740px;">
+  <div class="card__body">
+    <h2>{{ t.contact_heading }}</h2>
+    {% if cfg.contact.email and cfg.contact.email != "" %}
+    <p><strong>{{ t.contact_email_label }}:</strong> <a href="mailto:{{ cfg.contact.email }}">{{ cfg.contact.email }}</a></p>
+    {% endif %}
+    {% unless contact_configured %}
+    <div class="callout">
+      <p>{{ t.contact_form_unconfigured }}</p>
+    </div>
+    {% endunless %}
+    <form class="form-stack" method="post" action="{{ site.contact_form.endpoint | default: '#' }}" data-static-form data-configured="{{ contact_configured }}" data-error-msg="{{ t.form_error_required | escape }}" data-unconfigured-msg="{{ t.contact_form_unconfigured | escape }}" novalidate>
+      <div class="form-field">
+        <label for="c-name">{{ t.form_name }} *</label>
+        <input id="c-name" name="name" type="text" required autocomplete="name">
       </div>
-      {% endunless %}
-      <form class="form-stack" method="post" action="{{ site.contact_form.endpoint | default: '#' }}" data-static-form data-configured="{{ contact_configured }}" data-error-msg="{{ t.form_error_required | escape }}" data-unconfigured-msg="{{ t.contact_form_unconfigured | escape }}" novalidate>
-        <div class="form-field">
-          <label for="c-name">{{ t.form_name }} *</label>
-          <input id="c-name" name="name" type="text" required autocomplete="name">
-        </div>
-        <div class="form-field">
-          <label for="c-email">{{ t.form_email }} *</label>
-          <input id="c-email" name="email" type="email" required autocomplete="email">
-        </div>
-        <div class="form-field">
-          <label for="c-subject">{{ t.form_subject }} *</label>
-          <input id="c-subject" name="subject" type="text" required>
-        </div>
-        <div class="form-field">
-          <label for="c-msg">{{ t.form_message }} *</label>
-          <textarea id="c-msg" name="message" rows="5" required></textarea>
-        </div>
-        <label class="form-checkbox">
-          <input type="checkbox" name="privacy_consent" required>
-          <span>{{ t.form_privacy_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
-        </label>
-        <p class="form-status" data-form-status hidden aria-live="polite"></p>
-        <div><button type="submit" class="btn btn--primary">{{ t.form_send }}</button></div>
-      </form>
-    </div>
-  </section>
-
-  <section class="card">
-    <div class="card__body">
-      <p class="eyebrow">{{ t.federation_news_eyebrow }}</p>
-      <h2 style="margin-top:0.25rem;">{{ t.federation_news_heading }}</h2>
-      <p>{{ t.federation_news_intro }}</p>
-      <p style="margin-top: 1rem;">
-        <a class="btn btn--outline btn--sm" href="{{ '/feed/' | relative_url }}">{{ t.section_feed }} &rarr;</a>
-      </p>
-    </div>
-  </section>
-</div>
+      <div class="form-field">
+        <label for="c-email">{{ t.form_email }} *</label>
+        <input id="c-email" name="email" type="email" required autocomplete="email">
+      </div>
+      <div class="form-field">
+        <label for="c-subject">{{ t.form_subject }} *</label>
+        <input id="c-subject" name="subject" type="text" required>
+      </div>
+      <div class="form-field">
+        <label for="c-msg">{{ t.form_message }} *</label>
+        <textarea id="c-msg" name="message" rows="5" required></textarea>
+      </div>
+      <label class="form-checkbox">
+        <input type="checkbox" name="privacy_consent" required>
+        <span>{{ t.form_privacy_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
+      </label>
+      <p class="form-status" data-form-status hidden aria-live="polite"></p>
+      <div><button type="submit" class="btn btn--primary">{{ t.form_send }}</button></div>
+    </form>
+  </div>
+</section>

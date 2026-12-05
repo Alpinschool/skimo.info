@@ -30,16 +30,42 @@ Each entry must include:
 
 ## Changelog Entries
 
-## 2026-12-04 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
+## 2026-12-05 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)
-- **Sections affected:** Part A Section 23 (23.1 Technical SEO Standards, 23.3 GEO / AEO and AI Discoverability), Part B Section 28.1 (Subsystem 23)
+- **Sections affected:** Part A Section 23 (23.1 Technical SEO Standards, 23.3 GEO / AEO and AI Discoverability), Part B Section 28.1 (Subsystem 23), Part B Section 28.2 (Discrepancies 5–6)
 - **Summary:**
-  - Updated Part A Section 23.1 and Section 23.3 to codify the owner-approved open-access crawler policy allowing search engine crawlers, AI search/citation bots, user-triggered AI agents, and foundation-model/dataset crawlers.
+  - Kept Part A Section 23.1 / 23.3 aligned with the standing SEO/GEO rule from PR #21 that AI crawlers stay allowed, while codifying the owner-approved open-access crawler policy for search engines, AI search/citation bots, user-triggered AI agents, and foundation-model/dataset crawlers.
   - Updated origin `robots.txt` to explicitly `Allow: /` across search and AI crawlers/agents (`Googlebot`, `Bingbot`, `Applebot`, `DuckDuckBot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`, `DuckAssistBot`, `MistralAI-User`, `Meta-ExternalFetcher`, `YouBot`, `Google-Extended`, `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Applebot-Extended`, `CCBot`, `Amazonbot`, `Meta-ExternalAgent`, `cohere-ai`, `Bytespider`, `AI2Bot`) alongside `User-agent: *` and `Sitemap: https://skimo.info/sitemap.xml`.
-  - Aligned `llms.txt` with a dedicated Crawler & AI Access Policy section and `robots.txt` reference, and documented Cloudflare dashboard verification requirements (Managed `robots.txt`, Block AI bots / AI Crawl Control) in `docs/DEPLOYMENT.md` and Part B Subsystem 23.
-- **Reason for change:** Owner decision (Kaveh Rezaei) on the SEO/GEO AI crawler policy to apply all proposals and open access for all search and AI bots.
+  - Aligned `llms.txt` with a dedicated Crawler & AI Access Policy section and `robots.txt` reference, documented Cloudflare dashboard verification requirements (Managed `robots.txt`, Block AI bots / AI Crawl Control) in `docs/DEPLOYMENT.md`, and marked Discrepancies 5–6 resolved in Part B Section 28.2 after verifying Contact pages no longer embed the federation feed and origin `robots.txt` no longer disallows AI crawlers.
+- **Reason for change:** Owner decision (Kaveh Rezaei) on the SEO/GEO AI crawler policy to apply all proposals and open access for all search and AI bots; merge `origin/main` (including PR #21 standing rules) into PR #11 and resolve conflicts without weakening either side's intent.
 - **Related implementation paths / commits:** `robots.txt`, `llms.txt`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 6 (6.4–6.5), 7, 9, 12, 18 (18.1), 19 (19.2), 21, 22, 23 (23.1, 23.3), 24 (24.3), 26, 27; Part B Sections 28.1 (Subsystems 3, 6, 10, 13, 19, 21, 22, 23, 25) and 28.2 (Discrepancies 5–7)
+- **Summary:**
+  - Codified all standing owner decisions stated on 2026-12-04 into Part A:
+    - DE/FR primary terminology (`Skitour`/`Skitouren` and `ski de randonnée` primary in titles/descriptions; `Skibergsteigen` and `ski-alpinisme` secondary for mountaineering-discipline pages).
+    - Companion Persian (`fa`) translation on `https://www.kavehrs.com/notes/` for every published `skimo.info` article (with self-referencing canonical, reciprocal `hreflang` `fa` <-> `en`/`de`/`fr`, visible translation statement, and source attribution) gated by a mandatory six-pass review by six different agents (natural fluency, terminology consistency, source accuracy, Iranian reader comprehension, orthography/typography/RTL, and tone/final proofread).
+    - Strict image rights and quality standard: owner's own photographs (copyright documented) or verifiable open licenses only (CC0, Public Domain, CC BY, CC BY-SA) with verified license, author, and attribution, in high quality; zero images of unclear rights.
+    - Explicit operator identity (`Kaveh Rezaei Shiraz`, `https://www.kavehrs.com`), strict ban on inventing legal data, credentials, or expert reviewers, and mandatory `pending external review` flag (`expert_review_status: pending_external_review`) on safety content without a credentialed human reviewer.
+    - Exclusion of the International Alpine Federations news feed from Contact pages (`/{en,de,fr}/contact/`); feed belongs exclusively on `/feed/`.
+    - Interactive global map coverage explicitly spanning Caucasus, West Asia, Central Asia, and South Asia (alongside all other global macro-regions) using only real places, reputable sources, and verified coordinates.
+    - Standing SEO/GEO operating rules: AI crawlers stay allowed, measurement uses cookieless GDPR-compliant analytics plus Google Search Console, Bing Webmaster Tools, and IndexNow, and CI quality gates must pass before merge/release.
+  - Added always-applied Cursor project rule `.cursor/rules/skimo-editorial-and-publishing-standards.mdc` and expanded `docs/CONTENT-AUTHORING.md` with all standing publishing standards.
+  - Synchronized Part B Section 28.1 and surfaced open `main`-branch discrepancies (Discrepancies 5–7 in Section 28.2: Contact page federation card, `robots.txt` AI crawler disallows, and pending DE/FR terminology + operator disclosure alignment on `main`) without marking unmerged work as implemented.
+- **Reason for change:** Permanently record owner-approved standing publishing, governance, media, map, and SEO/GEO decisions across repository rules, authoritative master specification, and authoring documentation.
+- **Related implementation paths / commits:** `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
+## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 18, 20, 23)
+- **Summary:** Expanded `_glossary/{en,de,fr}/` from 12 to 40 terms per language (+84 files covering EAWS avalanche problems, avalanche/glacier rescue, equipment/bindings/skins, SAC/Toponeige scales, and multi-day/winter-room concepts), upgraded `DefinedTerm` JSON-LD with `alternateName`, `termCode`, and structured `inDefinedTermSet` plus `DefinedTermSet` on glossary hub pages, added pure-Liquid build-time glossary autolinking (`_includes/glossary-autolink.html`) across content layouts, extended glossary layout/translations with `expert_review_status: pending_external_review` badges/callouts for 19 safety and rating-scale terms, and updated verified search index counts (281 entries: 94 EN, 94 DE, 93 FR).
+- **Reason for change:** Completed planned `glossary-expansion` milestone under the SKIMO SEO/GEO roadmap while flagging avalanche, glacier-rescue, and difficulty-scale entries for independent external specialist review.
+- **Related implementation paths / commits:** `_glossary/{en,de,fr}/`, `_includes/glossary-autolink.html`, `_includes/structured-data.html`, `_includes/views/glossary-directory.html`, `_layouts/{glossary,article,guide,equipment,research,destination,route}.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_pages.scss`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 
