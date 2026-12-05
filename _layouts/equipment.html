@@ -43,7 +43,7 @@ layout: default
         {% endif %}
       </div>
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       <div class="share-bar">
         <button type="button" class="btn btn--outline btn--sm" data-copy-url="{{ page.url | absolute_url }}" data-copied-label="{{ t.link_copied }}">{{ t.copy_link }}</button>
