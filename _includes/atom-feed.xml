@@ -6,6 +6,7 @@
   <title>{{ site.title }} — {{ t.blog_title }} ({{ feed_lang | upcase }})</title>
   <subtitle>{{ t.blog_subtitle | xml_escape }}</subtitle>
   <link href="{{ '/' | append: feed_lang | append: '/blog/feed.xml' | absolute_url }}" rel="self" type="application/atom+xml" />
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
   <link href="{{ '/' | append: feed_lang | append: '/blog/' | absolute_url }}" rel="alternate" type="text/html" />
   <id>{{ '/' | append: feed_lang | append: '/blog/' | absolute_url }}</id>
   <updated>{% if posts.first %}{{ posts.first.last_modified_at | default: posts.first.date | date_to_xmlschema }}{% else %}{{ site.time | date_to_xmlschema }}{% endif %}</updated>

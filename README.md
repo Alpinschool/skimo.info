@@ -59,6 +59,7 @@ JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 - [Newsletter & Audience Integration](docs/NEWSLETTER-INTEGRATION.md) — Connecting external GDPR-compliant double opt-in email providers (Listmonk, MailerLite, Buttondown, Brevo) with EN/DE/FR segmentation.
 - [Platform Expansion Architecture](docs/ARCHITECTURE-EXPANSION.md) — Blueprint for future community contributions, interviews, verified guides, clubs, manufacturers, courses, and downloadable resources.
 - [Build & Deployment Guide](docs/DEPLOYMENT.md) — GitHub Pages configuration, DNS/CNAME setup, GitHub Free notes, analytics/search-console hooks, and verification checks.
+- [Search-engine pings](docs/SEARCH-PINGS.md) — Hourly Atom WebSub + IndexNow feed pings and `:30` article IndexNow cursor (`.github/workflows/search-pings.yml`).
 
 ## Repository Structure
 

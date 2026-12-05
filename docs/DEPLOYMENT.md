@@ -135,6 +135,20 @@ SKIMO remains compatible with **GitHub Actions Pages** (recommended) via `.githu
 
 Deployment permissions stay least-privilege: workflow `contents: read`; build/deploy jobs grant `pages: write` + `id-token: write` only where needed. PR concurrency cancels superseded validation runs; production deploys are not cancelled mid-flight.
 
+### Companion workflow: search-engine pings
+
+`.github/workflows/search-pings.yml` is **separate** from `jekyll.yml` (own
+concurrency group `search-pings-*`; never cancels Pages or quality-gates):
+
+| Trigger | Behavior |
+| --- | --- |
+| `schedule` `0 * * * *` on `main` | WebSub publish each language Atom feed to Google’s PubSubHubbub hub + IndexNow submit of those feed URLs |
+| `schedule` `30 * * * *` on `main` | IndexNow submit of exactly one blog article (deterministic oldest→newest cursor; Google has no general URL-ping API) |
+| `workflow_dispatch` | Manual `feeds` / `article` / `auto` with optional `dry_run` |
+
+Full detail, feed URLs, IndexNow key setup, and Google vs Bing delivery matrix:
+[SEARCH-PINGS.md](SEARCH-PINGS.md).
+
 Classic branch-based GitHub Pages remains technically possible via the `github-pages` gem, but Actions Pages is the supported path.
 
 ## 10. GitHub Free considerations
@@ -157,7 +171,7 @@ No fake verification tokens, analytics IDs, secret keys, or inactive third-party
 
 - **Search Console / Bing Verification:** For Google Search Console Domain properties, DNS TXT verification via Cloudflare is preferred. If HTML meta-tag verification is used, add real verification tokens to `verification.google` / `verification.bing` in `_data/site/config.yml` (`_includes/seo.html` renders the meta tags only when non-empty). Submit `https://skimo.info/sitemap.xml` once verified.
 - **Cookieless Privacy-Friendly Analytics:** `https://skimo.info` currently runs cookieless **Cloudflare Web Analytics** via Cloudflare Proxy automatic edge injection (`static.cloudflareinsights.com/beacon.min.js`). Keep `analytics.provider` empty in `_data/site/config.yml` while Cloudflare Proxy auto-injection is enabled so pageviews are not double-counted. If switching to manual Cloudflare beacon mode, Plausible, or Umami, configure `analytics.provider` (`cloudflare`, `plausible`, or `umami`) and the required `domain` / `tracking_id` / `script_url` in `_data/site/config.yml` (`_includes/analytics.html` emits markup only in `JEKYLL_ENV=production` builds when configured), and verify `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` accurately reflect the active provider.
-- **IndexNow (Instant Indexing for Bing / Copilot / ChatGPT Search):** Generate a random 32-character hex key (e.g., `openssl rand -hex 16`) and store it in GitHub repository **Settings → Secrets and variables → Actions** as `INDEXNOW_KEY` (never commit the key to the public repository). During CI builds (`.github/workflows/jekyll.yml`), `scripts/submit-indexnow.py` automatically writes `_site/<INDEXNOW_KEY>.txt` at the site root without logging the key, and after GitHub Pages deployment on `push` to `main`, verifies the key file and pings `https://api.indexnow.org/indexnow` with only the changed/removed indexable URLs (hourly scheduled rebuilds skip IndexNow). A manual `workflow_dispatch` option (`indexnow_submit_all: true`) is available for a one-time full-sitemap submission.
+- **IndexNow (Instant Indexing for Bing / Copilot / ChatGPT Search):** Generate a random 32-character hex key (e.g., `openssl rand -hex 16`) and store it in GitHub repository **Settings → Secrets and variables → Actions** as `INDEXNOW_KEY` (never commit the key to the public repository). During CI builds (`.github/workflows/jekyll.yml`), `scripts/submit-indexnow.py` automatically writes `_site/<INDEXNOW_KEY>.txt` at the site root without logging the key, and after GitHub Pages deployment on `push` to `main`, verifies the key file and pings `https://api.indexnow.org/indexnow` with only the changed/removed indexable URLs (hourly scheduled rebuilds skip IndexNow). A manual `workflow_dispatch` option (`indexnow_submit_all: true`) is available for a one-time full-sitemap submission. The same secret powers scheduled IndexNow calls in `.github/workflows/search-pings.yml` (`scripts/search_pings.py`); if `INDEXNOW_KEY` is missing, those IndexNow steps soft-skip while WebSub feed publishes still run. See [SEARCH-PINGS.md](SEARCH-PINGS.md).
 - **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.segments.*`) and update privacy disclosures prior to activation.
 
 ## 12. Crawler policy & Cloudflare edge alignment
