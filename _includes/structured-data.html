@@ -435,15 +435,22 @@
     {% elsif page.layout == "glossary" %}
       {% assign gloss_wd = wd.by_translation_id[page.translation_id] %}
       {% assign seen_alts = "|" | append: page_title | downcase | append: "|" %}
-      {% capture gloss_alts %}{% assign first_ga = true %}{% if current_lang != "en" and page.term_en and page.term_en != "" %}{% assign tok = "|" | append: page.term_en | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_en | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_en | jsonify }}{% endunless %}{% endif %}{% if current_lang != "de" and page.term_de and page.term_de != "" %}{% assign tok = "|" | append: page.term_de | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_de | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_de | jsonify }}{% endunless %}{% endif %}{% if current_lang != "fr" and page.term_fr and page.term_fr != "" %}{% assign tok = "|" | append: page.term_fr | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_fr | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_fr | jsonify }}{% endunless %}{% endif %}{% endcapture %}
+      {% capture gloss_alts %}{% assign first_ga = true %}{% if page.alternate_names %}{% for an in page.alternate_names %}{% assign an_trim = an | default: "" | strip %}{% if an_trim != "" %}{% assign tok = "|" | append: an_trim | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: an_trim | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ an_trim | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endif %}{% if page.term_en and page.term_en != "" %}{% assign tok = "|" | append: page.term_en | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_en | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_en | jsonify }}{% endunless %}{% endif %}{% if page.term_de and page.term_de != "" %}{% assign tok = "|" | append: page.term_de | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_de | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_de | jsonify }}{% endunless %}{% endif %}{% if page.term_fr and page.term_fr != "" %}{% assign tok = "|" | append: page.term_fr | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_fr | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_fr | jsonify }}{% endunless %}{% endif %}{% endcapture %}
       {% assign gloss_alts = gloss_alts | strip %}
     ,{
       "@type": "DefinedTerm",
       "@id": {{ canonical_url | append: "#term" | jsonify }},
       "name": {{ page_title | jsonify }},
       "description": {{ page.definition | default: page_desc | strip_html | strip_newlines | split: " " | join: " " | strip | jsonify }},
-      "url": {{ canonical_url | jsonify }},
-      "inDefinedTermSet": { "@id": "{{ site.url }}/{{ current_lang }}/glossary/#definedtermset" }{% if gloss_alts != "" %},
+      "url": {{ canonical_url | jsonify }}{% if page.translation_id and page.translation_id != "" %},
+      "termCode": {{ page.translation_id | jsonify }}{% endif %},
+      "inDefinedTermSet": {
+        "@type": "DefinedTermSet",
+        "@id": "{{ site.url }}/{{ current_lang }}/glossary/#definedtermset",
+        "name": {{ t.section_glossary | jsonify }},
+        "inLanguage": {{ current_lang | jsonify }},
+        "url": "{{ site.url }}/{{ current_lang }}/glossary/"
+      }{% if gloss_alts != "" %},
       "alternateName": [{{ gloss_alts }}]{% endif %}{% if gloss_wd and gloss_wd.uri %},
       "sameAs": {{ gloss_wd.uri | jsonify }}{% endif %}
     }

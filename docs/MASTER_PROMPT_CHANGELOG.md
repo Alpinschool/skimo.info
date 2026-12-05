@@ -30,6 +30,40 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Merge main into Schema/Impressum Branch (Keep Unified @graph + Main Content)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5 and 7)
+- **Summary:** Merged latest `origin/main` (glossary expansion, beginner/equipment clusters, standing editorial rules, Contact federation-card removal) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` (discarding main's legacy multi-script JSON-LD), folded main's `DefinedTerm` improvements (`termCode`, `alternate_names`, structured `inDefinedTermSet`) into that graph, and updated Part B to reflect verified operator disclosure plus remaining open `robots.txt` AI-crawler policy discrepancy.
+- **Reason for change:** Owner-approved merge of PR #15 required resolving conflicts with `main` while preserving both the schema/impressum work and newly merged destinations/guides/glossary coverage.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 6 (6.4–6.5), 7, 9, 12, 18 (18.1), 19 (19.2), 21, 22, 23 (23.1, 23.3), 24 (24.3), 26, 27; Part B Sections 28.1 (Subsystems 3, 6, 10, 13, 19, 21, 22, 23, 25) and 28.2 (Discrepancies 5–7)
+- **Summary:**
+  - Codified all standing owner decisions stated on 2026-12-04 into Part A:
+    - DE/FR primary terminology (`Skitour`/`Skitouren` and `ski de randonnée` primary in titles/descriptions; `Skibergsteigen` and `ski-alpinisme` secondary for mountaineering-discipline pages).
+    - Companion Persian (`fa`) translation on `https://www.kavehrs.com/notes/` for every published `skimo.info` article (with self-referencing canonical, reciprocal `hreflang` `fa` <-> `en`/`de`/`fr`, visible translation statement, and source attribution) gated by a mandatory six-pass review by six different agents (natural fluency, terminology consistency, source accuracy, Iranian reader comprehension, orthography/typography/RTL, and tone/final proofread).
+    - Strict image rights and quality standard: owner's own photographs (copyright documented) or verifiable open licenses only (CC0, Public Domain, CC BY, CC BY-SA) with verified license, author, and attribution, in high quality; zero images of unclear rights.
+    - Explicit operator identity (`Kaveh Rezaei Shiraz`, `https://www.kavehrs.com`), strict ban on inventing legal data, credentials, or expert reviewers, and mandatory `pending external review` flag (`expert_review_status: pending_external_review`) on safety content without a credentialed human reviewer.
+    - Exclusion of the International Alpine Federations news feed from Contact pages (`/{en,de,fr}/contact/`); feed belongs exclusively on `/feed/`.
+    - Interactive global map coverage explicitly spanning Caucasus, West Asia, Central Asia, and South Asia (alongside all other global macro-regions) using only real places, reputable sources, and verified coordinates.
+    - Standing SEO/GEO operating rules: AI crawlers stay allowed, measurement uses cookieless GDPR-compliant analytics plus Google Search Console, Bing Webmaster Tools, and IndexNow, and CI quality gates must pass before merge/release.
+  - Added always-applied Cursor project rule `.cursor/rules/skimo-editorial-and-publishing-standards.mdc` and expanded `docs/CONTENT-AUTHORING.md` with all standing publishing standards.
+  - Synchronized Part B Section 28.1 and surfaced open `main`-branch discrepancies (Discrepancies 5–7 in Section 28.2: Contact page federation card, `robots.txt` AI crawler disallows, and pending DE/FR terminology + operator disclosure alignment on `main`) without marking unmerged work as implemented.
+- **Reason for change:** Permanently record owner-approved standing publishing, governance, media, map, and SEO/GEO decisions across repository rules, authoritative master specification, and authoring documentation.
+- **Related implementation paths / commits:** `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
+## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 18, 20, 23)
+- **Summary:** Expanded `_glossary/{en,de,fr}/` from 12 to 40 terms per language (+84 files covering EAWS avalanche problems, avalanche/glacier rescue, equipment/bindings/skins, SAC/Toponeige scales, and multi-day/winter-room concepts), upgraded `DefinedTerm` JSON-LD with `alternateName`, `termCode`, and structured `inDefinedTermSet` plus `DefinedTermSet` on glossary hub pages, added pure-Liquid build-time glossary autolinking (`_includes/glossary-autolink.html`) across content layouts, extended glossary layout/translations with `expert_review_status: pending_external_review` badges/callouts for 19 safety and rating-scale terms, and updated verified search index counts (281 entries: 94 EN, 94 DE, 93 FR).
+- **Reason for change:** Completed planned `glossary-expansion` milestone under the SKIMO SEO/GEO roadmap while flagging avalanche, glacier-rescue, and difficulty-scale entries for independent external specialist review.
+- **Related implementation paths / commits:** `_glossary/{en,de,fr}/`, `_includes/glossary-autolink.html`, `_includes/structured-data.html`, `_includes/views/glossary-directory.html`, `_layouts/{glossary,article,guide,equipment,research,destination,route}.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_pages.scss`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Verified Operator Identity, Founder Person Schema & Social Links from kavehrs.com
 
 - **Change type:** Implementation status update
@@ -46,8 +80,8 @@ Each entry must include:
 - **Change type:** Both (Strategic requirement update and Implementation status update)
 - **Sections affected:** Part A Section 22 (Editorial Trust and Governance), Part A Section 23.2 (Schema.org JSON-LD), Part B Section 28.1 (Subsystems 22 and 23)
 - **Summary:**
-  - Upgraded `_includes/structured-data.html` (with modular `_includes/schema/{contributor,citations,about}.json`) to emit a unified `@graph` with stable `@id` references across all 295 content pages: `Organization` (conditional `sameAs`/`legalName`/`address` rendered only when configured, plus live-verified Wikidata `knowsAbout`), `WebSite`, `ImageObject` (open-license photographer credit, license, and source URLs from `_data/images.yml`), `BreadcrumbList`, and `WebPage`/`CollectionPage`/`AboutPage`/`ContactPage`/`SearchResultsPage` with `reviewedBy`/`lastReviewed` from front matter and `workTranslation`/`translationOfWork` across EN/DE/FR.
-  - Implemented `SportsEvent` strictly for confirmed dated events (`milano-cortina-2026` EN/DE/FR), `TechArticle` for research and equipment references, `ItemList` across 27 directory pages, `DefinedTermSet` and `DefinedTerm` (with deduplicated cross-language `alternateName` and verified Wikidata `sameAs`), `Place` routes linked to parent `TouristDestination` `@id` with `PropertyValue` specs, `Dataset` on `{en,de,fr}/map/` referencing `/{lang}/map-data.json`, and `citation`/`about` linked to live-verified Wikidata entities in `_data/entities/wikidata.yml`.
+  - Upgraded `_includes/structured-data.html` (with modular `_includes/schema/{contributor,citations,about}.json`) to emit a unified `@graph` with stable `@id` references across content pages: `Organization` (conditional `sameAs`/`legalName`/`address` rendered only when configured, plus live-verified Wikidata `knowsAbout`), `WebSite`, `ImageObject` (open-license photographer credit, license, and source URLs from `_data/images.yml`), `BreadcrumbList`, and `WebPage`/`CollectionPage`/`AboutPage`/`ContactPage`/`SearchResultsPage` with `reviewedBy`/`lastReviewed` from front matter and `workTranslation`/`translationOfWork` across EN/DE/FR.
+  - Implemented `SportsEvent` strictly for confirmed dated events (`milano-cortina-2026` EN/DE/FR), `TechArticle` for research and equipment references, `ItemList` across directory pages, `DefinedTermSet` and `DefinedTerm` (with deduplicated cross-language `alternateName` and verified Wikidata `sameAs`), `Place` routes linked to parent `TouristDestination` `@id` with `PropertyValue` specs, `Dataset` on `{en,de,fr}/map/` referencing `/{lang}/map-data.json`, and `citation`/`about` linked to live-verified Wikidata entities in `_data/entities/wikidata.yml`.
   - Added `type: organization` / `type: person` support in `_data/authors/authors.yml` and `_includes/author-card.html` (emitting `Person` only for real verified individuals; zero fabricated persons).
   - Expanded `_data/site/config.yml` with empty `social.linkedin`, `social.same_as`, and `operator.*` disclosure fields, conditional footer profile links, and dedicated `/de/impressum/` and `/fr/mentions-legales/` pages driven by `_includes/views/legal-notice.html` with zero fabricated legal data.
 - **Reason for change:** Complete the `schema-global-graph`, `schema-types`, and `entity-sameas` deliverables of the 12-month SEO/GEO plan while preserving strict editorial truthfulness.
