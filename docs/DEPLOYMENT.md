@@ -22,13 +22,14 @@ SKIMO is 100% compatible with both **GitHub Actions Pages** (`.github/workflows/
 2. Verify custom domain `skimo.info` (configured in `CNAME`) and enable **Enforce HTTPS** after DNS propagation.
 3. Confirm DNS records point `skimo.info` to GitHub Pages `A`/`AAAA` addresses and `www.skimo.info` (if desired) via CNAME to `<org>.github.io`.
 
-## 3. Configurable Integrations (`_config.yml` & `_data/site/config.yml`)
+## 3. Configurable Integrations (`_config.yml`, `_data/site/config.yml`, GitHub Secrets)
 
-No fake verification tokens, analytics IDs, or inactive third-party endpoints are shipped in production defaults. When ready to connect services:
+No fake verification tokens, analytics IDs, secret keys, or inactive third-party endpoints are shipped in production defaults. When ready to connect services:
 
-- **Search Console / Bing Verification:** Add real verification tokens to `verification.google` / `verification.bing` in `_data/site/config.yml` (`_includes/seo.html` renders the meta tags automatically when non-empty).
-- **Privacy-Friendly Analytics:** Set `analytics.provider` (`plausible` or `umami`) and `analytics.domain` in `_data/site/config.yml`, and update `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` before enabling.
-- **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.endpoint` / `newsletter.provider`, read directly by `_includes/views/contact-form.html`) and update privacy disclosures prior to activation.
+- **Search Console / Bing Verification:** For Google Search Console Domain properties, DNS TXT verification via Cloudflare is preferred. If HTML meta-tag verification is used, add real verification tokens to `verification.google` / `verification.bing` in `_data/site/config.yml` (`_includes/seo.html` renders the meta tags only when non-empty). Submit `https://skimo.info/sitemap.xml` once verified.
+- **Cookieless Privacy-Friendly Analytics:** `https://skimo.info` currently runs cookieless **Cloudflare Web Analytics** via Cloudflare Proxy automatic edge injection (`static.cloudflareinsights.com/beacon.min.js`). Keep `analytics.provider` empty in `_data/site/config.yml` while Cloudflare Proxy auto-injection is enabled so pageviews are not double-counted. If switching to manual Cloudflare beacon mode, Plausible, or Umami, configure `analytics.provider` (`cloudflare`, `plausible`, or `umami`) and the required `domain` / `tracking_id` / `script_url` in `_data/site/config.yml` (`_includes/analytics.html` emits markup only in `JEKYLL_ENV=production` builds when configured), and verify `/en/privacy/`, `/de/privacy/`, and `/fr/privacy/` accurately reflect the active provider.
+- **IndexNow (Instant Indexing for Bing / Copilot / ChatGPT Search):** Generate a random 32-character hex key (e.g., `openssl rand -hex 16`) and store it in GitHub repository **Settings → Secrets and variables → Actions** as `INDEXNOW_KEY` (never commit the key to the public repository). During CI builds (`.github/workflows/jekyll.yml`), `scripts/submit-indexnow.py` automatically writes `_site/<INDEXNOW_KEY>.txt` at the site root without logging the key, and after GitHub Pages deployment on `push` to `main`, verifies the key file and pings `https://api.indexnow.org/indexnow` with only the changed/removed indexable URLs (hourly scheduled rebuilds skip IndexNow). A manual `workflow_dispatch` option (`indexnow_submit_all: true`) is available for a one-time full-sitemap submission.
+- **Contact / Newsletter Backend:** Configure a verified external endpoint in `_config.yml` (`contact_form.endpoint` / `contact_form.provider` and `newsletter.segments.*`) and update privacy disclosures prior to activation.
 
 ## 4. Pre-Release QA Checklist
 
