@@ -22,8 +22,11 @@ permissions:
   pages: write
   id-token: write
 
+# Isolate PR builds per ref so concurrent sibling PRs do not cancel each other's
+# pending runs (GitHub cancels previously pending jobs in the same group even when
+# cancel-in-progress is false). Push/schedule on main still share one deploy lane.
 concurrency:
-  group: "pages"
+  group: ${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
