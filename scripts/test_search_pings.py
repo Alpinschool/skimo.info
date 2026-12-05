@@ -16,6 +16,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from unittest import mock
 
+# Ensure importlib helpers available for IndexNowKeyModuleTests
+
 ROOT = Path(__file__).resolve().parent.parent
 
 
@@ -196,16 +198,29 @@ class PingActionTests(unittest.TestCase):
         self.assertIn(b"hub.mode=publish", seen["data"])
         self.assertIn(b"hub.url=https%3A%2F%2Fskimo.info%2Fen%2Fblog%2Ffeed.xml", seen["data"])
 
-    def test_indexnow_soft_skip_without_key(self):
+    def test_indexnow_uses_committed_key_without_env(self):
         env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
         with mock.patch.dict(os.environ, env, clear=True):
-            results = sp.indexnow_submit(["https://skimo.info/en/blog/a/"], dry_run=False)
+            key = sp.get_indexnow_key()
+            self.assertTrue(key, "expected committed IndexNow key file in repo root")
+            results = sp.indexnow_submit(
+                ["https://skimo.info/en/blog/a/"],
+                dry_run=True,
+            )
+        self.assertEqual(results[0].status, "dry-run")
+
+    def test_indexnow_soft_skip_without_any_key(self):
+        env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
+        with mock.patch.dict(os.environ, env, clear=True):
+            with mock.patch.object(sp, "get_indexnow_key", return_value=""):
+                results = sp.indexnow_submit(["https://skimo.info/en/blog/a/"], dry_run=False)
         self.assertEqual(len(results), 1)
         self.assertEqual(results[0].status, "skipped")
-        self.assertIn("INDEXNOW_KEY", results[0].detail)
+        self.assertIn("No IndexNow key", results[0].detail)
 
-    def test_indexnow_dry_run_with_key(self):
+    def test_indexnow_env_overrides_committed(self):
         with mock.patch.dict(os.environ, {"INDEXNOW_KEY": "abcd1234efgh5678"}):
+            self.assertEqual(sp.get_indexnow_key(), "abcd1234efgh5678")
             results = sp.indexnow_submit(
                 ["https://skimo.info/en/blog/a/"],
                 dry_run=True,
@@ -250,19 +265,38 @@ class PingActionTests(unittest.TestCase):
         self.assertIn("validate-feed", actions)
         self.assertIn("websub", actions)
         self.assertIn("indexnow", actions)
+        # Committed public key → IndexNow dry-run, not skipped
+        indexnow = [r for r in results if r.action == "indexnow"]
+        self.assertTrue(indexnow)
+        self.assertTrue(all(r.status == "dry-run" for r in indexnow))
         self.assertTrue(all(r.status in {"ok", "dry-run", "skipped", "warning"} for r in results))
         self.assertEqual(sp.exit_code_for(results), 0)
 
     def test_main_article_dry_run(self):
-        code = sp.main(
-            [
-                "article",
-                "--dry-run",
-                "--now",
-                "2026-12-06T00:30:00+00:00",
-            ]
-        )
+        env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
+        with mock.patch.dict(os.environ, env, clear=True):
+            code = sp.main(
+                [
+                    "article",
+                    "--dry-run",
+                    "--now",
+                    "2026-12-06T00:30:00+00:00",
+                ]
+            )
         self.assertEqual(code, 0)
+
+
+class IndexNowKeyModuleTests(unittest.TestCase):
+    def test_finds_committed_key(self):
+        path = ROOT / "scripts" / "indexnow_key.py"
+        spec = importlib.util.spec_from_file_location("skimo_indexnow_key_test", path)
+        mod = importlib.util.module_from_spec(spec)
+        assert spec.loader is not None
+        spec.loader.exec_module(mod)
+        key = mod.find_committed_indexnow_key()
+        self.assertTrue(mod.validate_key(key))
+        self.assertNotEqual(key, "c8e4f0a1b2d39567e8f1a0c4b7d6e529")  # sister-repo key must not be reused
+        self.assertEqual((ROOT / f"{key}.txt").read_text(encoding="utf-8").strip(), key)
 
 
 class HubDeclarationTests(unittest.TestCase):

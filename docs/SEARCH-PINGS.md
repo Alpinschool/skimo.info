@@ -23,7 +23,7 @@ Retired endpoints we deliberately do **not** call:
 - Bing’s old sitemap ping endpoint (retired; replaced by IndexNow)
 
 Post-deploy changed-URL IndexNow on `push` remains in `jekyll.yml` via
-`scripts/submit-indexnow.py` and is unchanged by this workflow.
+`scripts/submit-indexnow.py` and is unchanged by this workflow’s schedule.
 
 ## Real feed URLs
 
@@ -47,24 +47,19 @@ At minute `:30`, exactly one published blog article is selected:
 
 No workflow artifacts or git state are required for the cursor.
 
-## IndexNow key (owner action required)
+## IndexNow key (public by design)
 
-Verified from recent `jekyll.yml` deploy logs: the `INDEXNOW_KEY` GitHub Actions
-secret is **not configured**, and no public `<key>.txt` is committed in the repo.
+IndexNow requires a key file hosted at the site root. That key is **public**
+(search engines fetch it). SKIMO therefore commits it in the repository:
 
-Until the owner configures it:
+- Key file: `18c2ecb3af70154ef88ef681434e729d.txt` (repo root; also noted in `_data/site/config.yml`)
+- Served at: `https://skimo.info/18c2ecb3af70154ef88ef681434e729d.txt`
+- Resolution (`scripts/indexnow_key.py`): optional `INDEXNOW_KEY` env override → else committed file
+- `jekyll.yml` `write-key` step ensures the same file lands in `_site/` after every production build
 
-- WebSub feed publishes still run (Google/subscribers).
-- IndexNow steps **soft-skip** with a clear log/`::notice` (workflow stays green).
-- `:30` article pings cannot reach Bing until the key is live.
-
-**Owner setup:**
-
-1. Generate a key: `openssl rand -hex 16` (8–128 alphanumeric / hyphen characters).
-2. Add repository secret **Settings → Secrets and variables → Actions → `INDEXNOW_KEY`** (never commit the key).
-3. Re-run (or wait for) `.github/workflows/jekyll.yml` on `main` so
-   `scripts/submit-indexnow.py write-key` publishes `https://skimo.info/<INDEXNOW_KEY>.txt`
-   at the site root (required by IndexNow).
+Do **not** reuse keys from other properties (e.g. kavehrs.com). Rotate by
+generating a new hex key, replacing the root `.txt` file + `config.yml` entry,
+and removing the old file.
 
 ## Local usage
 

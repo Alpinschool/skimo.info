@@ -16,12 +16,14 @@ Facts encoded here (do not invent retired endpoints):
   - Google has no general URL-ping API (Indexing API is JobPosting/livestream
     only), so the :30 article slot is IndexNow-only and is not delivered to Google.
 
-Security: INDEXNOW_KEY is never printed. Missing/invalid keys soft-skip IndexNow.
+Key resolution: committed public <key>.txt at repo root, with optional
+INDEXNOW_KEY env override (see scripts/indexnow_key.py).
 """
 
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -37,6 +39,18 @@ from typing import Callable, Iterable
 
 ROOT = Path(__file__).resolve().parent.parent
 
+
+def _load_indexnow_key_mod():
+    path = Path(__file__).resolve().parent / "indexnow_key.py"
+    spec = importlib.util.spec_from_file_location("skimo_indexnow_key", path)
+    mod = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(mod)
+    return mod
+
+
+_ikey = _load_indexnow_key_mod()
+
 # Fixed epoch for the deterministic article-slot cursor. Slot n = whole hours
 # since this instant (UTC). Index = min(n, N-1) into the ascending article list.
 # Chosen as 2026-12-06T00:00:00Z so the first :30 run on/after that date starts
@@ -50,7 +64,6 @@ INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 USER_AGENT = "SKIMO-SearchPings/1.0 (+https://skimo.info)"
 ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
 POST_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
-KEY_RE = re.compile(r"^[A-Za-z0-9-]{8,128}$")
 
 FEED_PATHS = (
     "/en/blog/feed.xml",
@@ -78,11 +91,11 @@ class PingResult:
 
 
 def get_indexnow_key() -> str:
-    return os.environ.get("INDEXNOW_KEY", "").strip()
+    return _ikey.get_indexnow_key()
 
 
 def validate_key(key: str) -> bool:
-    return bool(KEY_RE.fullmatch(key))
+    return _ikey.validate_key(key)
 
 
 def default_http(
@@ -361,10 +374,8 @@ def indexnow_submit(
                     target=u if url_list else "(no urls)",
                     status="skipped",
                     detail=(
-                        "INDEXNOW_KEY secret is not configured; skipping IndexNow. "
-                        "Owner action: generate `openssl rand -hex 16`, add GitHub Actions "
-                        "secret INDEXNOW_KEY, then re-run jekyll.yml deploy so "
-                        f"https://{host}/<key>.txt is hosted at the site root."
+                        "No IndexNow key found (commit repo-root <key>.txt or set "
+                        "optional INDEXNOW_KEY override); skipping IndexNow."
                     ),
                 )
             )
@@ -376,7 +387,7 @@ def indexnow_submit(
                 action="indexnow",
                 target=host,
                 status="error",
-                detail="INDEXNOW_KEY format invalid (expected 8-128 alphanumeric or hyphen characters).",
+                detail="IndexNow key format invalid (expected 8-128 alphanumeric or hyphen characters).",
             )
         )
         return results
@@ -603,9 +614,8 @@ def main(argv: list[str] | None = None) -> int:
     skipped_indexnow = any(r.action == "indexnow" and r.status == "skipped" for r in results)
     if skipped_indexnow and not get_indexnow_key():
         print(
-            "NOTE: IndexNow delivery skipped — INDEXNOW_KEY is not set. "
-            "WebSub feed publishes (Google/subscribers) still run when mode=feeds. "
-            "Article :30 pings require INDEXNOW_KEY because Google has no general URL-ping API."
+            "NOTE: IndexNow delivery skipped — no committed key file and no INDEXNOW_KEY override. "
+            "WebSub feed publishes (Google/subscribers) still run when mode=feeds."
         )
 
     return exit_code_for(results)

@@ -110,12 +110,18 @@ jobs:
             exit $CODE
           fi
 
-      - name: IndexNow secret status
+      - name: IndexNow key status
         env:
           INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
         run: |
-          if [ -z "${INDEXNOW_KEY}" ]; then
-            echo "::notice title=INDEXNOW_KEY missing::INDEXNOW_KEY is not configured. WebSub feed publishes still run; IndexNow (Bing) is skipped. Owner: openssl rand -hex 16 → repo secret INDEXNOW_KEY → re-run jekyll.yml deploy so https://skimo.info/<key>.txt is hosted at the site root."
+          set -euo pipefail
+          if [ -n "${INDEXNOW_KEY}" ]; then
+            echo "Using optional INDEXNOW_KEY env override (committed public key remains the default when unset)."
           else
-            echo "INDEXNOW_KEY is present (value redacted)."
+            KEY=$(python3 -c "import importlib.util; from pathlib import Path; p=Path('scripts/indexnow_key.py'); s=importlib.util.spec_from_file_location('k', p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); print(m.find_committed_indexnow_key())")
+            if [ -z "$KEY" ]; then
+              echo "::error title=IndexNow key missing::No committed <key>.txt and no INDEXNOW_KEY override."
+              exit 1
+            fi
+            echo "Using committed public IndexNow key file: https://skimo.info/${KEY}.txt"
           fi
