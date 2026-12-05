@@ -38,15 +38,7 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
-      {% if hero_img %}
-      <figure class="editorial-figure">
-        {% include picture.html id=hero_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
-        <figcaption>
-          <span>{% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}</span>
-          <span>{{ t.photo_by }} {{ hero_img.photographer }} (<a href="{{ hero_img.license_url }}" rel="noopener">{{ hero_img.license }}</a>)</span>
-        </figcaption>
-      </figure>
-      {% endif %}
+      {% include hero-figure.html %}
 
       <div class="fact-grid" aria-label="{{ t.at_a_glance }}">
         {% if cont_obj %}<div class="fact-item"><span class="fact-item__label">{{ t.dest_continent }}</span><span class="fact-item__value">{{ cont_obj.label[current_lang] | default: cont_obj.label.en }}</span></div>{% endif %}
@@ -83,20 +75,26 @@ layout: default
         </div>
         <div class="minimap-canvas"
           data-skimo-minimap
+          data-map-lazy="true"
           data-lat="{{ page.latitude }}"
           data-lng="{{ page.longitude }}"
           data-title="{{ page.title | escape }}"
           data-type="destination"
           data-coord-label="{{ page.coordinates_label | default: '' | escape }}"
           data-osm-url="{{ site.map.osm_tile_url }}"
-          data-topo-url="{{ site.map.topo_tile_url }}"></div>
+          data-topo-url="{{ site.map.topo_tile_url }}">
+          <div class="minimap-placeholder">
+            <span class="minimap-placeholder__coords tabular">{% include format-coords.html lat=page.latitude lng=page.longitude %}</span>
+            <span class="minimap-placeholder__note">{{ t.map_lazy_placeholder }}</span>
+          </div>
+        </div>
         <p class="map-attribution-bar">
           {{ page.coordinates_label }}{% if page.coordinates_source %} &middot; {{ t.map_coordinates_source }}: {{ page.coordinates_source }}{% endif %}. {{ t.map_attribution_note }}
         </p>
       </section>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% if page.terrain_characteristics or page.transportation or page.accommodation_guiding or page.local_organizations or page.environmental_considerations or page.safety_considerations or page.weather_avalanche_resources %}
       <section class="dest-structured-notes" aria-labelledby="dest-field-notes-heading">

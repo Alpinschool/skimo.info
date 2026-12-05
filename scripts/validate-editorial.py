@@ -98,6 +98,61 @@ def main() -> int:
     else:
         valid_images = set()
 
+    # 0. Validate _data/images.yml rights, attribution, alt/caption, and files on disk
+    ALLOWED_OPEN_LICENSE_RE = re.compile(
+        r"^(CC0|Public domain|CC BY [0-9.]+|CC BY-SA [0-9.]+)$"
+    )
+    seen_img_ids = set()
+    if isinstance(images_data, list):
+        for idx, img in enumerate(images_data):
+            if not isinstance(img, dict) or not img.get("id"):
+                errors.append(f"_data/images.yml[{idx}]: missing image id")
+                continue
+            iid = img["id"]
+            if iid in seen_img_ids:
+                errors.append(f"_data/images.yml: duplicate image id '{iid}'")
+            seen_img_ids.add(iid)
+
+            for field in ("src", "src_small"):
+                val = img.get(field)
+                if not val or not isinstance(val, str):
+                    errors.append(f"_data/images.yml[{iid}]: missing {field}")
+                else:
+                    disk_path = ROOT / val.lstrip("/")
+                    if not disk_path.exists():
+                        errors.append(f"_data/images.yml[{iid}]: {field} '{val}' does not exist on disk")
+
+            for dim in ("width", "height"):
+                dv = img.get(dim)
+                if not isinstance(dv, int) or dv <= 0:
+                    errors.append(f"_data/images.yml[{iid}]: invalid {dim} '{dv}'")
+
+            for req_txt in ("alt_en", "alt_de", "alt_fr", "caption_en", "caption_de", "caption_fr"):
+                tv = img.get(req_txt)
+                if not tv or not isinstance(tv, str) or not tv.strip():
+                    errors.append(f"_data/images.yml[{iid}]: missing {req_txt}")
+
+            rtype = img.get("rights_type", "open_license")
+            if rtype not in ("open_license", "owner_supplied"):
+                errors.append(f"_data/images.yml[{iid}]: invalid rights_type '{rtype}'")
+            elif rtype == "open_license":
+                if not img.get("photographer"):
+                    errors.append(f"_data/images.yml[{iid}]: open_license image missing photographer")
+                lic = str(img.get("license", "")).strip()
+                if not ALLOWED_OPEN_LICENSE_RE.match(lic):
+                    errors.append(f"_data/images.yml[{iid}]: open_license image has disallowed license '{lic}'")
+                for url_field in ("license_url", "source_url"):
+                    u = str(img.get(url_field, "")).strip()
+                    if not (u.startswith("https://") or u.startswith("http://")):
+                        errors.append(f"_data/images.yml[{iid}]: open_license image missing valid {url_field}")
+            elif rtype == "owner_supplied":
+                if not (img.get("photographer") or img.get("copyright_holder")):
+                    errors.append(f"_data/images.yml[{iid}]: owner_supplied image missing photographer/copyright_holder")
+                if not img.get("license"):
+                    errors.append(f"_data/images.yml[{iid}]: owner_supplied image missing license notice")
+                if not img.get("rights_verified_at"):
+                    errors.append(f"_data/images.yml[{iid}]: owner_supplied image missing rights_verified_at date")
+
     alpine_world_path = ROOT / "_data/disciplines/alpine_world.yml"
     valid_disciplines = set()
     if alpine_world_path.exists():
@@ -271,8 +326,8 @@ def main() -> int:
     for rel, fm in records:
         if rel.startswith("_destinations/"):
             for kr in fm.get("known_routes") or []:
-                if kr not in route_tids_all and kr not in id_to_lang:
-                    errors.append(f"{rel}: known_routes references unknown route '{kr}'")
+                if kr not in route_tids_all:
+                    errors.append(f"{rel}: known_routes references unknown route translation_id '{kr}'")
             for rd in fm.get("related_destinations") or []:
                 if rd not in dest_tids_all:
                     errors.append(f"{rel}: related_destinations references unknown destination '{rd}'")
@@ -301,6 +356,21 @@ def main() -> int:
                 continue
             if fm.get("status") not in ("draft", "review"):
                 errors.append(f"{rel}: draft must have status 'draft' or 'review'")
+
+    # 3b. Validate hero_image_id / card_image / hero_image references on top-level language pages
+    for lang_dir in ("en", "de", "fr"):
+        ld = ROOT / lang_dir
+        if not ld.exists():
+            continue
+        for md in sorted(ld.rglob("*.md")):
+            rel = md.relative_to(ROOT).as_posix()
+            fm, _ = parse_front_matter(md)
+            if not isinstance(fm, dict):
+                continue
+            for img_field in ("hero_image_id", "card_image", "hero_image"):
+                img_id = fm.get(img_field)
+                if img_id and img_id not in valid_images:
+                    errors.append(f"{rel}: {img_field} '{img_id}' not found in _data/images.yml")
 
     # 4. Scan repository text files for forbidden domain strings
     skip_dirs = {".git", "_site", "vendor", ".bundle", "node_modules", "__pycache__"}

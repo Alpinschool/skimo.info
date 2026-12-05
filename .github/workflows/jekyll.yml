@@ -6,6 +6,8 @@
 #     python scripts/validate_project.py --full
 #   This workflow remains the optional remote verification + production
 #   deployment mechanism. Routine content editing must not depend on it.
+#   Complementary remote SEO/link/Lighthouse gates live in
+#   .github/workflows/quality-gates.yml (PR/push only — not on hourly cron).
 #
 # GitHub Free / public repository notes:
 #   This repository is public. Standard GitHub-hosted Actions minutes for
@@ -27,11 +29,20 @@ on:
     # scheduled future-dated content (future: false) within about one hour.
     - cron: "0 * * * *"
   workflow_dispatch:
+    inputs:
+      indexnow_submit_all:
+        description: "Submit all sitemap URLs to IndexNow after deploy (requires INDEXNOW_KEY secret)"
+        type: boolean
+        required: false
+        default: false
 
 # Least privilege at workflow level; jobs grant what they need.
 permissions:
   contents: read
 
+# Isolate PR builds per ref so concurrent sibling PRs do not cancel each other's
+# pending runs (GitHub cancels previously pending jobs in the same group even when
+# cancel-in-progress is false). Push/schedule on main still share one deploy lane.
 concurrency:
   # Preserve in-flight production deploys; cancel superseded PR validation runs.
   group: pages-${{ github.event_name == 'pull_request' && format('pr-{0}', github.event.pull_request.number) || 'production' }}
@@ -49,7 +60,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-
+        with:
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
@@ -68,7 +80,13 @@ jobs:
         # Note: local `scripts/validate_project.py` does not refresh feeds; CI does.
         run: python3 scripts/fetch-federation-feeds.py
         continue-on-error: true
-
+      - name: Write commit-based asset version
+        # Pin ?v= cache-busting to the commit SHA so hourly scheduled rebuilds
+        # keep Cloudflare and browser CSS/JS caches warm.
+        run: |
+          mkdir -p _data/generated
+          SHA="${GITHUB_SHA:-$(git rev-parse HEAD)}"
+          printf 'sha: "%s"\n' "${SHA:0:12}" > _data/generated/asset_version.yml
       - name: Setup Pages
         id: pages
         # Only needed for production artifact/deploy path (not PR validation).
@@ -82,7 +100,33 @@ jobs:
         with:
           source: ./
           destination: ./_site
-
+      - name: Generate IndexNow key file
+        if: github.event_name != 'pull_request'
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/submit-indexnow.py write-key --site-dir ./_site
+      - name: Collect changed URLs for IndexNow
+        if: github.event_name == 'push'
+        run: >-
+          python3 scripts/submit-indexnow.py collect-urls
+          --site-dir ./_site
+          --before "${{ github.event.before }}"
+          --after "${{ github.sha }}"
+          --output ./indexnow-urls.json
+      - name: Collect all sitemap URLs for manual IndexNow submission
+        if: github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true
+        run: >-
+          python3 scripts/submit-indexnow.py collect-urls
+          --site-dir ./_site
+          --all
+          --output ./indexnow-urls.json
+      - name: Upload IndexNow URL list
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-urls
+          path: ./indexnow-urls.json
+          retention-days: 1
       - name: Upload artifact
         # Deploy artifacts are production-only; PRs validate build without publishing.
         if: github.event_name != 'pull_request'
@@ -102,3 +146,20 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Checkout IndexNow submitter script
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts/submit-indexnow.py
+      - name: Download IndexNow URL list
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        uses: actions/download-artifact@v4
+        with:
+          name: indexnow-urls
+          path: .
+      - name: Ping IndexNow with changed URLs
+        if: github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.indexnow_submit_all == true)
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: python3 scripts/submit-indexnow.py submit --urls-file ./indexnow-urls.json --verify-key-live

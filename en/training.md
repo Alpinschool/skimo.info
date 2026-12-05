@@ -8,6 +8,7 @@ eyebrow: Section G · Endurance, Strength & Alpine Physiology
 lede: Evidence-based training principles for ski mountaineers—aerobic base development, muscular endurance, uphill efficiency, eccentric downhill resilience, nutrition, and recovery.
 permalink: /en/training/
 description: "Ski mountaineering training and performance: aerobic endurance, strength, uphill economy, downhill skills, physiological adaptations, nutrition, and recovery."
+hero_image_id: pollux-glacier-skimo
 ---
 
 <div class="callout callout--answer">

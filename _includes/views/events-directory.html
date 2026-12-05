@@ -4,7 +4,13 @@
 
 <div class="grid grid--2" style="margin-top: 1.5rem;">
   {% for ev in items %}
+  {% assign img_id = ev.card_image | default: ev.hero_image_id %}
   <article class="card">
+    {% if img_id %}
+      <a class="card__media" href="{{ ev.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% include picture.html id=img_id sizes="(min-width: 960px) 50vw, 100vw" %}
+      </a>
+    {% endif %}
     <div class="card__body">
       <div class="card__meta">
         <span class="badge badge--orange">{{ ev.event_category | default: ev.format | default: t.section_competitions }}</span>

@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-haute-route
 title: Haute Route Chamonix–Zermatt (Klassischer Gletscherkorridor)
-description: 'Historisches Routenprofil der Haute Route Chamonix–Zermatt: Höhenlage, Schwierigkeit, Gletscherausrüstung und Sicherheitshinweise.'
+seo_title: Haute Route Chamonix–Zermatt — Skitour & Skihochtour | SKIMO
+description: 'Skitour & Skibergsteigen auf der Haute Route Chamonix–Zermatt: Höhenlage, Schwierigkeit, Gletscherausrüstung, Hütten und Sicherheit.'
 summary: Historische mehrtägige Skihochtouren-Durchquerung vom Mont-Blanc-Massiv nach Zermatt über hochalpine Hütten und vergletscherte Pässe.
 date: 2026-03-20
 last_modified_at: 2026-03-28
@@ -53,6 +54,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - alpine-mountaineering
+hero_image_id: haute-route-vignettes
 ---
 
 ## Historischer Überblick

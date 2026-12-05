@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Merge main into Local-First Validation PR (#13); Integrate SEO Quality Gates
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 27.1 (Build and Deployment Process), Part B Section 28.1 (Subsystem 1)
+- **Summary:**
+  - Merged latest `origin/main` (quality-gates CI, commit-SHA cache-busting, `validate-site-seo.py`, IndexNow/analytics, Schema `@graph`, standing editorial rules, Caucasus–Asia map expansion, and related SEO/GEO work) into `cursor/local-first-validation-66cf`.
+  - Kept both sides: local-first `scripts/validate_project.py` / `git_safety_check.py` / `docs/LOCAL-DEVELOPMENT.md` plus main's Pages IndexNow path, asset-version cache-busting, and `.github/workflows/quality-gates.yml`.
+  - Wired `validate_project.py` to write commit-SHA `asset_version.yml` before local production builds and to invoke `scripts/validate-site-seo.py` as the SEO/JSON-LD/hreflang gate instead of duplicating those checks.
+- **Reason for change:** Clear post-merge conflicts on PR #13 after sibling PRs landed on `main`, while preserving local-first and remote quality-gate intents.
+- **Related implementation paths / commits:** `scripts/validate_project.py`, `scripts/validate-site-seo.py`, `.github/workflows/{jekyll,quality-gates}.yml`, `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Commit Local-First Validation Deliverables
 
 - **Change type:** Implementation status update
@@ -57,6 +68,184 @@ Each entry must include:
   - Updated deployment docs and added `docs/LOCAL-DEVELOPMENT.md`; optimized `.github/workflows/jekyll.yml` least-privilege permissions and PR concurrency without removing deployment or the hourly federation schedule.
 - **Reason for change:** Improve reliable, cost-conscious development on the owner’s free GitHub account while preserving GitHub Pages deployment.
 - **Related implementation paths / commits:** `scripts/validate_project.py`, `scripts/git_safety_check.py`, `.github/workflows/jekyll.yml`, `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md`, `docs/EDITORIAL-WORKFLOW.md`, `README.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `.cursor/hooks/check-master-prompt-sync.py`, `SKIMO_MASTER_PROMPT.txt`
+
+## 2026-12-05 — Re-merge main (#11/#14/#15/#16/#20) into Caucasus–Asia Map PR
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 10, 19, 21) and Section 28.2 (Discrepancy 5)
+- **Summary:**
+  - Merged latest `origin/main` (DE/FR Skitouren terminology #16, commit-SHA cache-busting / lazy Leaflet / quality gates #14, open AI crawler policy #11, Schema/@graph + Impressum #15, open-license photography expansion #20) into the Caucasus/West/Central/South Asia map expansion branch.
+  - Kept both sides' intents: 54 map markers/language with country/difficulty filter hardening + geographic map ledes; Skitouren / ski de randonnée DE/FR map titles; lazy minimaps + CI quality gates; resolved Discrepancy 5 wording; honest hero coverage note (51/123 destinations, 21/39 routes with verified heroes; new profiles use topo-card fallback).
+  - Fixed non-HTTPS reference URLs on Aragats and Pamir destination pages so html-proofer passes.
+  - Re-verified: editorial 389 items / 0 errors; production build 500 HTML / 10 XML / 8 JSON; `validate-site-seo.py` 0 errors (162 lazy-minimap pages); html-proofer internal links 0 errors; search 389 (130/130/129); map markers 54/lang.
+- **Reason for change:** Clear post-merge conflicts on PR #22 after the owner-approved merge queue landed sibling PRs on `main`.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_data/translations/{de,fr}.yml`, `{de,fr}/map.md`, `_destinations/{en,de,fr}/{aragats-armenia,pamir-tajikistan}.md`, `assets/js/{map,map-lazy}.js`, `.github/workflows/quality-gates.yml`
+
+## 2026-12-05 — Merge main (#18/#19/#21) into Caucasus–Asia Map PR and Resync Combined Counts
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 11, 12, 20, 21) and Section 28.2 (Discrepancy 5)
+- **Summary:**
+  - Merged latest `origin/main` (PRs #18 contact federation-card removal, #19 beginner/equipment SEO/GEO clusters, #21 standing editorial/publishing standards) into the Caucasus/West/Central/South Asia map expansion branch.
+  - Kept both sides' destination/route/map expansion notes and both changelog intents; marked Discrepancy 5 resolved after PR #18 removed the Contact-page Federation News Feed card.
+  - Synced combined verified counts after re-validation: 14 guides/language (was 8), expanded equipment profile bodies (still 7 profiles/language), 389 content items, 498 HTML / 10 XML / 8 JSON, search index 389 entries (130 EN, 130 DE, 129 FR), and unchanged map coverage of 54 markers/language (41 destinations + 13 routes).
+- **Reason for change:** Resolve merge conflicts with newly merged `main` work while preserving map expansion and editorial-standards intents, then re-verify production build counts.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_guides/{en,de,fr}/`, `_equipment/{en,de,fr}/`, `_includes/views/contact-form.html`, `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`
+
+## 2026-12-04 — Caucasus, West, Central & South Asia Map & Destination/Route Expansion + Filter Fixes
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 20)
+- **Summary:**
+  - Expanded verified destination profiles from 17 to 41 per language (123 files across EN/DE/FR) and verified route profiles from 7 to 13 per language (39 files), growing interactive map coverage in `/{en,de,fr}/map-data.json` from 24 to 54 coordinate-verified markers per language (`caucasus-west-asia`: 6→20 destinations, 1→5 routes across 8 countries; `central-south-asia`: 1→11 destinations, 0→2 routes across 8 countries).
+  - Promoted 4 verified candidates from `_data/discovery/backlog.yml` (`cand-sabalan-iran`, `cand-aragats-armenia`, `cand-tavan-bogd-altai`, `cand-gulmarg-pir-panjal`); 6 candidates remain in backlog.
+  - Fixed country substring-matching (`Iran` matching `Iraq`) in `assets/js/map.js`, difficulty substring-matching (`intermediate` matching `intermediate-advanced`) in `assets/js/main.js`, broken Damavand DE/FR `known_routes` links, missing draft guards in `_includes/views/global-map.html`, canonical `known_routes` validation in `scripts/validate-editorial.py`, and outdated map ledes/subtitles across EN/DE/FR.
+  - Initially verified at 371 content items / 480 HTML on prior `main`; after merging PRs #18/#19/#21, re-verified at 389 content items / 498 HTML (see 2026-12-05 entry).
+- **Reason for change:** Completed regional audit, bug fixes, and verified destination/route expansion across Caucasus, West Asia, Central Asia (including Mongolian Altai), and South Asia.
+- **Related implementation paths / commits:** `_destinations/{en,de,fr}/`, `_routes/{en,de,fr}/`, `_data/discovery/backlog.yml`, `assets/js/map.js`, `assets/js/main.js`, `_includes/views/global-map.html`, `scripts/validate-editorial.py`, `{en,de,fr}/map.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-05 — Re-merge main (#11/#14/#15/#16) into Image-Coverage Branch
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 19), plus absorbed #11/#14/#15/#16 implementation notes
+- **Summary:** Merged latest `origin/main` into `cursor/image-coverage-and-rights-d3b6` after PRs #16, #14, #11, and #15 landed. Kept DE/FR Skitouren / ski de randonnée hub descriptions from terminology work while retaining verified `hero_image_id` assignments; adopted the unified Schema.org `@graph` from #15 (superseding earlier per-layout image JSON-LD patches).
+- **Reason for change:** Clear post-merge conflicts on PR #20 so the image-coverage branch can merge cleanly.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `de/*.md`, `fr/*.md`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-05 — Rebase onto main; Assign Heroes to Merged Beginner/Equipment Guides
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 19)
+- **Summary:** Merged latest `origin/main` (PRs #18, #19, #21) into `cursor/image-coverage-and-rights-d3b6`, resolved conflicts in `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, and `docs/CONTENT-AUTHORING.md` keeping both sides' intent (standing editorial/publishing standards + detailed open-license / owner-supplied image workflows). Assigned verified `hero_image_id` values to 15 of 18 newly merged beginner/equipment-cluster guides; left the 3 resort-uphill guides without images pending an owner-supplied piste-skinning photograph.
+- **Reason for change:** Resolve post-merge conflicts on PR #20 and complete the planned PR #19 image follow-up.
+- **Related implementation paths / commits:** `_guides/{en,de,fr}/` beginner & equipment cluster pages, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
+## 2026-12-04 — Standing Image-Rights Policy & Site-Wide Verified Open-License Photography Expansion
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 18.1 (Editorial Media & Standing Image-Rights Standard), Part B Section 28.1 (Subsystem 19)
+- **Summary:**
+  - Formalized the standing image-rights and quality standard in Part A Section 18.1: every published image must be either an owner-supplied copyrighted photograph (`rights_type: owner_supplied`) or a verified openly licensed photograph (`rights_type: open_license` under CC0, Public domain, CC BY, or CC BY-SA) with license URL, source URL, and visible attribution, >= ~1600 px on the long edge for heroes, and no unclear-rights, watermarked, stock-preview, or AI-generated images of real places.
+  - Curated and visually verified 40 additional openly licensed Wikimedia Commons photographs (expanding `_data/images.yml` from 23 to 63 verified entries, all responsive 1800px + 960px WebP pairs) with zero owner-supplied entries assumed.
+  - Added reusable `_includes/hero-figure.html` across all content layouts (`guide`, `equipment`, `route`, `research`, `event`, `glossary`, `page`, `article`, `destination`), lazy `.card__media` rendering across directory views, `owner_supplied`-ready credit rendering in `_includes/views/photo-credits-list.html`, structured-data `"image"` emission on route/event/page JSON-LD, and automated `_data/images.yml` rights and disk-file validation in `scripts/validate-editorial.py`.
+  - Achieved verified hero image coverage across all `_destinations` (51/51), `_routes` (21/21), `_posts` (23/23), `_equipment` (21/21), `_research` (9/9), `_events` (9/9), `_trip_reports` (3/3), and 42 editorial hubs; `_guides` at 39/42 after assigning verified heroes to 15 of 18 newly merged beginner/equipment-cluster guides (3 resort-uphill guides intentionally left without images); plus 54/120 `_glossary` pages (22 glossary concepts / 66 pages intentionally left without images pending owner-supplied photography). Documented both open-license and owner-supplied onboarding workflows in `docs/CONTENT-AUTHORING.md`.
+- **Reason for change:** Approved standing image-rights policy and comprehensive image coverage remediation across all three language editions.
+- **Related implementation paths / commits:** `_data/images.yml`, `assets/images/{destinations,routes,events,editorial,safety,research,equipment}/`, `_includes/hero-figure.html`, `_includes/views/{photo-credits-list,routes-directory,equipment-directory,guides-by-section,research-directory,events-directory,trip-reports-directory}.html`, `_includes/structured-data.html`, `_layouts/{article,destination,guide,equipment,route,research,event,glossary,page}.html`, `_sass/_components.scss`, `scripts/validate-editorial.py`, `docs/CONTENT-AUTHORING.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-05 — Re-merge main (#11/#14/#16) into Schema/Impressum Branch
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5–7)
+- **Summary:** Re-merged latest `origin/main` (open AI crawler policy #11, CI quality gates / lazy maps / commit-SHA cache-busting #14, DE/FR Skitouren terminology #16, plus prior measurement #12) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` and verified operator/founder disclosure; absorbed main's robots/llms/CI/terminology status and marked Discrepancies 5–7 resolved.
+- **Reason for change:** Owner-approved merge queue for PR #15 required resolving fresh conflicts after sibling PRs landed on `main`.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_includes/structured-data.html`, `_data/site/config.yml`
+
+## 2026-12-05 — Merge main into Schema/Impressum Branch (Keep Unified @graph + Main Content)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5 and 7)
+- **Summary:** Merged latest `origin/main` (glossary expansion, beginner/equipment clusters, standing editorial rules, Contact federation-card removal) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` (discarding main's legacy multi-script JSON-LD), folded main's `DefinedTerm` improvements (`termCode`, `alternate_names`, structured `inDefinedTermSet`) into that graph, and updated Part B to reflect verified operator disclosure plus remaining open `robots.txt` AI-crawler policy discrepancy.
+- **Reason for change:** Owner-approved merge of PR #15 required resolving conflicts with `main` while preserving both the schema/impressum work and newly merged destinations/guides/glossary coverage.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-05 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 23 (23.1 Technical SEO Standards, 23.3 GEO / AEO and AI Discoverability), Part B Section 28.1 (Subsystem 23), Part B Section 28.2 (Discrepancies 5–6)
+- **Summary:**
+  - Kept Part A Section 23.1 / 23.3 aligned with the standing SEO/GEO rule from PR #21 that AI crawlers stay allowed, while codifying the owner-approved open-access crawler policy for search engines, AI search/citation bots, user-triggered AI agents, and foundation-model/dataset crawlers.
+  - Updated origin `robots.txt` to explicitly `Allow: /` across search and AI crawlers/agents (`Googlebot`, `Bingbot`, `Applebot`, `DuckDuckBot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`, `DuckAssistBot`, `MistralAI-User`, `Meta-ExternalFetcher`, `YouBot`, `Google-Extended`, `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Applebot-Extended`, `CCBot`, `Amazonbot`, `Meta-ExternalAgent`, `cohere-ai`, `Bytespider`, `AI2Bot`) alongside `User-agent: *` and `Sitemap: https://skimo.info/sitemap.xml`.
+  - Aligned `llms.txt` with a dedicated Crawler & AI Access Policy section and `robots.txt` reference, documented Cloudflare dashboard verification requirements (Managed `robots.txt`, Block AI bots / AI Crawl Control) in `docs/DEPLOYMENT.md`, and marked Discrepancies 5–6 resolved in Part B Section 28.2 after verifying Contact pages no longer embed the federation feed and origin `robots.txt` no longer disallows AI crawlers.
+- **Reason for change:** Owner decision (Kaveh Rezaei) on the SEO/GEO AI crawler policy to apply all proposals and open access for all search and AI bots; merge latest `origin/main` (including PRs #12, #14, #16, and #21) into PR #11 and resolve conflicts without weakening either side's intent.
+- **Related implementation paths / commits:** `robots.txt`, `llms.txt`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Commit-SHA Asset Cache-Busting, Lazy-Loaded Leaflet, CI Quality Gates & Truthful Page Freshness
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 4, 10, 23, 24)
+- **Summary:**
+  - Removed the global `last_modified_at: 2026-12-04` default for `type: pages` in `_config.yml` so pages only emit `<lastmod>` / modified timestamps when explicitly declared, and replaced per-build Unix timestamp `?v={{ site.time | date: '%s' }}` cache-busting in `_layouts/default.html` with a 12-character commit-SHA asset version (`_data/generated/asset_version.yml` populated from `GITHUB_SHA` in CI, falling back to `site.github.build_revision`) so hourly scheduled builds preserve CSS/JS caches.
+  - Implemented `IntersectionObserver`-based lazy loading of Leaflet (`assets/js/map-lazy.js`, `window.SkimoMap.initMinimap` in `assets/js/map.js`, `needs_map_js: lazy` for all 72 destination/route pages, fixed-height localized `.minimap-placeholder` to avoid CLS) while keeping full interactive map hubs (`/{en,de,fr}/map/`) eagerly loaded.
+  - Added a separate CI quality-gates workflow (`.github/workflows/quality-gates.yml`) running `scripts/validate-editorial.py`, `scripts/validate-site-seo.py` (784 JSON-LD blocks after glossary expansion merge, strict HTML + XML sitemap `hreflang` reciprocity, canonicals, non-timestamp `?v=`, lazy-map markup), `html-proofer` (blocking for internal links/anchors, non-blocking for external links), and Lighthouse CI (`lighthouserc.json` performance/a11y/SEO/CLS/asset-size budgets).
+  - Repaired 5 mismatched blog post `category` slugs and scoped `_layouts/article.html` tag links to `posts` so `html-proofer` passes across 1,239 internal links/anchors with 0 errors (verified after merging latest `main`).
+  - Documented recommended Cloudflare Cache Rules for versioned assets, fonts/images, and HTML/XML/JSON plus the CI quality-gates workflow in `docs/DEPLOYMENT.md`.
+- **Reason for change:** Implement `freshness-signals`, `ci-quality-gates`, and `cwv-map-lazy` from the SEO/GEO roadmap while keeping hourly scheduled deployments reliable and cache-friendly.
+- **Related implementation paths / commits:** `_config.yml`, `.gitignore`, `_layouts/{default,destination,route,article}.html`, `assets/js/{map-lazy,map}.js`, `_sass/_components.scss`, `_data/translations/{en,de,fr}.yml`, `_posts/{en,de,fr}/`, `.github/workflows/{jekyll,quality-gates}.yml`, `scripts/validate-site-seo.py`, `lighthouserc.json`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Owner-Approved DE/FR Localized Terminology Policy & SEO Alignment
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 6.4 (Localized Terminology and Discipline Accuracy Policy), Part B Section 28.1 (Subsystems 3 and 23)
+- **Summary:**
+  - Codified the owner-approved DE/FR localized terminology policy in Part A Section 6.4: use `Skitour` / `Skitouren` / `Skitourengehen` (DE) and `ski de randonnée` / `ski de rando` (FR, plus `raid à ski` and `DVA/ARVA` where natural) as primary phrases in titles and meta descriptions of broad hubs and touring/beginner/safety/equipment/destination/ski-route pages, while retaining `Skibergsteigen` (DE) and `ski-alpinisme` (FR) as secondary mentions — and keeping them primary on competition, glacier/rope/mixed, Wider Alpine World, and explicit "What is SkiMo?" / discipline-distinction pages.
+  - Applied localized titles (`title` / `seo_title`) and `<= 160`-char meta descriptions across DE/FR hub pages, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, key DE/FR blog posts, equipment guides, technique/training/travel/ethics guides, all 17 DE and 17 FR destination profiles, and all 6 DE and 6 FR ski route profiles (leaving alpine mixed routes, competition content, EN pages, URLs/permalinks, canonicals, and hreflang links intact).
+- **Reason for change:** Owner-approved terminology decision based on DE/FR/EN search-demand keyword research to align search-facing terminology with real DACH and Francophone queries while preserving accurate discipline boundaries.
+- **Related implementation paths / commits:** `de/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,jenseits-der-bekannten-gipfel,about,contact,search}.md`, `de/blog/index.md`, `fr/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,au-dela-des-sommets-celebres,about,contact,search}.md`, `fr/blog/index.md`, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, `_posts/{de,fr}/*`, `_equipment/{de,fr}/*`, `_guides/{de,fr}/*`, `_destinations/{de,fr}/*`, `_routes/{de,fr}/*`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Measurement Setup: IndexNow Workflow, Cookieless Analytics, Sitemap Index `<lastmod>`, Verification Guard & Privacy Disclosures
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 24.3 (Privacy), Part B Section 28.1 (Subsystems 23 and 24)
+- **Summary:**
+  - Clarified Part A Section 24.3 so strictly cookieless, non-profiling aggregate web analytics (Cloudflare Web Analytics, Plausible, Umami) may operate without a consent banner when transparently disclosed in the privacy policy, while preserving explicit consent requirements for newsletter double opt-in and any cookie-based or personal-data analytics, and pairing measurement with Google Search Console, Bing Webmaster Tools, and IndexNow.
+  - Added `_includes/analytics.html` (included via `_layouts/default.html`) supporting production-only, cookieless `cloudflare`, `plausible`, and `umami` integrations when configured in `_data/site/config.yml`, emitting zero script tags by default so live Cloudflare Proxy auto-injected `beacon.min.js` is not double-counted.
+  - Hardened `_includes/seo.html` search-engine verification meta tags (`google-site-verification`, `msvalidate.01`) with whitespace stripping and strict empty checks.
+  - Updated `sitemap.xml` to compute true per-child-sitemap max `<lastmod>` dates and added `status != "draft"` guards across all 6 child sitemaps (`sitemap-*.xml`).
+  - Implemented IndexNow support via `scripts/submit-indexnow.py` and `.github/workflows/jekyll.yml`: writes `_site/<INDEXNOW_KEY>.txt` at build time from the `INDEXNOW_KEY` GitHub Actions secret (never committed or logged) and submits changed/removed indexable URLs after `push` deploys (skipping hourly scheduled rebuilds, with optional manual `workflow_dispatch` full-sitemap submission).
+  - Updated `{en,de,fr}/privacy.md` to transparently disclose Cloudflare CDN/proxy hosting and active cookieless Cloudflare Web Analytics, and updated `docs/DEPLOYMENT.md` Section 3.
+- **Reason for change:** Implement repository-side SEO/GEO measurement infrastructure (GSC/Bing verification readiness, IndexNow automation, sitemap index accuracy, cookieless analytics, and GDPR privacy disclosures).
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_includes/seo.html`, `_includes/analytics.html`, `_layouts/default.html`, `sitemap.xml`, `sitemap-{pages,articles,guides,destinations,routes,reference}.xml`, `scripts/submit-indexnow.py`, `.github/workflows/jekyll.yml`, `{en,de,fr}/privacy.md`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+
+## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 6 (6.4–6.5), 7, 9, 12, 18 (18.1), 19 (19.2), 21, 22, 23 (23.1, 23.3), 24 (24.3), 26, 27; Part B Sections 28.1 (Subsystems 3, 6, 10, 13, 19, 21, 22, 23, 25) and 28.2 (Discrepancies 5–7)
+- **Summary:**
+  - Codified all standing owner decisions stated on 2026-12-04 into Part A:
+    - DE/FR primary terminology (`Skitour`/`Skitouren` and `ski de randonnée` primary in titles/descriptions; `Skibergsteigen` and `ski-alpinisme` secondary for mountaineering-discipline pages).
+    - Companion Persian (`fa`) translation on `https://www.kavehrs.com/notes/` for every published `skimo.info` article (with self-referencing canonical, reciprocal `hreflang` `fa` <-> `en`/`de`/`fr`, visible translation statement, and source attribution) gated by a mandatory six-pass review by six different agents (natural fluency, terminology consistency, source accuracy, Iranian reader comprehension, orthography/typography/RTL, and tone/final proofread).
+    - Strict image rights and quality standard: owner's own photographs (copyright documented) or verifiable open licenses only (CC0, Public Domain, CC BY, CC BY-SA) with verified license, author, and attribution, in high quality; zero images of unclear rights.
+    - Explicit operator identity (`Kaveh Rezaei Shiraz`, `https://www.kavehrs.com`), strict ban on inventing legal data, credentials, or expert reviewers, and mandatory `pending external review` flag (`expert_review_status: pending_external_review`) on safety content without a credentialed human reviewer.
+    - Exclusion of the International Alpine Federations news feed from Contact pages (`/{en,de,fr}/contact/`); feed belongs exclusively on `/feed/`.
+    - Interactive global map coverage explicitly spanning Caucasus, West Asia, Central Asia, and South Asia (alongside all other global macro-regions) using only real places, reputable sources, and verified coordinates.
+    - Standing SEO/GEO operating rules: AI crawlers stay allowed, measurement uses cookieless GDPR-compliant analytics plus Google Search Console, Bing Webmaster Tools, and IndexNow, and CI quality gates must pass before merge/release.
+  - Added always-applied Cursor project rule `.cursor/rules/skimo-editorial-and-publishing-standards.mdc` and expanded `docs/CONTENT-AUTHORING.md` with all standing publishing standards.
+  - Synchronized Part B Section 28.1 and surfaced open `main`-branch discrepancies (Discrepancies 5–7 in Section 28.2: Contact page federation card, `robots.txt` AI crawler disallows, and pending DE/FR terminology + operator disclosure alignment on `main`) without marking unmerged work as implemented.
+- **Reason for change:** Permanently record owner-approved standing publishing, governance, media, map, and SEO/GEO decisions across repository rules, authoritative master specification, and authoring documentation.
+- **Related implementation paths / commits:** `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
+
+## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 18, 20, 23)
+- **Summary:** Expanded `_glossary/{en,de,fr}/` from 12 to 40 terms per language (+84 files covering EAWS avalanche problems, avalanche/glacier rescue, equipment/bindings/skins, SAC/Toponeige scales, and multi-day/winter-room concepts), upgraded `DefinedTerm` JSON-LD with `alternateName`, `termCode`, and structured `inDefinedTermSet` plus `DefinedTermSet` on glossary hub pages, added pure-Liquid build-time glossary autolinking (`_includes/glossary-autolink.html`) across content layouts, extended glossary layout/translations with `expert_review_status: pending_external_review` badges/callouts for 19 safety and rating-scale terms, and updated verified search index counts (281 entries: 94 EN, 94 DE, 93 FR).
+- **Reason for change:** Completed planned `glossary-expansion` milestone under the SKIMO SEO/GEO roadmap while flagging avalanche, glacier-rescue, and difficulty-scale entries for independent external specialist review.
+- **Related implementation paths / commits:** `_glossary/{en,de,fr}/`, `_includes/glossary-autolink.html`, `_includes/structured-data.html`, `_includes/views/glossary-directory.html`, `_layouts/{glossary,article,guide,equipment,research,destination,route}.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_pages.scss`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Verified Operator Identity, Founder Person Schema & Social Links from kavehrs.com
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Populated `_data/site/config.yml` strictly with facts published on `https://www.kavehrs.com/` and `https://www.kavehrs.com/contact/`: `operator.legal_name` and `operator.responsible_person` (`Kaveh Rezaei Shiraz`), `operator.founder_id` (`kaveh-rezaei-shiraz`), `operator.website` (`https://www.kavehrs.com/`), `operator.email` (`me@kavehrs.com`), `operator.city` (`Tehran`), `operator.country` (`Iran`), and verified `social.*` / `social.same_as` URLs (GitHub, Instagram, LinkedIn, `kavehrs.com`, ORCID, X/Twitter, Facebook).
+  - Left unpublished legal/contact fields (`street_address`, `postal_code`, `phone`, `legal_form`, `registration_number`, `vat_id`) and missing social accounts (`youtube`, `mastodon`) empty.
+  - Added verified founder `type: person` entry `kaveh-rezaei-shiraz` in `_data/authors/authors.yml` (with `alternate_name`, `url`, `same_as`, and factual bio only — zero fabricated alpine/safety credentials and not assigned as a safety reviewer), linked it as `Organization.founder` and `WebSite.copyrightHolder` in `_includes/structured-data.html`, and updated `_includes/views/legal-notice.html` to reflect partial-address disclosure cleanly.
+- **Reason for change:** Owner confirmed operator identity (`Kaveh Rezaei Shiraz` / `https://www.kavehrs.com`) and authorized extracting only publicly published facts from `kavehrs.com`.
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/schema/contributor.json`, `_includes/structured-data.html`, `_includes/author-card.html`, `_includes/views/legal-notice.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Global Schema.org @graph, Verified Entity Linking & DE/FR Legal Notice Pages
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 22 (Editorial Trust and Governance), Part A Section 23.2 (Schema.org JSON-LD), Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Upgraded `_includes/structured-data.html` (with modular `_includes/schema/{contributor,citations,about}.json`) to emit a unified `@graph` with stable `@id` references across content pages: `Organization` (conditional `sameAs`/`legalName`/`address` rendered only when configured, plus live-verified Wikidata `knowsAbout`), `WebSite`, `ImageObject` (open-license photographer credit, license, and source URLs from `_data/images.yml`), `BreadcrumbList`, and `WebPage`/`CollectionPage`/`AboutPage`/`ContactPage`/`SearchResultsPage` with `reviewedBy`/`lastReviewed` from front matter and `workTranslation`/`translationOfWork` across EN/DE/FR.
+  - Implemented `SportsEvent` strictly for confirmed dated events (`milano-cortina-2026` EN/DE/FR), `TechArticle` for research and equipment references, `ItemList` across directory pages, `DefinedTermSet` and `DefinedTerm` (with deduplicated cross-language `alternateName` and verified Wikidata `sameAs`), `Place` routes linked to parent `TouristDestination` `@id` with `PropertyValue` specs, `Dataset` on `{en,de,fr}/map/` referencing `/{lang}/map-data.json`, and `citation`/`about` linked to live-verified Wikidata entities in `_data/entities/wikidata.yml`.
+  - Added `type: organization` / `type: person` support in `_data/authors/authors.yml` and `_includes/author-card.html` (emitting `Person` only for real verified individuals; zero fabricated persons).
+  - Expanded `_data/site/config.yml` with empty `social.linkedin`, `social.same_as`, and `operator.*` disclosure fields, conditional footer profile links, and dedicated `/de/impressum/` and `/fr/mentions-legales/` pages driven by `_includes/views/legal-notice.html` with zero fabricated legal data.
+- **Reason for change:** Complete the `schema-global-graph`, `schema-types`, and `entity-sameas` deliverables of the 12-month SEO/GEO plan while preserving strict editorial truthfulness.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `_includes/schema/{contributor,citations,about}.json`, `_data/entities/wikidata.yml`, `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/author-card.html`, `_includes/footer.html`, `_includes/views/legal-notice.html`, `de/impressum.md`, `fr/mentions-legales.md`, `_data/navigation/{de,fr}.yml`, `{de,fr}/about.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 

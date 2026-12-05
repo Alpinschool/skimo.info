@@ -1,0 +1,35 @@
+{
+  "ci": {
+    "collect": {
+      "staticDistDir": "./_site",
+      "url": [
+        "http://localhost/",
+        "http://localhost/en/",
+        "http://localhost/en/destinations/chamonix-mont-blanc/",
+        "http://localhost/en/routes/chamonix-zermatt-haute-route/",
+        "http://localhost/en/guides/glacier-travel-crevasse-fundamentals/"
+      ],
+      "numberOfRuns": 2,
+      "settings": {
+        "chromeFlags": "--no-sandbox --disable-dev-shm-usage --headless=new"
+      }
+    },
+    "assert": {
+      "assertions": {
+        "categories:performance": ["error", { "minScore": 0.85, "aggregationMethod": "median-run" }],
+        "categories:accessibility": ["error", { "minScore": 0.90, "aggregationMethod": "median-run" }],
+        "categories:best-practices": ["error", { "minScore": 0.90, "aggregationMethod": "median-run" }],
+        "categories:seo": ["error", { "minScore": 0.90, "aggregationMethod": "median-run" }],
+        "cumulative-layout-shift": ["error", { "maxNumericValue": 0.1, "aggregationMethod": "median-run" }],
+        "largest-contentful-paint": ["warn", { "maxNumericValue": 2500, "aggregationMethod": "median-run" }],
+        "total-blocking-time": ["warn", { "maxNumericValue": 200, "aggregationMethod": "median-run" }],
+        "resource-summary:script:size": ["error", { "maxNumericValue": 51200, "aggregationMethod": "median-run" }],
+        "resource-summary:stylesheet:size": ["error", { "maxNumericValue": 51200, "aggregationMethod": "median-run" }],
+        "resource-summary:third-party:count": ["error", { "maxNumericValue": 0, "aggregationMethod": "median-run" }]
+      }
+    },
+    "upload": {
+      "target": "temporary-public-storage"
+    }
+  }
+}

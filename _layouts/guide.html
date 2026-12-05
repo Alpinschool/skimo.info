@@ -28,6 +28,8 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
+      {% include hero-figure.html %}
+
       {% if page.direct_answer %}
       <div class="callout callout--answer">
         <p class="callout__title">{{ t.key_takeaway }}</p>
@@ -42,7 +44,7 @@ layout: default
       </div>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% if page.references and page.references.size > 0 %}
       <section class="references-box" aria-labelledby="guide-references">

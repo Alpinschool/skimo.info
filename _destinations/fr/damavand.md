@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-damavand
 title: Mont Damavand
-description: 'Fiche destination ski-alpinisme mont Damavand (Elbourz, Iran) : fourchette d''altitude, saison printanière, accès et enjeux de haute altitude.'
+seo_title: Ski de randonnée Mont Damavand (Elbourz, Iran) | SKIMO
+description: "Ski de randonnée & ski-alpinisme au mont Damavand (Elbourz, Iran) : haute altitude, saison printanière, accès, acclimatation et vigilance."
 summary: Plus haut volcan d'Asie et point culminant du Moyen-Orient — vastes pentes de printemps marquées par la haute altitude, les vents violents et les fumerolles soufrées.
 date: 2026-03-20
 last_modified_at: '2026-12-04'
@@ -56,7 +57,7 @@ weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain 
 verification_status: verified
 last_verified: '2026-12-04'
 known_routes:
-- route-fr-damavand-face-sud-reference
+- route-damavand-south
 related_destinations:
 - dest-alam-kuh
 - dest-svaneti-caucasus

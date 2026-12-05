@@ -30,7 +30,8 @@
       {% if url_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ url_en }}" />{% endif %}
       {% if url_de %}<xhtml:link rel="alternate" hreflang="de" href="{{ url_de }}" />{% endif %}
       {% if url_fr %}<xhtml:link rel="alternate" hreflang="fr" href="{{ url_fr }}" />{% endif %}
-      {% if url_en %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_en }}" />{% else %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />{% endif %}
+      {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
+      {% if url_en %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_en }}" />{% elsif url_de %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_de }}" />{% elsif url_fr %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_fr }}" />{% else %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />{% endif %}
     {% else %}
     <xhtml:link rel="alternate" hreflang="{{ item.lang | default: 'en' }}" href="{{ loc }}" />
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />

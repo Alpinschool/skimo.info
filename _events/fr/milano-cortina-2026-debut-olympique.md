@@ -23,6 +23,7 @@ related_ids:
 - article-fr-disciplines-ski-alpinisme-competition
 - event-fr-pierra-menta
 - event-fr-patrouille-des-glaciers
+hero_image_id: ortler-group-winter
 ---
 
 ## Portée historique

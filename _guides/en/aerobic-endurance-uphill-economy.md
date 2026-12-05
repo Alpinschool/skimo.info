@@ -22,6 +22,7 @@ related_ids:
 disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
+hero_image_id: skimo-world-cup-race
 ---
 
 ## Polarized Endurance Structure

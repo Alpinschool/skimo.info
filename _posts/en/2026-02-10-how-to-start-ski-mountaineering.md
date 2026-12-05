@@ -25,6 +25,7 @@ references:
 - title: Alpine Club Introductory Ski Touring Curricula (DAV / SAC / CAF)
   url: https://www.theuiaa.org/
   note: Standardized European progression models for winter backcountry entry.
+hero_image_id: lahngangkogel-skitour
 ---
 
 Breaking into ski mountaineering is far smoother—and safer—when approached as a multi-season skill progression rather than an equipment shopping list.

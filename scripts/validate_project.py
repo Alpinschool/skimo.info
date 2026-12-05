@@ -61,6 +61,7 @@ REQUIRED_FILES = (
     "sitemap.xml",
     "search.json",
     "scripts/validate-editorial.py",
+    "scripts/validate-site-seo.py",
 )
 
 REQUIRED_DIRS = (
@@ -380,6 +381,29 @@ def resolve_site_dir(preferred: Optional[Path] = None) -> Path:
     return ROOT / SITE_DIR_NAME
 
 
+def write_local_asset_version() -> Optional[str]:
+    """Write gitignored commit-SHA asset version used by layouts and SEO gates.
+
+    Mirrors CI (`.github/workflows/jekyll.yml` / `quality-gates.yml`) so local
+    production builds emit the same `?v=<12-char-sha>` cache-busting pattern.
+    Returns the SHA prefix written, or None when git is unavailable.
+    """
+    git = which("git")
+    if not git:
+        return None
+    proc = run_cmd([git, "rev-parse", "HEAD"], cwd=ROOT, timeout=30)
+    if proc.returncode != 0:
+        return None
+    sha = (proc.stdout or "").strip()
+    if not sha:
+        return None
+    short = sha[:12]
+    out_dir = ROOT / "_data" / "generated"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "asset_version.yml").write_text(f'sha: "{short}"\n', encoding="utf-8")
+    return short
+
+
 def check_jekyll_build(report: Report, env_info: dict[str, Any], site_dir: Path) -> bool:
     print_stage(
         "C. Jekyll production build",
@@ -429,6 +453,12 @@ def check_jekyll_build(report: Report, env_info: dict[str, Any], site_dir: Path)
         )
         print_result(report.results[-1])
         return False
+
+    asset_sha = write_local_asset_version()
+    if asset_sha:
+        print(f"  Wrote _data/generated/asset_version.yml (sha: {asset_sha})")
+    else:
+        print("  WARN: could not write commit-SHA asset_version.yml; layouts fall back to 'dev'")
 
     site_dir.mkdir(parents=True, exist_ok=True)
     proc = run_cmd(
@@ -937,7 +967,8 @@ def check_internal_links(
 def check_seo_i18n(report: Report, site_dir: Path, pages: dict[Path, PageParser]) -> None:
     print_stage(
         "F. SEO and internationalization validation",
-        "Canonicals, hreflang, sitemaps, robots.txt, Open Graph, JSON-LD, language metadata.",
+        "Reuses scripts/validate-site-seo.py (JSON-LD, hreflang reciprocity, "
+        "sitemaps, commit-SHA cache-busting, lazy maps) plus robots/feed sanity.",
     )
     if not pages:
         report.add(
@@ -953,9 +984,9 @@ def check_seo_i18n(report: Report, site_dir: Path, pages: dict[Path, PageParser]
 
     errors: list[str] = []
     warnings: list[str] = []
+    messages: list[str] = []
 
-    # Source + build robots / sitemaps
-    robots_built = site_dir / "robots.txt"
+    # Lightweight source robots / feed sanity (not duplicated in validate-site-seo.py).
     robots_src = ROOT / "robots.txt"
     if not robots_src.is_file():
         errors.append("robots.txt missing from repository")
@@ -966,57 +997,52 @@ def check_seo_i18n(report: Report, site_dir: Path, pages: dict[Path, PageParser]
         if PRODUCTION_URL not in robots_text and "skimo.info" not in robots_text:
             warnings.append("robots.txt does not mention skimo.info")
 
-    sitemap = site_dir / "sitemap.xml"
-    if not sitemap.is_file():
-        # Jekyll may copy root sitemap*.xml
-        if not (ROOT / "sitemap.xml").is_file():
-            errors.append("sitemap.xml missing")
-        else:
-            warnings.append("sitemap.xml present in source but not found in build output path checked")
-    else:
-        sm = sitemap.read_text(encoding="utf-8", errors="replace")
-        if "<sitemapindex" not in sm and "<urlset" not in sm:
-            errors.append("sitemap.xml does not look like a valid sitemap document")
-
     for lang in VALID_LANGS:
         feed = site_dir / lang / "blog" / "feed.xml"
         if not feed.is_file():
-            # alternate path
             alt = list((site_dir / lang).rglob("feed.xml")) if (site_dir / lang).is_dir() else []
             if not alt:
                 warnings.append(f"No Atom/RSS feed found under /{lang}/")
 
-    hreflang_pages = 0
     for html_path, parsed in pages.items():
         rel = html_path.relative_to(site_dir).as_posix()
         if is_redirect_stub(parsed):
             continue
-        if parsed.hreflangs:
-            hreflang_pages += 1
-            for hl, href in parsed.hreflangs:
-                kind, mapped = resolve_relative(html_path, site_dir, href)
-                if kind == "internal-missing":
-                    errors.append(f"{rel}: hreflang '{hl}' points to missing URL {href}")
-                elif kind == "external" and "skimo.info" not in href:
-                    warnings.append(f"{rel}: hreflang '{hl}' points off-site {href}")
         if parsed.og and not parsed.og.get("og:title"):
             warnings.append(f"{rel}: missing og:title")
-        for block in parsed.json_ld:
-            if not block:
-                continue
-            try:
-                json.loads(block)
-            except json.JSONDecodeError as exc:
-                errors.append(f"{rel}: invalid JSON-LD: {exc}")
-
-        # Language folder vs html lang (best-effort)
         parts = rel.split("/")
         if parts and parts[0] in VALID_LANGS and parsed.lang:
             if parsed.lang.lower() != parts[0] and not parsed.lang.lower().startswith(parts[0]):
-                warnings.append(f"{rel}: html lang '{parsed.lang}' differs from path language '{parts[0]}'")
+                warnings.append(
+                    f"{rel}: html lang '{parsed.lang}' differs from path language '{parts[0]}'"
+                )
 
-    # Do not assume translations exist — only validate declared hreflang targets.
-    detail = f"hreflang present on {hreflang_pages} pages; JSON-LD and canonical checks applied"
+    detail = "SEO / i18n checks"
+    seo_script = ROOT / "scripts" / "validate-site-seo.py"
+    if not seo_script.is_file():
+        errors.append("scripts/validate-site-seo.py is missing")
+        detail = "scripts/validate-site-seo.py is missing"
+    else:
+        proc = run_cmd(
+            [sys.executable, str(seo_script), "--site-dir", str(site_dir)],
+            cwd=ROOT,
+            timeout=300,
+        )
+        combined = ((proc.stdout or "") + (proc.stderr or "")).strip()
+        lines = [ln for ln in combined.splitlines() if ln.strip()]
+        messages.extend(lines[:12])
+        if proc.returncode != 0:
+            seo_errors = [ln for ln in lines if "ERROR" in ln or ln.startswith("  ")]
+            errors.extend(seo_errors[:40] or lines[-20:])
+            detail = f"validate-site-seo.py exited with code {proc.returncode}"
+        else:
+            detail = lines[-1] if lines else "validate-site-seo.py passed"
+
+    if errors and "validate-site-seo.py" not in detail:
+        detail = f"{len(errors)} SEO/i18n issue(s); robots/feed sanity + site SEO gate"
+    elif warnings and not errors:
+        detail = f"{detail}; {len(warnings)} warning(s)"
+
     status = "failed" if errors else ("warned" if warnings else "passed")
     report.add(
         CheckResult(
@@ -1024,7 +1050,7 @@ def check_seo_i18n(report: Report, site_dir: Path, pages: dict[Path, PageParser]
             status=status,
             essential=True,
             detail=detail,
-            messages=errors[:30] + [f"WARN: {w}" for w in warnings[:20]],
+            messages=messages[:12] + errors[:30] + [f"WARN: {w}" for w in warnings[:20]],
         )
     )
     print_result(report.results[-1])
@@ -1265,8 +1291,19 @@ def check_source_tree_unmodified(
         "Safety: source tree integrity",
         "Confirm validation did not modify tracked source files.",
     )
-    allowed_prefixes = ("_site/", "vendor/", ".jekyll-cache/", ".sass-cache/", ".bundle/")
-    allowed_exact = {".jekyll-metadata"}
+    allowed_prefixes = (
+        "_site/",
+        "vendor/",
+        ".jekyll-cache/",
+        ".sass-cache/",
+        ".bundle/",
+        ".lighthouseci/",
+    )
+    allowed_exact = {
+        ".jekyll-metadata",
+        # Gitignored commit-SHA cache-busting file written before local builds.
+        "_data/generated/asset_version.yml",
+    }
     after = snapshot_repo_files()
     changed: list[str] = []
     for path, meta in after.items():

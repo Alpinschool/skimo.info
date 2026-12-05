@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-alam-kuh
 title: Alam-Kuh & Massif du Takht-e Soleiman
-description: 'Fiche destination ski-alpinisme Alam-Kuh et massif du Takht-e Soleiman (Elbourz, Iran) : relief glaciaire, accès et sécurité.'
+seo_title: Ski de randonnée Alam-Kuh & Takht-e Soleiman (Iran) | SKIMO
+description: 'Ski de randonnée & ski-alpinisme à Alam-Kuh et Takht-e Soleiman (Elbourz, Iran) : relief glaciaire, accès, saison et sécurité.'
 summary: Massif alpin glaciaire majeur d'Iran doté d'une impressionnante face nord granitique, de glaciers résiduels et d'approches engagées au printemps.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

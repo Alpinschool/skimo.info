@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-damavand
 title: Damavand
-description: 'Strukturiertes Gebietsprofil Damavand (Elburs, Iran): Höhenangaben, Frühjahrssaison, Zugang und spezifische Risiken im Höhenskibergsteigen.'
+seo_title: Skitouren Damavand (Elburs, Iran) | SKIMO
+description: 'Skitouren & Höhenskibergsteigen am Damavand (Elburs, Iran): Höhenlage, Frühjahrssaison, Zugang, Höhenakklimatisation und Risiken.'
 summary: Höchster Vulkan Asiens und höchster Gipfel des Nahen Ostens — weitläufige Frühjahrshänge mit ausgeprägten Höhen-, Wind- und Schwefelgas-Anforderungen.
 date: 2026-03-20
 last_modified_at: '2026-12-04'
@@ -56,7 +57,7 @@ weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain 
 verification_status: verified
 last_verified: '2026-12-04'
 known_routes:
-- route-de-damavand-suedflanke-referenz
+- route-damavand-south
 related_destinations:
 - dest-alam-kuh
 - dest-svaneti-caucasus

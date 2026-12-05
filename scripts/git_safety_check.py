@@ -45,6 +45,8 @@ GENERATED_HINTS = (
     ".bundle/",
     "__pycache__/",
     "node_modules/",
+    ".lighthouseci/",
+    "_data/generated/asset_version.yml",
 )
 
 DEPLOY_SENSITIVE = (

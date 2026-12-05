@@ -9,3 +9,5 @@ _site
 
 __pycache__/
 *.py[cod]
+_data/generated/asset_version.yml
+.lighthouseci/

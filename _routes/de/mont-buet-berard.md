@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-mont-buet
 title: Mont Buet über das Vallon de Bérard
-description: 'Historisches Skitourenprofil Mont Buet (3.096 m) über das Vallon de Bérard: Höhenmeter, Bahnanreise, Saison und Lawinenhinweise.'
+seo_title: Skitour Mont Buet über das Vallon de Bérard | SKIMO
+description: 'Skitour & Skibergsteigen am Mont Buet (3.096 m) über das Vallon de Bérard: Höhenmeter, Bahnanreise, Saison und Lawinenhinweise.'
 summary: Per Bahn erreichbarer, unvergletscherter Dreitausender gegenüber dem Mont-Blanc-Massiv.
 date: 2026-03-20
 last_modified_at: 2026-03-28
@@ -51,6 +52,7 @@ disciplines:
 - ski-mountaineering
 - ski-touring
 - snowfield-travel
+hero_image_id: mont-buet-winter
 ---
 
 ## Routencharakter

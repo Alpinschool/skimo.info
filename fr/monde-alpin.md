@@ -12,6 +12,7 @@ lede: >-
   où les disciplines se croisent en haute montagne.
 permalink: /fr/monde-alpin/
 description: "Liens entre ski-alpinisme, alpinisme, glacier, escalade mixte, cascade de glace, limites d'interchangeabilité du matériel et sécurité partagée en montagne."
+hero_image_id: cosmiques-arete
 ---
 
 {% include views/alpine-world.html %}

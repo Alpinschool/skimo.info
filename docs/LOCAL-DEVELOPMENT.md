@@ -66,14 +66,16 @@ Stages:
 
 1. Environment checks  
 2. Editorial validation (`scripts/validate-editorial.py`)  
-3. Jekyll production build  
+3. Jekyll production build (writes gitignored `_data/generated/asset_version.yml` from `git rev-parse HEAD` first)  
 4. HTML validation  
 5. Internal link validation  
-6. SEO / i18n validation  
+6. SEO / i18n validation via `scripts/validate-site-seo.py` (JSON-LD, hreflang reciprocity, sitemaps, cache-busting, lazy maps)  
 7. Asset validation  
 8. JavaScript / SCSS checks  
 9. Accessibility heuristics (standard subset)  
-10. Source-tree integrity (validator must not dirty sources)
+10. Source-tree integrity (validator must not dirty sources; asset_version.yml allowed)
+
+Remote counterpart: `.github/workflows/quality-gates.yml` also runs html-proofer and Lighthouse CI (not required for the local standard suite).
 
 Exit code `0` = essential checks passed. Exit code nonzero = fix essential failures/blocks before relying on CI.
 

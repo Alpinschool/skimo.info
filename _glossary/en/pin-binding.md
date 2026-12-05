@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: pin-binding-closeup
 ---
 
 Learn more about binding categories and release settings in our [Pin Bindings equipment profile]({{ '/en/equipment/pin-bindings/' | relative_url }}).

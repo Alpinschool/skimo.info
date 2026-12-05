@@ -14,6 +14,7 @@ layout: default
 </header>
 
 <div class="wrap section">
+  {% include hero-figure.html class="editorial-figure--hub" sizes="(min-width: 1120px) 1080px, 100vw" %}
   {% if page.show_safety_notice %}
   <div class="callout callout--safety">
     <p class="callout__title">{{ t.safety_disclaimer_title }}</p>

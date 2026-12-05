@@ -1,19 +1,21 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign asset_ver = site.data.generated.asset_version.sha | default: site.github.build_revision | default: site.asset_version | default: "dev" | slice: 0, 12 %}
 <!doctype html>
 <html lang="{{ current_lang }}" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b2535">
-  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}?v={{ site.time | date: '%s' }}" type="image/svg+xml">
+  <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}?v={{ asset_ver }}" type="image/svg+xml">
   <link rel="preload" href="{{ '/assets/fonts/newsreader-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/assets/fonts/source-sans-3-latin.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-  {% if page.needs_map_js %}
-  <link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ asset_ver }}">
+  {% if page.needs_map_js == true %}
+  <link rel="stylesheet" href="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}?v={{ asset_ver }}">
   {% endif %}
   {% include seo.html %}
+  {% include analytics.html %}
   {% include structured-data.html %}
 </head>
 <body>
@@ -28,13 +30,15 @@
   </main>
   {% include footer.html %}
   {% include lightbox.html %}
-  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  <script src="{{ '/assets/js/main.js' | relative_url }}?v={{ asset_ver }}" defer></script>
   {% if page.needs_search_js %}
-    <script src="{{ '/assets/js/search.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+    <script src="{{ '/assets/js/search.js' | relative_url }}?v={{ asset_ver }}" defer></script>
   {% endif %}
-  {% if page.needs_map_js %}
-    <script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
-    <script src="{{ '/assets/js/map.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+  {% if page.needs_map_js == true %}
+    <script src="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}?v={{ asset_ver }}" defer></script>
+    <script src="{{ '/assets/js/map.js' | relative_url }}?v={{ asset_ver }}" defer></script>
+  {% elsif page.needs_map_js == "lazy" %}
+    <script src="{{ '/assets/js/map-lazy.js' | relative_url }}?v={{ asset_ver }}" data-leaflet-css="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}?v={{ asset_ver }}" data-leaflet-js="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}?v={{ asset_ver }}" data-map-js="{{ '/assets/js/map.js' | relative_url }}?v={{ asset_ver }}" defer></script>
   {% endif %}
 </body>
 </html>

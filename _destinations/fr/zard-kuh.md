@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-zard-kuh
 title: Massif du Zard-Kuh
-description: 'Fiche destination ski-alpinisme Zard-Kuh dans le Zagros iranien : enneigement, saison printanière et autonomie logistique.'
+seo_title: Ski de randonnée Zard-Kuh (Zagros, Iran) | SKIMO
+description: 'Ski de randonnée & ski-alpinisme au Zard-Kuh (Zagros, Iran) : fort enneigement, saison printanière, accès et autonomie logistique.'
 summary: Chaînon très enneigé du Zagros central offrant de larges vallées printanières et des crêtes calcaires au-dessus de 4 000 m.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

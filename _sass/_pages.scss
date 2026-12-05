@@ -489,6 +489,16 @@
   font-size: 0.78rem;
 }
 
+.glossary-autolink {
+  text-decoration: underline;
+  text-decoration-style: dotted;
+  text-underline-offset: 0.18em;
+}
+
+.glossary-autolink:hover {
+  text-decoration-style: solid;
+}
+
 // References list
 .references-box {
   margin-top: 2.25rem;

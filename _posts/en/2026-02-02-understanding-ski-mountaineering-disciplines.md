@@ -26,6 +26,7 @@ references:
 - title: SKIMO Competitions Reference Hub
   url: https://skimo.info/en/competitions/
   note: Independent overview of international race formats and Milano Cortina 2026 context.
+hero_image_id: silverton-skimo
 ---
 
 Whether someone says "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of the sport. Understanding each discipline clarifies equipment choices, training priorities, and safety demands.

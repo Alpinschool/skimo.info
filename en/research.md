@@ -9,6 +9,7 @@ lede: Evidence-based research summaries across snowpack physics, avalanche dynam
 permalink: /en/research/
 is_collection_page: true
 description: "Scientific ski mountaineering resources: snow science, avalanche research, mountain meteorology, endurance physiology, biomechanics, and climate."
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 <div class="callout callout--answer">

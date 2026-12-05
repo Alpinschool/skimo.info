@@ -9,6 +9,7 @@ lede: Structured profiles documenting classic ski mountaineering routes with ele
 permalink: /en/routes/
 is_collection_page: true
 description: "Structured ski mountaineering route database filterable by country, difficulty, and mountain range—strictly separated from live snow conditions."
+hero_image_id: haute-route-vignettes
 ---
 
 {% include views/routes-directory.html %}

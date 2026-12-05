@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-alam-kuh
 title: Alam-Kuh & Takht-e-Soleiman-Massiv
-description: 'Gebietsprofil Alam-Kuh und Takht-e-Soleiman-Massiv im iranischen Elburs: vergletschertes Gelände, Zugang und Sicherheit.'
+seo_title: Skitouren Alam-Kuh & Takht-e-Soleiman (Iran) | SKIMO
+description: 'Skitouren & Skibergsteigen am Alam-Kuh (Elburs, Iran): vergletschertes Hochgebirgsgelände, Frühjahrsziele, Zugang und Sicherheit.'
 summary: Hochalpines, vergletschertes Granitmassiv im Elburs mit markanter Nordwand, Gletscherresten und anspruchsvollen Frühjahrszielen rund um Hesarchal.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

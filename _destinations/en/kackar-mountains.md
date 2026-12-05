@@ -70,6 +70,7 @@ alpine_activities:
 - winter-mountaineering
 - alpine-rock-climbing
 wider_alpine_notes: Granite alpine ridges around Kaçkar Dağı (3,937 m), steep snow/mixed winter gullies, and remote Black Sea winter mountaineering.
+hero_image_id: kackar-winter
 ---
 
 ## Two Climates on One Mountain Spine

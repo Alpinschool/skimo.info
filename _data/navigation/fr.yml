@@ -63,7 +63,7 @@ footer:
   knowledge:
     heading: Savoirs
     links:
-      - title: Découvrir le ski-alpinisme
+      - title: Découvrir le ski de randonnée
         url: /fr/discover/
       - title: Centre d'apprentissage
         url: /fr/learn/
@@ -132,5 +132,7 @@ footer:
         url: /fr/privacy/
       - title: Conditions d'utilisation
         url: /fr/terms/
+      - title: Mentions légales
+        url: /fr/mentions-legales/
       - title: Contact
         url: /fr/contact/

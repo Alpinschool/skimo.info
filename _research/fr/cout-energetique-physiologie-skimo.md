@@ -24,6 +24,7 @@ related_ids:
 references:
 - title: International Journal of Sports Physiology and Performance
   url: https://journals.humankinetics.com/view/journals/ijspp/ijspp-overview.xml
+hero_image_id: skimo-world-cup-race
 ---
 
 ## Coût métabolique du poids distal

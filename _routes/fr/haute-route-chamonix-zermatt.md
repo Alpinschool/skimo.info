@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-haute-route
 title: Haute Route Chamonix–Zermatt (Corridor glaciaire classique)
-description: 'Fiche historique d''itinéraire de la Haute Route Chamonix–Zermatt : altitude, cotation, matériel glaciaire et notes de sécurité.'
+seo_title: Haute Route Chamonix–Zermatt — Raid à ski & rando | SKIMO
+description: "Raid à ski (ski de randonnée & ski-alpinisme) Haute Route Chamonix–Zermatt : altitude, cotation, refuges, matériel glaciaire et sécurité."
 summary: Raid historique de ski-alpinisme reliant le massif du Mont-Blanc à Zermatt par les refuges d'altitude et les cols glaciaires.
 date: 2026-03-20
 last_modified_at: 2026-03-28
@@ -53,6 +54,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - alpine-mountaineering
+hero_image_id: haute-route-vignettes
 ---
 
 ## Aperçu historique

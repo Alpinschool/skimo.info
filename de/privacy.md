@@ -5,20 +5,28 @@ section: about
 translation_id: privacy
 title: Datenschutz & Cookie-Richtlinie
 eyebrow: DSGVO-Bereitschaft & Datensparsamkeit
-lede: Wie SKIMO mit Besucherdaten, lokalen Browser-Einstellungen, statischem Hosting und externen Diensten ohne Tracking umgeht.
+lede: Wie SKIMO mit Besucherdaten, cookieloser Reichweitenmessung, lokalen Browser-Einstellungen, statischem Hosting und externen Diensten umgeht.
 permalink: /de/privacy/
-description: "Datenschutz- und Cookie-Richtlinie von SKIMO: keine Werbe-Tracker, lokale Darstellungspräferenz, DSGVO-Hinweise und statisches Hosting."
+last_modified_at: 2026-12-04
+description: "Datenschutz- und Cookie-Richtlinie von SKIMO: keine Tracking-Cookies, cookielose Cloudflare Web Analytics, lokales Theme, DSGVO und Hosting."
 ---
 
 ## Grundsatz der Datensparsamkeit
 
-SKIMO (`https://skimo.info`) wird als statische Website betrieben, ohne personenbezogene Nutzerkonten anzulegen, Werbe-Cookies zu setzen oder verhaltensbasiertes Tracking einzubinden.
+SKIMO (`https://skimo.info`) wird als statische Website betrieben — ohne Nutzerkonten, ohne Werbe-Cookies und ohne websiteübergreifendes Verhaltens-Tracking.
 
 ## Cookies &amp; lokaler Speicher
 
-- **Keine Werbe- oder Analyse-Cookies**: Standardmäßig setzt SKIMO keine Tracking-Cookies und bindet keine Drittanbieter-Werbenetzwerke ein.
+- **Keine Werbe-, Marketing- oder Analyse-Cookies**: SKIMO setzt keine Tracking-Cookies und bindet keine Drittanbieter-Werbenetzwerke oder Social-Media-Tracker ein.
 - **Darstellungsmodus (`localStorage`)**: Beim Wechsel zwischen hellem und dunklem Modus speichert der Browser lediglich die funktionale Einstellung `skimo-theme` lokal auf dem Endgerät; sie wird an keinen Server übermittelt.
-- **Mögliche künftige Dienste**: Sollten künftig datenschutzfreundliche Statistiken oder ein externer Newsletter-Dienst aktiviert werden, erfolgt vorab eine Aktualisierung dieser Richtlinie sowie — sofern nach DSGVO/ePrivacy erforderlich — eine transparente Einwilligungslösung.
+
+## Cookielose Webanalyse (Cloudflare Web Analytics)
+
+Um aggregierte Seitenaufrufe, verweisende Quellen und reale Ladezeiten (Core Web Vitals: LCP, INP, CLS) auszuwerten, nutzt SKIMO **Cloudflare Web Analytics** — einen datenschutzfreundlichen, vollständig cookielosen Analysedienst über die Edge-Infrastruktur von Cloudflare (`static.cloudflareinsights.com`).
+
+- **Keine Cookies, kein `localStorage`, kein Fingerprinting**: Cloudflare Web Analytics speichert keine Kennungen auf Ihrem Endgerät, verfolgt keine Besucher über andere Websites hinweg und erstellt keine personenbezogenen Profile.
+- **Ausschließlich aggregierte Kennzahlen**: Verarbeitet werden nur nicht personenbezogene, aggregierte Daten (z. B. aufgerufene URL, Referrer-Domain, Land, Geräte-/Browserkategorie und Ladezeiten).
+- **Optionale cookielose Alternativen &amp; Einwilligungsgrenze**: Auch künftig konfigurierbare datenschutzfreundliche Alternativen (z. B. Plausible oder Umami) folgen demselben strikt cookielosen Standard ohne Profilbildung. Sollten jemals cookiebasierte oder personenbezogene Analyse-Dienste erwogen werden, erfolgen vorab eine Aktualisierung dieser Richtlinie sowie eine ausdrückliche Einwilligungslösung nach DSGVO/TDDDG.
 
 ## Kontakt- &amp; Newsletter-Formulare
 
@@ -28,9 +36,9 @@ Da auf dieser statischen Plattform zum Start kein eigenes Formular-Backend betri
 
 Auf der [Interaktiven Karte]({{ '/de/map/' | relative_url }}) sowie auf einzelnen Ziel- und Routenprofilen lädt die lokal eingebundene Kartenengine Leaflet Kartenkacheln von OpenStreetMap (`tile.openstreetmap.org`) oder OpenTopoMap (`opentopomap.org`). Dabei übermittelt Ihr Browser technisch notwendige Verbindungsdaten (insbesondere IP-Adresse und User-Agent) an die jeweiligen Kachelserver gemäß deren Datenschutzhinweisen. Es werden keine Drittanbieter-Skript-CDNs eingebunden und keine Tracking-Cookies gesetzt.
 
-## Statisches Hosting &amp; Serverprotokolle
+## Statisches Hosting, CDN &amp; Serverprotokolle
 
-Die Auslieferung erfolgt über GitHub Pages. Dabei verarbeitet der Hosting-Anbieter technisch bedingte Verbindungsdaten (z. B. IP-Adresse und abgerufener Pfad) zur Auslieferung und Absicherung gemäß seiner eigenen Datenschutzerklärung.
+Die Auslieferung erfolgt über **GitHub Pages** in Verbindung mit **Cloudflare** (DNS, TLS/HTTPS-Verschlüsselung, DDoS-Schutz und Edge-Caching). Dabei verarbeiten GitHub und Cloudflare technisch bedingte Verbindungsdaten (z. B. IP-Adresse, abgerufener Pfad und Standard-HTTP-Header) ausschließlich zur sicheren und zuverlässigen Auslieferung gemäß ihren jeweiligen Datenschutzerklärungen.
 
 ## Externe Links &amp; Bildlizenzen
 

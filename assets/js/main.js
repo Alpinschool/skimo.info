@@ -203,8 +203,10 @@
           var key = sel.getAttribute("data-filter-key");
           var val = sel.value;
           if (val && val !== "all") {
-            var itemVal = (item.getAttribute("data-" + key) || "").toLowerCase();
-            if (itemVal.indexOf(val.toLowerCase()) === -1) match = false;
+            var itemVal = (item.getAttribute("data-" + key) || "").toLowerCase().trim();
+            var target = val.toLowerCase().trim();
+            var parts = itemVal.split("/").map(function (p) { return p.trim(); });
+            if (itemVal !== target && parts.indexOf(target) === -1) match = false;
           }
         });
         if (match && q) {

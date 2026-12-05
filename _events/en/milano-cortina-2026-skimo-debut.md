@@ -23,6 +23,7 @@ related_ids:
 - article-en-understanding-ski-mountaineering-disciplines
 - event-en-pierra-menta
 - event-en-patrouille-des-glaciers
+hero_image_id: ortler-group-winter
 ---
 
 ## Historical Significance

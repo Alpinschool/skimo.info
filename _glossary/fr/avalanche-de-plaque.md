@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: south-tyrol-avalanche
 ---
 
 Lire également [Les bases de la sécurité avalanche]({{ '/fr/blog/bases-de-la-securite-avalanche/' | relative_url }}) et [Métamorphose du manteau neigeux]({{ '/fr/research/metamorphose-neige-couches-fragiles/' | relative_url }}).

@@ -1,5 +1,5 @@
-site_tagline: Plateforme internationale de ski-alpinisme et d'alpinisme hivernal
-site_footer_desc: "Plateforme de référence indépendante centrée sur le ski-alpinisme et ouverte aux disciplines alpines et hivernales : formation, sécurité en montagne, matériel, destinations mondiales, itinéraires et recherche."
+site_tagline: Plateforme internationale de ski de randonnée, ski-alpinisme et alpinisme hivernal
+site_footer_desc: "Plateforme de référence indépendante dédiée au ski de randonnée, au ski-alpinisme et aux disciplines alpines hivernales : formation, sécurité avalanche, matériel, massifs mondiaux, itinéraires et recherche."
 skip_to_content: Aller au contenu principal
 home: Accueil
 menu: Menu
@@ -20,13 +20,13 @@ search_placeholder: Rechercher articles, guides, équipement, destinations, itin
 search_scope_lang: Français uniquement
 search_scope_all: Toutes les langues (EN / DE / FR)
 search_button: Rechercher
-search_no_results: Aucun résultat correspondant. Essayez des termes plus généraux liés au ski-alpinisme.
+search_no_results: Aucun résultat correspondant. Essayez des termes plus généraux liés au ski de randonnée ou au ski-alpinisme.
 search_results_count: résultats
 search_loading: Chargement de l'index de recherche...
 
 # Blog & editorial metadata
 blog_title: Journal SKIMO
-blog_subtitle: Articles de fond, analyses techniques, sécurité nivologique et dossiers de référence indépendants en langue française.
+blog_subtitle: Articles de fond, analyses techniques, sécurité avalanche et dossiers indépendants sur le ski de randonnée et le ski-alpinisme en français.
 featured_article: Article à la une
 editor_picks: Sélection de la rédaction
 latest_articles: Derniers articles
@@ -68,7 +68,7 @@ editorial_sample_notice: Article de référence éditorial — édition francoph
 
 # Safety & integrity notices
 safety_disclaimer_title: Avertissement sécurité en montagne
-safety_disclaimer_body: Le ski-alpinisme comporte des risques objectifs liés aux avalanches, aux glaciers, au terrain et à la météorologie. Les ressources en ligne ne remplacent jamais une formation encadrée, l'entraînement au secours en avalanche ou les bulletins officiels d'estimation du risque d'avalanche (BERA).
+safety_disclaimer_body: Le ski de randonnée et le ski-alpinisme comportent des risques objectifs liés aux avalanches, aux glaciers, au terrain et à la météorologie. Les ressources en ligne ne remplacent jamais une formation encadrée, l'entraînement au secours DVA ou les bulletins officiels d'estimation du risque d'avalanche (BERA).
 route_disclaimer_title: Référence historique uniquement — hors conditions actuelles
 route_disclaimer_body: Les fiches d'itinéraires présentent un contexte géographique et historique général. Elles ne constituent pas un bulletin de neige, d'état glaciaire ou de risque d'avalanche. Ne vous fiez jamais à une fiche statique ou à une trace non vérifiée pour naviguer.
 ismf_disclaimer: SKIMO est une publication indépendante et n'entretient aucune affiliation officielle avec la Fédération internationale de ski-alpinisme (ISMF) ni avec une fédération nationale.
@@ -76,7 +76,7 @@ no_gpx: Aucune trace GPX vérifiée associée
 gpx_download: Télécharger la trace GPX vérifiée
 
 # Collection labels
-section_discover: Découvrir le ski-alpinisme
+section_discover: Découvrir le ski de randonnée & SkiMo
 section_learn: Centre d'apprentissage
 section_equipment: Équipement
 section_safety: Sécurité en montagne
@@ -141,6 +141,8 @@ glossary_fr: Français
 glossary_pronunciation: Usage & Précisions
 glossary_related_terms: Termes associés
 glossary_related_articles: Lectures complémentaires
+glossary_expert_review_pending: Relecture par un spécialiste externe en attente
+glossary_expert_review_note: Compilé à partir des référentiels reconnus en nivologie et sécurité alpine par le SKIMO Mountain Safety Desk ; programmé pour une relecture par un spécialiste externe indépendant.
 
 # Route metadata labels
 route_country: Pays
@@ -198,8 +200,8 @@ not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une 
 
 # Interactive Global Map
 section_map: Carte interactive
-map_title: Carte mondiale des destinations et itinéraires
-map_subtitle: Explorez les destinations de ski-alpinisme vérifiées et les grands itinéraires historiques des Alpes, d'Europe du Nord et d'Iran.
+map_title: Carte mondiale de ski de randonnée & itinéraires
+map_subtitle: Explorez les massifs vérifiés de ski de randonnée et de ski-alpinisme ainsi que les itinéraires documentés en Europe, Caucase, Asie occidentale, centrale, du Sud et de l'Est, Amériques, Afrique et Océanie.
 map_filter_type: Couche
 map_type_all: Destinations & Itinéraires
 map_type_destinations: Destinations uniquement
@@ -220,6 +222,7 @@ map_no_results: Aucune destination ni aucun itinéraire ne correspond aux filtre
 map_attribution_note: Tuiles cartographiques par les contributeurs OpenStreetMap (ODbL) et OpenTopoMap (CC-BY-SA). Moteur cartographique Leaflet (BSD-2-Clause).
 map_no_js_notice: JavaScript est nécessaire pour la carte interactive. L'ensemble des sites vérifiés, coordonnées et liens de fiches reste accessible dans la liste ci-dessous.
 map_minimap_heading: Localisation géographique
+map_lazy_placeholder: La carte interactive se charge automatiquement à l'affichage.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Lettre d'information
@@ -373,3 +376,4 @@ filter_activity: Activité / Discipline
 dest_alpine_activities: Autres activités alpines au-delà du ski-alpinisme
 dest_alpine_activities_note: Les activités mentionnées ci-dessous restent distinctes des itinéraires de ski-alpinisme ; une voie d'alpinisme ou de mixte n'est jamais étiquetée comme itinéraire de ski-alpinisme.
 related_disciplines_label: Disciplines associées
+social_profiles_label: Profils officiels

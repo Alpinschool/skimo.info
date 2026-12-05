@@ -3,12 +3,13 @@ layout: page
 lang: fr
 section: travel
 translation_id: travel
-title: Voyages & Expéditions
+title: Voyages, raids à ski & expéditions
 eyebrow: Section J · Raids en refuges, Encadrement & Massifs lointains
-lede: Cadres de préparation pour les raids itinérants de refuge en refuge, l'appel à des guides diplômés, la logistique des expéditions d'altitude et le tourisme hivernal responsable.
+lede: Cadres de préparation pour les raids à ski de refuge en refuge, le ski de randonnée itinérant, l'appel à des guides UIAGM/IFMGA et les expéditions de ski-alpinisme.
 permalink: /fr/travel/
 show_safety_notice: true
-description: "Voyages et expéditions en ski-alpinisme : refuges, guides UIAGM/IFMGA, logistique de haute altitude, récits de terrain et tourisme responsable."
+description: "Raids à ski, voyages en ski de randonnée et expéditions de ski-alpinisme : refuges, guides UIAGM/IFMGA, logistique d'altitude et tourisme responsable."
+hero_image_id: konstanzer-winterraum
 ---
 
 <div class="callout callout--answer">

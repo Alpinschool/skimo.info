@@ -221,7 +221,13 @@
         if (typeVal !== "all" && item.type !== typeVal) return false;
         if (continentVal !== "all" && (item.continent || "").toLowerCase() !== continentVal.toLowerCase()) return false;
         if (classVal !== "all" && (item.classification || "").toLowerCase() !== classVal.toLowerCase()) return false;
-        if (countryVal !== "all" && item.country.toLowerCase().indexOf(countryVal.toLowerCase()) === -1) return false;
+        if (countryVal !== "all") {
+          var targetCountry = countryVal.toLowerCase();
+          var countryTokens = String(item.country || "")
+            .split("/")
+            .map(function (p) { return p.trim().toLowerCase(); });
+          if (countryTokens.indexOf(targetCountry) === -1) return false;
+        }
         if (rangeVal !== "all" && item.mountain_range.toLowerCase() !== rangeVal.toLowerCase()) return false;
         if (diffVal !== "all" && item.difficulty_level !== diffVal) return false;
         if (gpxOnly && !(item.gpx_verified && item.gpx_file)) return false;
@@ -414,10 +420,19 @@
   }
 
   // 2. Embedded Mini-Map on Destination & Route detail pages
-  document.querySelectorAll("[data-skimo-minimap]").forEach(function (el) {
+  function initMinimap(el) {
+    if (!el || el.getAttribute("data-map-initialized") === "true") return;
     var lat = parseFloat(el.getAttribute("data-lat"));
     var lng = parseFloat(el.getAttribute("data-lng"));
     if (isNaN(lat) || isNaN(lng)) return;
+
+    el.setAttribute("data-map-initialized", "true");
+    el.removeAttribute("aria-busy");
+
+    var placeholder = el.querySelector(".minimap-placeholder");
+    if (placeholder && placeholder.parentNode === el) {
+      el.removeChild(placeholder);
+    }
 
     var title = el.getAttribute("data-title") || "";
     var type = el.getAttribute("data-type") || "destination";
@@ -449,5 +464,14 @@
         escapeHtml(formatCoords(lat, lng)) +
         "</span></div>"
     );
+  }
+
+  window.SkimoMap = {
+    initMinimap: initMinimap
+  };
+
+  document.querySelectorAll("[data-skimo-minimap]").forEach(function (el) {
+    if (el.getAttribute("data-map-lazy") === "true") return;
+    initMinimap(el);
   });
 })();

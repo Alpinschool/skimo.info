@@ -26,6 +26,7 @@ references:
 - title: Rubrique Compétitions SKIMO
   url: https://skimo.info/fr/competitions/
   note: Présentation indépendante des formats internationaux et de Milano Cortina 2026.
+hero_image_id: silverton-skimo
 ---
 
 L'appellation « SkiMo » couvre aujourd'hui aussi bien un sprint explosif de trois minutes sur piste balisée qu'un raid glaciaire de plusieurs jours. Distinguer chaque discipline clarifie les règles, l'équipement et la préparation physique.

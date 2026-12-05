@@ -8,24 +8,27 @@ title: 'Ski Mountaineering vs Ski Touring: Key Differences Explained'
 subtitle: Understanding where ski touring, alpine touring (AT), freeride touring, and true ski mountaineering overlap and diverge.
 description: A practical comparison of ski mountaineering versus ski touring across terrain, equipment weight, mountaineering skills, and risk management.
 date: 2026-03-04
-last_modified_at: 2026-03-22
+last_modified_at: 2026-12-04
 author: skimo-editorial
 category: fundamentals
 tags:
 - skimo
 - ski-touring
+- backcountry-skiing
 - terminology
 - alpine-touring
 editor_pick: true
-direct_answer: Ski touring focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats.
+direct_answer: Ski touring (backcountry skiing) focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats. Freeride touring shifts weight toward powder descents, while cross-country (Nordic) skiing stays on rolling terrain with permanently free heels.
 related_ids:
 - article-en-what-is-ski-mountaineering
-- article-en-understanding-ski-mountaineering-disciplines
+- guide-en-ski-touring-for-beginners
+- guide-en-ski-touring-setup-and-compatibility
 - equipment-en-touring-skis
 references:
 - title: SKIMO Multilingual Technical Glossary
   url: https://skimo.info/en/glossary/
   note: Cross-referenced English, German, and French terminology.
+hero_image_id: pollux-glacier-skimo
 ---
 
 Across English, German, and French mountain literature, the boundary between *ski touring* and *ski mountaineering* is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.
@@ -48,6 +51,10 @@ In North American usage, **Alpine Touring (AT)** generally refers to the equipme
 
 **Freeride touring** (or *freetouring*) shifts the equipment balance toward downhill performance: wider skis, stiffer four-buckle or hybrid touring boots, and heavier bindings, typically paired with shorter vertical climbs or partial lift access to reach steep powder lines.
 
+## Where Does Cross-Country (Nordic) Skiing Differ?
+
+**Cross-country / Nordic touring** (including *Nordic backcountry* or *ski de randonnée nordique*) uses narrower skis and softer boots whose **heels stay free for both uphill and downhill travel** across rolling plateaus, valleys, and gentle hills. By contrast, ski touring and ski mountaineering lock the heel firmly into alpine-style bindings for steeper mountain descents.
+
 ## Why the Distinction Matters for Preparation
 
 Calling a glaciated 4,000-meter peak a "ski tour" can lead newcomers to underestimate the required skillset. Before stepping from general ski touring into ski mountaineering, ensure you have practiced:
@@ -56,3 +63,5 @@ Calling a glaciated 4,000-meter peak a "ski tour" can lead newcomers to underest
 - Self-arresting with a lightweight alpine ice axe.
 - Roping up efficiently on glaciers and executing a basic crevasse-rescue haul system.
 - Managing longer days with early alpine starts and disciplined turnaround times.
+
+Ready to take your first steps? Continue with our [Beginner's Guide to Ski Touring]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) and match your hardware safely in [Ski Touring Setup &amp; System Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}).

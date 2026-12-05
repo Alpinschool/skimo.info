@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: south-tyrol-avalanche
 ---
 
 Read our [Introduction to Avalanche Safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}) and [Snowpack Metamorphism]({{ '/en/research/snowpack-metamorphism-weak-layers/' | relative_url }}) for deeper physical context.

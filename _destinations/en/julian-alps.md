@@ -72,6 +72,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: 'Rich limestone alpine heritage: major multi-pitch rock walls (Triglav North Face), winter mixed gullies, and Tamar/Logarska Dolina ice climbing distinct from ski tours.'
+hero_image_id: julian-alps-triglav
 ---
 
 ## Why the Julian Alps Matter for Ski Mountaineering

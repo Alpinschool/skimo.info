@@ -26,6 +26,7 @@ references:
 - title: WSL Institute for Snow and Avalanche Research SLF
   url: https://www.slf.ch/en/
   note: Peer-reviewed snowpack physics and avalanche forecasting resources.
+hero_image_id: south-tyrol-avalanche
 ---
 
 <div class="callout">

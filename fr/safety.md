@@ -3,12 +3,13 @@ layout: page
 lang: fr
 section: safety
 translation_id: safety
-title: Sécurité en montagne
+title: Sécurité avalanche & montagne en ski de randonnée
 eyebrow: Section D · Avalanches, Nivologie, Glaciers & Gestion du risque
-lede: "Fondamentaux fondés sur les connaissances nivologiques : lecture du manteau neigeux, bulletin d'estimation du risque d'avalanche, météo, déplacement glaciaire et secours autonome."
+lede: "Fondamentaux de sécurité pour le ski de randonnée et le ski-alpinisme : manteau neigeux, bulletin BERA, météo alpine, déplacement glaciaire et secours DVA/ARVA."
 permalink: /fr/safety/
 show_safety_notice: true
-description: "Sécurité en ski-alpinisme : avalanches, nivologie, gestion du risque, glaciers, crevasses, météo alpine, orientation et matériel de secours."
+description: "Sécurité en ski de randonnée et ski-alpinisme : avalanches, BERA, nivologie, gestion du risque, glaciers, météo alpine, orientation et secours DVA."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

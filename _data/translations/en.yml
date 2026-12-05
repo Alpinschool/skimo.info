@@ -141,6 +141,8 @@ glossary_fr: French (Français)
 glossary_pronunciation: Usage & Notes
 glossary_related_terms: Related Terms
 glossary_related_articles: Related Reading
+glossary_expert_review_pending: External specialist review pending
+glossary_expert_review_note: Compiled from established avalanche and alpine standards by the SKIMO Mountain Safety Desk; scheduled for independent external specialist review.
 
 # Route metadata labels
 route_country: Country
@@ -199,7 +201,7 @@ not_found_body: The requested address does not exist on skimo.info. Choose a lan
 # Interactive Global Map
 section_map: Interactive Map
 map_title: Global Destination & Route Map
-map_subtitle: Explore verified ski mountaineering destinations and historical route corridors across Alpine, Nordic, and Iranian mountain ranges.
+map_subtitle: Explore verified ski mountaineering destinations and documented route corridors worldwide across Europe, the Caucasus, West, Central, South & East Asia, the Americas, Africa, and Oceania.
 map_filter_type: Layer
 map_type_all: Destinations & Routes
 map_type_destinations: Destinations only
@@ -220,6 +222,7 @@ map_no_results: No destinations or routes match the selected filters.
 map_attribution_note: Map tiles by OpenStreetMap contributors (ODbL) and OpenTopoMap (CC-BY-SA). Interactive engine powered by Leaflet (BSD-2-Clause).
 map_no_js_notice: JavaScript is required for the interactive map canvas. All verified locations, coordinates, and detail links remain accessible in the directory below.
 map_minimap_heading: Geographic Location
+map_lazy_placeholder: Interactive map loads automatically when scrolled into view.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter
@@ -373,3 +376,4 @@ filter_activity: Activity / Discipline
 dest_alpine_activities: Mountain Activities Beyond Ski Mountaineering
 dest_alpine_activities_note: Activities documented below are kept distinct from Ski Mountaineering routes; a climbing or glacier route in a ski region is never mislabeled as SkiMo.
 related_disciplines_label: Connected Disciplines
+social_profiles_label: Official Profiles

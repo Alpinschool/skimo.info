@@ -16,6 +16,8 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
+      {% include hero-figure.html %}
+
       <div class="callout">
         <p class="callout__title">{{ t.section_competitions }}</p>
         <p>{{ page.official_note | default: t.ismf_disclaimer }}</p>

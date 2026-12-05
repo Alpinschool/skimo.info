@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-high-atlas-toubkal-ikhibi
 title: Djebel Toubkal par le cirque Sud (Ikhibi Sud)
-description: 'Fiche d''itinéraire de référence du djebel Toubkal par l''Ikhibi Sud (Haut Atlas, Maroc) : dénivelé, refuges, obligation de guide agréé et neige regelée.'
+seo_title: Ski de randonnée Djebel Toubkal (Ikhibi Sud, Maroc) | SKIMO
+description: "Ski de randonnée & ski-alpinisme au djebel Toubkal par l'Ikhibi Sud (Haut Atlas, Maroc) : dénivelé, refuges, guide agréé et neige regelée."
 summary: Plus haute course de ski-alpinisme documentée d'Afrique du Nord, remontant le large cirque Sud (Ikhibi Sud) au-dessus des refuges à 3 207 m jusqu'au sommet du Toubkal (4 167 m).
 date: '2026-12-04'
 last_modified_at: '2026-12-04'
@@ -44,6 +45,7 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - snowfield-travel
+hero_image_id: high-atlas-toubkal
 ---
 
 ## Présentation historique de l'itinéraire
