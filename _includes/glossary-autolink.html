@@ -1,0 +1,105 @@
+{%- assign raw_html = include.html -%}
+{%- assign cur_lang = include.lang | default: page.lang | default: "en" -%}
+{%- assign gloss_docs = site.glossary | where: "lang", cur_lang -%}
+{%- assign word_chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789äöüÄÖÜßéèêëàâîïôùûçÉÈÊËÀÂÎÏÔÙÛÇœŒæÆ-" -%}
+{%- assign skip_open_tags = "|a|h1|h2|h3|h4|h5|h6|code|pre|script|style|figcaption|button|summary|label|th|dt|option|svg|" -%}
+{%- assign max_links = 6 -%}
+
+{%- assign cand_records = "" | split: "" -%}
+{%- for gdoc in gloss_docs -%}
+  {%- if gdoc.url != page.url and gdoc.status != "draft" -%}
+    {%- assign phrases = gdoc.autolink_terms -%}
+    {%- unless phrases and phrases.size > 0 -%}
+      {%- if gdoc.title contains " " -%}
+        {%- unless gdoc.title contains "(" or gdoc.title contains "/" -%}
+          {%- assign phrases = "" | split: "" | push: gdoc.title -%}
+          {%- if cur_lang != "de" -%}
+            {%- assign title_down = gdoc.title | downcase -%}
+            {%- assign phrases = phrases | push: title_down -%}
+          {%- endif -%}
+        {%- endunless -%}
+      {%- endif -%}
+    {%- endunless -%}
+    {%- if phrases and phrases.size > 0 -%}
+      {%- for ph in phrases -%}
+        {%- assign ph_clean = ph | strip -%}
+        {%- if ph_clean.size >= 4 and raw_html contains ph_clean -%}
+          {%- assign inv_len = 9999 | minus: ph_clean.size -%}
+          {%- assign rec = inv_len | append: "|||" | append: ph_clean | append: "|||" | append: gdoc.url | append: "|||" | append: gdoc.title -%}
+          {%- assign cand_records = cand_records | push: rec -%}
+        {%- endif -%}
+      {%- endfor -%}
+    {%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+
+{%- if cand_records.size == 0 -%}
+{{ raw_html }}
+{%- else -%}
+  {%- assign sorted_cands = cand_records | sort -%}
+  {%- assign linked_urls = "|" -%}
+  {%- assign links_added = 0 -%}
+  {%- assign skip_depth = 0 -%}
+  {%- assign html_parts = raw_html | split: "<" -%}
+  {%- for part in html_parts -%}
+    {%- if forloop.first -%}
+      {{- part -}}
+    {%- else -%}
+      {%- assign gt_parts = part | split: ">" -%}
+      {%- assign tag_str = gt_parts[0] -%}
+      {%- assign text_part = part | remove_first: tag_str | remove_first: ">" -%}
+      {%- assign tag_trim = tag_str | strip -%}
+      {%- assign tag_first = tag_trim | slice: 0, 1 -%}
+      {%- assign tag_last = tag_trim | slice: -1, 1 -%}
+      {%- if tag_first == "/" -%}
+        {%- assign close_name = tag_trim | remove_first: "/" | split: " " | first | downcase -%}
+        {%- assign close_token = "|" | append: close_name | append: "|" -%}
+        {%- if skip_open_tags contains close_token and skip_depth > 0 -%}
+          {%- assign skip_depth = skip_depth | minus: 1 -%}
+        {%- endif -%}
+      {%- elsif tag_first != "!" -%}
+        {%- assign open_name = tag_trim | split: " " | first | split: "	" | first | downcase -%}
+        {%- assign open_token = "|" | append: open_name | append: "|" -%}
+        {%- if skip_open_tags contains open_token and tag_last != "/" -%}
+          {%- assign skip_depth = skip_depth | plus: 1 -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign out_text = text_part -%}
+      {%- if skip_depth == 0 and links_added < max_links and text_part.size >= 4 -%}
+        {%- for rec in sorted_cands -%}
+          {%- assign rec_parts = rec | split: "|||" -%}
+          {%- assign c_phrase = rec_parts[1] -%}
+          {%- assign c_url = rec_parts[2] -%}
+          {%- assign c_title = rec_parts[3] -%}
+          {%- assign url_token = "|" | append: c_url | append: "|" -%}
+          {%- unless linked_urls contains url_token -%}
+            {%- if out_text contains c_phrase -%}
+              {%- assign split_pieces = out_text | split: c_phrase -%}
+              {%- assign before_txt = split_pieces[0] | default: "" -%}
+              {%- assign after_start = before_txt.size | plus: c_phrase.size -%}
+              {%- assign after_txt = out_text | slice: after_start, out_text.size -%}
+              {%- assign left_ok = true -%}
+              {%- if before_txt.size > 0 -%}
+                {%- assign left_ch = before_txt | slice: -1, 1 -%}
+                {%- if word_chars contains left_ch -%}{%- assign left_ok = false -%}{%- endif -%}
+              {%- endif -%}
+              {%- assign right_ok = true -%}
+              {%- if after_txt.size > 0 -%}
+                {%- assign right_ch = after_txt | slice: 0, 1 -%}
+                {%- if word_chars contains right_ch -%}{%- assign right_ok = false -%}{%- endif -%}
+              {%- endif -%}
+              {%- if left_ok and right_ok -%}
+                {%- capture link_html -%}<a class="glossary-autolink" href="{{ c_url | relative_url }}" title="{{ c_title | escape }}">{{ c_phrase }}</a>{%- endcapture -%}
+                {%- assign out_text = before_txt | append: link_html | append: after_txt -%}
+                {%- assign linked_urls = linked_urls | append: c_url | append: "|" -%}
+                {%- assign links_added = links_added | plus: 1 -%}
+                {%- break -%}
+              {%- endif -%}
+            {%- endif -%}
+          {%- endunless -%}
+        {%- endfor -%}
+      {%- endif -%}
+      {{- "<" -}}{{- tag_str -}}{{- ">" -}}{{- out_text -}}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}

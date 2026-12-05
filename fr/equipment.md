@@ -3,28 +3,81 @@ layout: page
 lang: fr
 section: equipment
 translation_id: equipment
-title: Matériel de ski de randonnée & équipement
-eyebrow: Section C · Systèmes, Comparatifs & Entretien
-lede: "Référence structurée pour le ski de randonnée (ski de rando) et le ski-alpinisme : skis, fixations, chaussures, peaux, bâtons, piolets, crampons, casques, sacs et trilogie DVA/ARVA."
+title: Matériel de ski de randonnée & ski-alpinisme
+eyebrow: Section C · Systèmes, Compatibilité & Entretien
+lede: Guides de référence fondés sur les principes techniques pour les skis de randonnée, fixations, chaussures, peaux de phoque, DVA, matériel alpin et listes d'équipement — sans notes ni prix inventés.
 permalink: /fr/equipment/
+last_modified_at: 2026-12-04
 is_collection_page: true
-description: "Guide du matériel de ski de randonnée et ski-alpinisme : skis, fixations, chaussures, peaux, DVA/ARVA, sonde, pelle, matériel glaciaire et entretien."
+description: "Matériel de ski de randonnée et ski-alpinisme : largeur des skis, types de fixations, chaussures, peaux de phoque, DVA, compatibilité et check-list."
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Exigence éditoriale matériel</p>
-  <p>Chaque fiche explique les principes techniques, les compromis d'usage, la compatibilité entre composants et l'entretien. Nous ne publions ni spécifications inventées, ni prix commerciaux, ni notes d'étoiles fictives.</p>
+  <p>Un équipement de ski de randonnée forme une chaîne mécanique cohérente : skis, fixations, chaussures, peaux et couteaux doivent respecter les mêmes normes de semelle, largeurs et programmes. SKIMO documente les principes de choix, les normes reconnues (ISO 9523, EN 300 718, UIAA 156, EN 12492 / EN 1077) et l'entretien sans jamais inventer de poids, de prix commerciaux ni de notes d'étoiles.</p>
 </div>
+
+## Guides de choix et de préparation
+
+{% include views/guides-by-section.html section="equipment" %}
+
+## Compromis de système selon la pratique
+
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Orientation</th>
+        <th>Largeur au patin</th>
+        <th>Fixation &amp; chaussure</th>
+        <th>Usage typique</th>
+        <th>Rendement montée</th>
+        <th>Tenue descente</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Compétition &amp; vitesse</strong></td>
+        <td class="tabular">env. 64–68 mm</td>
+        <td>Fixation course ultralégère à inserts ; chaussure carbone minimaliste</td>
+        <td>Épreuves ISMF, montées rapides sur neige ferme</td>
+        <td>Très élevé</td>
+        <td>Réduite ; demande un ski fin</td>
+      </tr>
+      <tr>
+        <td><strong>Ski-alpinisme classique</strong></td>
+        <td class="tabular">env. 78–88 mm</td>
+        <td>Fixation à inserts légère à déclenchement ; chaussure 2 boucles</td>
+        <td>Longues courses glaciaires, raids, neige de printemps et couloirs</td>
+        <td>Élevé</td>
+        <td>Bonne accroche en neige dure</td>
+      </tr>
+      <tr>
+        <td><strong>Ski de randonnée polyvalent</strong></td>
+        <td class="tabular">env. 88–98 mm</td>
+        <td>Fixation à inserts avec stop-skis ; chaussure 2 à 4 boucles</td>
+        <td>Sorties toute saison, de la poudreuse hivernale au névé</td>
+        <td>Modéré à élevé</td>
+        <td>Équilibrée en neiges variées</td>
+      </tr>
+      <tr>
+        <td><strong>Freerando / Freetouring</strong></td>
+        <td class="tabular">env. 100–112+ mm</td>
+        <td>Fixation à inserts renforcée ou hybride ; chaussure 4 boucles rigide</td>
+        <td>Approches plus courtes orientées descente en neige profonde</td>
+        <td>Modéré</td>
+        <td>Forte portance et amorti</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+## Les quatre sous-systèmes essentiels
+
+- **Locomotion** : [skis de randonnée]({{ '/fr/equipment/skis-de-randonnee/' | relative_url }}), [fixations à inserts, hybrides et à plaque]({{ '/fr/equipment/fixations-a-inserts/' | relative_url }}), [chaussures de ski de randonnée]({{ '/fr/equipment/chaussures-ski-alpinisme/' | relative_url }}) et [peaux de phoque, couteaux &amp; bâtons]({{ '/fr/equipment/peaux-couteaux-batons/' | relative_url }}).
+- **Sécurité avalanche (obligatoire hors piste sécurisé)** : [triptyque DVA (ARVA) 457 kHz, pelle métallique et sonde]({{ '/fr/equipment/dva-pelle-sonde/' | relative_url }}) et principes des sacs airbag.
+- **Matériel alpin &amp; habillement** : [piolet, crampons, casque double norme, sac et système 3 couches]({{ '/fr/equipment/piolet-crampons-casque-habillement/' | relative_url }}) ainsi que les [limites d'interchangeabilité entre ski-alpinisme et alpinisme]({{ '/fr/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
 
 ## Parcourir les fiches matériel
 
 {% include views/equipment-directory.html %}
-
-## Compromis de système selon la pratique
-
-| Orientation | Largeur au patin | Fixation | Chaussure | Usage typique |
-| --- | --- | --- | --- | --- |
-| **Compétition &amp; vitesse** | env. 64–68 mm | Fixation course ultralégère à inserts | Minimaliste, très grand débattement | Rendement maximal en montée sur parcours normé |
-| **Ski-alpinisme classique** | env. 78–90 mm | Fixation à inserts légère à déclenchement | Équilibre débattement / précision | Longues courses glaciaires, raids et neige de printemps |
-| **Randonnée polyvalente** | env. 88–100 mm | Fixation randonnée à inserts avec freins | Confort et maintien en neiges variées | Sorties toute saison de la poudreuse au névé |
-| **Freetouring** | env. 100–112+ mm | Fixation à inserts renforcée ou hybride | Maintien élevé en descente | Pentes orientées descente en neige profonde |

@@ -411,24 +411,44 @@ Every language edition independently supports:
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default.
 
-6.4 Localized Terminology and Discipline Accuracy Policy
-- In the German (/de/) and French (/fr/) editions, broad discovery hubs,
-  general learning/safety/equipment/travel/destination/route hubs, and key
-  beginner, safety, equipment, geography, destination, and ski route pages use
-  "Skitour" / "Skitouren" / "Skitourengehen" (DE) and "ski de randonnée" /
-  "ski de rando" (FR, plus "raid à ski" for hut-to-hut traverses and "DVA/ARVA"
-  for transceivers) as primary phrases in titles and meta descriptions.
-- "Skibergsteigen" (DE) and "ski-alpinisme" (FR) are retained as secondary
-  mentions in descriptions, ledes, or body text, and remain primary on
-  competition/ISMF pages, explicit "What is SkiMo?" and discipline-comparison
-  pages, Wider Alpine World / Where Disciplines Meet hubs, and technical
-  glacier, rope, or mixed-climbing items so the distinction between ski
-  mountaineering and ski touring remains technically accurate.
+6.4 Localized Terminology and Discipline Accuracy Policy (DE / FR)
+- German (/de/): Titles, meta descriptions, and general touring copy use
+  "Skitour" / "Skitouren" / "Skitourengehen" as primary terms. "Skibergsteigen"
+  remains a secondary term used on pages specifically about the alpine
+  mountaineering / ski-mountaineering discipline itself (competition/ISMF pages,
+  explicit "What is SkiMo?" and discipline-comparison pages, Wider Alpine World /
+  Where Disciplines Meet hubs, and technical glacier, rope, or mixed-climbing
+  items).
+- French (/fr/): Titles, meta descriptions, and general touring copy use
+  "ski de randonnée" / "ski de rando" as primary terms (plus "raid à ski" for
+  hut-to-hut traverses and "DVA/ARVA" for transceivers where natural).
+  "ski-alpinisme" remains a secondary term used on pages specifically about the
+  alpine mountaineering / ski-mountaineering discipline itself.
 - English (/en/) preserves its established balance between "ski mountaineering
   (SkiMo)" and "ski touring".
 - Terminology adjustments never alter existing URLs or permalinks; collection
   items (destinations, ski routes) may use front-matter seo_title to keep card
   and map labels concise while surfacing primary localized terms in <title>.
+
+6.5 Companion Persian Translation Publication & Six-Pass Review Gate
+- Every editorial article published on https://skimo.info receives a companion
+  Persian (fa) translation published as a note on https://www.kavehrs.com/notes/.
+- Each companion Persian note carries:
+  - a self-referencing canonical URL pointing to its kavehrs.com/notes URL,
+  - reciprocal hreflang annotations connecting fa with published en/de/fr
+    editions on skimo.info,
+  - a visible translation statement, and
+  - explicit source attribution linking directly to the skimo.info article.
+- Before publication, every Persian translation must pass a mandatory six-pass
+  review by six different agents across six distinct lenses:
+  1. Natural fluency (idiomatic, natural Persian)
+  2. Terminology consistency
+  3. Accuracy against the skimo.info source
+  4. Comprehension for an Iranian reader
+  5. Orthography, typography, and RTL formatting (keeping code, filenames,
+     commands, and URLs unchanged)
+  6. Tone and final proofread
+- All review findings must be applied prior to publication.
 
 
 --------------------------------------------------------------------------------
@@ -458,7 +478,10 @@ Each language operates an independent editorial journal (/en/blog/, /de/blog/,
 
 All published editorial articles are written natively or professionally
 localized; unfinished machine translations are never published as final
-editorial content.
+editorial content. German and French titles and descriptions follow Section 6.4
+terminology standards, and every published skimo.info article receives a
+six-pass-reviewed Persian companion note on https://www.kavehrs.com/notes/ per
+Section 6.5.
 
 
 --------------------------------------------------------------------------------
@@ -523,6 +546,15 @@ OpenStreetMap (or an equivalent open-license mapping solution) featuring:
 - Touch- and mobile-friendly map interaction
 - Accessible list-based alternative providing equivalent discovery without
   requiring canvas/pointer interaction
+
+Map coverage rules:
+- Geographic map coverage explicitly includes the Caucasus, West Asia, Central
+  Asia, and South Asia alongside Europe, East Asia, North America, South
+  America, Africa, and Oceania.
+- Every map marker and underlying destination or route entry represents only
+  real places supported by reputable sources and verified WGS84 coordinates
+  (coordinates_verified: true with coordinates_source). Places, coordinates,
+  and GPX tracks are never invented.
 
 All map tile providers and cartographic data licenses and attribution notices
 are strictly honored.
@@ -603,6 +635,12 @@ All safety-critical content is grounded in recognized alpine safety standards
 (such as EAWS, SLF, and national alpine club curricula), explicitly
 referenced, reviewed before publication, and clearly distinguished from
 certified in-person mountain instruction and live local avalanche bulletins.
+Safety-sensitive content (and safety or difficulty-scale reference entries)
+without sign-off from an independent, credentialed human expert reviewer must
+retain the explicit "pending external review" flag
+(expert_review_status: pending_external_review) in metadata and rendered UI
+until a verified credentialed reviewer completes review. Expert reviewers and
+credentials are never invented.
 
 
 --------------------------------------------------------------------------------
@@ -719,6 +757,15 @@ SKIMO publishes and curates:
 - Mountain stories and alpine history features
 - Documented community experiences
 
+Image rights and quality standard:
+- Every published photograph must be either the owner's own photograph (with
+  copyright explicitly documented) or an openly licensed photograph under a
+  verifiable open license only (CC0, Public Domain, CC BY, or CC BY-SA) with
+  verified license, license URL, author/photographer, source URL, and full
+  attribution registered in _data/images.yml.
+- High visual and technical quality is mandatory across all published imagery.
+- Images with unclear, unverified, or restricted rights are strictly prohibited.
+
 18.2 Expandable Community Architecture
 The information architecture is prepared to grow cleanly toward future
 authorized capabilities:
@@ -770,7 +817,11 @@ The structured front-matter and data model supports:
 Content operations support:
 - Draft authoring
 - Editorial and technical review
+- Explicit "pending external review" flagging on safety content awaiting a
+  credentialed human expert reviewer (Section 12)
 - Formal approval prior to publication
+- Mandatory six-pass review by six different agents prior to publishing
+  companion Persian translations on https://www.kavehrs.com/notes/ (Section 6.5)
 - Publication workflow
 - Scheduled publication where technically supported by the build pipeline
 - Versioned Git-based editorial management
@@ -832,12 +883,18 @@ French supporting:
 The chosen third-party provider or backend architecture is documented before
 activation. While subscription forms remain drafted/unpublished, the public
 site must not imply that email signup is live. Federation headlines store
-title/link/date only and carry an explicit independence disclaimer.
+title/link/date only and carry an explicit independence disclaimer. The
+International Alpine Federations news feed belongs exclusively on `/feed/` and
+must NOT appear on Contact pages (`/{en,de,fr}/contact/`).
 
 
 --------------------------------------------------------------------------------
 22. EDITORIAL TRUST AND GOVERNANCE
 --------------------------------------------------------------------------------
+
+Operator identity:
+- SKIMO (https://skimo.info) is operated by Kaveh Rezaei Shiraz
+  (https://www.kavehrs.com).
 
 All three language editions provide complete editorial and legal governance
 documentation:
@@ -851,12 +908,16 @@ documentation:
 - Expert review guidelines
 - Privacy policy
 - Terms of use
-- Contact information
+- Contact information (dedicated to editorial corrections, contributions, and
+  inquiries; Contact pages must NOT display the International Alpine
+  Federations news feed)
 - Cookie policy (where applicable)
 
-SKIMO strictly prohibits fabricating qualifications, affiliations,
-endorsements, scientific findings, route verifications, live mountain
-conditions, product test results, or commercial partnerships.
+SKIMO strictly prohibits fabricating legal data (such as unconfirmed addresses,
+phone numbers, or registration details), qualifications, credentials, expert
+reviewers, affiliations, endorsements, scientific findings, coordinates, GPX
+tracks, route verifications, live mountain conditions, product test results, or
+commercial partnerships.
 
 
 --------------------------------------------------------------------------------
@@ -865,20 +926,26 @@ conditions, product test results, or commercial partnerships.
 
 23.1 Technical SEO Standards
 - Unique localized titles and meta descriptions on every indexable page
+  (applying DE "Skitour"/"Skitouren" and FR "ski de randonnée" primary
+  terminology per Section 6.4)
 - Self-referencing canonical URLs under https://skimo.info
-- Strict reciprocal hreflang annotations (en, de, fr, x-default) emitted only
-  for published translations
+- Strict reciprocal hreflang annotations (en, de, fr, x-default, plus fa
+  pointing to published companion notes on https://www.kavehrs.com/notes/ per
+  Section 6.5) emitted only for published translations
 - Complete Open Graph and social card metadata
 - Localized metadata and language attributes (html lang, og:locale)
 - Segmented XML sitemap index and child sitemaps
 - Multilingual xhtml:link alternates in XML sitemaps
-- Clean robots.txt referencing the sitemap index
+- Clean robots.txt referencing the sitemap index and allowing search and AI
+  crawlers
 - Per-language RSS/Atom feeds
 - Visible and structured breadcrumbs
 - Accurate, descriptive image alt text
 - Semantic internal linking across hubs, collections, and glossary
 - Helpful multilingual 404 error page (noindex)
 - Clean redirect management (jekyll-redirect-from)
+- Search indexing and measurement integrations: Google Search Console, Bing
+  Webmaster Tools, and IndexNow (submitting changed URLs after deploy)
 
 23.2 Schema.org JSON-LD
 Structured data uses accurate, verified properties across appropriate types:
@@ -898,6 +965,8 @@ Structured data uses accurate, verified properties across appropriate types:
 
 23.3 GEO / AEO and AI Discoverability
 Content is structured for clarity for both human readers and answer engines:
+- AI crawlers stay allowed: search, citation, grounding, and AI crawlers
+  remain permitted in robots.txt and edge/Cloudflare configuration
 - Clear definitions and answer-first summaries
 - Informative, question-oriented section headings where natural
 - Semantic HTML5 landmarks and heading hierarchy
@@ -935,10 +1004,13 @@ SKIMO never promises guaranteed search rankings, AI indexing, or citations.
 
 24.3 Privacy
 - GDPR-conscious data minimization by default
-- Zero advertising or behavioral tracking cookies
-- Explicit consent prior to any newsletter or analytics data processing
-- Real analytics or search-console verification IDs added only when authorized
-  and verified (never placeholder or invented IDs)
+- Cookieless, GDPR-compliant analytics only (zero advertising or behavioral
+  tracking cookies), paired with Google Search Console, Bing Webmaster Tools,
+  and IndexNow for measurement and indexing
+- Explicit consent prior to any newsletter or analytics data processing where
+  applicable
+- Real analytics, IndexNow, or search-console verification IDs added only when
+  authorized and verified (never placeholder or invented IDs)
 
 
 --------------------------------------------------------------------------------
@@ -973,6 +1045,7 @@ Engineering standards:
 
 - Canonical production domain: https://skimo.info (configured via CNAME and
   _config.yml).
+- Operator: Kaveh Rezaei Shiraz (https://www.kavehrs.com).
 - Brand logo / wordmark: SKIMO uses ONLY the typographic "SKIMO" wordmark
   in the header and footer (`assets/favicon.svg` and
   `assets/images/skimo-wordmark.svg` for browser icon and Schema.org
@@ -994,6 +1067,10 @@ Engineering standards:
 - Deployed via GitHub Pages using .github/workflows/jekyll.yml (GitHub Actions
   Pages workflow on push to main and manual workflow_dispatch) with
   JEKYLL_ENV=production.
+- CI quality gates (editorial and metadata validation via
+  scripts/validate-editorial.py, strict production Jekyll builds, and any
+  configured link-integrity, JSON-LD, hreflang parity, and performance checks)
+  must pass before merging or releasing changes.
 - Documentation for local preview, production build validation, DNS/HTTPS
   configuration, and integration activation is maintained in docs/DEPLOYMENT.md.
 
@@ -1043,7 +1120,7 @@ Status Vocabulary:
                                        requiring an editorial/technical fix.
 
 --------------------------------------------------------------------------------
-28. CURRENT IMPLEMENTATION STATUS (AUDIT DATE: 2026-12-04, CONFLICTS RESOLVED)
+28. CURRENT IMPLEMENTATION STATUS (AUDIT DATE: 2026-12-04)
 --------------------------------------------------------------------------------
 
 28.1 Subsystem Status Matrix
@@ -1074,20 +1151,23 @@ Status Vocabulary:
            https://www.kavehrs.com/ across all content layouts.
 
 3. Three Independent Language Editions (/en/, /de/, /fr/ & /)
-   Status: Implemented and verified
+   Status: Partially implemented
    Paths:  index.md, en/, de/, fr/, _data/site/languages.yml,
            _data/navigation/{en,de,fr}.yml, _data/translations/{en,de,fr}.yml,
            _includes/language-switcher.html, _includes/translation-bar.html
-   Notes:  All three editions have independent homepages, hubs, navigation,
-           categories, search JSON, Atom feeds, and reciprocal hreflang /
-           translation_id switcher logic with safe section/home fallback.
-           DE and FR hubs, shared translation strings, key articles/guides/
-           equipment, all 17 DE/FR destinations, and DE/FR ski routes apply the
-           owner-approved localized terminology policy (primary Skitour/
-           Skitouren/Skitourengehen in DE and ski de randonnée/ski de rando in
-           FR; secondary Skibergsteigen/ski-alpinisme retained and kept primary
-           on competition, glacier/rope/mixed, and discipline-explainer pages)
-           without changing URLs or permalinks.
+   Notes:  Core EN/DE/FR independent homepages, hubs, navigation, categories,
+           search JSON, Atom feeds, and reciprocal hreflang / translation_id
+           switcher logic are implemented and verified. DE and FR hubs, shared
+           translation strings, key articles/guides/equipment, destinations,
+           ski routes, and the beginner/equipment SEO/GEO clusters apply the
+           owner-approved localized terminology policy (primary Skitour /
+           Skitouren / Skitourengehen in DE and ski de randonnée / ski de rando
+           in FR; secondary Skibergsteigen / ski-alpinisme retained and kept
+           primary on competition, glacier/rope/mixed, and discipline-explainer
+           pages) without changing URLs or permalinks. Companion Persian (fa)
+           article translations on https://www.kavehrs.com/notes/ with
+           reciprocal fa hreflang and six-pass review (Section 6.5) remain to
+           be implemented.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1140,6 +1220,8 @@ Status Vocabulary:
            classification, structured field notes, references, alpine_activities,
            and reciprocal EN/DE/FR hreflang; 14 of 17 carry verified WebP
            photographs (with clean topo-card fallback for the remaining 3).
+           Caucasus, West Asia, and Central Asia are represented; South Asia
+           candidates remain in the verified research backlog.
 
 7. Global Ski Mountaineering Discovery Engine ("Discover Beyond the Famous Peaks")
    Status: Implemented and verified
@@ -1180,7 +1262,7 @@ Status Vocabulary:
            filters. Expandable to additional global routes and verified GPX.
 
 10. Interactive Global Map (Leaflet / OpenStreetMap)
-    Status: Implemented and verified
+    Status: Partially implemented
     Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
             _includes/views/global-map.html, _includes/map-data.json,
             assets/js/map.js, assets/vendor/leaflet/
@@ -1188,7 +1270,10 @@ Status Vocabulary:
             localized controls, continent/classification/type filters,
             accessible list fallback, and per-page destination/route minimaps.
             Verified 24 coordinate-checked map entries (17 destinations + 7
-            routes) per language in /{en,de,fr}/map-data.json.
+            routes) per language in /{en,de,fr}/map-data.json using real places,
+            reputable sources, and verified WGS84 coordinates. Caucasus, West
+            Asia, and Central Asia are plotted; South Asia verified markers
+            remain to be added from the research backlog.
 
 11. Learning Center
     Status: Partially implemented
@@ -1213,9 +1298,13 @@ Status Vocabulary:
     Paths:  {en,de,fr}/safety.md, safety guides/posts,
             _data/authors/authors.yml (safety-review-desk)
     Notes:  Core avalanche and glacier safety guides/articles and consistent
-            safety disclaimers exist. Needs deeper coverage of weather,
-            navigation, emergency planning, ice/mixed hazards, rope systems,
-            cold exposure/hypothermia, and decision-making frameworks.
+            safety disclaimers exist. Explicit `expert_review_status:
+            pending_external_review` flagging is live on 19 safety/scale
+            glossary terms per language; safety guides and articles without a
+            verified credentialed human reviewer still require this explicit
+            flag. Needs deeper coverage of weather, navigation, emergency
+            planning, ice/mixed hazards, rope systems, cold exposure/
+            hypothermia, and decision-making frameworks.
 
 14. Training & Performance
     Status: Partially implemented
@@ -1252,13 +1341,21 @@ Status Vocabulary:
             and high-altitude expedition preparation require expansion.
 
 18. Multilingual Technical Glossary
-    Status: Partially implemented
-    Paths:  _glossary/{en,de,fr}/ (12 terms per language),
-            _layouts/glossary.html, _includes/views/glossary-directory.html,
-            {en,de,fr}/glossary.md
-    Notes:  Functional trilingual glossary with DefinedTerm JSON-LD; can be
-            expanded with additional alpine/winter terms, regional terminology
-            notes, contextual examples, and deeper article cross-links.
+    Status: Implemented but not fully verified
+    Paths:  _glossary/{en,de,fr}/ (40 terms per language; 120 entries total),
+            _layouts/glossary.html, _includes/glossary-autolink.html,
+            _includes/views/glossary-directory.html, {en,de,fr}/glossary.md
+    Notes:  Trilingual glossary expanded from 12 to 40 terms per language
+            (+28 new terms covering EAWS avalanche problems/forecasting,
+            avalanche & glacier rescue, bindings/skins/hardware, SAC &
+            Toponeige difficulty scales, and multi-day/winter-room logistics)
+            with cross-language alternateName equivalents, DefinedTerm +
+            DefinedTermSet JSON-LD, build-time Liquid glossary autolinking
+            (capped at 6 links/page, first-mention only) across content
+            layouts, and client-side search matching alternate names. 19
+            avalanche, glacier-rescue, and difficulty-scale entries carry
+            explicit `expert_review_status: pending_external_review` metadata
+            and UI badges awaiting independent external specialist review.
 
 19. Media, Photography & Community Architecture
     Status: Partially implemented
@@ -1268,13 +1365,15 @@ Status Vocabulary:
             assets/images/
     Notes:  Responsive WebP picture pipeline, accessible modal lightbox,
             open-license manifest, and international wanted-photos transparency
-            list are live and verified. _data/images.yml now holds 23 verified
-            openly licensed photographs: 11 international mountain photographs
-            (French Alps hero, Mont Blanc/Chamonix, Wildspitze/Ötztal, Lyngen
-            Alps, Rogers Pass/Selkirks, Mount Ushba/Svaneti, Cerro Catedral/
-            Bariloche, Jebel Toubkal/High Atlas, Terskey Alatau/Tian Shan,
-            Aoraki/Southern Alps NZ, Asahidake/Hokkaido) alongside the 12
-            retained Iranian mountain photographs. Educational diagrams,
+            list are live and verified. The owner has not supplied personal
+            photographs yet; _data/images.yml currently holds 23 verified
+            openly licensed photographs (CC BY / CC BY-SA / CC0 / PD) with
+            author, license URL, and source URL: 11 international mountain
+            photographs (French Alps hero, Mont Blanc/Chamonix, Wildspitze/
+            Ötztal, Lyngen Alps, Rogers Pass/Selkirks, Mount Ushba/Svaneti,
+            Cerro Catedral/Bariloche, Jebel Toubkal/High Atlas, Terskey Alatau/
+            Tian Shan, Aoraki/Southern Alps NZ, Asahidake/Hokkaido) alongside
+            the 12 retained Iranian mountain photographs. Educational diagrams,
             videos, interviews, and future community architecture modules
             remain to be added.
 
@@ -1283,12 +1382,12 @@ Status Vocabulary:
     Paths:  search.json, {en,de,fr}/search.json, {en,de,fr}/search.md,
             _includes/search.html, _includes/search-index.json,
             _includes/views/search-page.html, assets/js/search.js
-    Notes:  Client-side multi-facet JSON search verified valid (197 entries
-            across languages: 66 EN, 66 DE, 65 FR) supporting content-type,
+    Notes:  Client-side multi-facet JSON search verified valid (281 entries
+            across languages: 94 EN, 94 DE, 93 FR) supporting content-type,
             continent, classification, difficulty, and alpine-activity facets.
 
 21. Newsletter & Contact Forms
-    Status: Partially implemented / Blocked by external dependency
+    Status: Requires review
     Paths:  _config.yml (contact_form, newsletter.segments),
             _includes/views/contact-form.html, _includes/newsletter-form.html,
             _includes/federation-news.html, _data/federation_feeds.yml,
@@ -1300,42 +1399,53 @@ Status Vocabulary:
             RSS/Atom title+link+date snapshots for ISMF/UIAA/UIAA Ice/IFMGA/UIMLA
             plus portal links for FIS/World Climbing/ICAR (legacy newsletter
             URLs redirect here). EN/DE/FR newsletter subscription forms are
-            drafted/unpublished in `_drafts/` and removed from public contact/
-            homepage CTAs until a mailing provider endpoint is connected
-            (Listmonk, MailerLite, Buttondown, or Brevo) with double opt-in.
+            drafted/unpublished in `_drafts/` until a mailing provider endpoint
+            is connected (Blocked by external dependency). Discrepancy on main:
+            `_includes/views/contact-form.html` still renders a Federation News
+            Feed promo card on `/{en,de,fr}/contact/`, which conflicts with
+            Part A Sections 21 and 22 (Discrepancy 5).
 
 22. Editorial Trust & Governance Pages
-    Status: Implemented but not fully verified
+    Status: Partially implemented
     Paths:  {en,de,fr}/{about,editorial-policy,privacy,terms,contact,
-            photo-credits}.md
+            photo-credits}.md, _data/site/config.yml
     Notes:  Comprehensive governance policies exist in all three languages,
             including editorial independence, fact-checking, corrections,
             sources, author/review guidelines, privacy/cookies, and terms.
-            Operator legal disclosure fields in _data/site/config.yml remain
-            intentionally blank pending owner confirmation.
+            Operator identity is confirmed in Part A Section 22 as Kaveh Rezaei
+            Shiraz (https://www.kavehrs.com), while `_data/site/config.yml`
+            `operator:` fields remain unpopulated on main (Discrepancy 7); no
+            unconfirmed legal address/registration data is invented.
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
-    Status: Partially implemented
+    Status: Requires review
     Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
-            distinct concise landing/home and DE/FR collection titles (via
-            seo_title support, duplicate-tagline guard, and localized DE/FR
-            Skitouren / ski de randonnée primary metadata with secondary
-            Skibergsteigen / ski-alpinisme discipline mentions), untruncated
-            <=160-char meta descriptions across all built HTML pages (including
-            glossary definitions), truthful <lastmod> on all 6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
-            noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
-            feeds, origin robots.txt (search/citation Allow + training-crawler
-            Disallow for GPTBot/Google-Extended/ClaudeBot/CCBot/etc.), llms.txt,
-            and multilingual 404 are implemented and verified via production
-            build. JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
-            BlogPosting, TouristDestination, Place, DefinedTerm, CollectionPage,
-            WebPage. ItemList, Event (for verified dated events), and Person
-            (for verified individuals) are not yet emitted.
+            landing/home and DE/FR collection titles (via seo_title support,
+            duplicate-tagline guard, and localized DE/FR Skitouren / ski de
+            randonnée primary metadata with secondary Skibergsteigen /
+            ski-alpinisme discipline mentions), untruncated <=160-char meta
+            descriptions across built HTML pages (including glossary
+            definitions), truthful <lastmod> on all 6 segmented sitemaps with
+            paginated /blog/page/N/ URLs excluded and noindex,follow on
+            blog_page > 1, Open Graph, Twitter cards, Atom feeds, llms.txt, and
+            multilingual 404 are implemented and verified via production build.
+            JSON-LD emits Organization, WebSite, BreadcrumbList, Article,
+            BlogPosting, TouristDestination, Place, DefinedTerm (with
+            alternateName, termCode, and structured inDefinedTermSet),
+            DefinedTermSet (on glossary hubs), CollectionPage, WebPage;
+            ItemList, Event (verified dates), and Person (verified individuals)
+            are not yet emitted. Discrepancies on main: (a) `robots.txt`
+            currently disallows AI training crawlers (GPTBot, Google-Extended,
+            ClaudeBot, etc.), conflicting with the approved Part A Section 23.3
+            policy that AI crawlers stay allowed (Discrepancy 6); (b) Google
+            Search Console, Bing Webmaster Tools, cookieless analytics,
+            IndexNow deployment submission, and extended CI SEO/link/JSON-LD
+            gates are not yet configured on main.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
@@ -1354,19 +1464,22 @@ Status Vocabulary:
     Status: Implemented and verified
     Paths:  SKIMO_MASTER_PROMPT.txt,
             .cursor/rules/skimo-master-prompt-maintenance.mdc,
+            .cursor/rules/skimo-editorial-and-publishing-standards.mdc,
             .cursor/hooks.json,
             .cursor/hooks/check-master-prompt-sync.py,
-            docs/MASTER_PROMPT_CHANGELOG.md
-    Notes:  Authoritative specification, always-applied Cursor rule, automated
-            change-detection hook, and specification changelog established.
+            docs/MASTER_PROMPT_CHANGELOG.md,
+            docs/CONTENT-AUTHORING.md
+    Notes:  Authoritative specification, always-applied Cursor rules (master
+            specification maintenance and standing editorial/publishing
+            standards), automated change-detection hook, specification
+            changelog, and authoring guide established.
 
 --------------------------------------------------------------------------------
 28.2 Identified Conflicts & Discrepancies — Resolution Status
 --------------------------------------------------------------------------------
 
-All four conflicts and discrepancies identified during the initial 2026-12-04
-baseline audit have been resolved and verified via production Jekyll build
-(JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter):
+Baseline 2026-12-04 audit conflicts (all four resolved and verified via
+production Jekyll build):
 
 CONFLICT 1 — Default Global Hero & Fallback OG Image Uses Iranian Photography
 - Status: RESOLVED (2026-12-04)
@@ -1413,6 +1526,31 @@ DISCREPANCY 4 — Existing Front-Matter & Config Key Mismatches
   repaired all broken Iranian destination image IDs; aligned docs/DEPLOYMENT.md
   with _config.yml (`contact_form.endpoint` / `newsletter.endpoint`); and added
   `SKIMO_MASTER_PROMPT.txt` to `_config.yml` `exclude:`.
+
+Open discrepancies on main against 2026-12-04 standing Part A decisions:
+
+DISCREPANCY 5 — Contact Pages Still Include Federation News Feed Card
+- Status: Requires review (open on main)
+- Details: `_includes/views/contact-form.html` currently renders a Federation
+  News Feed section linking to `/feed/` on `/{en,de,fr}/contact/`, conflicting
+  with Part A Sections 21 and 22 (Contact pages must not show the International
+  Alpine Federations news feed).
+
+DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
+- Status: Requires review (open on main)
+- Details: `robots.txt` currently includes `Disallow: /` rules for GPTBot,
+  Google-Extended, ClaudeBot, anthropic-ai, CCBot, Bytespider,
+  Meta-ExternalAgent, and Applebot-Extended, conflicting with the standing
+  Part A Section 23.3 policy that AI crawlers stay allowed.
+
+DISCREPANCY 7 — Operator Metadata Pending on Main
+- Status: Requires review (open on main)
+- Details: `_data/site/config.yml` `operator:` fields remain blank pending
+  confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22). DE/FR
+  primary terminology alignment (Part A Section 6.4: Skitour/Skitouren/
+  Skitourengehen and ski de randonnée/ski de rando) is implemented on hubs,
+  key pages, equipment/guides, destinations, and ski routes in this branch.
+
 
 
 ================================================================================
