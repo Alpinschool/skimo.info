@@ -287,16 +287,32 @@ class PingActionTests(unittest.TestCase):
 
 
 class IndexNowKeyModuleTests(unittest.TestCase):
-    def test_finds_committed_key(self):
+    def _ikey(self):
         path = ROOT / "scripts" / "indexnow_key.py"
         spec = importlib.util.spec_from_file_location("skimo_indexnow_key_test", path)
         mod = importlib.util.module_from_spec(spec)
         assert spec.loader is not None
         spec.loader.exec_module(mod)
+        return mod
+
+    def test_finds_committed_key(self):
+        mod = self._ikey()
         key = mod.find_committed_indexnow_key()
         self.assertTrue(mod.validate_key(key))
         self.assertNotEqual(key, "c8e4f0a1b2d39567e8f1a0c4b7d6e529")  # sister-repo key must not be reused
         self.assertEqual((ROOT / f"{key}.txt").read_text(encoding="utf-8").strip(), key)
+
+    def test_ensure_key_skips_rewrite_when_present(self):
+        mod = self._ikey()
+        key = mod.find_committed_indexnow_key()
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp)
+            dest = site / f"{key}.txt"
+            dest.write_text(key + "\n", encoding="utf-8")
+            dest.chmod(0o444)  # simulate docker read-only _site file
+            out = mod.ensure_key_file_in_site(site, key)
+            self.assertEqual(out, dest)
+            self.assertEqual(dest.read_text(encoding="utf-8").strip(), key)
 
 
 class HubDeclarationTests(unittest.TestCase):

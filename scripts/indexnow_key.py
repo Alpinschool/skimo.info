@@ -75,8 +75,33 @@ def get_indexnow_key(root: Path | None = None) -> str:
 
 
 def ensure_key_file_in_site(site_dir: Path, key: str) -> Path:
-    """Write <key>.txt into the built site directory (content = key)."""
+    """Ensure <key>.txt exists in the built site directory (content = key).
+
+    `actions/jekyll-build-pages` often leaves `_site/` root-owned/read-only, and
+    Jekyll already copies a committed repo-root `<key>.txt` into `_site/`. If the
+    file is already present with the correct contents, succeed without rewriting.
+    """
     site_dir.mkdir(parents=True, exist_ok=True)
     dest = site_dir / f"{key}.txt"
-    dest.write_text(key + "\n", encoding="utf-8")
-    return dest
+    desired = key + "\n"
+
+    if dest.is_file():
+        try:
+            if dest.read_text(encoding="utf-8").strip() == key:
+                return dest
+        except OSError:
+            pass
+
+    try:
+        dest.write_text(desired, encoding="utf-8")
+        return dest
+    except PermissionError:
+        # Docker-built _site may refuse overwrite; accept correct existing content.
+        try:
+            if dest.is_file() and dest.read_text(encoding="utf-8").strip() == key:
+                return dest
+        except OSError as exc:
+            raise PermissionError(
+                f"Cannot write or verify IndexNow key file at {dest}"
+            ) from exc
+        raise

@@ -252,7 +252,8 @@ def cmd_write_key(args: argparse.Namespace) -> int:
         if os.environ.get("INDEXNOW_KEY", "").strip()
         else "committed public key file"
     )
-    print(f"IndexNow key file ensured at {key_path.name} ({source}).")
+    # Jekyll may already have copied the committed file; report presence either way.
+    print(f"IndexNow key file present at {key_path.name} ({source}).")
     return 0
 
 
