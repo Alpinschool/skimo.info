@@ -27,5 +27,6 @@ L'anglais (`/en/`), l'allemand (`/de/`) et le français (`/fr/`) fonctionnent co
 - [Charte éditoriale, vérification des faits, corrections et sources]({{ '/fr/editorial-policy/' | relative_url }})
 - [Politique de confidentialité et cookies]({{ '/fr/privacy/' | relative_url }})
 - [Conditions d'utilisation et mentions légales]({{ '/fr/terms/' | relative_url }})
+- [Mentions légales]({{ '/fr/mentions-legales/' | relative_url }})
 - [Crédits photo et licences libres]({{ '/fr/photo-credits/' | relative_url }})
 - [Contacter SKIMO]({{ '/fr/contact/' | relative_url }})

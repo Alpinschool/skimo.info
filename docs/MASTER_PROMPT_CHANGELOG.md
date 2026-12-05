@@ -30,6 +30,22 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Re-merge main (#11/#14/#16) into Schema/Impressum Branch
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5–7)
+- **Summary:** Re-merged latest `origin/main` (open AI crawler policy #11, CI quality gates / lazy maps / commit-SHA cache-busting #14, DE/FR Skitouren terminology #16, plus prior measurement #12) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` and verified operator/founder disclosure; absorbed main's robots/llms/CI/terminology status and marked Discrepancies 5–7 resolved.
+- **Reason for change:** Owner-approved merge queue for PR #15 required resolving fresh conflicts after sibling PRs landed on `main`.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_includes/structured-data.html`, `_data/site/config.yml`
+
+## 2026-12-05 — Merge main into Schema/Impressum Branch (Keep Unified @graph + Main Content)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5 and 7)
+- **Summary:** Merged latest `origin/main` (glossary expansion, beginner/equipment clusters, standing editorial rules, Contact federation-card removal) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` (discarding main's legacy multi-script JSON-LD), folded main's `DefinedTerm` improvements (`termCode`, `alternate_names`, structured `inDefinedTermSet`) into that graph, and updated Part B to reflect verified operator disclosure plus remaining open `robots.txt` AI-crawler policy discrepancy.
+- **Reason for change:** Owner-approved merge of PR #15 required resolving conflicts with `main` while preserving both the schema/impressum work and newly merged destinations/guides/glossary coverage.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-05 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)
@@ -103,6 +119,29 @@ Each entry must include:
 - **Summary:** Expanded `_glossary/{en,de,fr}/` from 12 to 40 terms per language (+84 files covering EAWS avalanche problems, avalanche/glacier rescue, equipment/bindings/skins, SAC/Toponeige scales, and multi-day/winter-room concepts), upgraded `DefinedTerm` JSON-LD with `alternateName`, `termCode`, and structured `inDefinedTermSet` plus `DefinedTermSet` on glossary hub pages, added pure-Liquid build-time glossary autolinking (`_includes/glossary-autolink.html`) across content layouts, extended glossary layout/translations with `expert_review_status: pending_external_review` badges/callouts for 19 safety and rating-scale terms, and updated verified search index counts (281 entries: 94 EN, 94 DE, 93 FR).
 - **Reason for change:** Completed planned `glossary-expansion` milestone under the SKIMO SEO/GEO roadmap while flagging avalanche, glacier-rescue, and difficulty-scale entries for independent external specialist review.
 - **Related implementation paths / commits:** `_glossary/{en,de,fr}/`, `_includes/glossary-autolink.html`, `_includes/structured-data.html`, `_includes/views/glossary-directory.html`, `_layouts/{glossary,article,guide,equipment,research,destination,route}.html`, `_data/translations/{en,de,fr}.yml`, `_sass/_pages.scss`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Verified Operator Identity, Founder Person Schema & Social Links from kavehrs.com
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Populated `_data/site/config.yml` strictly with facts published on `https://www.kavehrs.com/` and `https://www.kavehrs.com/contact/`: `operator.legal_name` and `operator.responsible_person` (`Kaveh Rezaei Shiraz`), `operator.founder_id` (`kaveh-rezaei-shiraz`), `operator.website` (`https://www.kavehrs.com/`), `operator.email` (`me@kavehrs.com`), `operator.city` (`Tehran`), `operator.country` (`Iran`), and verified `social.*` / `social.same_as` URLs (GitHub, Instagram, LinkedIn, `kavehrs.com`, ORCID, X/Twitter, Facebook).
+  - Left unpublished legal/contact fields (`street_address`, `postal_code`, `phone`, `legal_form`, `registration_number`, `vat_id`) and missing social accounts (`youtube`, `mastodon`) empty.
+  - Added verified founder `type: person` entry `kaveh-rezaei-shiraz` in `_data/authors/authors.yml` (with `alternate_name`, `url`, `same_as`, and factual bio only — zero fabricated alpine/safety credentials and not assigned as a safety reviewer), linked it as `Organization.founder` and `WebSite.copyrightHolder` in `_includes/structured-data.html`, and updated `_includes/views/legal-notice.html` to reflect partial-address disclosure cleanly.
+- **Reason for change:** Owner confirmed operator identity (`Kaveh Rezaei Shiraz` / `https://www.kavehrs.com`) and authorized extracting only publicly published facts from `kavehrs.com`.
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/schema/contributor.json`, `_includes/structured-data.html`, `_includes/author-card.html`, `_includes/views/legal-notice.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Global Schema.org @graph, Verified Entity Linking & DE/FR Legal Notice Pages
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 22 (Editorial Trust and Governance), Part A Section 23.2 (Schema.org JSON-LD), Part B Section 28.1 (Subsystems 22 and 23)
+- **Summary:**
+  - Upgraded `_includes/structured-data.html` (with modular `_includes/schema/{contributor,citations,about}.json`) to emit a unified `@graph` with stable `@id` references across content pages: `Organization` (conditional `sameAs`/`legalName`/`address` rendered only when configured, plus live-verified Wikidata `knowsAbout`), `WebSite`, `ImageObject` (open-license photographer credit, license, and source URLs from `_data/images.yml`), `BreadcrumbList`, and `WebPage`/`CollectionPage`/`AboutPage`/`ContactPage`/`SearchResultsPage` with `reviewedBy`/`lastReviewed` from front matter and `workTranslation`/`translationOfWork` across EN/DE/FR.
+  - Implemented `SportsEvent` strictly for confirmed dated events (`milano-cortina-2026` EN/DE/FR), `TechArticle` for research and equipment references, `ItemList` across directory pages, `DefinedTermSet` and `DefinedTerm` (with deduplicated cross-language `alternateName` and verified Wikidata `sameAs`), `Place` routes linked to parent `TouristDestination` `@id` with `PropertyValue` specs, `Dataset` on `{en,de,fr}/map/` referencing `/{lang}/map-data.json`, and `citation`/`about` linked to live-verified Wikidata entities in `_data/entities/wikidata.yml`.
+  - Added `type: organization` / `type: person` support in `_data/authors/authors.yml` and `_includes/author-card.html` (emitting `Person` only for real verified individuals; zero fabricated persons).
+  - Expanded `_data/site/config.yml` with empty `social.linkedin`, `social.same_as`, and `operator.*` disclosure fields, conditional footer profile links, and dedicated `/de/impressum/` and `/fr/mentions-legales/` pages driven by `_includes/views/legal-notice.html` with zero fabricated legal data.
+- **Reason for change:** Complete the `schema-global-graph`, `schema-types`, and `entity-sameas` deliverables of the 12-month SEO/GEO plan while preserving strict editorial truthfulness.
+- **Related implementation paths / commits:** `_includes/structured-data.html`, `_includes/schema/{contributor,citations,about}.json`, `_data/entities/wikidata.yml`, `_data/site/config.yml`, `_data/authors/authors.yml`, `_includes/author-card.html`, `_includes/footer.html`, `_includes/views/legal-notice.html`, `de/impressum.md`, `fr/mentions-legales.md`, `_data/navigation/{de,fr}.yml`, `{de,fr}/about.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
 ## 2026-12-04 — Hourly Federation Feed / Scheduled Content Rebuild
 

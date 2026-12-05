@@ -1,0 +1,21 @@
+{% assign a_page = include.page %}{% assign wd = site.data.entities.wikidata %}{% assign seen_uris = "|" %}{% capture about_entries %}{% assign first_ab = true %}{% if a_page.wikidata_id and a_page.wikidata_id != "" %}{% assign raw_qid = a_page.wikidata_id | strip %}{% if raw_qid contains "wikidata.org" %}{% assign q_uri = raw_qid %}{% else %}{% assign q_uri = "https://www.wikidata.org/wiki/" | append: raw_qid %}{% endif %}{% assign uri_tok = "|" | append: q_uri | append: "|" %}{% unless seen_uris contains uri_tok %}{% assign seen_uris = seen_uris | append: q_uri | append: "|" %}{% unless first_ab %},{% endunless %}{% assign first_ab = false %}{
+    "@type": "Thing",
+    "name": {{ a_page.title | jsonify }},
+    "sameAs": {{ q_uri | jsonify }}
+  }{% endunless %}{% endif %}{% if a_page.translation_id %}{% assign tid_about = wd.about_by_translation_id[a_page.translation_id] %}{% if tid_about %}{% for item in tid_about %}{% assign uri_tok = "|" | append: item.uri | append: "|" %}{% unless seen_uris contains uri_tok %}{% assign seen_uris = seen_uris | append: item.uri | append: "|" %}{% unless first_ab %},{% endunless %}{% assign first_ab = false %}{
+    "@type": "Thing",
+    "name": {{ item.name | jsonify }},
+    "sameAs": {{ item.uri | jsonify }}
+  }{% endunless %}{% endfor %}{% endif %}{% assign tid_exact = wd.by_translation_id[a_page.translation_id] %}{% if tid_exact %}{% assign uri_tok = "|" | append: tid_exact.uri | append: "|" %}{% unless seen_uris contains uri_tok %}{% assign seen_uris = seen_uris | append: tid_exact.uri | append: "|" %}{% unless first_ab %},{% endunless %}{% assign first_ab = false %}{
+    "@type": "Thing",
+    "name": {{ tid_exact.label | jsonify }},
+    "sameAs": {{ tid_exact.uri | jsonify }}
+  }{% endunless %}{% endif %}{% endif %}{% if a_page.disciplines %}{% for d_tag in a_page.disciplines %}{% assign d_key = d_tag | downcase | strip %}{% assign tag_ent = wd.by_tag[d_key] %}{% if tag_ent %}{% assign uri_tok = "|" | append: tag_ent.uri | append: "|" %}{% unless seen_uris contains uri_tok %}{% assign seen_uris = seen_uris | append: tag_ent.uri | append: "|" %}{% unless first_ab %},{% endunless %}{% assign first_ab = false %}{
+    "@type": "Thing",
+    "name": {{ tag_ent.name | jsonify }},
+    "sameAs": {{ tag_ent.uri | jsonify }}
+  }{% endunless %}{% endif %}{% endfor %}{% endif %}{% if a_page.tags %}{% for t_tag in a_page.tags %}{% assign t_key = t_tag | downcase | strip %}{% assign tag_ent = wd.by_tag[t_key] %}{% if tag_ent %}{% assign uri_tok = "|" | append: tag_ent.uri | append: "|" %}{% unless seen_uris contains uri_tok %}{% assign seen_uris = seen_uris | append: tag_ent.uri | append: "|" %}{% unless first_ab %},{% endunless %}{% assign first_ab = false %}{
+    "@type": "Thing",
+    "name": {{ tag_ent.name | jsonify }},
+    "sameAs": {{ tag_ent.uri | jsonify }}
+  }{% endunless %}{% endif %}{% endfor %}{% endif %}{% endcapture %}{% assign about_entries = about_entries | strip %}{% if about_entries != "" %}[{{ about_entries }}]{% endif %}

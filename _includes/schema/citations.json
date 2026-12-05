@@ -1,0 +1,5 @@
+{% assign ref_items = include.items %}{% if ref_items and ref_items.size > 0 %}{% capture ref_entries %}{% assign first_ref = true %}{% for r in ref_items %}{% assign r_title = r.title | default: "" | strip %}{% assign r_url = r.url | default: "" | strip %}{% if r_title != "" or r_url != "" %}{% unless first_ref %},{% endunless %}{% assign first_ref = false %}{
+    "@type": "CreativeWork"{% if r_title != "" %},
+    "name": {{ r_title | jsonify }}{% endif %}{% if r_url != "" %},
+    "url": {{ r_url | jsonify }}{% endif %}
+  }{% endif %}{% endfor %}{% endcapture %}{% assign ref_entries = ref_entries | strip %}{% if ref_entries != "" %}[{{ ref_entries }}]{% endif %}{% endif %}

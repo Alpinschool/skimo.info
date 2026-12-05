@@ -77,8 +77,13 @@
   {% if alt_en %}<link rel="alternate" hreflang="en" href="{{ alt_en }}">{% endif %}
   {% if alt_de %}<link rel="alternate" hreflang="de" href="{{ alt_de }}">{% endif %}
   {% if alt_fr %}<link rel="alternate" hreflang="fr" href="{{ alt_fr }}">{% endif %}
+  {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
   {% if alt_en %}
     <link rel="alternate" hreflang="x-default" href="{{ alt_en }}">
+  {% elsif alt_de %}
+    <link rel="alternate" hreflang="x-default" href="{{ alt_de }}">
+  {% elsif alt_fr %}
+    <link rel="alternate" hreflang="x-default" href="{{ alt_fr }}">
   {% else %}
     <link rel="alternate" hreflang="x-default" href="{{ canonical_url }}">
   {% endif %}

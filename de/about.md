@@ -27,5 +27,6 @@ Englisch (`/en/`), Deutsch (`/de/`) und Französisch (`/fr/`) arbeiten als drei 
 - [Redaktions-, Faktenprüfungs-, Korrektur- &amp; Quellenrichtlinie]({{ '/de/editorial-policy/' | relative_url }})
 - [Datenschutz- &amp; Cookie-Richtlinie]({{ '/de/privacy/' | relative_url }})
 - [Nutzungsbedingungen &amp; Rechtlicher Hinweis]({{ '/de/terms/' | relative_url }})
+- [Impressum]({{ '/de/impressum/' | relative_url }})
 - [Bildnachweise &amp; Lizenzen]({{ '/de/photo-credits/' | relative_url }})
 - [Kontakt zu SKIMO]({{ '/de/contact/' | relative_url }})

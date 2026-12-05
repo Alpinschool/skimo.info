@@ -908,6 +908,8 @@ documentation:
 - Expert review guidelines
 - Privacy policy
 - Terms of use
+- Impressum (DE) and Mentions légales (FR) driven conditionally from verified
+  operator configuration (never fabricating legal or operator data)
 - Contact information (dedicated to editorial corrections, contributions, and
   inquiries; Contact pages must NOT display the International Alpine
   Federations news feed)
@@ -948,20 +950,26 @@ commercial partnerships.
   Webmaster Tools, and IndexNow (submitting changed URLs after deploy)
 
 23.2 Schema.org JSON-LD
-Structured data uses accurate, verified properties across appropriate types:
-- Organization
-- WebSite
-- WebPage
-- Article
-- BlogPosting
+Structured data uses a unified @graph with stable @id references and accurate,
+verified properties across appropriate types:
+- Organization (with conditional sameAs/operator fields rendered only when set
+  and verified Wikidata knowsAbout topics)
+- WebSite (with SearchAction)
+- WebPage (and CollectionPage / AboutPage / ContactPage / SearchResultsPage,
+  with reviewedBy/lastReviewed from front matter and workTranslation /
+  translationOfWork between EN/DE/FR editions)
+- ImageObject (with verified photographer credit, license, and source URLs)
+- Article, BlogPosting, and TechArticle (with citation from front matter
+  references and about linked to verified Wikidata IDs only)
 - BreadcrumbList
-- Person (emitted only for verified real individuals)
-- CollectionPage
-- ItemList
-- Event (emitted only when verified event dates and details exist)
-- Place
-- TouristDestination
-- DefinedTerm
+- Person (emitted only for verified real individuals with type: person)
+- ItemList (for collection and hub directories)
+- SportsEvent (emitted only when verified event dates and location exist)
+- Place (routes linked to parent TouristDestination @id with PropertyValue)
+- TouristDestination (with geo, containedInPlace, and verified Wikidata sameAs)
+- DefinedTermSet and DefinedTerm (with cross-language alternateName and
+  verified Wikidata sameAs where an exact match exists)
+- Dataset (for /{lang}/map-data.json geographic datasets)
 
 23.3 GEO / AEO and AI Discoverability
 Content is structured for clarity for both human readers and answer engines:
@@ -1428,20 +1436,32 @@ Status Vocabulary:
             resolved); the feed remains exclusively on `/feed/`.
 
 22. Editorial Trust & Governance Pages
-    Status: Partially implemented
+    Status: Implemented but not fully verified
     Paths:  {en,de,fr}/{about,editorial-policy,privacy,terms,contact,
-            photo-credits}.md, _data/site/config.yml
+            photo-credits}.md, de/impressum.md, fr/mentions-legales.md,
+            _includes/views/legal-notice.html, _data/site/config.yml
     Notes:  Comprehensive governance policies exist in all three languages,
             including editorial independence, fact-checking, corrections,
             sources, author/review guidelines, privacy/cookies, and terms.
-            Operator identity is confirmed in Part A Section 22 as Kaveh Rezaei
-            Shiraz (https://www.kavehrs.com), while `_data/site/config.yml`
-            `operator:` fields remain unpopulated on main (Discrepancy 7); no
-            unconfirmed legal address/registration data is invented.
+            Dedicated DE Impressum (/de/impressum/) and FR Mentions légales
+            (/fr/mentions-legales/) pages are implemented and linked from DE/FR
+            governance footers and About pages, driven conditionally from
+            _data/site/config.yml operator fields. Verified operator name and
+            responsible person (Kaveh Rezaei Shiraz), personal website
+            (https://www.kavehrs.com/), email (me@kavehrs.com), and city/country
+            (Tehran, Iran) sourced from kavehrs.com are populated; unpublished
+            fields (full street postal address, postal code, phone, legal form,
+            commercial register number, VAT ID) remain intentionally blank and
+            explicitly disclosed as not yet provided. Contact pages no longer
+            render the International Alpine Federations news feed (resolved via
+            PR #18 on main).
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
     Status: Partially implemented
-    Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
+    Paths:  _includes/seo.html, _includes/structured-data.html,
+            _includes/schema/{contributor,citations,about}.json,
+            _data/entities/wikidata.yml, _data/authors/authors.yml,
+            sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, _data/site/config.yml,
             scripts/submit-indexnow.py, scripts/validate-site-seo.py,
@@ -1472,28 +1492,41 @@ Status Vocabulary:
             quality gates (scripts/validate-site-seo.py verifies JSON-LD
             blocks, canonicals, strict HTML+XML hreflang reciprocity, and
             non-timestamp ?v= cache-busters; html-proofer verifies internal
-            links/anchors with 0 errors; Lighthouse CI enforces Perf/A11y/SEO/
-            CLS budgets). Cloudflare edge bot/AI-crawler settings (Managed
-            robots.txt, Block AI bots / AI Crawl Control) are external to this
-            repository and require owner verification in the Cloudflare
-            dashboard. JSON-LD emits Organization, WebSite, BreadcrumbList,
-            Article, BlogPosting, TouristDestination, Place, DefinedTerm (with
-            alternateName, termCode, and structured
-            inDefinedTermSet), DefinedTermSet (on glossary hubs),
-            CollectionPage, WebPage; ItemList, Event (verified dates), and
-            Person (verified individuals) are not yet emitted. Search-engine
-            verification meta tags (Google / Bing) in `_includes/seo.html` and
-            `_data/site/config.yml` render only when configured (currently empty
-            pending owner GSC/Bing setup). IndexNow build-time key-file
-            generation and post-deploy changed-URL ping
-            (`scripts/submit-indexnow.py` + `.github/workflows/jekyll.yml`) are
-            implemented and pending owner configuration of the `INDEXNOW_KEY`
-            GitHub Actions secret (Blocked by external dependency for live
-            activation). Cookieless Cloudflare Web Analytics is already active
-            on live https://skimo.info via Cloudflare Proxy edge injection
-            (see Subsystem 24). Remaining owner-side gaps: Google Search
-            Console / Bing Webmaster Tools verification + sitemap submission
-            and live IndexNow activation via `INDEXNOW_KEY`.
+            links/anchors; Lighthouse CI enforces Perf/A11y/SEO/CLS budgets).
+            Cloudflare edge bot/AI-crawler settings (Managed robots.txt, Block
+            AI bots / AI Crawl Control) are external to this repository and
+            require owner verification in the Cloudflare dashboard. JSON-LD
+            emits a single validated @graph on all content pages with stable
+            @id nodes for Organization (populated with verified legalName,
+            founder Person Kaveh Rezaei Shiraz linking to
+            https://www.kavehrs.com/, email, Tehran/Iran locality, verified
+            sameAs links from kavehrs.com, and live-verified Wikidata
+            knowsAbout), WebSite, ImageObject (open-license credit/license/
+            source metadata), BreadcrumbList, WebPage/CollectionPage/
+            AboutPage/ContactPage/SearchResultsPage (with reviewedBy/
+            lastReviewed from front matter and workTranslation/
+            translationOfWork across EN/DE/FR), Article/BlogPosting/TechArticle
+            (with citation and verified Wikidata about), TouristDestination,
+            Place (routes linked to parent destination @id with PropertyValue
+            specs), SportsEvent (strictly on confirmed dated Milano Cortina
+            2026 pages), DefinedTermSet and DefinedTerm (with alternateName,
+            termCode, structured inDefinedTermSet, and verified Wikidata
+            sameAs), ItemList across directory pages (including expanded
+            destinations/guides), Dataset (referencing /{lang}/map-data.json),
+            and Person (verified founder only; no fabricated safety
+            credentials). Search-engine verification meta tags (Google / Bing)
+            in `_includes/seo.html` and `_data/site/config.yml` render only
+            when configured (currently empty pending owner GSC/Bing setup).
+            IndexNow build-time key-file generation and post-deploy changed-URL
+            ping (`scripts/submit-indexnow.py` + `.github/workflows/jekyll.yml`)
+            are implemented and pending owner configuration of the
+            `INDEXNOW_KEY` GitHub Actions secret (Blocked by external
+            dependency for live activation). Cookieless Cloudflare Web
+            Analytics is already active on live https://skimo.info via
+            Cloudflare Proxy edge injection (see Subsystem 24). Remaining
+            owner-side gaps: Google Search Console / Bing Webmaster Tools
+            verification + sitemap submission and live IndexNow activation via
+            `INDEXNOW_KEY`.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
@@ -1592,7 +1625,7 @@ DISCREPANCY 4 — Existing Front-Matter & Config Key Mismatches
   with _config.yml (`contact_form.endpoint` / `newsletter.endpoint`); and added
   `SKIMO_MASTER_PROMPT.txt` to `_config.yml` `exclude:`.
 
-Open discrepancies against 2026-12-04 standing Part A decisions:
+Resolved discrepancies against 2026-12-04 standing Part A decisions:
 
 DISCREPANCY 5 — Contact Pages Still Include Federation News Feed Card
 - Status: RESOLVED (2026-12-05)
@@ -1612,13 +1645,15 @@ DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
   Part A Section 23.3 and the standing SEO/GEO rule that AI crawlers stay
   allowed.
 
-DISCREPANCY 7 — Operator Metadata Pending on Main
-- Status: Requires review (open on main)
-- Details: `_data/site/config.yml` `operator:` fields remain blank pending
-  confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22). DE/FR
-  primary terminology alignment (Part A Section 6.4: Skitour/Skitouren/
+DISCREPANCY 7 — DE/FR Terminology Alignment & Operator Metadata Pending
+- Status: RESOLVED (2026-12-05)
+- Resolution: Operator disclosure for Kaveh Rezaei Shiraz is populated in
+  `_data/site/config.yml` from verified kavehrs.com facts (legal_name,
+  responsible_person, website, email, city/country, social sameAs) with
+  unpublished postal/phone/register fields left blank. DE/FR primary
+  terminology alignment (Part A Section 6.4: Skitour/Skitouren/
   Skitourengehen and ski de randonnée/ski de rando) is implemented on hubs,
-  key pages, equipment/guides, destinations, and ski routes.
+  key pages, equipment/guides, destinations, and ski routes (PR #16).
 
 
 ================================================================================
