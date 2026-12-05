@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-pirin-mountains
 title: Piringebirge (Wichren & Bansko)
+seo_title: Skitouren Piringebirge (Wichren & Bansko) | SKIMO
 local_name: Пирин (Pirin)
-description: 'Gebietsprofil Piringebirge (Bulgarien): alpines Marmor- und Granitgelände um Wichren und Banderiza, Nationalpark Pirin sowie PSS- und BEFSA-Sicherheitsquellen.'
+description: 'Skitouren & Skibergsteigen im Piringebirge (Bulgarien): Marmor- und Granitgelände um Wichren und Bansko, Nationalpark Pirin, PSS und BEFSA.'
 summary: Kompaktes alpines Marmor- und Granitgebirge im Südwesten Bulgariens mit ausgeprägten Gletscherkaren, Rinnen rund um den Wichren (2.914 m) und lebendiger Skitourenszene.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

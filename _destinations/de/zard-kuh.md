@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-zard-kuh
 title: Zard-Kuh-Massiv
-description: 'Gebietsprofil Zard-Kuh im iranischen Zagrosgebirge: Höhenlage, Schneereichtum, Frühjahrssaison und eigenständige Logistik.'
+seo_title: Skitouren Zard-Kuh (Zagros, Iran) | SKIMO
+description: 'Skitouren & Skibergsteigen am Zard-Kuh (Zagros, Iran): Höhenlage, Schneereichtum, Frühjahrssaison, Zugang und eigenständige Logistik.'
 summary: Schneereiche Gebirgsgruppe im Zentral-Zagros mit weiten Frühjahrstälern, langen Viertausender-Kämmen und tiefem Winter-Schneereservoir.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

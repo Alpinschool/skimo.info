@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-svaneti-caucasus
 title: Svanétie & Grand Caucase (Mestia – Ouchgouli)
+seo_title: Ski de randonnée Svanétie & Caucase (Mestia) | SKIMO
 local_name: სვანეთი (Svaneti)
-description: 'Profil ski-alpinisme de Haute-Svanétie (Géorgie) : Grand Caucase autour de Mestia, Mazeri et Ouchgouli, guides UIAGM/GMGA, manteau neigeux et sécurité.'
+description: 'Ski de randonnée & ski-alpinisme en Svanétie (Géorgie) : Grand Caucase autour de Mestia, Mazeri et Ouchgouli, guides UIAGM/GMGA et sécurité.'
 summary: Hautes vallées du Grand Caucase autour de Mestia et Ouchgouli, associant fortes chutes de neige de la mer Noire, forêts de bouleaux et sommets glaciaires de 4 000 à 5 000 m.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

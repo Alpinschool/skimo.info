@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-kackar-mountains
 title: Monts Kaçkar (Alpes pontiques orientales)
+seo_title: Ski de randonnée Monts Kaçkar (Turquie) | SKIMO
 local_name: Kaçkar Dağları
-description: 'Profil ski-alpinisme des monts Kaçkar (Turquie) : contraste climatique nord/sud, accès par Ayder et Yaylalar, parc national et vigilance nivologique.'
+description: 'Ski de randonnée & ski-alpinisme dans les monts Kaçkar (Turquie) : climat nord/sud, accès par Ayder et Yaylalar et vigilance nivologique.'
 summary: Chaîne granitique alpine dominant la mer Noire jusqu'à 3 937 m, opposant les tempêtes humides du versant nord (Ayder) aux vallées plus ensoleillées du versant sud (Yaylalar).
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

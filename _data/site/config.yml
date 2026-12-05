@@ -13,25 +13,55 @@ contact:
   address: ""
 
 social:
-  instagram: ""
+  instagram: "https://www.instagram.com/imkavehrs"
   youtube: ""
   mastodon: ""
-  github: ""
+  github: "https://github.com/kavehrs"
+  linkedin: "https://www.linkedin.com/in/kavehrs"
+  same_as:
+    - "https://www.kavehrs.com/"
+    - "https://orcid.org/0000-0001-9591-7724"
+    - "https://twitter.com/kavehrs"
+    - "https://www.facebook.com/imkavehrs"
 
-# Search engine verification meta tag placeholders (leave empty until verified)
+# Search engine verification meta tag placeholders (leave empty until verified;
+# rendered by _includes/seo.html only when non-empty. For Google Search Console
+# Domain properties, Cloudflare DNS TXT verification is preferred.)
 verification:
   google: ""
   bing: ""
 
-# Privacy-friendly analytics integration placeholders (leave empty until configured)
+# Privacy-friendly, cookieless analytics integration (emitted by _includes/analytics.html
+# in production builds only when configured; never insert fake tokens or cookie trackers).
+# Supported providers:
+#   - cloudflare : manual Cloudflare Web Analytics beacon (set tracking_id to your token;
+#                  leave provider empty when Cloudflare Proxy Automatic Setup already
+#                  injects beacon.min.js to avoid double-counting pageviews)
+#   - plausible  : Plausible Analytics (uses domain; script_url defaults to
+#                  https://plausible.io/js/script.js when omitted)
+#   - umami      : Umami Analytics (requires both script_url and tracking_id)
 analytics:
-  provider: "" # e.g. plausible, matomo, ga4
+  provider: "" # cloudflare | plausible | umami
   domain: "skimo.info"
   tracking_id: ""
   script_url: ""
 
-# Operator / legal disclosure fields (leave empty until confirmed)
+# Operator / legal disclosure fields for DE Impressum (§ 5 DDG / § 18 Abs. 2 MStV)
+# and FR Mentions légales (Art. 6 III LCEN). Only verified published facts are filled;
+# leave unpublished fields empty (never fabricate postal addresses, phone, or register numbers).
 operator:
-  legal_name: ""
-  responsible_person: ""
-  country: ""
+  legal_name: "Kaveh Rezaei Shiraz"
+  legal_form: ""
+  responsible_person: "Kaveh Rezaei Shiraz"
+  founder_id: "kaveh-rezaei-shiraz"
+  website: "https://www.kavehrs.com/"
+  street_address: ""
+  postal_code: ""
+  city: "Tehran"
+  country: "Iran"
+  email: "me@kavehrs.com"
+  phone: ""
+  registration_number: ""
+  vat_id: ""
+  hosting_provider: "GitHub Pages (GitHub, Inc.)"
+  hosting_url: "https://pages.github.com/"

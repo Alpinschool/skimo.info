@@ -4,9 +4,9 @@ lang: de
 content_type: article
 status: published
 translation_id: article-avalanche-safety
-title: Grundlagen der Lawinenkunde beim Skibergsteigen
+title: Lawinenkunde für Skitouren & Skibergsteigen
 subtitle: Schneedeckenaufbau, die fünf typischen Lawinenprobleme, Hangneigung und warum Praxisausbildung unersetzlich bleibt.
-description: 'Evidenzbasierte Einführung in die Lawinenkunde: Schneebrett-Entstehung, EAWS-Lawinenprobleme, Geländewahl und Grundlagen der Kameradenrettung.'
+description: 'Grundlagen der Lawinenkunde für Skitouren und Skibergsteigen: Schneebrett-Entstehung, EAWS-Lawinenprobleme, Geländewahl und Kameradenrettung.'
 date: 2026-02-19
 last_modified_at: 2026-03-25
 author: skimo-editorial

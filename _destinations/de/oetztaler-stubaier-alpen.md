@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-oetztal-stubai
 title: Ötztaler & Stubaier Alpen
-description: 'Gebietsprofil Ötztaler und Stubaier Alpen: Wildspitze, Frühjahrssaison, Hüttennetz, ÖPNV-Anreise und Lawinensicherheit.'
+seo_title: Skitouren Ötztaler & Stubaier Alpen | SKIMO
+description: 'Skitouren & Skibergsteigen in den Ötztaler und Stubaier Alpen: Wildspitze, Frühjahrssaison, Hüttennetz, ÖPNV-Anreise und Lawinensicherheit.'
 summary: Größte zusammenhängend vergletscherte Skitourenarena der Ostalpen mit dichtem ÖAV-/DAV-Hüttennetz für klassische Frühjahrs-Skihochtouren.
 date: 2026-03-20
 last_modified_at: 2026-03-22

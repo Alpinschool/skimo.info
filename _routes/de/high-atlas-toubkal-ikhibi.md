@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-high-atlas-toubkal-ikhibi
 title: Jebel Toubkal über den Südkessel (Ikhibi Süd)
-description: 'Referenz-Routenprofil Jebel Toubkal über Ikhibi Süd im Hohen Atlas (Marokko): Höhenmeter, Hüttenbasis, Führerpflicht und Harsch-Gefahren.'
+seo_title: Skitour Jebel Toubkal (Ikhibi Süd, Marokko) | SKIMO
+description: 'Skitour & Skibergsteigen am Jebel Toubkal über Ikhibi Süd (Hoher Atlas, Marokko): Höhenmeter, Hüttenbasis, Führerpflicht und Harsch.'
 summary: Höchste dokumentierte Skitour Nordafrikas über das weite Südkar (Ikhibi Süd) ab den Hütten auf 3.207 m bis zum 4.167 m hohen Gipfel des Jebel Toubkal.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

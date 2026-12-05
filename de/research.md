@@ -3,12 +3,12 @@ layout: page
 lang: de
 section: research
 translation_id: research
-title: Wissenschaft & Forschung
+title: Wissenschaft & Forschung zu Skitouren & SkiMo
 eyebrow: Bereich H · Schneeforschung, Meteorologie & Physiologie
-lede: Evidenzbasierte Forschungszusammenfassungen zu Schneemetamorphose, Lawinenphysik, Gebirgsmeteorologie, Leistungsphysiologie, Biomechanik, Materialmechanik und alpinem Klimawandel.
+lede: Evidenzbasierte Forschungszusammenfassungen für Skitouren und Skibergsteigen zu Schneemetamorphose, Lawinenphysik, Gebirgsmeteorologie, Leistungsphysiologie, Biomechanik und alpinem Klimawandel.
 permalink: /de/research/
 is_collection_page: true
-description: "Wissenschaftliche Ressourcen zum Skibergsteigen: Schneekunde, Lawinenforschung, Gebirgsmeteorologie, Sportphysiologie, Biomechanik und Umweltforschung."
+description: "Wissenschaftliche Ressourcen zu Skitouren und Skibergsteigen: Schneekunde, Lawinenforschung, Meteorologie, Sportphysiologie, Biomechanik und Klima."
 hero_image_id: aletsch-glacier-cryosphere
 ---
 

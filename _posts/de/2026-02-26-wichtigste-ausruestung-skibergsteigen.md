@@ -4,9 +4,9 @@ lang: de
 content_type: article
 status: published
 translation_id: article-essential-equipment
-title: Die wichtigste Ausrüstung für Skibergsteigen
-subtitle: Systematischer Überblick über Ski, Bindung, Schuhe, Felle, Notfallausrüstung und alpines Zusatzmaterial — ohne erfundene Gewichts- oder Preisangaben.
-description: 'Vollständige Systemübersicht der wesentlichen Ausrüstung für das Skibergsteigen: Fortbewegung, LVS-Notfallset, Hochtouren-Hardware und Bekleidung.'
+title: 'Skitourenausrüstung: Die wichtigste Ausrüstung'
+subtitle: Systematischer Überblick über Ski, Bindung, Schuhe, Felle, Notfallausrüstung und alpines Zusatzmaterial für Skitouren und Skibergsteigen.
+description: 'Skitourenausrüstung für Skitourengehen und Skibergsteigen: Tourenski, Bindung, Schuhe, Felle, LVS-Notfallset, Hochtouren-Hardware und Bekleidung.'
 date: 2026-02-26
 last_modified_at: 2026-03-19
 author: skimo-editorial

@@ -4,9 +4,9 @@ lang: fr
 content_type: article
 status: published
 translation_id: article-avalanche-safety
-title: Les bases de la sécurité avalanche en ski-alpinisme
-subtitle: Comprendre la formation des plaques, les cinq situations avalancheuses typiques, le choix de terrain et les principes du secours en autonomie.
-description: 'Introduction rigoureuse à la sécurité avalanche : avalanches de plaque, échelle EAWS, tactique de terrain, signaux d''alerte et secours DVA.'
+title: Sécurité avalanche en ski de randonnée & SkiMo
+subtitle: Comprendre la formation des plaques, les cinq situations avalancheuses typiques, le choix de terrain et les principes du secours DVA/ARVA.
+description: 'Bases de la sécurité avalanche en ski de randonnée et ski-alpinisme : plaques, échelle EAWS, BERA, tactique de terrain et secours DVA/ARVA.'
 date: 2026-02-20
 last_modified_at: 2026-03-25
 author: skimo-editorial

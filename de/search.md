@@ -9,7 +9,7 @@ lede: Durchsuche deutschsprachige Artikel, Leitfäden, Ausrüstungsprofile, Gebi
 permalink: /de/search/
 needs_search_js: true
 noindex: true
-description: Suche auf der internationalen Skibergsteiger-Plattform SKIMO auf Deutsch oder sprachübergreifend.
+description: Suche auf SKIMO nach Skitouren, Skibergsteigen, Lawinenkunde, Ausrüstung, Gebieten und Routen auf Deutsch oder sprachübergreifend.
 ---
 
 {% include views/search-page.html %}

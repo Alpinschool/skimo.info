@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-selkirk-asulkan-valley
 title: Vallée et refuge d'Asulkan (Rogers Pass)
-description: 'Fiche d''itinéraire historique de la vallée d''Asulkan à Rogers Pass (Canada) : dénivelé, permis hivernal Parcs Canada, couloirs d''avalanche et glacier.'
+seo_title: "Ski de randonnée Vallée d'Asulkan (Rogers Pass) | SKIMO"
+description: "Ski de randonnée & ski-alpinisme dans la vallée d'Asulkan (Rogers Pass, Canada) : dénivelé, permis Parcs Canada, avalanches et glacier."
 summary: Grande classique des monts Selkirk remontant le couloir boisé d'Asulkan Brook jusqu'au refuge ACC Asulkan et aux moraines glaciaires sous permis hivernal de Parcs Canada.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

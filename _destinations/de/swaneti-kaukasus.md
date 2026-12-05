@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-svaneti-caucasus
 title: Swanetien & Großer Kaukasus (Mestia – Uschguli)
+seo_title: Skitouren Swanetien & Kaukasus (Mestia, Georgien) | SKIMO
 local_name: სვანეთი (Svaneti)
-description: 'Gebietsprofil Oberswanetien (Georgien): Großer Kaukasus um Mestia, Maseri und Uschguli, IVBV/GMGA-Bergführer, Schneeklima und Sicherheitsrealitäten.'
+description: 'Skitouren & Skibergsteigen in Oberswanetien (Georgien): Großer Kaukasus um Mestia, Maseri und Uschguli, GMGA/IVBV-Führer und Sicherheit.'
 summary: Hochalpine Täler des Großen Kaukasus rund um Mestia und Uschguli mit tiefem Schwarzmeer-Schnee, lichten Birkenhängen und vergletscherten 4.000er- bis 5.000er-Kulissen.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

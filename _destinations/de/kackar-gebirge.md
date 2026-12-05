@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-kackar-mountains
 title: Kaçkar-Gebirge (Östliches Pontisches Gebirge)
+seo_title: Skitouren Kaçkar-Gebirge (Türkei) | SKIMO
 local_name: Kaçkar Dağları
-description: 'Gebietsprofil Kaçkar-Gebirge (Türkei): Pontisches Gebirge, Klimascheide Nord/Süd, Zugang über Ayder und Yaylalar sowie Sicherheitshinweise.'
+description: 'Skitouren & Skibergsteigen im Kaçkar-Gebirge (Türkei): Pontisches Gebirge, Klimascheide Nord/Süd, Ayder, Yaylalar und Sicherheitshinweise.'
 summary: Alpines Granitgebirge nahe dem Schwarzen Meer bis 3.937 m mit starkem Klimakontrast zwischen schneereicher Nordseite (Ayder) und sonnigerer Südseite (Yaylalar).
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

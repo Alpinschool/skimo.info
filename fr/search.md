@@ -9,7 +9,7 @@ lede: Recherchez parmi les articles, guides, fiches matériel, destinations, iti
 permalink: /fr/search/
 needs_search_js: true
 noindex: true
-description: Moteur de recherche de la plateforme internationale de ski-alpinisme SKIMO en français et multilingue.
+description: "Rechercher sur SKIMO en français ou multilingue : ski de randonnée, ski-alpinisme, sécurité avalanche, matériel, destinations et itinéraires."
 ---
 
 {% include views/search-page.html %}
