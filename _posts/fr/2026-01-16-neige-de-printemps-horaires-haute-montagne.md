@@ -5,7 +5,7 @@ content_type: article
 status: published
 title: 'Neige de printemps en haute montagne : gérer le cycle gel-dégel et les horaires'
 subtitle: Rôle du regel nocturne radiatif, ensoleillement par versant et critères de renoncement lors des courses printanières.
-description: Article francophone indépendant sur la transformation de la neige de printemps, l'importance du regel nocturne et la gestion horaire en ski-alpinisme.
+description: "Neige de printemps en ski de randonnée et ski-alpinisme : cycle gel-dégel, regel nocturne, gestion horaire et prévention des avalanches humides."
 date: 2026-01-16
 last_modified_at: 2026-02-28
 author: science-desk

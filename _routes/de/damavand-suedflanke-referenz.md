@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-damavand-south
 title: Damavand — Südflanken-Referenzkorridor
-description: 'Historisches Routenprofil der Damavand-Südflanke im iranischen Elburs: Höhenakklimatisation, Saison, Schwefelgase und Sicherheitsvorbehalte.'
+seo_title: Skitour Damavand Südflanke (Elburs, Iran) | SKIMO
+description: 'Skitour & Höhenskibergsteigen am Damavand (Südflanke, Iran): Routenprofil mit Höhenakklimatisation, Saison, Schwefelgasen und Sicherheit.'
 summary: Historische geografische Referenz für den klassischen Frühjahrsanstieg mit Skiern über die Südflanke des Damavand via Bargah-e Sevom.
 date: 2026-03-20
 last_modified_at: 2026-03-28

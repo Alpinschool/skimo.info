@@ -411,15 +411,24 @@ Every language edition independently supports:
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default.
 
-6.4 Localized Terminology Standard (DE / FR)
+6.4 Localized Terminology and Discipline Accuracy Policy (DE / FR)
 - German (/de/): Titles, meta descriptions, and general touring copy use
-  "Skitour" / "Skitouren" as primary terms. "Skibergsteigen" remains a
-  secondary term used on pages specifically about the alpine mountaineering /
-  ski-mountaineering discipline itself.
+  "Skitour" / "Skitouren" / "Skitourengehen" as primary terms. "Skibergsteigen"
+  remains a secondary term used on pages specifically about the alpine
+  mountaineering / ski-mountaineering discipline itself (competition/ISMF pages,
+  explicit "What is SkiMo?" and discipline-comparison pages, Wider Alpine World /
+  Where Disciplines Meet hubs, and technical glacier, rope, or mixed-climbing
+  items).
 - French (/fr/): Titles, meta descriptions, and general touring copy use
-  "ski de randonnée" as the primary term. "ski-alpinisme" remains a secondary
-  term used on pages specifically about the alpine mountaineering /
-  ski-mountaineering discipline itself.
+  "ski de randonnée" / "ski de rando" as primary terms (plus "raid à ski" for
+  hut-to-hut traverses and "DVA/ARVA" for transceivers where natural).
+  "ski-alpinisme" remains a secondary term used on pages specifically about the
+  alpine mountaineering / ski-mountaineering discipline itself.
+- English (/en/) preserves its established balance between "ski mountaineering
+  (SkiMo)" and "ski touring".
+- Terminology adjustments never alter existing URLs or permalinks; collection
+  items (destinations, ski routes) may use front-matter seo_title to keep card
+  and map labels concise while surfacing primary localized terms in <title>.
 
 6.5 Companion Persian Translation Publication & Six-Pass Review Gate
 - Every editorial article published on https://skimo.info receives a companion
@@ -1160,11 +1169,17 @@ Status Vocabulary:
            _includes/language-switcher.html, _includes/translation-bar.html
    Notes:  Core EN/DE/FR independent homepages, hubs, navigation, categories,
            search JSON, Atom feeds, and reciprocal hreflang / translation_id
-           switcher logic are implemented and verified. DE/FR primary
-           terminology alignment (Skitour/Skitouren and ski de randonnée per
-           Section 6.4) and companion Persian (fa) article translations on
-           https://www.kavehrs.com/notes/ with reciprocal fa hreflang and
-           six-pass review (Section 6.5) remain to be implemented on main.
+           switcher logic are implemented and verified. DE and FR hubs, shared
+           translation strings, key articles/guides/equipment, destinations,
+           ski routes, and the beginner/equipment SEO/GEO clusters apply the
+           owner-approved localized terminology policy (primary Skitour /
+           Skitouren / Skitourengehen in DE and ski de randonnée / ski de rando
+           in FR; secondary Skibergsteigen / ski-alpinisme retained and kept
+           primary on competition, glacier/rope/mixed, and discipline-explainer
+           pages) without changing URLs or permalinks. Companion Persian (fa)
+           article translations on https://www.kavehrs.com/notes/ with
+           reciprocal fa hreflang and six-pass review (Section 6.5) remain to
+           be implemented.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1433,22 +1448,24 @@ Status Vocabulary:
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
-            landing/home titles (via seo_title support and duplicate-tagline
-            guard), untruncated <=160-char meta descriptions across pages
-            (including glossary definitions), truthful <lastmod> on
-            sitemap.xml (computed per child sitemap max date) and all 6
-            segmented sitemaps (global type: pages last_modified_at default
-            removed from _config.yml; drafts and paginated /blog/page/N/
-            URLs excluded, with noindex,follow on blog_page > 1), Open Graph,
-            Twitter cards, Atom feeds, llms.txt, and multilingual 404 are
-            implemented and verified via production build and automated CI
-            quality gates (scripts/validate-site-seo.py verifies JSON-LD
-            blocks, canonicals, strict HTML+XML hreflang reciprocity, and
-            non-timestamp ?v= cache-busters; html-proofer verifies internal
-            links/anchors with 0 errors; Lighthouse CI enforces
-            Perf/A11y/SEO/CLS budgets). JSON-LD emits Organization, WebSite,
-            BreadcrumbList, Article, BlogPosting, TouristDestination, Place,
-            DefinedTerm (with alternateName, termCode, and structured
+            landing/home and DE/FR collection titles (via seo_title support,
+            duplicate-tagline guard, and localized DE/FR Skitouren / ski de
+            randonnée primary metadata with secondary Skibergsteigen /
+            ski-alpinisme discipline mentions), untruncated <=160-char meta
+            descriptions across pages (including glossary definitions),
+            truthful <lastmod> on sitemap.xml (computed per child sitemap max
+            date) and all 6 segmented sitemaps (global type: pages
+            last_modified_at default removed from _config.yml; drafts and
+            paginated /blog/page/N/ URLs excluded, with noindex,follow on
+            blog_page > 1), Open Graph, Twitter cards, Atom feeds, llms.txt,
+            and multilingual 404 are implemented and verified via production
+            build and automated CI quality gates (scripts/validate-site-seo.py
+            verifies JSON-LD blocks, canonicals, strict HTML+XML hreflang
+            reciprocity, and non-timestamp ?v= cache-busters; html-proofer
+            verifies internal links/anchors with 0 errors; Lighthouse CI
+            enforces Perf/A11y/SEO/CLS budgets). JSON-LD emits Organization,
+            WebSite, BreadcrumbList, Article, BlogPosting, TouristDestination,
+            Place, DefinedTerm (with alternateName, termCode, and structured
             inDefinedTermSet), DefinedTermSet (on glossary hubs),
             CollectionPage, WebPage; ItemList, Event (verified dates), and
             Person (verified individuals) are not yet emitted. Search-engine
@@ -1582,12 +1599,14 @@ DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
   Meta-ExternalAgent, and Applebot-Extended, conflicting with the standing
   Part A Section 23.3 policy that AI crawlers stay allowed.
 
-DISCREPANCY 7 — DE/FR Terminology Alignment & Operator Metadata Pending on Main
+DISCREPANCY 7 — Operator Metadata Pending on Main
 - Status: Requires review (open on main)
-- Details: Hub and key-page DE/FR titles and descriptions require alignment to
-  primary "Skitour"/"Skitouren" and "ski de randonnée" terminology (Part A
-  Section 6.4), and `_data/site/config.yml` `operator:` fields remain blank
-  pending confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22).
+- Details: `_data/site/config.yml` `operator:` fields remain blank pending
+  confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22). DE/FR
+  primary terminology alignment (Part A Section 6.4: Skitour/Skitouren/
+  Skitourengehen and ski de randonnée/ski de rando) is implemented on hubs,
+  key pages, equipment/guides, destinations, and ski routes in this branch.
+
 
 
 ================================================================================

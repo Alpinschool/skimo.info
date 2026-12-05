@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-selkirk-rogers-pass
 title: Selkirk Mountains — Rogers Pass
+seo_title: Skitouren Selkirk Mountains — Rogers Pass | SKIMO
 local_name: Rogers Pass / Glacier National Park of Canada
-description: 'Gebietsprofil Selkirk Mountains / Rogers Pass (Kanada): Columbia-Mountains-Schneeklima, Parks Canada Winter Permit System, ACC-Hütten und Avalanche Canada.'
+description: 'Skitouren & Skibergsteigen am Rogers Pass (Selkirk Mountains, Kanada): Schneeklima, Parks Canada Winter Permit, ACC-Hütten und Avalanche Canada.'
 summary: Nordamerikas Referenzgebiet für Skitouren und Skibergsteigen in British Columbia mit tiefem Binnen-Pazifikschnee, vergletschertem Hochgebirge und täglichem Parks-Canada-Genehmigungssystem.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

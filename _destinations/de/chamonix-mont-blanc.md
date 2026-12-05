@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-chamonix-mont-blanc
 title: Chamonix & Mont-Blanc-Massiv
-description: 'Gebietsprofil Chamonix und Mont-Blanc-Massiv für Skibergsteiger: Gletscher, Saisonfenster, Hütten, Zugang und alpine Gefahren.'
+seo_title: Skitouren Chamonix & Mont-Blanc-Massiv | SKIMO
+description: 'Skitouren & Skibergsteigen in Chamonix und am Mont Blanc: Gletscher, Saisonfenster, Hütten, Haute Route, Zugang und alpine Gefahren.'
 summary: Hochalpines vergletschertes Granitmassiv mit klassischen Gletschertouren, steilen Couloirs und dem westlichen Ausgangspunkt der Haute Route Chamonix–Zermatt.
 date: 2026-03-20
 last_modified_at: '2026-12-04'
