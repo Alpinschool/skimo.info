@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Re-merge main (#11/#14/#16) into Schema/Impressum Branch
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 22 and 23), Part B Section 28.2 (Discrepancies 5–7)
+- **Summary:** Re-merged latest `origin/main` (open AI crawler policy #11, CI quality gates / lazy maps / commit-SHA cache-busting #14, DE/FR Skitouren terminology #16, plus prior measurement #12) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` and verified operator/founder disclosure; absorbed main's robots/llms/CI/terminology status and marked Discrepancies 5–7 resolved.
+- **Reason for change:** Owner-approved merge queue for PR #15 required resolving fresh conflicts after sibling PRs landed on `main`.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_includes/structured-data.html`, `_data/site/config.yml`
+
 ## 2026-12-05 — Merge main into Schema/Impressum Branch (Keep Unified @graph + Main Content)
 
 - **Change type:** Implementation status update
@@ -37,6 +45,54 @@ Each entry must include:
 - **Summary:** Merged latest `origin/main` (glossary expansion, beginner/equipment clusters, standing editorial rules, Contact federation-card removal) into `cursor/schema-entity-impressum-3de3`. Kept the unified Schema.org `@graph` (discarding main's legacy multi-script JSON-LD), folded main's `DefinedTerm` improvements (`termCode`, `alternate_names`, structured `inDefinedTermSet`) into that graph, and updated Part B to reflect verified operator disclosure plus remaining open `robots.txt` AI-crawler policy discrepancy.
 - **Reason for change:** Owner-approved merge of PR #15 required resolving conflicts with `main` while preserving both the schema/impressum work and newly merged destinations/guides/glossary coverage.
 - **Related implementation paths / commits:** `_includes/structured-data.html`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-05 — Open Search & AI Crawler Policy (`robots.txt` & `llms.txt` Alignment)
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 23 (23.1 Technical SEO Standards, 23.3 GEO / AEO and AI Discoverability), Part B Section 28.1 (Subsystem 23), Part B Section 28.2 (Discrepancies 5–6)
+- **Summary:**
+  - Kept Part A Section 23.1 / 23.3 aligned with the standing SEO/GEO rule from PR #21 that AI crawlers stay allowed, while codifying the owner-approved open-access crawler policy for search engines, AI search/citation bots, user-triggered AI agents, and foundation-model/dataset crawlers.
+  - Updated origin `robots.txt` to explicitly `Allow: /` across search and AI crawlers/agents (`Googlebot`, `Bingbot`, `Applebot`, `DuckDuckBot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`, `Perplexity-User`, `DuckAssistBot`, `MistralAI-User`, `Meta-ExternalFetcher`, `YouBot`, `Google-Extended`, `GPTBot`, `ClaudeBot`, `anthropic-ai`, `Applebot-Extended`, `CCBot`, `Amazonbot`, `Meta-ExternalAgent`, `cohere-ai`, `Bytespider`, `AI2Bot`) alongside `User-agent: *` and `Sitemap: https://skimo.info/sitemap.xml`.
+  - Aligned `llms.txt` with a dedicated Crawler & AI Access Policy section and `robots.txt` reference, documented Cloudflare dashboard verification requirements (Managed `robots.txt`, Block AI bots / AI Crawl Control) in `docs/DEPLOYMENT.md`, and marked Discrepancies 5–6 resolved in Part B Section 28.2 after verifying Contact pages no longer embed the federation feed and origin `robots.txt` no longer disallows AI crawlers.
+- **Reason for change:** Owner decision (Kaveh Rezaei) on the SEO/GEO AI crawler policy to apply all proposals and open access for all search and AI bots; merge latest `origin/main` (including PRs #12, #14, #16, and #21) into PR #11 and resolve conflicts without weakening either side's intent.
+- **Related implementation paths / commits:** `robots.txt`, `llms.txt`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Commit-SHA Asset Cache-Busting, Lazy-Loaded Leaflet, CI Quality Gates & Truthful Page Freshness
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 4, 10, 23, 24)
+- **Summary:**
+  - Removed the global `last_modified_at: 2026-12-04` default for `type: pages` in `_config.yml` so pages only emit `<lastmod>` / modified timestamps when explicitly declared, and replaced per-build Unix timestamp `?v={{ site.time | date: '%s' }}` cache-busting in `_layouts/default.html` with a 12-character commit-SHA asset version (`_data/generated/asset_version.yml` populated from `GITHUB_SHA` in CI, falling back to `site.github.build_revision`) so hourly scheduled builds preserve CSS/JS caches.
+  - Implemented `IntersectionObserver`-based lazy loading of Leaflet (`assets/js/map-lazy.js`, `window.SkimoMap.initMinimap` in `assets/js/map.js`, `needs_map_js: lazy` for all 72 destination/route pages, fixed-height localized `.minimap-placeholder` to avoid CLS) while keeping full interactive map hubs (`/{en,de,fr}/map/`) eagerly loaded.
+  - Added a separate CI quality-gates workflow (`.github/workflows/quality-gates.yml`) running `scripts/validate-editorial.py`, `scripts/validate-site-seo.py` (784 JSON-LD blocks after glossary expansion merge, strict HTML + XML sitemap `hreflang` reciprocity, canonicals, non-timestamp `?v=`, lazy-map markup), `html-proofer` (blocking for internal links/anchors, non-blocking for external links), and Lighthouse CI (`lighthouserc.json` performance/a11y/SEO/CLS/asset-size budgets).
+  - Repaired 5 mismatched blog post `category` slugs and scoped `_layouts/article.html` tag links to `posts` so `html-proofer` passes across 1,239 internal links/anchors with 0 errors (verified after merging latest `main`).
+  - Documented recommended Cloudflare Cache Rules for versioned assets, fonts/images, and HTML/XML/JSON plus the CI quality-gates workflow in `docs/DEPLOYMENT.md`.
+- **Reason for change:** Implement `freshness-signals`, `ci-quality-gates`, and `cwv-map-lazy` from the SEO/GEO roadmap while keeping hourly scheduled deployments reliable and cache-friendly.
+- **Related implementation paths / commits:** `_config.yml`, `.gitignore`, `_layouts/{default,destination,route,article}.html`, `assets/js/{map-lazy,map}.js`, `_sass/_components.scss`, `_data/translations/{en,de,fr}.yml`, `_posts/{en,de,fr}/`, `.github/workflows/{jekyll,quality-gates}.yml`, `scripts/validate-site-seo.py`, `lighthouserc.json`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Owner-Approved DE/FR Localized Terminology Policy & SEO Alignment
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 6.4 (Localized Terminology and Discipline Accuracy Policy), Part B Section 28.1 (Subsystems 3 and 23)
+- **Summary:**
+  - Codified the owner-approved DE/FR localized terminology policy in Part A Section 6.4: use `Skitour` / `Skitouren` / `Skitourengehen` (DE) and `ski de randonnée` / `ski de rando` (FR, plus `raid à ski` and `DVA/ARVA` where natural) as primary phrases in titles and meta descriptions of broad hubs and touring/beginner/safety/equipment/destination/ski-route pages, while retaining `Skibergsteigen` (DE) and `ski-alpinisme` (FR) as secondary mentions — and keeping them primary on competition, glacier/rope/mixed, Wider Alpine World, and explicit "What is SkiMo?" / discipline-distinction pages.
+  - Applied localized titles (`title` / `seo_title`) and `<= 160`-char meta descriptions across DE/FR hub pages, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, key DE/FR blog posts, equipment guides, technique/training/travel/ethics guides, all 17 DE and 17 FR destination profiles, and all 6 DE and 6 FR ski route profiles (leaving alpine mixed routes, competition content, EN pages, URLs/permalinks, canonicals, and hreflang links intact).
+- **Reason for change:** Owner-approved terminology decision based on DE/FR/EN search-demand keyword research to align search-facing terminology with real DACH and Francophone queries while preserving accurate discipline boundaries.
+- **Related implementation paths / commits:** `de/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,jenseits-der-bekannten-gipfel,about,contact,search}.md`, `de/blog/index.md`, `fr/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,au-dela-des-sommets-celebres,about,contact,search}.md`, `fr/blog/index.md`, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, `_posts/{de,fr}/*`, `_equipment/{de,fr}/*`, `_guides/{de,fr}/*`, `_destinations/{de,fr}/*`, `_routes/{de,fr}/*`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Measurement Setup: IndexNow Workflow, Cookieless Analytics, Sitemap Index `<lastmod>`, Verification Guard & Privacy Disclosures
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 24.3 (Privacy), Part B Section 28.1 (Subsystems 23 and 24)
+- **Summary:**
+  - Clarified Part A Section 24.3 so strictly cookieless, non-profiling aggregate web analytics (Cloudflare Web Analytics, Plausible, Umami) may operate without a consent banner when transparently disclosed in the privacy policy, while preserving explicit consent requirements for newsletter double opt-in and any cookie-based or personal-data analytics, and pairing measurement with Google Search Console, Bing Webmaster Tools, and IndexNow.
+  - Added `_includes/analytics.html` (included via `_layouts/default.html`) supporting production-only, cookieless `cloudflare`, `plausible`, and `umami` integrations when configured in `_data/site/config.yml`, emitting zero script tags by default so live Cloudflare Proxy auto-injected `beacon.min.js` is not double-counted.
+  - Hardened `_includes/seo.html` search-engine verification meta tags (`google-site-verification`, `msvalidate.01`) with whitespace stripping and strict empty checks.
+  - Updated `sitemap.xml` to compute true per-child-sitemap max `<lastmod>` dates and added `status != "draft"` guards across all 6 child sitemaps (`sitemap-*.xml`).
+  - Implemented IndexNow support via `scripts/submit-indexnow.py` and `.github/workflows/jekyll.yml`: writes `_site/<INDEXNOW_KEY>.txt` at build time from the `INDEXNOW_KEY` GitHub Actions secret (never committed or logged) and submits changed/removed indexable URLs after `push` deploys (skipping hourly scheduled rebuilds, with optional manual `workflow_dispatch` full-sitemap submission).
+  - Updated `{en,de,fr}/privacy.md` to transparently disclose Cloudflare CDN/proxy hosting and active cookieless Cloudflare Web Analytics, and updated `docs/DEPLOYMENT.md` Section 3.
+- **Reason for change:** Implement repository-side SEO/GEO measurement infrastructure (GSC/Bing verification readiness, IndexNow automation, sitemap index accuracy, cookieless analytics, and GDPR privacy disclosures).
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_includes/seo.html`, `_includes/analytics.html`, `_layouts/default.html`, `sitemap.xml`, `sitemap-{pages,articles,guides,destinations,routes,reference}.xml`, `scripts/submit-indexnow.py`, `.github/workflows/jekyll.yml`, `{en,de,fr}/privacy.md`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
 
 ## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
 

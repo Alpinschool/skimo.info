@@ -6,7 +6,7 @@ sitemap: false
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
 {% for doc in site.posts %}
-  {% if doc.sitemap != false and doc.noindex != true %}
+  {% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}
     {% include sitemap-url.xml item=doc %}
   {% endif %}
 {% endfor %}

@@ -6,7 +6,7 @@ status: published
 translation_id: article-what-is-skimo
 title: Qu'est-ce que le ski-alpinisme ?
 subtitle: Définition, origines alpines, compétences essentielles et manière dont le SkiMo unit l'alpinisme hivernal et la descente à skis.
-description: 'Introduction claire et documentée au ski-alpinisme (SkiMo) : définition, fonctionnement d''une course, compétences clés et différence avec le ski de station.'
+description: 'Introduction au ski-alpinisme (SkiMo) : définition, différences avec le ski de randonnée et le ski de station, matériel et compétences alpines.'
 date: 2026-03-12
 last_modified_at: 2026-03-28
 author: skimo-editorial

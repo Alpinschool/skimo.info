@@ -3,14 +3,15 @@ layout: page
 lang: de
 section: discovery-engine
 translation_id: discovery-engine
-title: Jenseits der bekannten Gipfel
-eyebrow: Globale Skibergsteiger-Entdeckungsplattform
+title: Jenseits der bekannten Gipfel — Skitouren weltweit
+eyebrow: Globale Skitouren- & Skibergsteiger-Entdeckung
 lede: >-
-  SKIMO recherchiert, prüft und dokumentiert fortlaufend Skibergsteiger-Regionen
-  abseits der bekanntesten Alpenzentren — von Europa über Kaukasus, West- und
-  Zentralasien bis nach Nord- und Südamerika, Nordafrika und Ozeanien.
+  SKIMO recherchiert, prüft und dokumentiert fortlaufend Skitouren- und
+  Skibergsteiger-Regionen abseits der bekanntesten Alpenzentren — von Europa
+  über Kaukasus, West- und Zentralasien bis nach Nord- und Südamerika,
+  Nordafrika und Ozeanien.
 permalink: /de/jenseits-der-bekannten-gipfel/
-description: "Entdecken Sie etablierte, regionale, aufstrebende, weniger bekannte und abgelegene Skibergsteiger-Regionen auf sechs Kontinenten mit SKIMO."
+description: "Entdecken Sie etablierte, regionale, aufstrebende und wenig bekannte Skitouren- und Skibergsteiger-Regionen auf sechs Kontinenten mit SKIMO."
 ---
 
 {% include views/discovery-engine.html %}

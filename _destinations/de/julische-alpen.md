@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-julian-alps
 title: Julische Alpen (Triglav & Sella Nevea)
+seo_title: Skitouren Julische Alpen (Triglav & Sella Nevea) | SKIMO
 local_name: Julijske Alpe / Alpi Giulie
-description: 'Gebietsprofil Julische Alpen (Slowenien/Italien): Adria-Schneeklima, Karstplateaus Komna und Kanin, Nationalpark Triglav sowie ARSO- und AINEVA-Lawinenberichte.'
+description: 'Skitouren & Skibergsteigen in den Julischen Alpen (Slowenien/Italien): Karstplateaus Komna und Kanin, Triglav sowie ARSO/AINEVA-Lawinenberichte.'
 summary: Steiles Kalk- und Karstmassiv zwischen Slowenien und Nordostitalien mit außergewöhnlich schneereichen Adria-Stürmen und klassischen Touren von Komna bis Kanin.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

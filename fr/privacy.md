@@ -5,20 +5,28 @@ section: about
 translation_id: privacy
 title: Confidentialité & Politique cookies
 eyebrow: Préparation RGPD & Minimisation des données
-lede: Comment SKIMO traite la confidentialité des visiteurs, les préférences locales du navigateur, l'hébergement statique et les services externes sans pistage publicitaire.
+lede: Comment SKIMO traite la confidentialité des visiteurs, la mesure d'audience sans cookies, les préférences locales du navigateur et l'hébergement statique.
 permalink: /fr/privacy/
-description: "Politique de confidentialité et cookies de SKIMO : zéro traceur publicitaire, préférence de thème locale, RGPD et hébergement statique."
+last_modified_at: 2026-12-04
+description: "Politique de confidentialité de SKIMO : zéro cookie de suivi, Cloudflare Web Analytics sans cookies, thème local, droits RGPD et hébergement."
 ---
 
 ## Principe de minimisation des données
 
-SKIMO (`https://skimo.info`) est un site statique conçu pour fonctionner sans collecte de données personnelles, sans cookies publicitaires et sans traceurs comportementaux tiers.
+SKIMO (`https://skimo.info`) est un site statique conçu pour fonctionner sans comptes utilisateurs, sans cookies publicitaires et sans traceurs comportementaux inter-sites.
 
 ## Cookies &amp; stockage local
 
-- **Aucun cookie publicitaire ou analytique** : par défaut, SKIMO ne dépose aucun cookie de suivi et ne charge aucun réseau publicitaire tiers.
+- **Aucun cookie publicitaire, marketing ou analytique** : SKIMO ne dépose aucun cookie de suivi et ne charge aucun réseau publicitaire ou traceur social tiers.
 - **Préférence de thème (`localStorage`)** : si vous basculez entre le mode clair et le mode sombre, votre navigateur enregistre uniquement la préférence fonctionnelle `skimo-theme` localement sur votre appareil ; elle n'est transmise à aucun serveur.
-- **Évolutions futures éventuelles** : si un outil de mesure d'audience respectueux de la vie privée ou une lettre d'information externe est activé ultérieurement, cette page sera mise à jour au préalable et les mécanismes de consentement requis par le RGPD seront mis en place.
+
+## Mesure d'audience sans cookies (Cloudflare Web Analytics)
+
+Pour mesurer de manière agrégée la fréquentation, les sites référents et les performances réelles de chargement (Core Web Vitals : LCP, INP, CLS), SKIMO utilise **Cloudflare Web Analytics**, un outil de mesure respectueux de la vie privée et sans cookies diffusé via l'infrastructure edge de Cloudflare (`static.cloudflareinsights.com`).
+
+- **Sans cookies, sans `localStorage`, sans empreinte numérique** : Cloudflare Web Analytics ne stocke aucun identifiant sur votre terminal, ne vous suit pas d'un site à l'autre et n'établit aucun profil personnel.
+- **Statistiques agrégées uniquement** : seules des données non personnelles et agrégées (URL consultée, domaine référent, pays, catégorie d'appareil/navigateur et temps de chargement) sont traitées.
+- **Alternatives sans cookies &amp; limite de consentement** : toute autre solution prise en charge par la configuration de la plateforme (comme Plausible ou Umami) respecte le même cadre strict sans cookies ni profilage. Si un outil utilisant des cookies ou traitant des données personnelles devait un jour être envisagé, cette politique serait mise à jour au préalable et un consentement explicite serait mis en place avant toute activation.
 
 ## Formulaires de contact &amp; lettre d'information
 
@@ -28,9 +36,9 @@ En l'absence de serveur de traitement actif au lancement, aucun formulaire de ce
 
 Sur la [Carte interactive]({{ '/fr/map/' | relative_url }}) ainsi que sur les fiches de destinations et d'itinéraires, le moteur Leaflet hébergé localement charge des tuiles cartographiques auprès d'OpenStreetMap (`tile.openstreetmap.org`) ou d'OpenTopoMap (`opentopomap.org`). Comme pour toute requête d'image externe, votre navigateur transmet des données techniques standard (adresse IP, agent utilisateur) au serveur de tuiles selon sa propre politique de confidentialité. Aucun script externe CDN ni cookie de suivi n'est chargé par SKIMO.
 
-## Hébergement statique &amp; journaux techniques
+## Hébergement statique, CDN &amp; journaux techniques
 
-Le site est hébergé sur GitHub Pages. Comme toute infrastructure web standard, l'hébergeur peut traiter temporairement des données techniques de connexion (adresse IP, ressource demandée) pour la sécurité et la fiabilité du service, selon sa propre politique de confidentialité.
+Le site est hébergé sur **GitHub Pages** et diffusé via **Cloudflare** (DNS, chiffrement TLS/HTTPS, protection DDoS et mise en cache edge). Comme toute infrastructure web standard, GitHub et Cloudflare peuvent traiter temporairement des métadonnées techniques de connexion (adresse IP, ressource demandée, en-têtes HTTP standard) strictement pour la sécurité, la prévention des abus et la fiabilité du service, selon leurs politiques de confidentialité respectives.
 
 ## Contenus tiers &amp; droits RGPD
 

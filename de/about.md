@@ -7,7 +7,7 @@ title: Über SKIMO
 eyebrow: Vertrauen, Autorität & Redaktionelle Governance
 lede: Eine unabhängige internationale Plattform mit Skibergsteigen im Kern und weitem Blick auf verwandte alpine und winterliche Bergsportdisziplinen auf Englisch, Deutsch und Französisch.
 permalink: /de/about/
-description: "Über SKIMO (skimo.info): Mission, Vision, alpiner Winter-Kontext, globale Gebirgsentdeckung und dreisprachige redaktionelle Unabhängigkeit."
+description: "Über SKIMO (skimo.info): unabhängige dreisprachige Plattform für Skitouren, Skibergsteigen, Winteralpinismus und weltweite Gebirgsentdeckung."
 ---
 
 ## Mission
