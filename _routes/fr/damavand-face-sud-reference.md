@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-damavand-south
 title: Mont Damavand — Corridor de référence face Sud
-description: 'Fiche d''itinéraire historique face Sud du mont Damavand (Elbourz, Iran) : acclimatation, saison, gaz volcaniques et précautions.'
+seo_title: Ski de randonnée Mont Damavand face Sud (Iran) | SKIMO
+description: "Ski de randonnée & ski-alpinisme face Sud du mont Damavand (Elbourz, Iran) : acclimatation, saison printanière, gaz volcaniques et sécurité."
 summary: Référence géographique historique de l'ascension printanière à skis du mont Damavand par le versant Sud via Bargah-e Sevom.
 date: 2026-03-20
 last_modified_at: 2026-03-28
@@ -52,6 +53,7 @@ disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
 - winter-mountaineering
+hero_image_id: damavand-polour
 ---
 
 ## Aperçu historique

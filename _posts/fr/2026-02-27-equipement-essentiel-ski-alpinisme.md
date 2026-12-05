@@ -4,14 +4,14 @@ lang: fr
 content_type: article
 status: published
 translation_id: article-essential-equipment
-title: L'équipement essentiel pour le ski-alpinisme
-subtitle: Approche système du matériel indispensable — skis, fixations, chaussures, sécurité avalanche, équipement glaciaire et vêtements — sans fiches inventées.
-description: 'Guide structuré de l''équipement essentiel en ski-alpinisme : locomotion, trilogie DVA-pelle-sonde, matériel alpin, sac et système multicouche.'
+title: 'Matériel de ski de randonnée : équipement essentiel'
+subtitle: "Approche système du matériel pour le ski de randonnée (ski de rando) et le ski-alpinisme : skis, fixations, chaussures, DVA/ARVA et textiles."
+description: 'Matériel essentiel de ski de randonnée (ski de rando) et ski-alpinisme : skis, fixations, chaussures, peaux, trilogie DVA/ARVA, pelle et sonde.'
 date: 2026-02-27
 last_modified_at: 2026-03-19
 author: skimo-editorial
 reviewer: safety-review-desk
-category: materiel
+category: equipement
 tags:
 - materiel
 - fixations-inserts
@@ -25,6 +25,7 @@ references:
 - title: WSL SLF — Recommandations sur le matériel de secours en avalanche
   url: https://www.slf.ch/fr/
   note: Références de l'Institut pour l'étude de la neige et des avalanches.
+hero_image_id: touring-skis-pack
 ---
 
 Composer son matériel de ski-alpinisme est une affaire de **cohérence d'ensemble**. Chaque gramme porté aux pieds pèse beaucoup plus dans la dépense énergétique en montée qu'un poids équivalent dans le sac, mais un allègement excessif ne doit jamais nuire à la fiabilité ni à la sécurité.

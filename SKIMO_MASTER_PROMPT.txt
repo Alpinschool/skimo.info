@@ -411,15 +411,24 @@ Every language edition independently supports:
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default.
 
-6.4 Localized Terminology Standard (DE / FR)
+6.4 Localized Terminology and Discipline Accuracy Policy (DE / FR)
 - German (/de/): Titles, meta descriptions, and general touring copy use
-  "Skitour" / "Skitouren" as primary terms. "Skibergsteigen" remains a
-  secondary term used on pages specifically about the alpine mountaineering /
-  ski-mountaineering discipline itself.
+  "Skitour" / "Skitouren" / "Skitourengehen" as primary terms. "Skibergsteigen"
+  remains a secondary term used on pages specifically about the alpine
+  mountaineering / ski-mountaineering discipline itself (competition/ISMF pages,
+  explicit "What is SkiMo?" and discipline-comparison pages, Wider Alpine World /
+  Where Disciplines Meet hubs, and technical glacier, rope, or mixed-climbing
+  items).
 - French (/fr/): Titles, meta descriptions, and general touring copy use
-  "ski de randonnée" as the primary term. "ski-alpinisme" remains a secondary
-  term used on pages specifically about the alpine mountaineering /
-  ski-mountaineering discipline itself.
+  "ski de randonnée" / "ski de rando" as primary terms (plus "raid à ski" for
+  hut-to-hut traverses and "DVA/ARVA" for transceivers where natural).
+  "ski-alpinisme" remains a secondary term used on pages specifically about the
+  alpine mountaineering / ski-mountaineering discipline itself.
+- English (/en/) preserves its established balance between "ski mountaineering
+  (SkiMo)" and "ski touring".
+- Terminology adjustments never alter existing URLs or permalinks; collection
+  items (destinations, ski routes) may use front-matter seo_title to keep card
+  and map labels concise while surfacing primary localized terms in <title>.
 
 6.5 Companion Persian Translation Publication & Six-Pass Review Gate
 - Every editorial article published on https://skimo.info receives a companion
@@ -738,7 +747,7 @@ exact one-to-one translations across languages.
 18. MEDIA AND COMMUNITY
 --------------------------------------------------------------------------------
 
-18.1 Editorial Media
+18.1 Editorial Media & Standing Image-Rights Standard
 SKIMO publishes and curates:
 - Licensed photo galleries with complete attribution and lightbox viewing
 - Educational diagrams and technical illustrations
@@ -748,14 +757,26 @@ SKIMO publishes and curates:
 - Mountain stories and alpine history features
 - Documented community experiences
 
-Image rights and quality standard:
-- Every published photograph must be either the owner's own photograph (with
-  copyright explicitly documented) or an openly licensed photograph under a
-  verifiable open license only (CC0, Public Domain, CC BY, or CC BY-SA) with
-  verified license, license URL, author/photographer, source URL, and full
-  attribution registered in _data/images.yml.
-- High visual and technical quality is mandatory across all published imagery.
-- Images with unclear, unverified, or restricted rights are strictly prohibited.
+Standing Image-Rights and Quality Standard:
+Every published image across articles, guides, equipment pages, destinations,
+routes, research, events, trip reports, glossary terms, and editorial hubs must
+be either:
+1. An original photograph supplied directly by the site owner who holds full
+   copyright (`rights_type: owner_supplied`, with documented copyright holder,
+   rights verification date, and attribution in `_data/images.yml`), OR
+2. An openly licensed image (`rights_type: open_license` under CC0, Public
+   domain, CC BY, or CC BY-SA) with a verified license page URL, source URL,
+   author credit, and visible attribution.
+
+Quality and integrity requirements:
+- Hero photographs must be sharp, relevant to the exact subject, watermark-free,
+  and >= ~1600 px on the long edge (encoded into responsive WebP variants).
+- Never publish images of unclear rights, scraped images, stock-agency previews,
+  NC/ND-restricted media, or AI-generated photos presented as real places or
+  equipment.
+- Where no verifiable, subject-relevant openly licensed photograph exists, leave
+  the page cleanly without an image and record it as awaiting an owner-supplied
+  photograph rather than inserting an unrelated filler image.
 
 18.2 Expandable Community Architecture
 The information architecture is prepared to grow cleanly toward future
@@ -899,6 +920,8 @@ documentation:
 - Expert review guidelines
 - Privacy policy
 - Terms of use
+- Impressum (DE) and Mentions légales (FR) driven conditionally from verified
+  operator configuration (never fabricating legal or operator data)
 - Contact information (dedicated to editorial corrections, contributions, and
   inquiries; Contact pages must NOT display the International Alpine
   Federations news feed)
@@ -927,8 +950,8 @@ commercial partnerships.
 - Localized metadata and language attributes (html lang, og:locale)
 - Segmented XML sitemap index and child sitemaps
 - Multilingual xhtml:link alternates in XML sitemaps
-- Clean robots.txt referencing the sitemap index and allowing search and AI
-  crawlers
+- Clean robots.txt referencing the sitemap index and openly allowing search
+  engine crawlers and AI search, citation, user-agent, and model-training bots
 - Per-language RSS/Atom feeds
 - Visible and structured breadcrumbs
 - Accurate, descriptive image alt text
@@ -939,20 +962,26 @@ commercial partnerships.
   Webmaster Tools, and IndexNow (submitting changed URLs after deploy)
 
 23.2 Schema.org JSON-LD
-Structured data uses accurate, verified properties across appropriate types:
-- Organization
-- WebSite
-- WebPage
-- Article
-- BlogPosting
+Structured data uses a unified @graph with stable @id references and accurate,
+verified properties across appropriate types:
+- Organization (with conditional sameAs/operator fields rendered only when set
+  and verified Wikidata knowsAbout topics)
+- WebSite (with SearchAction)
+- WebPage (and CollectionPage / AboutPage / ContactPage / SearchResultsPage,
+  with reviewedBy/lastReviewed from front matter and workTranslation /
+  translationOfWork between EN/DE/FR editions)
+- ImageObject (with verified photographer credit, license, and source URLs)
+- Article, BlogPosting, and TechArticle (with citation from front matter
+  references and about linked to verified Wikidata IDs only)
 - BreadcrumbList
-- Person (emitted only for verified real individuals)
-- CollectionPage
-- ItemList
-- Event (emitted only when verified event dates and details exist)
-- Place
-- TouristDestination
-- DefinedTerm
+- Person (emitted only for verified real individuals with type: person)
+- ItemList (for collection and hub directories)
+- SportsEvent (emitted only when verified event dates and location exist)
+- Place (routes linked to parent TouristDestination @id with PropertyValue)
+- TouristDestination (with geo, containedInPlace, and verified Wikidata sameAs)
+- DefinedTermSet and DefinedTerm (with cross-language alternateName and
+  verified Wikidata sameAs where an exact match exists)
+- Dataset (for /{lang}/map-data.json geographic datasets)
 
 23.3 GEO / AEO and AI Discoverability
 Content is structured for clarity for both human readers and answer engines:
@@ -964,6 +993,9 @@ Content is structured for clarity for both human readers and answer engines:
 - Structured technical tables and metadata
 - Transparent authorship, review attribution, publication/update dates, and
   authoritative references
+- Open-access crawler policy in robots.txt explicitly allowing major search,
+  AI retrieval/citation, user-triggered AI agent, and foundation-model bots,
+  kept aligned with llms.txt and Cloudflare edge bot settings
 - Optional llms.txt maintained strictly as a supplementary discovery aid
   alongside accessible HTML and structured data
 
@@ -995,11 +1027,14 @@ SKIMO never promises guaranteed search rankings, AI indexing, or citations.
 
 24.3 Privacy
 - GDPR-conscious data minimization by default
-- Cookieless, GDPR-compliant analytics only (zero advertising or behavioral
-  tracking cookies), paired with Google Search Console, Bing Webmaster Tools,
-  and IndexNow for measurement and indexing
-- Explicit consent prior to any newsletter or analytics data processing where
-  applicable
+- Cookieless, GDPR-compliant, non-profiling aggregate web analytics only
+  (e.g., Cloudflare Web Analytics, Plausible, or Umami; zero advertising or
+  behavioral tracking cookies), paired with Google Search Console, Bing
+  Webmaster Tools, and IndexNow for measurement and indexing
+- Strictly cookieless analytics may operate without a consent banner when
+  transparently disclosed in the privacy policy; explicit consent is required
+  prior to any newsletter subscription (double opt-in) or any cookie-based or
+  personal-data analytics processing
 - Real analytics, IndexNow, or search-console verification IDs added only when
   authorized and verified (never placeholder or invented IDs)
 
@@ -1119,17 +1154,27 @@ Status Vocabulary:
 1. Core Jekyll & GitHub Pages Architecture
    Status: Implemented and verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
-           .github/workflows/jekyll.yml, scripts/validate-editorial.py,
-           docs/DEPLOYMENT.md
+           .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
+           scripts/validate-editorial.py, scripts/validate-site-seo.py,
+           lighthouserc.json, docs/DEPLOYMENT.md
    Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
-           Pages workflow runs editorial validation (scripts/validate-editorial.py)
-           and production Jekyll build. SKIMO_MASTER_PROMPT.txt is excluded via
-           _config.yml exclude[] and verified absent from _site/. Production
-           build (JEKYLL_ENV=production bundle exec jekyll build
-           --strict_front_matter) passes with zero errors across 498 HTML
-           pages, 10 XML files, and 8 JSON files; editorial validator passes
-           with 0 errors across 389 content items in 9 collections (including
-           strict canonical `translation_id` validation on `known_routes`).
+           Pages workflow runs editorial validation (scripts/validate-editorial.py),
+           writes commit-SHA asset version (_data/generated/asset_version.yml
+           from GITHUB_SHA), and runs production Jekyll build. Separate CI
+           quality-gates workflow runs editorial validation, JSON-LD/hreflang/
+           sitemap/lazy-map validation (scripts/validate-site-seo.py),
+           html-proofer (blocking for internal links/anchors, non-blocking for
+           external links), and Lighthouse CI budgets (lighthouserc.json) on
+           PR/push without adding flakiness to hourly deploys. Global default
+           last_modified_at for type: pages removed from _config.yml so pages
+           report genuine dates rather than a single global date.
+           SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
+           _config.yml exclude[]. Production build passes with zero errors
+           across 500 HTML pages, 10 XML files, and 8 JSON files; editorial
+           validator passes with 0 errors across 389 content items in 9
+           collections (including strict canonical `translation_id` validation
+           on `known_routes`). Counts re-verified after merging latest main
+           (#11/#14/#15/#16/#20) into the Caucasus–Asia map expansion.
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
@@ -1149,11 +1194,17 @@ Status Vocabulary:
            _includes/language-switcher.html, _includes/translation-bar.html
    Notes:  Core EN/DE/FR independent homepages, hubs, navigation, categories,
            search JSON, Atom feeds, and reciprocal hreflang / translation_id
-           switcher logic are implemented and verified. DE/FR primary
-           terminology alignment (Skitour/Skitouren and ski de randonnée per
-           Section 6.4) and companion Persian (fa) article translations on
-           https://www.kavehrs.com/notes/ with reciprocal fa hreflang and
-           six-pass review (Section 6.5) remain to be implemented on main.
+           switcher logic are implemented and verified. DE and FR hubs, shared
+           translation strings, key articles/guides/equipment, destinations,
+           ski routes, and the beginner/equipment SEO/GEO clusters apply the
+           owner-approved localized terminology policy (primary Skitour /
+           Skitouren / Skitourengehen in DE and ski de randonnée / ski de rando
+           in FR; secondary Skibergsteigen / ski-alpinisme retained and kept
+           primary on competition, glacier/rope/mixed, and discipline-explainer
+           pages) without changing URLs or permalinks. Companion Persian (fa)
+           article translations on https://www.kavehrs.com/notes/ with
+           reciprocal fa hreflang and six-pass review (Section 6.5) remain to
+           be implemented.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1165,8 +1216,11 @@ Status Vocabulary:
            (#0e5470), alpine orange (#b84414), light/dark themes, complete
            CSS custom properties (--radius-lg, --ink-muted, --font-sans),
            and self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All CSS/JS
-           assets include build-timestamp cache-busting (?v=) in
-           _layouts/default.html. Both the root landing page (/) and all three
+           assets include commit-SHA cache-busting (?v=<12-char-sha>) in
+           _layouts/default.html (populated from GITHUB_SHA in CI into
+           _data/generated/asset_version.yml with site.github.build_revision
+           fallback) so hourly scheduled builds preserve CSS/JS caches. Both
+           the root landing page (/) and all three
            language homepages (/en/, /de/, /fr/) render full-bleed verified
            international alpine photography (alpine-skimo-hero) with high-contrast
            editorial scrims, photo-backed 6-continent destination showcases,
@@ -1266,17 +1320,23 @@ Status Vocabulary:
     Status: Implemented and verified
     Paths:  {en,de,fr}/map.md, {en,de,fr}/map-data.json,
             _includes/views/global-map.html, _includes/map-data.json,
-            assets/js/map.js, assets/js/main.js, assets/vendor/leaflet/
+            assets/js/map.js, assets/js/map-lazy.js, assets/js/main.js,
+            assets/vendor/leaflet/
     Notes:  Self-hosted Leaflet with OpenStreetMap and OpenTopoMap layers,
             localized controls, continent/classification/type/country/
             difficulty filters, accessible list fallback, and per-page
-            destination/route minimaps. Verified 54 coordinate-checked map
-            entries (41 destinations + 13 routes) per language in
-            /{en,de,fr}/map-data.json (25 in Caucasus & West Asia, 13 in
-            Central & South Asia). Hardened country/difficulty filter matching
-            in assets/js/map.js and assets/js/main.js to exact/slash-token
-            semantics, added draft guards in _includes/views/global-map.html,
-            and updated global map ledes/subtitles across EN/DE/FR.
+            destination/route minimaps. Full map hubs (/{en,de,fr}/map/) load
+            Leaflet eagerly; destination and route pages use needs_map_js: lazy
+            (collection defaults in _config.yml) to defer Leaflet CSS/JS and
+            map.js via IntersectionObserver (assets/js/map-lazy.js) with a
+            fixed-height localized placeholder to prevent CLS. Verified 54
+            coordinate-checked map entries (41 destinations + 13 routes) per
+            language in /{en,de,fr}/map-data.json (25 in Caucasus & West Asia,
+            13 in Central & South Asia). Hardened country/difficulty filter
+            matching in assets/js/map.js and assets/js/main.js to
+            exact/slash-token semantics, added draft guards in
+            _includes/views/global-map.html, and updated global map
+            ledes/subtitles across EN/DE/FR.
 
 11. Learning Center
     Status: Partially implemented
@@ -1368,19 +1428,33 @@ Status Vocabulary:
     Status: Partially implemented
     Paths:  {en,de,fr}/media.md, {en,de,fr}/photo-credits.md,
             _data/images.yml, _data/wanted_photos.yml, _includes/picture.html,
-            _includes/lightbox.html, _includes/views/photo-credits-list.html,
-            assets/images/
-    Notes:  Responsive WebP picture pipeline, accessible modal lightbox,
-            open-license manifest, and international wanted-photos transparency
-            list are live and verified. The owner has not supplied personal
-            photographs yet; _data/images.yml currently holds 23 verified
-            openly licensed photographs (CC BY / CC BY-SA / CC0 / PD) with
-            author, license URL, and source URL: 11 international mountain
-            photographs (French Alps hero, Mont Blanc/Chamonix, Wildspitze/
-            Ötztal, Lyngen Alps, Rogers Pass/Selkirks, Mount Ushba/Svaneti,
-            Cerro Catedral/Bariloche, Jebel Toubkal/High Atlas, Terskey Alatau/
-            Tian Shan, Aoraki/Southern Alps NZ, Asahidake/Hokkaido) alongside
-            the 12 retained Iranian mountain photographs. Educational diagrams,
+            _includes/hero-figure.html, _includes/lightbox.html,
+            _includes/views/photo-credits-list.html, assets/images/,
+            scripts/validate-editorial.py, docs/CONTENT-AUTHORING.md
+    Notes:  Responsive WebP picture pipeline (1800px + 960px pairs), reusable
+            hero-figure rendering across all content layouts (article,
+            destination, guide, equipment, route, research, event, glossary,
+            and editorial hub pages), lazy directory card media, accessible
+            modal lightbox, unified rights-aware manifest supporting both
+            `open_license` and future `owner_supplied` entries, automated
+            rights/disk validation in `scripts/validate-editorial.py`, and
+            international wanted-photos list are live and verified.
+            `_data/images.yml` now holds 63 verified openly licensed
+            photographs (all CC0, Public domain, CC BY, or CC BY-SA from
+            Wikimedia Commons; 0 owner-supplied photos yet). After the
+            Caucasus/West/Central/South Asia map expansion, verified hero
+            coverage is 51/123 destinations and 21/39 routes (the prior 17
+            destinations × 3 langs and 7 routes × 3 langs retain heroes; the
+            newly added 24 destinations × 3 and 6 routes × 3 use clean
+            topo-card fallback pending geographically accurate open-license
+            or owner-supplied photography). Full hero coverage remains for 23
+            blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
+            trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
+            beginner/equipment-cluster guides received verified heroes; 3
+            resort-uphill guides intentionally remain without images); plus
+            54/120 glossary entries (22 glossary concepts / 66 pages remain
+            intentionally without images awaiting owner-supplied photos,
+            including resort-piste uphill skinning). Educational diagrams,
             videos, interviews, and future community architecture modules
             remain to be added.
 
@@ -1407,61 +1481,133 @@ Status Vocabulary:
             plus portal links for FIS/World Climbing/ICAR (legacy newsletter
             URLs redirect here). EN/DE/FR newsletter subscription forms are
             drafted/unpublished in `_drafts/` until a mailing provider endpoint
-            is connected (Blocked by external dependency). Contact-page
-            Federation News Feed card removed (PR #18); Discrepancy 5 resolved.
+            is connected (Blocked by external dependency). Contact pages no
+            longer embed the Federation News Feed card (Discrepancy 5
+            resolved via PR #18); the feed remains exclusively on `/feed/`.
             Newsletter signup remains blocked pending a mailing provider.
 
 22. Editorial Trust & Governance Pages
-    Status: Partially implemented
+    Status: Implemented but not fully verified
     Paths:  {en,de,fr}/{about,editorial-policy,privacy,terms,contact,
-            photo-credits}.md, _data/site/config.yml
+            photo-credits}.md, de/impressum.md, fr/mentions-legales.md,
+            _includes/views/legal-notice.html, _data/site/config.yml
     Notes:  Comprehensive governance policies exist in all three languages,
             including editorial independence, fact-checking, corrections,
             sources, author/review guidelines, privacy/cookies, and terms.
-            Operator identity is confirmed in Part A Section 22 as Kaveh Rezaei
-            Shiraz (https://www.kavehrs.com), while `_data/site/config.yml`
-            `operator:` fields remain unpopulated on main (Discrepancy 7); no
-            unconfirmed legal address/registration data is invented.
+            Dedicated DE Impressum (/de/impressum/) and FR Mentions légales
+            (/fr/mentions-legales/) pages are implemented and linked from DE/FR
+            governance footers and About pages, driven conditionally from
+            _data/site/config.yml operator fields. Verified operator name and
+            responsible person (Kaveh Rezaei Shiraz), personal website
+            (https://www.kavehrs.com/), email (me@kavehrs.com), and city/country
+            (Tehran, Iran) sourced from kavehrs.com are populated; unpublished
+            fields (full street postal address, postal code, phone, legal form,
+            commercial register number, VAT ID) remain intentionally blank and
+            explicitly disclosed as not yet provided. Contact pages no longer
+            render the International Alpine Federations news feed (resolved via
+            PR #18 on main).
 
 23. International SEO, Sitemaps, JSON-LD & AI Discoverability
-    Status: Requires review
-    Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
+    Status: Partially implemented
+    Paths:  _includes/seo.html, _includes/structured-data.html,
+            _includes/schema/{contributor,citations,about}.json,
+            _data/entities/wikidata.yml, _data/authors/authors.yml,
+            sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
-            _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html
+            _includes/sitemap-url.xml, _data/site/config.yml,
+            scripts/submit-indexnow.py, scripts/validate-site-seo.py,
+            .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
+            robots.txt, llms.txt, 404.html
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
-            landing/home titles (via seo_title support and duplicate-tagline
-            guard), untruncated <=160-char meta descriptions across all 294
-            pages (including glossary definitions), truthful <lastmod> on all
-            6 segmented sitemaps with paginated /blog/page/N/ URLs excluded and
-            noindex,follow on blog_page > 1, Open Graph, Twitter cards, Atom
-            feeds, llms.txt, and multilingual 404 are implemented and verified
-            via production build. JSON-LD emits Organization, WebSite,
-            BreadcrumbList, Article, BlogPosting, TouristDestination, Place,
-            DefinedTerm (with alternateName, termCode, and structured
-            inDefinedTermSet), DefinedTermSet (on glossary hubs),
-            CollectionPage, WebPage; ItemList, Event (verified dates), and
-            Person (verified individuals) are not yet emitted. Discrepancies on
-            main: (a) `robots.txt` currently disallows AI training crawlers
-            (GPTBot, Google-Extended, ClaudeBot, etc.), conflicting with the
-            approved Part A Section 23.3 policy that AI crawlers stay allowed
-            (Discrepancy 6); (b) Google Search Console, Bing Webmaster Tools,
-            cookieless analytics, IndexNow deployment submission, and extended
-            CI SEO/link/JSON-LD gates are not yet configured on main.
+            landing/home and DE/FR collection titles (via seo_title support,
+            duplicate-tagline guard, and localized DE/FR Skitouren / ski de
+            randonnée primary metadata with secondary Skibergsteigen /
+            ski-alpinisme discipline mentions), untruncated <=160-char meta
+            descriptions across pages (including glossary definitions),
+            truthful <lastmod> on sitemap.xml (computed per child sitemap max
+            date) and all 6 segmented sitemaps (global type: pages
+            last_modified_at default removed from _config.yml; drafts and
+            paginated /blog/page/N/ URLs excluded, with noindex,follow on
+            blog_page > 1), Open Graph, Twitter cards, Atom feeds, origin
+            robots.txt (open-access policy explicitly allowing search, AI
+            search/citation, user-triggered, and foundation-model crawlers
+            including Googlebot, Bingbot, Google-Extended, GPTBot,
+            OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot,
+            Claude-User, PerplexityBot, Perplexity-User, Applebot,
+            Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent,
+            cohere-ai, Bytespider, DuckAssistBot, MistralAI-User, etc.,
+            resolving Discrepancy 6), aligned llms.txt, and multilingual 404
+            are implemented and verified via production build and automated CI
+            quality gates (scripts/validate-site-seo.py verifies JSON-LD
+            blocks, canonicals, strict HTML+XML hreflang reciprocity, and
+            non-timestamp ?v= cache-busters; html-proofer verifies internal
+            links/anchors; Lighthouse CI enforces Perf/A11y/SEO/CLS budgets).
+            Cloudflare edge bot/AI-crawler settings (Managed robots.txt, Block
+            AI bots / AI Crawl Control) are external to this repository and
+            require owner verification in the Cloudflare dashboard. JSON-LD
+            emits a single validated @graph on all content pages with stable
+            @id nodes for Organization (populated with verified legalName,
+            founder Person Kaveh Rezaei Shiraz linking to
+            https://www.kavehrs.com/, email, Tehran/Iran locality, verified
+            sameAs links from kavehrs.com, and live-verified Wikidata
+            knowsAbout), WebSite, ImageObject (open-license credit/license/
+            source metadata), BreadcrumbList, WebPage/CollectionPage/
+            AboutPage/ContactPage/SearchResultsPage (with reviewedBy/
+            lastReviewed from front matter and workTranslation/
+            translationOfWork across EN/DE/FR), Article/BlogPosting/TechArticle
+            (with citation and verified Wikidata about), TouristDestination,
+            Place (routes linked to parent destination @id with PropertyValue
+            specs), SportsEvent (strictly on confirmed dated Milano Cortina
+            2026 pages), DefinedTermSet and DefinedTerm (with alternateName,
+            termCode, structured inDefinedTermSet, and verified Wikidata
+            sameAs), ItemList across directory pages (including expanded
+            destinations/guides), Dataset (referencing /{lang}/map-data.json),
+            and Person (verified founder only; no fabricated safety
+            credentials). Search-engine verification meta tags (Google / Bing)
+            in `_includes/seo.html` and `_data/site/config.yml` render only
+            when configured (currently empty pending owner GSC/Bing setup).
+            IndexNow build-time key-file generation and post-deploy changed-URL
+            ping (`scripts/submit-indexnow.py` + `.github/workflows/jekyll.yml`)
+            are implemented and pending owner configuration of the
+            `INDEXNOW_KEY` GitHub Actions secret (Blocked by external
+            dependency for live activation). Cookieless Cloudflare Web
+            Analytics is already active on live https://skimo.info via
+            Cloudflare Proxy edge injection (see Subsystem 24). Remaining
+            owner-side gaps: Google Search Console / Bing Webmaster Tools
+            verification + sitemap submission and live IndexNow activation via
+            `INDEXNOW_KEY`.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
-    Paths:  _layouts/default.html, _sass/, assets/fonts/, assets/js/main.js,
-            _includes/picture.html, _includes/lightbox.html, {en,de,fr}/privacy.md
+    Paths:  _layouts/default.html, _includes/analytics.html,
+            _data/site/config.yml, _sass/, assets/fonts/, assets/js/main.js,
+            assets/js/map-lazy.js, _includes/picture.html,
+            _includes/lightbox.html, {en,de,fr}/privacy.md,
+            lighthouserc.json, .github/workflows/quality-gates.yml,
+            docs/DEPLOYMENT.md
     Notes:  Skip link, ARIA landmarks/controls, keyboard-accessible mobile
             drawer, print CSS, light/dark themes, self-hosted WOFF2 fonts,
             WebP responsive images with explicit width/height on all static
             <img> tags (lightbox image instantiated lazily on open with
-            intrinsic dimensions), deferred vanilla JS, and zero tracking
-            cookies are in place. Full WCAG 2.2 AA audit, prefers-reduced-motion
-            verification, and Core Web Vitals measurement on live deployment
-            remain to be verified.
+            intrinsic dimensions), deferred vanilla JS, IntersectionObserver
+            lazy-loaded Leaflet on destination/route pages, commit-SHA ?v=
+            asset versioning, documented Cloudflare cache rules in
+            docs/DEPLOYMENT.md, and zero tracking cookies are in place.
+            Cookieless Cloudflare Web Analytics is active on live
+            https://skimo.info via Cloudflare Proxy edge auto-injection
+            (disclosed in EN/DE/FR privacy.md alongside Cloudflare CDN/proxy
+            and GitHub Pages hosting); _includes/analytics.html also supports
+            opt-in production-only cookieless analytics configuration
+            (cloudflare manual beacon, plausible, umami) and emits zero scripts
+            while analytics.provider is blank to prevent double-counting.
+            Lighthouse CI (lighthouserc.json) enforces Perf >= 85, A11y/BP/SEO
+            >= 90, CLS <= 0.1, <= 50 KB script/stylesheet budgets, and 0
+            third-party requests in the quality-gates workflow (edge analytics
+            is not present in local LHCI runs). Full WCAG 2.2 AA manual audit,
+            prefers-reduced-motion verification, and live deployment field
+            Core Web Vitals measurement remain to be verified.
 
 25. Specification Maintenance Infrastructure
     Status: Implemented and verified
@@ -1530,28 +1676,35 @@ DISCREPANCY 4 — Existing Front-Matter & Config Key Mismatches
   with _config.yml (`contact_form.endpoint` / `newsletter.endpoint`); and added
   `SKIMO_MASTER_PROMPT.txt` to `_config.yml` `exclude:`.
 
-Open discrepancies on main against 2026-12-04 standing Part A decisions:
+Resolved discrepancies against 2026-12-04 standing Part A decisions:
 
 DISCREPANCY 5 — Contact Pages Still Include Federation News Feed Card
 - Status: RESOLVED (2026-12-05)
-- Resolution: PR #18 removed the Federation News Feed section from
-  `_includes/views/contact-form.html`. Contact pages no longer render the
-  International Alpine Federations news feed; the feed remains exclusively on
-  `/feed/`, matching Part A Sections 21 and 22.
+- Resolution: `_includes/views/contact-form.html` no longer renders a
+  Federation News Feed card or promo on `/{en,de,fr}/contact/` (PR #18);
+  the International Alpine Federations news feed remains exclusively on
+  `/feed/` (aligned with Part A Sections 21 and 22).
 
 DISCREPANCY 6 — Origin `robots.txt` Currently Disallows AI Crawlers
-- Status: Requires review (open on main)
-- Details: `robots.txt` currently includes `Disallow: /` rules for GPTBot,
-  Google-Extended, ClaudeBot, anthropic-ai, CCBot, Bytespider,
-  Meta-ExternalAgent, and Applebot-Extended, conflicting with the standing
-  Part A Section 23.3 policy that AI crawlers stay allowed.
+- Status: RESOLVED (2026-12-05)
+- Resolution: Origin `robots.txt` now explicitly `Allow: /` for search engines,
+  AI search/citation bots, user-triggered AI agents, and foundation-model /
+  dataset crawlers (including GPTBot, Google-Extended, ClaudeBot,
+  anthropic-ai, CCBot, Bytespider, Meta-ExternalAgent, Applebot-Extended, and
+  related documented agents), with aligned `llms.txt` policy text and
+  Cloudflare dashboard verification notes in `docs/DEPLOYMENT.md`, matching
+  Part A Section 23.3 and the standing SEO/GEO rule that AI crawlers stay
+  allowed.
 
-DISCREPANCY 7 — DE/FR Terminology Alignment & Operator Metadata Pending on Main
-- Status: Requires review (open on main)
-- Details: Hub and key-page DE/FR titles and descriptions require alignment to
-  primary "Skitour"/"Skitouren" and "ski de randonnée" terminology (Part A
-  Section 6.4), and `_data/site/config.yml` `operator:` fields remain blank
-  pending confirmed disclosure for Kaveh Rezaei Shiraz (Part A Section 22).
+DISCREPANCY 7 — DE/FR Terminology Alignment & Operator Metadata Pending
+- Status: RESOLVED (2026-12-05)
+- Resolution: Operator disclosure for Kaveh Rezaei Shiraz is populated in
+  `_data/site/config.yml` from verified kavehrs.com facts (legal_name,
+  responsible_person, website, email, city/country, social sameAs) with
+  unpublished postal/phone/register fields left blank. DE/FR primary
+  terminology alignment (Part A Section 6.4: Skitour/Skitouren/
+  Skitourengehen and ski de randonnée/ski de rando) is implemented on hubs,
+  key pages, equipment/guides, destinations, and ski routes (PR #16).
 
 
 ================================================================================

@@ -82,15 +82,7 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
-      {% if img_obj %}
-      <figure class="editorial-figure">
-        {% include picture.html id=img_id loading="eager" fetchpriority="high" sizes="(min-width: 980px) 780px, 100vw" %}
-        <figcaption>
-          <span>{% if current_lang == "de" %}{{ img_obj.caption_de }}{% elsif current_lang == "fr" %}{{ img_obj.caption_fr }}{% else %}{{ img_obj.caption_en }}{% endif %}</span>
-          <span>{{ t.photo_by }} {{ img_obj.photographer }} (<a href="{{ img_obj.license_url }}" rel="noopener">{{ img_obj.license }}</a>)</span>
-        </figcaption>
-      </figure>
-      {% endif %}
+      {% include hero-figure.html %}
 
       {% if page.direct_answer %}
       <div class="callout callout--answer">
@@ -127,8 +119,12 @@ layout: default
         <p class="eyebrow">{{ t.tags_label }}</p>
         <ul class="tag-list">
           {% for tag in page.tags %}
-            {% assign tag_slug = tag | slugify %}
-            <li><a class="tag-pill" href="{{ base_blog | append: 'tag/#' | append: tag_slug | relative_url }}">{{ tag }}</a></li>
+            {% if page.collection == "posts" %}
+              {% assign tag_slug = tag | slugify %}
+              <li><a class="tag-pill" href="{{ base_blog | append: 'tag/#' | append: tag_slug | relative_url }}">{{ tag }}</a></li>
+            {% else %}
+              <li><span class="tag-pill">{{ tag }}</span></li>
+            {% endif %}
           {% endfor %}
         </ul>
       </div>

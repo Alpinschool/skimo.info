@@ -10,6 +10,7 @@ permalink: /en/learn/
 last_modified_at: 2026-12-04
 show_safety_notice: true
 description: "SKIMO Learning Center: beginner ski touring guides, resort uphill etiquette, skinning, kick turns, transitions, courses, and alpine skill progression."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

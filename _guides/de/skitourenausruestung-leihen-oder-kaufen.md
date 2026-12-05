@@ -36,6 +36,7 @@ references:
   - title: UIAA — Prüfung und Ablegereife von Sicherheitsausrüstung
     url: https://www.theuiaa.org/
     note: Internationale Grundsätze zur Lebensdauer von Helmen, Seilen und Gurten.
+hero_image_id: touring-boot-inserts
 ---
 
 ## Leihen, Saisonmiete, Neukauf oder gebraucht: Der sachliche Vergleich

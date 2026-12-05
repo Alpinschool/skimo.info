@@ -4,9 +4,9 @@ lang: fr
 content_type: article
 status: published
 translation_id: article-how-to-start
-title: Comment débuter le ski-alpinisme ?
-subtitle: Progression concrète depuis la maîtrise du ski hors-piste et la formation avalanche jusqu'aux premières courses en montagne.
-description: 'Feuille de route pratique pour débuter le ski-alpinisme en sécurité : prérequis de ski, stages certifiés, location du matériel et choix de terrain.'
+title: Comment débuter le ski de randonnée ?
+subtitle: Progression concrète en ski de randonnée (ski de rando) et ski-alpinisme, du ski hors-piste et de la formation avalanche aux premières sorties.
+description: 'Guide pratique pour débuter le ski de randonnée (ski de rando) et le ski-alpinisme : niveau de ski, stages avalanche, location et premières sorties.'
 date: 2026-02-12
 last_modified_at: 2026-03-14
 author: skimo-editorial
@@ -25,6 +25,7 @@ references:
 - title: Référentiels de formation des clubs alpins (FFCAM / CAS / DAV)
   url: https://www.theuiaa.org/
   note: Parcours progressifs recommandés pour l'apprentissage du ski de montagne.
+hero_image_id: lahngangkogel-skitour
 ---
 
 Aborder le ski-alpinisme comme une progression sur plusieurs saisons permet de gagner en aisance, en autonomie et en marge de sécurité sans précipitation.

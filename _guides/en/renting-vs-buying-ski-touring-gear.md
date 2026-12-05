@@ -36,6 +36,7 @@ references:
   - title: UIAA — Care, Inspection & Retirement of Safety Equipment
     url: https://www.theuiaa.org/
     note: Inspection standards for load-bearing textiles, helmets, and alpine hardware.
+hero_image_id: touring-boot-inserts
 ---
 
 ## Renting vs. Buying vs. Second-Hand: Decision Principles

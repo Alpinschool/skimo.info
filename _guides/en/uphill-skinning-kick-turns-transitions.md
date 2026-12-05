@@ -34,6 +34,7 @@ references:
 - title: Swiss Alpine Club (SAC) — Efficient Uphill Technique in Ski Touring
   url: https://www.sac-cas.ch/
   note: Track setting and energy-conservation guidelines.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## 1. Uphill Gliding Stride &amp; Weight Distribution

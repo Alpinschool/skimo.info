@@ -4,7 +4,13 @@
 
 <div class="grid grid--2" style="margin-top: 1.5rem;">
   {% for item in items %}
+  {% assign img_id = item.card_image | default: item.hero_image_id %}
   <article class="card">
+    {% if img_id %}
+      <a class="card__media" href="{{ item.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% include picture.html id=img_id sizes="(min-width: 960px) 50vw, 100vw" %}
+      </a>
+    {% endif %}
     <div class="card__body">
       <div class="card__meta">
         <span class="badge">{{ item.research_field | default: item.topic_label | default: t.section_research }}</span>

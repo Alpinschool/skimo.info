@@ -19,6 +19,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: snow-cornice-ridge
 ---
 
 An verwächteten Graten stets deutlichen Sicherheitsabstand auf der windzugewandten Luvseite einhalten.

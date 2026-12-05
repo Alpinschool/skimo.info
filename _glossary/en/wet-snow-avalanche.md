@@ -50,6 +50,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: wet-snow-avalanche
 ---
 
 Wet snow avalanches follow strong diurnal and seasonal patterns—peaking on sun-exposed aspects during spring warming or during rain-on-snow events at any point in winter. Early starts and conservative turnaround times while the snowpack remains refrozen are standard risk-management habits on spring tours.

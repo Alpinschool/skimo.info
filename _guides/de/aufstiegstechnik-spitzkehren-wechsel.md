@@ -4,8 +4,8 @@ lang: de
 content_type: guide
 status: published
 translation_id: guide-uphill-transitions
-title: Aufstiegstechnik, Spitzkehren & effiziente Wechsel
-description: 'Technikleitfaden für den Aufstieg auf Skitour: gleitender Schritt, Steighilfe, saubere Spitzkehren und systematischer Wechsel bei Kälte.'
+title: 'Skitouren-Aufstiegstechnik, Spitzkehren & Wechsel'
+description: 'Aufstiegstechnik für Skitouren und Skibergsteigen: gleitender Schritt, Steighilfe, Spitzkehren im Steilhang und systematischer Wechsel am Gipfel.'
 summary: Bewegungsabläufe für energiesparendes Spuren, saubere Spitzkehren im Steilhang und sichere Wechselroutinen bei Wind und Kälte.
 date: 2026-03-02
 last_modified_at: 2026-12-04
@@ -34,6 +34,7 @@ references:
 - title: Schweizer Alpen-Club (SAC) — Effiziente Aufstiegstechnik auf Skitouren
   url: https://www.sac-cas.ch/
   note: Praxisempfehlungen zur Kräfteeinteilung im Aufstieg.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## 1. Gleitschritt &amp; richtige Gewichtsverteilung

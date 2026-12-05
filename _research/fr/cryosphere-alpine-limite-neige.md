@@ -26,6 +26,7 @@ references:
   url: https://www.ipcc.ch/srocc/
 - title: Organisation météorologique mondiale (OMM)
   url: https://wmo.int/
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 ## Conséquences concrètes pour le ski-alpinisme

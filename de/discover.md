@@ -9,6 +9,7 @@ lede: Was Skitourengehen und Skibergsteigen (SkiMo) ausmacht, wie sich Skitour, 
 permalink: /de/discover/
 last_modified_at: 2026-12-04
 description: "Skitouren & Skibergsteigen entdecken: Definition, Unterschied Skitour vs. Skibergsteigen, Einstiegsleitfaden für Anfänger, Geschichte und alpine Ethik."
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

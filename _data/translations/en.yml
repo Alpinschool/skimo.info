@@ -222,6 +222,7 @@ map_no_results: No destinations or routes match the selected filters.
 map_attribution_note: Map tiles by OpenStreetMap contributors (ODbL) and OpenTopoMap (CC-BY-SA). Interactive engine powered by Leaflet (BSD-2-Clause).
 map_no_js_notice: JavaScript is required for the interactive map canvas. All verified locations, coordinates, and detail links remain accessible in the directory below.
 map_minimap_heading: Geographic Location
+map_lazy_placeholder: Interactive map loads automatically when scrolled into view.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter
@@ -375,3 +376,4 @@ filter_activity: Activity / Discipline
 dest_alpine_activities: Mountain Activities Beyond Ski Mountaineering
 dest_alpine_activities_note: Activities documented below are kept distinct from Ski Mountaineering routes; a climbing or glacier route in a ski region is never mislabeled as SkiMo.
 related_disciplines_label: Connected Disciplines
+social_profiles_label: Official Profiles

@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-southern-alps-aoraki
 title: Alpes du Sud — Aoraki / Glacier Tasman
+seo_title: Ski de randonnée Nouvelle-Zélande (Aoraki / Tasman) | SKIMO
 local_name: Kā Tiritiri o te Moana / Aoraki
-description: "Profil ski-alpinisme des Alpes du Sud (Nouvelle-Zélande, Aoraki / Tasman) : ski glaciaire de printemps austral, refuges DOC/NZAC et guides NZMGA/UIAGM."
+description: "Ski de randonnée & ski-alpinisme dans les Alpes du Sud (Nouvelle-Zélande, Aoraki / Tasman) : printemps austral, refuges DOC/NZAC et guides NZMGA."
 summary: Massif glaciaire majeur de l'hémisphère Sud centré sur les névés Tasman et Murchison, doté de refuges alpins DOC/NZAC et soumis aux puissantes tempêtes de la mer de Tasman.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

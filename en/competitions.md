@@ -9,6 +9,7 @@ lede: Overview of international ski mountaineering competition formats, ISMF reg
 permalink: /en/competitions/
 is_collection_page: true
 description: "Competitive ski mountaineering guide: Sprint, Individual, Vertical, Relay, Mixed Relay, ISMF rules, classic alpine races, and Milano Cortina 2026."
+hero_image_id: skimo-world-cup-race
 ---
 
 <div class="callout">

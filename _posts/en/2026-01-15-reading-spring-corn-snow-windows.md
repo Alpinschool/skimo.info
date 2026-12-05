@@ -10,7 +10,7 @@ date: 2026-01-15
 last_modified_at: 2026-02-28
 author: science-desk
 reviewer: safety-review-desk
-category: science
+category: training-science
 tags:
 - spring-touring
 - corn-snow
@@ -21,6 +21,7 @@ references:
 - title: WSL SLF — Wet-Snow Avalanche Processes
   url: https://www.slf.ch/en/
   note: Physical mechanisms of meltwater percolation and loss of snowpack strength.
+hero_image_id: colchuck-spring-tour
 ---
 
 *Note: This article is published independently in the SKIMO English Journal to examine spring freeze-thaw mechanics in detail.*

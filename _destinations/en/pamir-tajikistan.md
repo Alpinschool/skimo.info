@@ -48,7 +48,7 @@ related_destinations:
 - dest-almaty-ile-alatau
 references:
 - title: Alpine Journal — Transpamirs Ski Expedition
-  url: http://www.alpinejournal.org.uk/Contents/Contents_1995_files/AJ%201995%20173-177%20Vasiljev%20Pamirs.pdf
+  url: https://www.alpinejournal.org.uk/Contents/Contents_1995_files/AJ%201995%20173-177%20Vasiljev%20Pamirs.pdf
 - title: Mount Everest Foundation — Tajik Pamir / Vanj Ski Mountaineering Expedition Report (MEF 14-02)
   url: https://www.mef.org.uk/uploads/uploads/MEF-14-02.pdf
 - title: Wikipedia — Murghob / Pamir Mountains Geographic Reference

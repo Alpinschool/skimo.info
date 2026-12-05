@@ -4,8 +4,8 @@ lang: fr
 content_type: guide
 status: published
 translation_id: guide-uphill-transitions
-title: Technique de montée, conversions & transitions efficaces
-description: 'Guide technique de montée en ski de randonnée : foulée glissée, usage des cales, conversions en pente raide et transitions organisées au froid.'
+title: 'Technique ski de randonnée : conversions & montée'
+description: 'Technique de montée en ski de randonnée et ski-alpinisme : glisse des skis, cales de montée, conversions en pente raide et transitions efficaces.'
 summary: Gestes fondamentaux pour économiser son énergie en montée, tracer proprement, réussir des conversions fluides et gérer les transitions dans le vent.
 date: 2026-03-02
 last_modified_at: 2026-12-04
@@ -34,6 +34,7 @@ references:
 - title: Club Alpin Suisse (CAS) — Efficacité à la montée en randonnée à ski
   url: https://www.sac-cas.ch/
   note: Principes d'économie gestuelle et de gestion de l'effort.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## 1. Foulée glissée et répartition des appuis

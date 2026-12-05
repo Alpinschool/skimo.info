@@ -4,10 +4,60 @@ sitemap: false
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <sitemap><loc>{{ '/sitemap-pages.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
-  <sitemap><loc>{{ '/sitemap-articles.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
-  <sitemap><loc>{{ '/sitemap-guides.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
-  <sitemap><loc>{{ '/sitemap-destinations.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
-  <sitemap><loc>{{ '/sitemap-routes.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
-  <sitemap><loc>{{ '/sitemap-reference.xml' | absolute_url }}</loc><lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod></sitemap>
+{%- assign fallback_lastmod = site.time | date: "%Y-%m-%d" -%}
+{%- assign max_pages = "" -%}
+{%- for p in site.pages -%}
+  {%- if p.sitemap != false and p.noindex != true and p.status != "draft" and p.layout != nil and p.layout != "redirect" -%}
+    {%- unless p.blog_page and p.blog_page > 1 -%}
+      {%- unless p.url contains ".xml" or p.url contains ".json" or p.url contains ".css" or p.url contains ".txt" or p.url == "/404.html" -%}
+        {%- assign d = p.last_modified_at | default: p.updated | default: p.date -%}
+        {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_pages -%}{%- assign max_pages = ds -%}{%- endif -%}{%- endif -%}
+      {%- endunless -%}
+    {%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign max_articles = "" -%}
+{%- for doc in site.posts -%}
+  {%- if doc.sitemap != false and doc.noindex != true and doc.status != "draft" -%}
+    {%- assign d = doc.last_modified_at | default: doc.updated | default: doc.date -%}
+    {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_articles -%}{%- assign max_articles = ds -%}{%- endif -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign max_guides = "" -%}
+{%- for doc in site.guides -%}
+  {%- if doc.sitemap != false and doc.noindex != true and doc.status != "draft" -%}
+    {%- assign d = doc.last_modified_at | default: doc.updated | default: doc.date -%}
+    {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_guides -%}{%- assign max_guides = ds -%}{%- endif -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign max_destinations = "" -%}
+{%- for doc in site.destinations -%}
+  {%- if doc.sitemap != false and doc.noindex != true and doc.status != "draft" -%}
+    {%- assign d = doc.last_modified_at | default: doc.updated | default: doc.date -%}
+    {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_destinations -%}{%- assign max_destinations = ds -%}{%- endif -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign max_routes = "" -%}
+{%- for doc in site.routes -%}
+  {%- if doc.sitemap != false and doc.noindex != true and doc.status != "draft" -%}
+    {%- assign d = doc.last_modified_at | default: doc.updated | default: doc.date -%}
+    {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_routes -%}{%- assign max_routes = ds -%}{%- endif -%}{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- assign max_reference = "" -%}
+{%- assign ref_collections = "equipment,research,events,glossary,trip_reports" | split: "," -%}
+{%- for cname in ref_collections -%}
+  {%- for doc in site[cname] -%}
+    {%- if doc.sitemap != false and doc.noindex != true and doc.status != "draft" -%}
+      {%- assign d = doc.last_modified_at | default: doc.updated | default: doc.date -%}
+      {%- if d -%}{%- assign ds = d | date: "%Y-%m-%d" -%}{%- if ds > max_reference -%}{%- assign max_reference = ds -%}{%- endif -%}{%- endif -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endfor %}
+  <sitemap><loc>{{ '/sitemap-pages.xml' | absolute_url }}</loc><lastmod>{% if max_pages != "" %}{{ max_pages }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-articles.xml' | absolute_url }}</loc><lastmod>{% if max_articles != "" %}{{ max_articles }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-guides.xml' | absolute_url }}</loc><lastmod>{% if max_guides != "" %}{{ max_guides }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-destinations.xml' | absolute_url }}</loc><lastmod>{% if max_destinations != "" %}{{ max_destinations }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-routes.xml' | absolute_url }}</loc><lastmod>{% if max_routes != "" %}{{ max_routes }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
+  <sitemap><loc>{{ '/sitemap-reference.xml' | absolute_url }}</loc><lastmod>{% if max_reference != "" %}{{ max_reference }}{% else %}{{ fallback_lastmod }}{% endif %}</lastmod></sitemap>
 </sitemapindex>

@@ -47,6 +47,7 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+hero_image_id: avalanche-probe-training
 ---
 
 Eine gut ablesbare Zentimeterskala an der Sonde zeigt sofort die Verschüttungstiefe an, aus der sich der optimale Ansatzpunkt für das systematische Ausschaufeln (Schaufel-Förderband) ergibt.

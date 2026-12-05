@@ -21,6 +21,7 @@ related_ids:
 - event-de-patrouille-des-glaciers
 - event-de-milano-cortina-2026-olympia-debuet
 - research-de-skimo-energieverbrauch-physiologie
+hero_image_id: pierra-menta-winter
 ---
 
 ## Renncharakter

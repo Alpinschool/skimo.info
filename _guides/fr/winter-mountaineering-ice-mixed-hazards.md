@@ -33,6 +33,7 @@ references:
   url: https://www.avalanches.org/
 - title: IFMGA / UIAGM Technical Standards
   url: https://ifmga.info/
+hero_image_id: ice-climbing-winter
 ---
 
 ## Dangers objectifs communs en montagne hivernale

@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-pirin-mountains
 title: Monts Pirin (Vikhren & Bansko)
+seo_title: Ski de randonnée Monts Pirin (Vikhren & Bansko) | SKIMO
 local_name: Пирин (Pirin)
-description: 'Profil ski-alpinisme des monts Pirin (Bulgarie) : arêtes de marbre autour du Vikhren et de Banderitsa, parc national UNESCO et ressources de sécurité PSS/BEFSA.'
+description: 'Ski de randonnée & ski-alpinisme dans les monts Pirin (Bulgarie) : Vikhren, Banderitsa, parc national UNESCO et sécurité avalanche PSS/BEFSA.'
 summary: Massif alpin compact de marbre et de granite au sud-ouest de la Bulgarie, offrant des cirques glaciaires, des couloirs autour du Vikhren (2 914 m) et une pratique locale active.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'
@@ -73,6 +74,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: Alpinisme hivernal des Balkans (arête de marbre du Koncheto, face nord du Vihren), lignes mixtes hivernales et escalade rocheuse alpine.
+hero_image_id: pirin-vihren-winter
 ---
 
 ## Un massif alpin méconnu des Balkans

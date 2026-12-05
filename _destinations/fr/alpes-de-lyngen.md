@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-lyngen-alps
 title: Alpes de Lyngen (Lyngsalpene)
-description: 'Fiche destination Alpes de Lyngen en Norvège arctique : ski fjord-sommet, bulletins Varsom, lumière printanière et manteau maritime.'
+seo_title: Ski de randonnée Alpes de Lyngen (Norvège) | SKIMO
+description: 'Ski de randonnée & ski-alpinisme dans les Alpes de Lyngen (Norvège arctique) : fjord au sommet, bulletins Varsom et manteau maritime.'
 summary: Ski-alpinisme arctique de la mer au sommet au-dessus des fjords norvégiens, façonné par un manteau neigeux maritime et la lumière boréale.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

@@ -27,6 +27,7 @@ references:
 - title: SKIMO Mehrsprachiges Fachglossar
   url: https://skimo.info/de/glossary/
   note: Abgeglichene deutsch-, englisch- und französischsprachige Fachterminologie.
+hero_image_id: pollux-glacier-skimo
 ---
 
 Im deutschen Sprachraum werden *Skitourengehen* und *Skibergsteigen* häufig synonym verwendet, beschreiben in der alpinen Ausbildungslehre jedoch unterschiedliche Anforderungsstufen. Die klare Trennung hilft bei der realistischen Tourenplanung und Ausrüstungsauswahl.

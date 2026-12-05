@@ -48,6 +48,7 @@ tags:
 - terminology
 - avalanche-safety
 - rescue
+hero_image_id: avalanche-rescue-training
 ---
 
 La conduite à tenir suit un ordre rigoureux : sécuriser la zone face à une sur-avalanche, répartir les rôles et alerter les secours organisés, passer les DVA en réception, enchaîner recherche primaire, approchée et fine, sonder, pelleter méthodiquement en dégageant les voies aériennes en priorité, puis protéger la victime du froid.

@@ -10,6 +10,7 @@ permalink: /en/equipment/
 last_modified_at: 2026-12-04
 is_collection_page: true
 description: "Ski touring and ski mountaineering equipment guide: ski width and sizing, binding types, touring boots, skins, avalanche trio, compatibility, and checklist."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

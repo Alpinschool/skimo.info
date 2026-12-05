@@ -10,6 +10,7 @@ permalink: /de/equipment/
 last_modified_at: 2026-12-04
 is_collection_page: true
 description: "Skitouren-Ausrüstung & Materialkunde: Tourenski wählen, Bindungstypen, Tourenskischuhe, Steigfelle pflegen, LVS-Auswahl, Kompatibilität und Checkliste."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

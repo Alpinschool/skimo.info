@@ -4,23 +4,23 @@ lang: de
 is_home: true
 section: home
 translation_id: home
-title: SKIMO — Internationale Plattform für Skibergsteigen
+title: SKIMO — Skitouren & Skibergsteigen weltweit
 permalink: /de/
 last_modified_at: 2026-12-04
-eyebrow: Internationale Skibergsteiger-Plattform · Deutsche Ausgabe
-hero_title: Entdecken Sie die Welt des Skibergsteigens
+eyebrow: Skitouren & Skibergsteigen · Deutsche Ausgabe
+hero_title: Skitouren & Skibergsteigen weltweit entdecken
 hero_lede: >-
-  Entdecken Sie die Welt des Skibergsteigens. Erkunden Sie legendäre Alpenziele,
-  verborgene Gebirgsregionen, Routen, Ausrüstung, Technik, Sicherheit,
-  Wissenschaft und die internationale SkiMo-Community.
+  Entdecken Sie die Welt der Skitouren und des Skibergsteigens. Erkunden Sie
+  klassische Alpenziele, verborgene Gebirgsregionen, Routen, Ausrüstung,
+  Technik, Lawinensicherheit, Wissenschaft und das deutschsprachige Journal.
 cta_primary: Jenseits der bekannten Gipfel
 cta_primary_url: /de/jenseits-der-bekannten-gipfel/
 cta_secondary: Bergsicherheit
 hero_image: alpine-skimo-hero
 destinations_heading: Gebirgsregionen im Fokus
 description: >-
-  Skibergsteigen weltweit auf SKIMO: Gebirgsregionen auf sechs Kontinenten,
-  Routen, Lawinenkunde, Ausrüstung, Forschung und deutsches Journal.
+  Skitouren und Skibergsteigen weltweit auf SKIMO: Gebirgsregionen auf sechs
+  Kontinenten, Routen, Lawinenkunde, Ausrüstung, Forschung und deutsches Journal.
 ---
 
 <section aria-labelledby="pillars-heading-de">

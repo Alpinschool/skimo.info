@@ -16,6 +16,7 @@ tags:
 - guides
 - travel
 direct_answer: Successful multi-day hut traverses require matching daily vertical gain to the slowest team member, booking staffed alpine refuges well in advance, keeping pack weight disciplined, and building weather contingency and valley-escape options into every stage.
+hero_image_id: haute-route-vignettes
 ---
 
 ## Key Planning Steps

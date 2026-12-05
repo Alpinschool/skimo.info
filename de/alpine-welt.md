@@ -12,6 +12,7 @@ lede: >-
   denen sich Disziplinen im Hochgebirge begegnen.
 permalink: /de/alpine-welt/
 description: "Wie Skibergsteigen mit Hochtouren, Gletscherbegehung, Mixed- und Eisklettern zusammenhängt — inklusive klarer Ausrüstungsgrenzen und Sicherheitsgrundlagen."
+hero_image_id: cosmiques-arete
 ---
 
 {% include views/alpine-world.html %}

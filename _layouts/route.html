@@ -35,6 +35,8 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
+      {% include hero-figure.html %}
+
       <div class="callout callout--safety">
         <p class="callout__title">{{ t.route_disclaimer_title }}</p>
         <p>{{ t.route_disclaimer_body }}</p>
@@ -78,13 +80,19 @@ layout: default
         </div>
         <div class="minimap-canvas"
           data-skimo-minimap
+          data-map-lazy="true"
           data-lat="{{ page.latitude }}"
           data-lng="{{ page.longitude }}"
           data-title="{{ page.title | escape }}"
           data-type="route"
           data-coord-label="{{ page.coordinates_label | default: '' | escape }}"
           data-osm-url="{{ site.map.osm_tile_url }}"
-          data-topo-url="{{ site.map.topo_tile_url }}"></div>
+          data-topo-url="{{ site.map.topo_tile_url }}">
+          <div class="minimap-placeholder">
+            <span class="minimap-placeholder__coords tabular">{% include format-coords.html lat=page.latitude lng=page.longitude %}</span>
+            <span class="minimap-placeholder__note">{{ t.map_lazy_placeholder }}</span>
+          </div>
+        </div>
         <p class="map-attribution-bar">
           {{ page.coordinates_label }}{% if page.coordinates_source %} &middot; {{ t.map_coordinates_source }}: {{ page.coordinates_source }}{% endif %}. {{ t.map_attribution_note }}
         </p>

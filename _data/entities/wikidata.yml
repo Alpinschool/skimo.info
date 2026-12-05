@@ -1,0 +1,304 @@
+# Verified Wikidata entity mappings for Schema.org sameAs, about, and Organization.knowsAbout.
+# Every QID listed below has been directly verified against https://www.wikidata.org/w/api.php.
+# Never add guessed, unverified, or fabricated QIDs; omit entries without an exact Wikidata match.
+
+core_topics:
+  - qid: Q1075998
+    uri: "https://www.wikidata.org/wiki/Q1075998"
+    name:
+      en: Ski mountaineering
+      de: Skibergsteigen
+      fr: Ski-alpinisme
+  - qid: Q2446589
+    uri: "https://www.wikidata.org/wiki/Q2446589"
+    name:
+      en: Ski touring
+      de: Skitour
+      fr: Ski de randonnée
+  - qid: Q7935
+    uri: "https://www.wikidata.org/wiki/Q7935"
+    name:
+      en: Avalanche
+      de: Lawine
+      fr: Avalanche
+  - qid: Q35666
+    uri: "https://www.wikidata.org/wiki/Q35666"
+    name:
+      en: Glacier
+      de: Gletscher
+      fr: Glacier
+  - qid: Q36908
+    uri: "https://www.wikidata.org/wiki/Q36908"
+    name:
+      en: Mountaineering
+      de: Bergsteigen
+      fr: Alpinisme
+  - qid: Q1148495
+    uri: "https://www.wikidata.org/wiki/Q1148495"
+    name:
+      en: Ice climbing
+      de: Eisklettern
+      fr: Escalade glaciaire
+  - qid: Q1940865
+    uri: "https://www.wikidata.org/wiki/Q1940865"
+    name:
+      en: Mixed climbing
+      de: Mixed-Klettern
+      fr: Escalade mixte
+  - qid: Q493109
+    uri: "https://www.wikidata.org/wiki/Q493109"
+    name:
+      en: Cryosphere
+      de: Kryosphäre
+      fr: Cryosphère
+
+# Exact verified Wikidata URI per translation_id (destinations, glossary terms, events, routes)
+by_translation_id:
+  # Destinations (17 verified ranges/peaks)
+  dest-chamonix-mont-blanc:
+    qid: Q671343
+    uri: "https://www.wikidata.org/wiki/Q671343"
+    label: Mont Blanc massif
+  dest-oetztal-stubai:
+    qid: Q307518
+    uri: "https://www.wikidata.org/wiki/Q307518"
+    label: Ötztal Alps
+  dest-lyngen-alps:
+    qid: Q2080571
+    uri: "https://www.wikidata.org/wiki/Q2080571"
+    label: Lyngen Alps
+  dest-julian-alps:
+    qid: Q119206
+    uri: "https://www.wikidata.org/wiki/Q119206"
+    label: Julian Alps
+  dest-pirin-mountains:
+    qid: Q726158
+    uri: "https://www.wikidata.org/wiki/Q726158"
+    label: Pirin
+  dest-svaneti-caucasus:
+    qid: Q19044
+    uri: "https://www.wikidata.org/wiki/Q19044"
+    label: Svaneti
+  dest-kackar-mountains:
+    qid: Q975280
+    uri: "https://www.wikidata.org/wiki/Q975280"
+    label: Kaçkar Mountains
+  dest-damavand:
+    qid: Q40758
+    uri: "https://www.wikidata.org/wiki/Q40758"
+    label: Mount Damavand
+  dest-alam-kuh:
+    qid: Q3696208
+    uri: "https://www.wikidata.org/wiki/Q3696208"
+    label: Alam-Kuh
+  dest-zard-kuh:
+    qid: Q147826
+    uri: "https://www.wikidata.org/wiki/Q147826"
+    label: Zard-Kuh
+  dest-dena:
+    qid: Q3143042
+    uri: "https://www.wikidata.org/wiki/Q3143042"
+    label: Dena
+  dest-terskey-ala-too:
+    qid: Q1738171
+    uri: "https://www.wikidata.org/wiki/Q1738171"
+    label: Terskey Alatau
+  dest-hokkaido-daisetsuzan:
+    qid: Q1157658
+    uri: "https://www.wikidata.org/wiki/Q1157658"
+    label: Daisetsuzan Volcanic Group
+  dest-selkirk-rogers-pass:
+    qid: Q1420547
+    uri: "https://www.wikidata.org/wiki/Q1420547"
+    label: Selkirk Mountains
+  dest-patagonian-andes-bariloche:
+    qid: Q827817
+    uri: "https://www.wikidata.org/wiki/Q827817"
+    label: Nahuel Huapi National Park
+  dest-high-atlas-toubkal:
+    qid: Q584279
+    uri: "https://www.wikidata.org/wiki/Q584279"
+    label: High Atlas
+  dest-southern-alps-aoraki:
+    qid: Q206650
+    uri: "https://www.wikidata.org/wiki/Q206650"
+    label: Southern Alps
+
+  # Glossary terms with exact verified Wikidata entities
+  # (bootpack, kick-turn, surface-hoar, transition intentionally omitted — no unambiguous QID)
+  gloss-avalanche-transceiver:
+    qid: Q645178
+    uri: "https://www.wikidata.org/wiki/Q645178"
+    label: Avalanche transceiver
+  gloss-climbing-skins:
+    qid: Q1775641
+    uri: "https://www.wikidata.org/wiki/Q1775641"
+    label: Ski skins
+  gloss-corn-snow:
+    qid: Q828861
+    uri: "https://www.wikidata.org/wiki/Q828861"
+    label: Firn
+  gloss-cornice:
+    qid: Q2164576
+    uri: "https://www.wikidata.org/wiki/Q2164576"
+    label: Snow cornice
+  gloss-couloir:
+    qid: Q1136963
+    uri: "https://www.wikidata.org/wiki/Q1136963"
+    label: Couloir
+  gloss-pin-binding:
+    qid: Q1892020
+    uri: "https://www.wikidata.org/wiki/Q1892020"
+    label: Ski binding
+  gloss-ski-crampons:
+    qid: Q1586942
+    uri: "https://www.wikidata.org/wiki/Q1586942"
+    label: Ski crampons
+  gloss-slab-avalanche:
+    qid: Q124130251
+    uri: "https://www.wikidata.org/wiki/Q124130251"
+    label: Slab avalanche
+
+  # Events (3 verified Wikidata items)
+  event-milano-cortina-2026:
+    qid: Q111737763
+    uri: "https://www.wikidata.org/wiki/Q111737763"
+    label: Ski mountaineering at the 2026 Winter Olympics
+  event-patrouille-des-glaciers:
+    qid: Q750412
+    uri: "https://www.wikidata.org/wiki/Q750412"
+    label: Patrouille des Glaciers
+  event-pierra-menta:
+    qid: Q2092937
+    uri: "https://www.wikidata.org/wiki/Q2092937"
+    label: Pierra Menta
+
+  # Routes with verified peak / corridor entities
+  route-haute-route:
+    qid: Q663867
+    uri: "https://www.wikidata.org/wiki/Q663867"
+    label: Haute Route
+  route-mont-buet:
+    qid: Q3321720
+    uri: "https://www.wikidata.org/wiki/Q3321720"
+    label: Mont Buet
+  route-wildspitze:
+    qid: Q679277
+    uri: "https://www.wikidata.org/wiki/Q679277"
+    label: Wildspitze
+  route-damavand-south:
+    qid: Q40758
+    uri: "https://www.wikidata.org/wiki/Q40758"
+    label: Mount Damavand
+  route-high-atlas-toubkal-ikhibi:
+    qid: Q503433
+    uri: "https://www.wikidata.org/wiki/Q503433"
+    label: Jbel Toubkal
+  route-chamonix-cosmiques-arete:
+    qid: Q404728
+    uri: "https://www.wikidata.org/wiki/Q404728"
+    label: Aiguille du Midi
+
+# Verified `about` Thing lists keyed by translation_id (for equipment & research pages)
+about_by_translation_id:
+  equip-avalanche-rescue-trio:
+    - name: Avalanche transceiver
+      uri: "https://www.wikidata.org/wiki/Q645178"
+    - name: Avalanche
+      uri: "https://www.wikidata.org/wiki/Q7935"
+  equip-pin-bindings:
+    - name: Ski binding
+      uri: "https://www.wikidata.org/wiki/Q1892020"
+    - name: Ski mountaineering
+      uri: "https://www.wikidata.org/wiki/Q1075998"
+  equip-skins-crampons-poles:
+    - name: Ski skins
+      uri: "https://www.wikidata.org/wiki/Q1775641"
+    - name: Ski crampons
+      uri: "https://www.wikidata.org/wiki/Q1586942"
+  equip-touring-boots:
+    - name: Ski boot
+      uri: "https://www.wikidata.org/wiki/Q1661777"
+    - name: Ski mountaineering
+      uri: "https://www.wikidata.org/wiki/Q1075998"
+  equip-touring-skis:
+    - name: Ski
+      uri: "https://www.wikidata.org/wiki/Q172226"
+    - name: Ski mountaineering
+      uri: "https://www.wikidata.org/wiki/Q1075998"
+  equip-alpine-hardware-clothing:
+    - name: Ice axe
+      uri: "https://www.wikidata.org/wiki/Q816762"
+    - name: Crampon
+      uri: "https://www.wikidata.org/wiki/Q1124273"
+  equip-ice-axes-crampons-protection:
+    - name: Ice axe
+      uri: "https://www.wikidata.org/wiki/Q816762"
+    - name: Crampon
+      uri: "https://www.wikidata.org/wiki/Q1124273"
+    - name: Ice climbing
+      uri: "https://www.wikidata.org/wiki/Q1148495"
+  research-alpine-cryosphere:
+    - name: Cryosphere
+      uri: "https://www.wikidata.org/wiki/Q493109"
+    - name: Glacier
+      uri: "https://www.wikidata.org/wiki/Q35666"
+  research-skimo-physiology:
+    - name: Ski mountaineering
+      uri: "https://www.wikidata.org/wiki/Q1075998"
+  research-snow-metamorphism:
+    - name: Snow
+      uri: "https://www.wikidata.org/wiki/Q7561"
+    - name: Avalanche
+      uri: "https://www.wikidata.org/wiki/Q7935"
+
+# Verified topic mapping from front-matter tags/disciplines to Wikidata Things for Article.about
+by_tag:
+  avalanche:
+    name: Avalanche
+    uri: "https://www.wikidata.org/wiki/Q7935"
+  avalanche-safety:
+    name: Avalanche
+    uri: "https://www.wikidata.org/wiki/Q7935"
+  safety:
+    name: Avalanche
+    uri: "https://www.wikidata.org/wiki/Q7935"
+  glacier:
+    name: Glacier
+    uri: "https://www.wikidata.org/wiki/Q35666"
+  glacier-travel:
+    name: Glacier
+    uri: "https://www.wikidata.org/wiki/Q35666"
+  glaciers:
+    name: Glacier
+    uri: "https://www.wikidata.org/wiki/Q35666"
+  ski-mountaineering:
+    name: Ski mountaineering
+    uri: "https://www.wikidata.org/wiki/Q1075998"
+  skimo:
+    name: Ski mountaineering
+    uri: "https://www.wikidata.org/wiki/Q1075998"
+  ski-touring:
+    name: Ski touring
+    uri: "https://www.wikidata.org/wiki/Q2446589"
+  alpine-mountaineering:
+    name: Mountaineering
+    uri: "https://www.wikidata.org/wiki/Q36908"
+  mountaineering:
+    name: Mountaineering
+    uri: "https://www.wikidata.org/wiki/Q36908"
+  ice-climbing:
+    name: Ice climbing
+    uri: "https://www.wikidata.org/wiki/Q1148495"
+  mixed-climbing:
+    name: Mixed climbing
+    uri: "https://www.wikidata.org/wiki/Q1940865"
+  cryosphere:
+    name: Cryosphere
+    uri: "https://www.wikidata.org/wiki/Q493109"
+  snow-science:
+    name: Snow
+    uri: "https://www.wikidata.org/wiki/Q7561"
+  climate:
+    name: Cryosphere
+    uri: "https://www.wikidata.org/wiki/Q493109"

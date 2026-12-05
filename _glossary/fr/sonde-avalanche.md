@@ -49,6 +49,7 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+hero_image_id: avalanche-probe-training
 ---
 
 Les graduations centimétriques indiquent immédiatement la profondeur d'ensevelissement, ce qui permet de positionner efficacement la tranchée de pelletage en aval de la sonde.

@@ -29,8 +29,16 @@
         <strong>{{ cap }}</strong><br>
         <span>{{ loc }}</span> &middot;
         <span>{{ t.photo_by }} {{ img.photographer }}</span> &middot;
-        <a href="{{ img.license_url }}" rel="noopener">{{ img.license }}</a> &middot;
-        <a href="{{ img.source_url }}" rel="noopener">Wikimedia Commons</a>
+        {% if img.license_url and img.license_url != "" %}
+          <a href="{{ img.license_url }}" rel="noopener">{{ img.license }}</a>
+        {% else %}
+          <span>{{ img.license }}</span>
+        {% endif %}
+        {% if img.source_url and img.source_url != "" %}
+          &middot; <a href="{{ img.source_url }}" rel="noopener">{{ img.source_name | default: "Wikimedia Commons" }}</a>
+        {% elsif img.source_name and img.source_name != "" %}
+          &middot; <span>{{ img.source_name }}</span>
+        {% endif %}
       </figcaption>
     </figure>
   {% endfor %}

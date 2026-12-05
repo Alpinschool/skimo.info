@@ -5,7 +5,8 @@ content_type: route
 status: published
 translation_id: route-selkirk-asulkan-valley
 title: Asulkan Valley & Hut Skitour (Rogers Pass)
-description: 'Historisches Routenprofil Asulkan Valley & Hut (Rogers Pass, Kanada): Höhenmeter, Parks-Canada-Genehmigung, Lawinenbahnen und Gletscherhinweise.'
+seo_title: Skitour Asulkan Valley & Hut (Rogers Pass) | SKIMO
+description: 'Skitour & Skibergsteigen im Asulkan Valley (Rogers Pass, Kanada): Höhenmeter, Parks-Canada-Genehmigung, Lawinenbahnen und Gletscher.'
 summary: Klassische Skitour in den kanadischen Columbia Mountains entlang des Asulkan Brook bis zur ACC Asulkan Cabin und den Gletschermoränen im Rahmen des Parks-Canada-Winter-Permit-Systems.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'
@@ -44,6 +45,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - ski-touring
+hero_image_id: asulkan-hut-selkirks
 ---
 
 ## Historischer Routenüberblick

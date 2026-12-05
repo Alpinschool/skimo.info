@@ -39,6 +39,7 @@ references:
   - title: ISO 13992 — Alpine Touring Ski-Bindings — Requirements and Test Methods
     url: https://www.iso.org/
     note: Safety and mechanical release test standard for touring bindings.
+hero_image_id: pin-binding-closeup
 ---
 
 ## Why System Compatibility Matters

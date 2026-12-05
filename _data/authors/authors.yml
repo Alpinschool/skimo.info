@@ -1,8 +1,36 @@
 # Editorial contributors and review desks.
 # Credentials and affiliations are never fabricated. External specialist reviews
 # are attributed by name only when formally completed and authorized.
+#
+# Schema type handling in _includes/structured-data.html:
+# - type: organization  -> emits Schema.org Organization (used for editorial desks below)
+# - type: person        -> emits Schema.org Person (ONLY for real, verified individuals)
+#
+# Example structure when adding a verified human author or technical reviewer:
+# - id: example-guide-slug
+#   type: person
+#   name: Full Published Name
+#   job_title:
+#     en: IFMGA/UIAGM Mountain Guide
+#     de: Staatlich geprüfter Berg- und Skiführer (IVBV)
+#     fr: Guide de haute montagne UIAGM
+#   credentials: "IFMGA/UIAGM Mountain Guide"
+#   affiliation:
+#     name: ""
+#     url: ""
+#   same_as: [] # Optional verified ORCID, association directory, or official profile URLs
+#   role:
+#     en: Specialist Technical Reviewer
+#     de: Fachlicher Gutachter
+#     fr: Relecteur technique spécialisé
+#   bio:
+#     en: ""
+#     de: ""
+#     fr: ""
+#   languages: [en, de, fr]
 
 - id: skimo-editorial
+  type: organization
   name: SKIMO Editorial Desk
   role:
     en: Editorial & Knowledge Architecture
@@ -15,6 +43,7 @@
   languages: [en, de, fr]
 
 - id: safety-review-desk
+  type: organization
   name: SKIMO Mountain Safety Desk
   role:
     en: Evidence-Based Safety & Snowpack Documentation
@@ -27,6 +56,7 @@
   languages: [en, de, fr]
 
 - id: science-desk
+  type: organization
   name: SKIMO Science & Physiology Desk
   role:
     en: Sports Science, Meteorology & Snow Research Summaries
@@ -39,6 +69,7 @@
   languages: [en, de, fr]
 
 - id: alpine-geography-desk
+  type: organization
   name: SKIMO Alpine Geography & Destinations Desk
   role:
     en: Mountain Ranges, Access & Historical Route Context
@@ -48,4 +79,32 @@
     en: Documents mountain ranges, seasonal patterns, elevation discrepancies, and historical route context across European, Nordic, and Iranian ski mountaineering regions without publishing unverified live conditions.
     de: Dokumentiert Gebirgsgruppen, saisonale Muster, abweichende Höhenangaben und historischen Routenkontext in europäischen, nordischen und iranischen Skibergsteiger-Regionen ohne unbestätigte tagesaktuelle Verhältnisse.
     fr: Documente les massifs, les saisons, les divergences d'altitude et le contexte historique des itinéraires dans les Alpes, en Europe du Nord et en Iran, sans publier de bulletins de conditions en direct non vérifiés.
+  languages: [en, de, fr]
+
+- id: kaveh-rezaei-shiraz
+  type: person
+  name: Kaveh Rezaei Shiraz
+  alternate_name: "کاوه رضائی‌شیراز"
+  url: "https://www.kavehrs.com/"
+  job_title:
+    en: Founder & Publisher · Software Engineer & Mountaineer
+    de: Gründer & Herausgeber · Softwareentwickler & Bergsteiger
+    fr: Fondateur & Éditeur · Ingénieur logiciel & Alpiniste
+  credentials: ""
+  same_as:
+    - "https://www.kavehrs.com/"
+    - "https://github.com/kavehrs"
+    - "https://www.linkedin.com/in/kavehrs"
+    - "https://orcid.org/0000-0001-9591-7724"
+    - "https://www.instagram.com/imkavehrs"
+    - "https://twitter.com/kavehrs"
+    - "https://www.facebook.com/imkavehrs"
+  role:
+    en: Founder & Publisher of SKIMO (skimo.info)
+    de: Gründer & Herausgeber von SKIMO (skimo.info)
+    fr: Fondateur & Éditeur de SKIMO (skimo.info)
+  bio:
+    en: Software engineer, mountaineer, and publisher of SKIMO (skimo.info), based in Tehran. Publishes personal mountaineering, rock climbing, and open-source technology notes at kavehrs.com.
+    de: Softwareentwickler, Bergsteiger und Herausgeber von SKIMO (skimo.info) mit Sitz in Teheran. Veröffentlicht persönliche Bergsport- und Open-Source-Beiträge auf kavehrs.com.
+    fr: Ingénieur logiciel, alpiniste et éditeur de SKIMO (skimo.info), basé à Téhéran. Publie ses notes d'alpinisme, d'escalade et de logiciels libres sur kavehrs.com.
   languages: [en, de, fr]

@@ -38,6 +38,7 @@ related_ids:
 disciplines:
   - ski-mountaineering
   - ski-touring
+hero_image_id: touring-skis-pack
 ---
 
 ## How to Choose Touring Ski Waist Width

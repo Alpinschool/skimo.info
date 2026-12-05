@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: pin-binding-closeup
 ---
 
 Voir la fiche matériel [Fixations à inserts]({{ '/fr/equipment/fixations-a-inserts/' | relative_url }}).

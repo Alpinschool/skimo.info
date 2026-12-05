@@ -39,6 +39,7 @@ references:
   - title: WSL Institute for Snow and Avalanche Research SLF
     url: https://www.slf.ch/en/
     note: Official avalanche bulletins and winter mountain hazard fundamentals.
+hero_image_id: lahngangkogel-skitour
 ---
 
 ## What Is Ski Touring (and How Does It Relate to Ski Mountaineering)?

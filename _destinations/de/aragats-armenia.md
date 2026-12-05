@@ -51,7 +51,7 @@ references:
 - title: Wikipedia — Mount Aragats Geographic Reference
   url: https://en.wikipedia.org/wiki/Mount_Aragats
 - title: Armenian Mountain Guides / Outdoor Adventures — Aragats Ski Touring
-  url: http://www.adventures.am/index.php?Itemid=548&id=82&option=com_content&view=category
+  url: https://www.adventures.am/
 - title: Powder Project — Mount Aragats North Summit Ski Route
   url: https://www.powderproject.com/trail/7000916/mount-aragats-north-summit-ski-trail
 tags:

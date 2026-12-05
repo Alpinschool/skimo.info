@@ -40,6 +40,7 @@ references:
   - title: WSL SLF — Empfehlungen zur Lawinen-Notfallausrüstung
     url: https://www.slf.ch/de/
     note: Anforderungen an die obligatorische Sicherheitsausrüstung.
+hero_image_id: touring-skis-pack
 ---
 
 ## So nutzt du die modulare Checkliste

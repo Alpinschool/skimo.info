@@ -38,6 +38,7 @@ related_ids:
 disciplines:
   - ski-mountaineering
   - ski-touring
+hero_image_id: pin-binding-closeup
 ---
 
 ## Welche Tourenbindungen gibt es? Pin, Hybrid &amp; Rahmen im Vergleich

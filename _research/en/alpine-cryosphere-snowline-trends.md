@@ -26,6 +26,7 @@ references:
   url: https://www.ipcc.ch/srocc/
 - title: World Meteorological Organization (WMO) — Cryosphere & Mountain Weather
   url: https://wmo.int/
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 ## Direct Impacts on Ski Mountaineering Terrain

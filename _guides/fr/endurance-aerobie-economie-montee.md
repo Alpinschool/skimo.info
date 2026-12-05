@@ -4,8 +4,8 @@ lang: fr
 content_type: guide
 status: published
 translation_id: guide-aerobic-endurance
-title: Développer l'endurance aérobie & l'économie en montée
-description: 'Guide d''entraînement pour le ski-alpinisme : endurance fondamentale, puissance en montée, force de descente, récupération et nutrition.'
+title: 'Entraînement ski de randonnée : endurance & montée'
+description: 'Entraînement en ski de randonnée et ski-alpinisme : endurance aérobie fondamentale, économie de montée, force de descente et nutrition au froid.'
 summary: Structurer la préparation foncière, le renforcement excentrique des jambes pour la descente et l'alimentation en milieu froid.
 date: 2026-03-04
 last_modified_at: 2026-03-20
@@ -22,6 +22,7 @@ related_ids:
 disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
+hero_image_id: skimo-world-cup-race
 ---
 
 ## Approche polarisée de l'endurance

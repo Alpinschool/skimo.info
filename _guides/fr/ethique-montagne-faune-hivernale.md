@@ -4,8 +4,8 @@ lang: fr
 content_type: guide
 status: published
 translation_id: guide-mountain-ethics
-title: Éthique en montagne & protection de la faune hivernale
-description: 'Pratiques éthiques en ski-alpinisme : protection de la faune hivernale, étiquette de trace et préservation du milieu alpin.'
+title: Éthique en ski de randonnée & faune hivernale
+description: 'Pratiques responsables en ski de randonnée et ski-alpinisme : protection de la faune hivernale, étiquette de trace et préservation du milieu alpin.'
 summary: Principes concrets pour respecter les zones de tranquillité de la faune, les jeunes forêts, les traces de montée et les refuges d'altitude.
 date: 2026-03-01
 last_modified_at: 2026-03-20
@@ -23,6 +23,7 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - alpine-mountaineering
+hero_image_id: alpine-ibex-winter
 ---
 
 ## Zones de tranquillité de la faune

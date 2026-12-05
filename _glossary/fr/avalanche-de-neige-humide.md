@@ -48,6 +48,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: wet-snow-avalanche
 ---
 
 L'activité en neige humide suit souvent un cycle journalier marqué au printemps sur les versants ensoleillés, ou survient brutalement lors d'épisodes de pluie en altitude. Des départs matinaux et un retour avant l'humidification profonde permettent de limiter l'exposition.

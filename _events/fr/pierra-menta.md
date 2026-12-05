@@ -21,6 +21,7 @@ related_ids:
 - event-fr-patrouille-des-glaciers
 - event-fr-milano-cortina-2026-debut-olympique
 - research-fr-cout-energetique-physiologie-skimo
+hero_image_id: pierra-menta-winter
 ---
 
 ## Esprit de l'épreuve

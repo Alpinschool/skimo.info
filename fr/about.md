@@ -7,7 +7,7 @@ title: À propos de SKIMO
 eyebrow: Confiance, Autorité & Gouvernance éditoriale
 lede: Une plateforme internationale indépendante centrée sur le ski-alpinisme et ouverte aux disciplines alpines et hivernales en anglais, allemand et français.
 permalink: /fr/about/
-description: "À propos de SKIMO (skimo.info) : mission, vision, ouverture aux disciplines alpines hivernales, découverte mondiale et indépendance éditoriale trilingue."
+description: "À propos de SKIMO (skimo.info) : plateforme trilingue indépendante dédiée au ski de randonnée, au ski-alpinisme et aux disciplines alpines hivernales."
 ---
 
 ## Mission
@@ -27,5 +27,6 @@ L'anglais (`/en/`), l'allemand (`/de/`) et le français (`/fr/`) fonctionnent co
 - [Charte éditoriale, vérification des faits, corrections et sources]({{ '/fr/editorial-policy/' | relative_url }})
 - [Politique de confidentialité et cookies]({{ '/fr/privacy/' | relative_url }})
 - [Conditions d'utilisation et mentions légales]({{ '/fr/terms/' | relative_url }})
+- [Mentions légales]({{ '/fr/mentions-legales/' | relative_url }})
 - [Crédits photo et licences libres]({{ '/fr/photo-credits/' | relative_url }})
 - [Contacter SKIMO]({{ '/fr/contact/' | relative_url }})

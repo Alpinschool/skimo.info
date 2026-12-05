@@ -28,6 +28,7 @@ references:
 - title: SKIMO Multilingual Technical Glossary
   url: https://skimo.info/en/glossary/
   note: Cross-referenced English, German, and French terminology.
+hero_image_id: pollux-glacier-skimo
 ---
 
 Across English, German, and French mountain literature, the boundary between *ski touring* and *ski mountaineering* is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.

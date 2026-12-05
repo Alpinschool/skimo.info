@@ -32,9 +32,15 @@
     {% for item in items %}
     {% assign eq_grp = item.equipment_group | default: item.category %}
     {% assign eq_lbl = item.equipment_category | default: item.category_label | default: eq_grp %}
+    {% assign img_id = item.card_image | default: item.hero_image_id %}
     <article class="card" data-filter-item
       data-cat="{{ eq_grp | downcase | escape }}"
       data-search="{{ item.title | escape }} {{ eq_lbl | escape }} {{ item.summary | escape }}">
+      {% if img_id %}
+        <a class="card__media" href="{{ item.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
+        </a>
+      {% endif %}
       <div class="card__body">
         <div class="card__meta"><span class="badge">{{ eq_lbl }}</span></div>
         <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>

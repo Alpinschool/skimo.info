@@ -50,6 +50,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: wet-snow-avalanche
 ---
 
 Nassschneelawinen zeigen häufig einen ausgeprägten Tagesgang, insbesondere im Frühjahr an besonnten Expositionen, können aber auch im Hochwinter nach Regen bis in höhere Lagen spontan abgehen. Früher Aufbruch und rechtzeitige Abfahrt vor tiefer Durchfeuchtung gehören zu den bewährten Grundsätzen auf Frühjahrsskitouren.

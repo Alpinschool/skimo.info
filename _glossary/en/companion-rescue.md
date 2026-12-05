@@ -46,6 +46,7 @@ tags:
 - terminology
 - avalanche-safety
 - rescue
+hero_image_id: avalanche-rescue-training
 ---
 
 Standard companion rescue follows a disciplined sequence: assess secondary avalanche danger, assign roles (alerting mountain rescue while others search), switch transceivers to search mode, execute signal, coarse, and fine search, pinpoint with the probe, excavate strategically to clear the airway first, and provide basic life support and hypothermia protection.

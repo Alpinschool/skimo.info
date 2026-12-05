@@ -73,6 +73,7 @@ alpine_activities:
 - ice-climbing
 - alpine-rock-climbing
 wider_alpine_notes: Classic Balkan winter ridge mountaineering (Koncheto marble knife-edge, Vihren North Face), localized winter ice/mixed lines, and summer marble rock climbing.
+hero_image_id: pirin-vihren-winter
 ---
 
 ## Why Pirin Deserves International Attention

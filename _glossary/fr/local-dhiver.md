@@ -33,6 +33,7 @@ tags:
 - terminology
 - multi-day
 - huts
+hero_image_id: konstanzer-winterraum
 ---
 
 Les locaux d'hiver permettent d'entreprendre des courses hivernales avant l'ouverture printanière des refuges gardés.

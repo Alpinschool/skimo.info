@@ -13,12 +13,12 @@ equipment_category: Disziplinübergreifende Hartware
 interdisciplinary: true
 order: 7
 disciplines:
-- ski-mountaineering
-- alpine-mountaineering
-- mixed-climbing
-- ice-climbing
-- glacier-travel
-- advanced-equipment-techniques
+  - ski-mountaineering
+  - alpine-mountaineering
+  - mixed-climbing
+  - ice-climbing
+  - glacier-travel
+  - advanced-equipment-techniques
 translation_id: equip-ice-axes-crampons-protection
 title: 'Eispickel, Steigeisen, Schuhe & Sicherungsmittel: SkiMo vs. Alpinismus'
 summary: Wo sich Pickel, Steigeisen, Schuhe, Seile und Eisschrauben zwischen Skibergsteigen und Alpin-/Mixed-Klettern überschneiden — und wo sie strikt NICHT austauschbar sind.
@@ -38,6 +38,7 @@ related_ids:
 - guide-de-skitouren-ausruestung-checkliste
 - guide-de-tourenski-set-zusammenstellen-kompatibilitaet
 permalink: /de/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Disziplinspezifische Hartware versus gemeinsames Alpinmaterial
