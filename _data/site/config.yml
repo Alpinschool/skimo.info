@@ -31,6 +31,15 @@ verification:
   google: ""
   bing: ""
 
+# IndexNow (Bing / Copilot / ChatGPT Search / Yandex, etc.). Keys are public by
+# design: the verification file is committed at the repo root and served at
+# https://skimo.info/<key>.txt (Jekyll copies root .txt like robots.txt).
+# Scripts resolve the key from that file; optional GitHub Actions secret
+# INDEXNOW_KEY overrides it when set.
+indexnow:
+  key: "18c2ecb3af70154ef88ef681434e729d"
+  key_file: "18c2ecb3af70154ef88ef681434e729d.txt"
+
 # Privacy-friendly, cookieless analytics integration (emitted by _includes/analytics.html
 # in production builds only when configured; never insert fake tokens or cookie trackers).
 # Supported providers:

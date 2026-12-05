@@ -1,0 +1,127 @@
+# SKIMO — Scheduled search-engine pings (WebSub + IndexNow)
+#
+# Separate from .github/workflows/jekyll.yml and quality-gates.yml.
+# Uses its own concurrency group so Pages deploys and PR quality gates
+# are never cancelled by these pings (and vice versa).
+#
+# Schedule (UTC), default branch (main) only:
+#   :00  — ping each language Atom feed via WebSub (Google/subscribers) and
+#          IndexNow (Bing / IndexNow network)
+#   :30  — ping exactly one blog article URL via IndexNow (deterministic
+#          oldest→newest cursor; Google has no general URL-ping API)
+#
+# Manual: workflow_dispatch with optional dry_run=true.
+#
+name: Search Engine Pings
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+    - cron: "30 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Ping mode (auto resolves :00→feeds, :30→article)"
+        type: choice
+        options:
+          - auto
+          - feeds
+          - article
+        default: auto
+      dry_run:
+        description: "Dry run — select/validate without POSTing to hubs/APIs"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+# Dedicated group — do not share with pages-* or quality-gates-*.
+concurrency:
+  group: search-pings-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: Search pings
+    runs-on: ubuntu-latest
+    # Schedules always run on the default branch; still gate explicitly so a
+    # future non-main default cannot surprise us. workflow_dispatch allowed
+    # from any ref for dry-run testing.
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && github.ref == 'refs/heads/main')
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests for search_pings
+        run: python3 scripts/test_search_pings.py
+
+      - name: Resolve ping mode
+        id: mode
+        env:
+          INPUT_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'auto' }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            # GitHub schedule payloads do not expose which cron matched; use UTC minute.
+            MINUTE=$(date -u +%M)
+            if [ "$MINUTE" -lt 15 ] || [ "$MINUTE" -ge 45 ]; then
+              MODE=feeds
+            else
+              MODE=article
+            fi
+          else
+            MODE="${INPUT_MODE}"
+          fi
+          echo "mode=${MODE}" >> "$GITHUB_OUTPUT"
+          echo "Resolved mode: ${MODE}"
+
+      - name: Run search pings
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          set -euo pipefail
+          EXTRA=()
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            EXTRA+=(--dry-run)
+            echo "Dry-run enabled: no WebSub/IndexNow POSTs will be sent."
+          fi
+          # Feed validation hits the live site. After this workflow merges, the
+          # next jekyll.yml deploy must publish Atom <link rel="hub"> first.
+          # Soft-continue validation failures only in dry-run so local testing
+          # against a not-yet-redeployed live feed still exits usefully.
+          set +e
+          python3 scripts/search_pings.py "${{ steps.mode.outputs.mode }}" "${EXTRA[@]+"${EXTRA[@]}"}"
+          CODE=$?
+          set -e
+          if [ $CODE -ne 0 ]; then
+            if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+              echo "Dry-run reported errors (often live feed missing hub until next Pages deploy). Not failing the dispatch."
+              exit 0
+            fi
+            exit $CODE
+          fi
+
+      - name: IndexNow key status
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          set -euo pipefail
+          if [ -n "${INDEXNOW_KEY}" ]; then
+            echo "Using optional INDEXNOW_KEY env override (committed public key remains the default when unset)."
+          else
+            KEY=$(python3 -c "import importlib.util; from pathlib import Path; p=Path('scripts/indexnow_key.py'); s=importlib.util.spec_from_file_location('k', p); m=importlib.util.module_from_spec(s); s.loader.exec_module(m); print(m.find_committed_indexnow_key())")
+            if [ -z "$KEY" ]; then
+              echo "::error title=IndexNow key missing::No committed <key>.txt and no INDEXNOW_KEY override."
+              exit 1
+            fi
+            echo "Using committed public IndexNow key file: https://skimo.info/${KEY}.txt"
+          fi

@@ -30,6 +30,27 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Committed public IndexNow key (no secret required)
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 23.1, Part A Section 27.1, Part B Section 28.1 (Subsystems 1 and 23)
+- **Summary:**
+  - Clarified that IndexNow keys are public by design and must be committed as a site-root `<key>.txt` (optional `INDEXNOW_KEY` env/secret is override-only).
+  - Added skimo.info key file `18c2ecb3af70154ef88ef681434e729d.txt` (distinct from kavehrs.com), shared resolver `scripts/indexnow_key.py`, and wired `submit-indexnow.py` / `search_pings.py` to it.
+  - Part B: removed IndexNow “Blocked by external dependency”; status is Implemented but not fully verified pending next Pages deploy + live ping observation.
+- **Reason for change:** Owner directive to make IndexNow fully working without waiting on a GitHub secret.
+- **Related implementation paths / commits:** `18c2ecb3af70154ef88ef681434e729d.txt`, `scripts/indexnow_key.py`, `scripts/submit-indexnow.py`, `scripts/search_pings.py`, `scripts/test_search_pings.py`, `_data/site/config.yml`, `.github/workflows/search-pings.yml`, `docs/SEARCH-PINGS.md`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`
+
+## 2026-12-05 — Scheduled search-engine pings (WebSub + IndexNow)
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 23.1 (Technical SEO Standards), Part A Section 27.1 (Build and Deployment Process), Part B Section 28.1 (Subsystems 1 and 23)
+- **Summary:**
+  - Added owner-approved (2026-12-05) Part A requirements for hourly `:00` language Atom feed pings (Google via WebSub / PubSubHubbub; Bing via IndexNow) and `:30` deterministic single-article IndexNow pings, documenting that Google has no general URL-ping API and that retired Google/Bing sitemap ping endpoints must not be used.
+  - Implemented `.github/workflows/search-pings.yml` (separate concurrency group), `scripts/search_pings.py`, unit tests, Atom `<link rel="hub">` declaration, and docs (`docs/SEARCH-PINGS.md`, `docs/DEPLOYMENT.md`, README).
+- **Reason for change:** Owner request to schedule search-engine discovery pings without breaking existing CI/deploy concurrency.
+- **Related implementation paths / commits:** `.github/workflows/search-pings.yml`, `scripts/search_pings.py`, `scripts/test_search_pings.py`, `_includes/atom-feed.xml`, `docs/SEARCH-PINGS.md`, `docs/DEPLOYMENT.md`, `README.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-05 — Merge main into Local-First Validation PR (#13); Integrate SEO Quality Gates
 
 - **Change type:** Both (Strategic requirement clarification and Implementation status update)

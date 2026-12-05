@@ -2,15 +2,17 @@
 """
 SKIMO IndexNow key-file generator, changed-URL collector, and post-deploy submitter.
 
-Security contract:
-- The IndexNow key is read strictly from the INDEXNOW_KEY environment variable
-  (populated from a GitHub Actions secret at build/deploy time).
-- The key and keyLocation URL are NEVER printed to stdout, stderr, or exception logs.
+Key resolution (IndexNow keys are public by design):
+  1. Optional INDEXNOW_KEY environment override
+  2. Committed repo-root <key>.txt (copied into _site/ by Jekyll)
+
+See scripts/indexnow_key.py.
 """
 
 from __future__ import annotations
 
 import argparse
+import importlib.util
 import json
 import os
 import re
@@ -29,7 +31,6 @@ except ImportError:  # pragma: no cover - PyYAML is installed in CI
     yaml = None
 
 ROOT = Path(__file__).resolve().parent.parent
-KEY_RE = re.compile(r"^[A-Za-z0-9-]{8,128}$")
 POST_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(.+)$")
 ZERO_SHA = "0" * 40
 DEFAULT_HOST = "skimo.info"
@@ -51,12 +52,19 @@ COLLECTION_URL_PREFIX = {
 SKIP_PAGE_EXTS = {".xml", ".json", ".css", ".js", ".txt", ".yml", ".yaml", ".scss"}
 
 
-def get_indexnow_key() -> str:
-    return os.environ.get("INDEXNOW_KEY", "").strip()
+def _load_indexnow_key_mod():
+    path = Path(__file__).resolve().parent / "indexnow_key.py"
+    spec = importlib.util.spec_from_file_location("skimo_indexnow_key", path)
+    mod = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(mod)
+    return mod
 
 
-def validate_key(key: str) -> bool:
-    return bool(KEY_RE.fullmatch(key))
+_ikey = _load_indexnow_key_mod()
+get_indexnow_key = _ikey.get_indexnow_key
+validate_key = _ikey.validate_key
+ensure_key_file_in_site = _ikey.ensure_key_file_in_site
 
 
 def parse_front_matter(text: str) -> dict | None:
@@ -221,11 +229,14 @@ def get_changed_entries(before: str | None, after: str) -> list[tuple[str, str, 
 def cmd_write_key(args: argparse.Namespace) -> int:
     key = get_indexnow_key()
     if not key:
-        print("INDEXNOW_KEY secret is not configured; skipping IndexNow key file generation.")
+        print(
+            "No IndexNow key found (no committed <key>.txt and INDEXNOW_KEY unset); "
+            "skipping key file generation."
+        )
         return 0
     if not validate_key(key):
         print(
-            "ERROR: INDEXNOW_KEY format is invalid (expected 8-128 alphanumeric or hyphen characters).",
+            "ERROR: IndexNow key format is invalid (expected 8-128 alphanumeric or hyphen characters).",
             file=sys.stderr,
         )
         return 1
@@ -235,9 +246,13 @@ def cmd_write_key(args: argparse.Namespace) -> int:
         print(f"ERROR: site directory '{site_dir}' does not exist.", file=sys.stderr)
         return 1
 
-    key_path = site_dir / f"{key}.txt"
-    key_path.write_text(key, encoding="utf-8")
-    print(f"IndexNow key file written to {site_dir}/ (key redacted).")
+    key_path = ensure_key_file_in_site(site_dir, key)
+    source = (
+        "INDEXNOW_KEY env override"
+        if os.environ.get("INDEXNOW_KEY", "").strip()
+        else "committed public key file"
+    )
+    print(f"IndexNow key file ensured at {key_path.name} ({source}).")
     return 0
 
 
@@ -328,11 +343,14 @@ def iter_batches(items: list[str], size: int) -> Iterable[list[str]]:
 def cmd_submit(args: argparse.Namespace) -> int:
     key = get_indexnow_key()
     if not key:
-        print("INDEXNOW_KEY secret is not configured; skipping IndexNow submission.")
+        print(
+            "No IndexNow key found (no committed <key>.txt and INDEXNOW_KEY unset); "
+            "skipping IndexNow submission."
+        )
         return 0
     if not validate_key(key):
         print(
-            "ERROR: INDEXNOW_KEY format is invalid (expected 8-128 alphanumeric or hyphen characters).",
+            "ERROR: IndexNow key format is invalid (expected 8-128 alphanumeric or hyphen characters).",
             file=sys.stderr,
         )
         return 1

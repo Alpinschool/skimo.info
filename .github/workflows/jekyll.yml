@@ -31,7 +31,7 @@ on:
   workflow_dispatch:
     inputs:
       indexnow_submit_all:
-        description: "Submit all sitemap URLs to IndexNow after deploy (requires INDEXNOW_KEY secret)"
+        description: "Submit all sitemap URLs to IndexNow after deploy (uses committed public key; optional INDEXNOW_KEY override)"
         type: boolean
         required: false
         default: false

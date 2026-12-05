@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (/en/), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed:     2026-12-04
+Last Reviewed:     2026-12-05
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -960,6 +960,25 @@ commercial partnerships.
 - Clean redirect management (jekyll-redirect-from)
 - Search indexing and measurement integrations: Google Search Console, Bing
   Webmaster Tools, and IndexNow (submitting changed URLs after deploy)
+- Scheduled search-engine pings (owner-approved 2026-12-05), implemented as a
+  workflow separate from Pages deploy:
+  - At minute `:00` (cron `0 * * * *`, main only): ping each language Atom/
+    RSS feed. Google is notified via WebSub publish to
+    `https://pubsubhubbub.appspot.com/` (feeds declare `<link rel="hub">` and
+    `rel="self"`). Bing and other IndexNow participants receive the same feed
+    URLs via `https://api.indexnow.org/indexnow`. Google’s and Bing’s retired
+    sitemap/RSS ping endpoints must not be used.
+  - At minute `:30` (cron `30 * * * *`, main only): ping exactly one published
+    blog article URL via IndexNow, advancing deterministically from oldest to
+    newest (whole hours since a fixed START timestamp; index =
+    `min(n, N-1)`), then remaining on the newest thereafter. Google has no
+    general URL-ping API (Indexing API is JobPosting/livestream only), so the
+    `:30` article slot is IndexNow-only and is not delivered to Google.
+  - `workflow_dispatch` with dry-run support is required for manual testing.
+  - IndexNow keys are public by design: commit the verification `<key>.txt` at
+    the site/repo root so it is served at `https://skimo.info/<key>.txt`.
+    Scripts resolve the committed key by default; optional `INDEXNOW_KEY`
+    environment/secret remains an override only.
 
 23.2 Schema.org JSON-LD
 Structured data uses a unified @graph with stable @id references and accurate,
@@ -1100,6 +1119,15 @@ Engineering standards:
   manual workflow_dispatch) with JEKYLL_ENV=production. Production builds write
   a commit-SHA asset version for cache-busting and may submit IndexNow URL
   updates after deploy when INDEXNOW_KEY is configured.
+- Scheduled search-engine pings run in a dedicated workflow
+  (`.github/workflows/search-pings.yml`, own concurrency group, never sharing
+  Pages or quality-gates groups): `:00` WebSub + IndexNow for each language
+  Atom feed; `:30` deterministic single-article IndexNow cursor; schedules
+  gated to `main`; `workflow_dispatch` with dry-run. Script:
+  `scripts/search_pings.py` (documented in docs/SEARCH-PINGS.md and
+  docs/DEPLOYMENT.md). Shares IndexNow key resolution with post-deploy
+  IndexNow via `scripts/indexnow_key.py` (committed public `<key>.txt`,
+  optional `INDEXNOW_KEY` override).
 - Local-first quality gate: python scripts/validate_project.py (standard) and
   python scripts/validate_project.py --full (extended). The orchestrator reuses
   scripts/validate-editorial.py and scripts/validate-site-seo.py (JSON-LD,
@@ -1177,10 +1205,13 @@ Status Vocabulary:
    Status: Implemented but not fully verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
            .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
+           .github/workflows/search-pings.yml, scripts/search_pings.py,
+           scripts/test_search_pings.py, scripts/indexnow_key.py,
+           scripts/submit-indexnow.py, 18c2ecb3af70154ef88ef681434e729d.txt,
            scripts/validate-editorial.py, scripts/validate-site-seo.py,
            scripts/validate_project.py, scripts/git_safety_check.py,
            scripts/test_validate_project.py, lighthouserc.json,
-           docs/DEPLOYMENT.md, docs/LOCAL-DEVELOPMENT.md
+           docs/DEPLOYMENT.md, docs/LOCAL-DEVELOPMENT.md, docs/SEARCH-PINGS.md
    Notes:  Uses github-pages gem and jekyll-redirect-from only. Local-first
            validation orchestrator (scripts/validate_project.py) reuses
            scripts/validate-editorial.py and scripts/validate-site-seo.py,
@@ -1198,8 +1229,15 @@ Status Vocabulary:
            production deploy concurrency preserved; hourly schedule remains
            cron "0 * * * *". Separate quality-gates.yml runs editorial,
            validate-site-seo.py, html-proofer, and Lighthouse CI on PR/push
-           without adding flakiness to hourly deploys. Global default
-           last_modified_at for type: pages removed from _config.yml.
+           without adding flakiness to hourly deploys. Dedicated
+           search-pings.yml (own concurrency group) implements the
+           owner-approved `:00` feed WebSub+IndexNow and `:30` article
+           IndexNow cursor via scripts/search_pings.py; unit tests in
+           scripts/test_search_pings.py; Atom feeds declare WebSub hub in
+           `_includes/atom-feed.xml`. IndexNow uses committed public key
+           file `18c2ecb3af70154ef88ef681434e729d.txt` via
+           scripts/indexnow_key.py (optional INDEXNOW_KEY override). Global
+           default last_modified_at for type: pages removed from _config.yml.
            SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
            _config.yml exclude[]. Latest main-verified baseline: production
            build 500 HTML / 10 XML / 8 JSON; editorial 389 content items in
@@ -1598,16 +1636,22 @@ Status Vocabulary:
             credentials). Search-engine verification meta tags (Google / Bing)
             in `_includes/seo.html` and `_data/site/config.yml` render only
             when configured (currently empty pending owner GSC/Bing setup).
-            IndexNow build-time key-file generation and post-deploy changed-URL
-            ping (`scripts/submit-indexnow.py` + `.github/workflows/jekyll.yml`)
-            are implemented and pending owner configuration of the
-            `INDEXNOW_KEY` GitHub Actions secret (Blocked by external
-            dependency for live activation). Cookieless Cloudflare Web
-            Analytics is already active on live https://skimo.info via
-            Cloudflare Proxy edge injection (see Subsystem 24). Remaining
-            owner-side gaps: Google Search Console / Bing Webmaster Tools
-            verification + sitemap submission and live IndexNow activation via
-            `INDEXNOW_KEY`.
+            IndexNow build-time key-file ensure + post-deploy changed-URL ping
+            (`scripts/submit-indexnow.py`, `scripts/indexnow_key.py`,
+            `.github/workflows/jekyll.yml`) use a committed public key file
+            (`18c2ecb3af70154ef88ef681434e729d.txt` at repo/site root; optional
+            `INDEXNOW_KEY` env override). Status: Implemented but not fully
+            verified until the next production Pages deploy serves
+            `https://skimo.info/18c2ecb3af70154ef88ef681434e729d.txt` and a
+            live IndexNow/WebSub run is observed. Scheduled search pings
+            (`.github/workflows/search-pings.yml` + `scripts/search_pings.py`)
+            share the same key resolution; WebSub hub is declared in
+            `_includes/atom-feed.xml`. Google delivery for feeds is WebSub
+            only; `:30` article pings are IndexNow-only (not Google).
+            Cookieless Cloudflare Web Analytics is already active on live
+            https://skimo.info via Cloudflare Proxy edge injection (see
+            Subsystem 24). Remaining owner-side gaps: Google Search Console /
+            Bing Webmaster Tools verification + sitemap submission.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
