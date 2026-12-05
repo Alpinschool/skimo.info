@@ -9,6 +9,7 @@ lede: Überblick über internationale Wettkampfformen im Skibergsteigen, das Reg
 permalink: /de/competitions/
 is_collection_page: true
 description: "Wettkampf-Skibergsteigen: Sprint, Individual, Vertical, Relay, Mixed Relay, Regelrahmen, klassische Alpenrennen und Olympische Winterspiele Milano Cortina 2026."
+hero_image_id: skimo-world-cup-race
 ---
 
 <div class="callout">

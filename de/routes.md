@@ -10,6 +10,7 @@ permalink: /de/routes/
 is_collection_page: true
 show_safety_notice: true
 description: Routendatenbank für Skitouren und Skibergsteigen mit historischer Geografie, Schwierigkeitsgraden, Ausrüstungsanforderungen und Quellenangaben.
+hero_image_id: haute-route-vignettes
 ---
 
 {% include views/routes-directory.html %}

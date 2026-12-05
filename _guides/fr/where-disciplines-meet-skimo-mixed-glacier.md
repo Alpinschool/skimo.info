@@ -30,6 +30,7 @@ references:
   url: https://ifmga.info/
 - title: UIAA Mountaineering & Safety Commission Resources
   url: https://www.theuiaa.org/safety/
+hero_image_id: cosmiques-arete
 ---
 
 ## Pourquoi distinguer les disciplines sur une course combinée

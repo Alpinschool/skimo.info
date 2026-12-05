@@ -13,12 +13,12 @@ equipment_category: Cross-Disciplinary Technical Gear
 interdisciplinary: true
 order: 7
 disciplines:
-- ski-mountaineering
-- alpine-mountaineering
-- mixed-climbing
-- ice-climbing
-- glacier-travel
-- advanced-equipment-techniques
+  - ski-mountaineering
+  - alpine-mountaineering
+  - mixed-climbing
+  - ice-climbing
+  - glacier-travel
+  - advanced-equipment-techniques
 translation_id: equip-ice-axes-crampons-protection
 title: 'Ice Axes, Crampons, Boots & Technical Protection: SkiMo vs. Alpinism'
 summary: Where ice axes, crampons, footwear, harnesses, ropes, and ice protection overlap between Ski Mountaineering and Alpine/Mixed Climbing—and where they are strictly NOT interchangeable.
@@ -38,6 +38,7 @@ related_ids:
 - guide-en-ski-touring-equipment-checklist
 - guide-en-ski-touring-setup-and-compatibility
 permalink: /en/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Discipline-Specific Hardware vs. Shared Alpine Kit

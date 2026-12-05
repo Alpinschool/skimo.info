@@ -13,12 +13,12 @@ equipment_category: Matériel technique transdisciplinaire
 interdisciplinary: true
 order: 7
 disciplines:
-- ski-mountaineering
-- alpine-mountaineering
-- mixed-climbing
-- ice-climbing
-- glacier-travel
-- advanced-equipment-techniques
+  - ski-mountaineering
+  - alpine-mountaineering
+  - mixed-climbing
+  - ice-climbing
+  - glacier-travel
+  - advanced-equipment-techniques
 translation_id: equip-ice-axes-crampons-protection
 title: 'Piolets, crampons, chaussures et protections techniques : SkiMo vs Alpinisme'
 summary: Où piolets, crampons, chaussures, cordes et broches se recoupent entre ski-alpinisme et alpinisme/mixte — et où ils ne sont strictement PAS interchangeables.
@@ -38,6 +38,7 @@ related_ids:
 - guide-fr-liste-materiel-ski-de-randonnee
 - guide-fr-composer-equipement-ski-de-randonnee
 permalink: /fr/equipment/ice-axes-crampons-technical-protection/
+hero_image_id: crampons-glacier
 ---
 
 ## Matériel dédié à chaque discipline vs équipement alpin partagé

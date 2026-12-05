@@ -22,6 +22,7 @@ references:
   url: https://www.slf.ch/en/
 - title: EAWS — European Avalanche Warning Services Technical Standards
   url: https://www.avalanches.org/
+hero_image_id: snow-pit-profile
 ---
 
 ## Key Physical Mechanisms

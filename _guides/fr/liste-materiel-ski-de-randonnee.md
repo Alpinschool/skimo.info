@@ -40,6 +40,7 @@ references:
   - title: ANENA — Préparation du matériel de secours avalanche
     url: https://www.anena.org/
     note: Contrôle du triptyque DVA-pelle-sonde avant le départ.
+hero_image_id: touring-skis-pack
 ---
 
 ## Comment utiliser cette check-list modulaire

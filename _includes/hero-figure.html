@@ -1,0 +1,16 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign fig_id = include.id | default: page.card_image | default: page.hero_image_id | default: page.hero_image %}
+{% if fig_id %}
+  {% assign fig_img = site.data.images | where: "id", fig_id | first %}
+  {% if fig_img %}
+    {% assign fig_sizes = include.sizes | default: "(min-width: 980px) 780px, 100vw" %}
+    <figure class="editorial-figure{% if include.class %} {{ include.class }}{% endif %}">
+      {% include picture.html id=fig_id loading="eager" fetchpriority="high" sizes=fig_sizes %}
+      <figcaption>
+        <span>{% if current_lang == "de" %}{{ fig_img.caption_de }}{% elsif current_lang == "fr" %}{{ fig_img.caption_fr }}{% else %}{{ fig_img.caption_en }}{% endif %}</span>
+        <span>{{ t.photo_by }} {{ fig_img.photographer }}{% if fig_img.license_url and fig_img.license_url != "" %} (<a href="{{ fig_img.license_url }}" rel="noopener">{{ fig_img.license }}</a>){% elsif fig_img.license and fig_img.license != "" %} ({{ fig_img.license }}){% endif %}</span>
+      </figcaption>
+    </figure>
+  {% endif %}
+{% endif %}

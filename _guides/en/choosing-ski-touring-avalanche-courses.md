@@ -42,6 +42,7 @@ references:
   - title: European Avalanche Warning Services (EAWS)
     url: https://www.avalanches.org/
     note: European framework for avalanche bulletins and risk communication.
+hero_image_id: avalanche-rescue-training
 ---
 
 ## Why Formal Instruction Beats Informal Trial-and-Error

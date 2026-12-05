@@ -40,6 +40,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - snowfield-travel
+hero_image_id: ski-crampons-harscheisen
 ---
 
 ## Peaux mohair, mixtes ou nylon : comment choisir ?

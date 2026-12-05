@@ -9,6 +9,7 @@ lede: Im winterlichen Hochgebirge endet das Skibergsteigen selten dort, wo klass
 permalink: /de/wo-sich-disziplinen-begegnen/
 show_safety_notice: true
 description: "Schnittstellen zwischen Skibergsteigen, Hochalpinismus, Mixed-Klettern, Gletscherbegehung, Wintergraten, Eisklettern und Expeditionslogistik auf SKIMO."
+hero_image_id: ice-climbing-winter
 ---
 
 <div class="callout callout--answer">

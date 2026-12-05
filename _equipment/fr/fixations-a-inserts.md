@@ -39,6 +39,7 @@ related_ids:
 disciplines:
   - ski-mountaineering
   - ski-touring
+hero_image_id: pin-binding-closeup
 ---
 
 ## Quelle fixation de ski de randonnée choisir ?

@@ -19,6 +19,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: pin-binding-closeup
 ---
 
 Weitere Details zu Bauarten und Sicherheitsauslösung im [Profil Pin-Bindungen]({{ '/de/equipment/pin-bindungen/' | relative_url }}).

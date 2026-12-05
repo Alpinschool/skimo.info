@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: avalanche-transceiver
 ---
 
 Review mandatory hardware and interference precautions in [Avalanche Transceiver, Shovel & Probe]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}).

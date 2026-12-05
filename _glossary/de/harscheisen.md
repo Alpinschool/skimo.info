@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: ski-crampons-harscheisen
 ---
 
 Harscheisen stets frühzeitig im flachen Gelände montieren, bevor steile gefrorene Querungen betreten werden.

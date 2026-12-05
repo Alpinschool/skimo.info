@@ -37,6 +37,7 @@ tags:
 - terminology
 - multi-day
 - planning
+hero_image_id: haute-route-vignettes
 ---
 
 Contrairement aux sorties à la journée, un raid impose de gérer la fatigue accumulée sur trois à sept étapes consécutives et de prévoir des échappatoires vers la vallée à chaque refuge en cas de mauvais temps ou d'instabilité du manteau neigeux.

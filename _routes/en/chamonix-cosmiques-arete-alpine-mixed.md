@@ -55,6 +55,7 @@ sources:
 - title: La Chamoniarde — Office de Haute Montagne (OHM)
   url: https://www.chamoniarde.com/
 permalink: /en/routes/chamonix-cosmiques-arete-alpine-mixed/
+hero_image_id: cosmiques-arete
 ---
 
 ## Discipline Boundary: Alpine Mixed Climbing in a SkiMo Sector

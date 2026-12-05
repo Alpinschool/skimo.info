@@ -40,6 +40,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - winter-mountaineering
+hero_image_id: touring-boot-crampons
 ---
 
 ## Comment s'habiller en ski de randonnée : le système 3 couches

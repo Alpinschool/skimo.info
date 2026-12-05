@@ -9,6 +9,7 @@ lede: Evidenzbasierte Forschungszusammenfassungen für Skitouren und Skibergstei
 permalink: /de/research/
 is_collection_page: true
 description: "Wissenschaftliche Ressourcen zu Skitouren und Skibergsteigen: Schneekunde, Lawinenforschung, Meteorologie, Sportphysiologie, Biomechanik und Klima."
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 <div class="callout callout--answer">

@@ -36,6 +36,7 @@ tags:
 - terminology
 - equipment
 - boots
+hero_image_id: touring-boot-inserts
 ---
 
 Eine leichtgängige Schaftrotation – besonders nach hinten – ermöglicht lange, energiesparende Gleitschritte in der Aufstiegsspur und verringert Reibung sowie Blasenbildung an der Ferse.

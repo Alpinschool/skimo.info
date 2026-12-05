@@ -12,6 +12,7 @@ lede: >-
   Nordafrika und Ozeanien.
 permalink: /de/jenseits-der-bekannten-gipfel/
 description: "Entdecken Sie etablierte, regionale, aufstrebende und wenig bekannte Skitouren- und Skibergsteiger-Regionen auf sechs Kontinenten mit SKIMO."
+hero_image_id: svaneti-mount-ushba
 ---
 
 {% include views/discovery-engine.html %}

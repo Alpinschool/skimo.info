@@ -8,6 +8,7 @@ eyebrow: Section G · Endurance, Force, Récupération & Nutrition
 lede: "Principes de préparation physique pour le ski de randonnée et le ski-alpinisme : longs dénivelés, économie gestuelle en montée, maîtrise en descente et nutrition en milieu froid."
 permalink: /fr/training/
 description: "Entraînement ski de randonnée et ski-alpinisme : endurance aérobie, renforcement musculaire, économie de montée, récupération, nutrition et biomécanique."
+hero_image_id: pollux-glacier-skimo
 ---
 
 <div class="callout callout--answer">

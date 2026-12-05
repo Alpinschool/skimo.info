@@ -39,6 +39,7 @@ references:
   - title: WSL-Institut für Schnee- und Lawinenforschung SLF
     url: https://www.slf.ch/de/
     note: Lawinenbulletin und Grundlagen der alpinen Schnee- und Lawinenkunde.
+hero_image_id: lahngangkogel-skitour
 ---
 
 ## Was ist eine Skitour — und wo beginnt Skibergsteigen?

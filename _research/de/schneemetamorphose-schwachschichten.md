@@ -22,6 +22,7 @@ references:
   url: https://www.slf.ch/de/
 - title: EAWS — Europäische Lawinenwarndienste
   url: https://www.avalanches.org/
+hero_image_id: snow-pit-profile
 ---
 
 ## Zentrale physikalische Prozesse

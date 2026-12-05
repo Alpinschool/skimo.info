@@ -25,6 +25,7 @@ references:
 - title: Alpenvereins-Ausbildungsstandards (DAV / ÖAV / SAC)
   url: https://www.theuiaa.org/
   note: Anerkannte mehrstufige Ausbildungsmodelle für Skitouren und Skihochtouren.
+hero_image_id: lahngangkogel-skitour
 ---
 
 Ein nachhaltiger Einstieg ins Skibergsteigen gelingt am besten als strukturierte Entwicklung über mehrere Winter — nicht durch den schnellen Kauf besonders leichter Ausrüstung.

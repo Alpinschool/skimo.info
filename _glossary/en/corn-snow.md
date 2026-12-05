@@ -20,6 +20,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: colchuck-spring-tour
 ---
 
 See [Reading Spring Corn Snow Windows]({{ '/en/blog/reading-spring-corn-snow-windows/' | relative_url }}) for timing principles.

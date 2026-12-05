@@ -40,6 +40,7 @@ references:
   - title: WSL SLF — Avalanche Emergency Gear Recommendations
     url: https://www.slf.ch/en/
     note: Standards for mandatory rescue trio preparation.
+hero_image_id: touring-skis-pack
 ---
 
 ## How to Use This Modular Checklist

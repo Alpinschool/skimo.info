@@ -40,6 +40,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - winter-mountaineering
+hero_image_id: touring-boot-crampons
 ---
 
 ## Richtig anziehen auf Skitour: Das Zwiebelprinzip

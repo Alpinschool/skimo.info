@@ -40,6 +40,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - winter-mountaineering
+hero_image_id: touring-boot-crampons
 ---
 
 ## How to Dress for Ski Touring: The Breathable 3-Layer System

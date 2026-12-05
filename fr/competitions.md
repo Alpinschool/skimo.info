@@ -9,6 +9,7 @@ lede: Panorama des épreuves internationales de ski-alpinisme, du cadre régleme
 permalink: /fr/competitions/
 is_collection_page: true
 description: "Compétitions de ski-alpinisme : Sprint, Individuel, Vertical, Relais, Relais mixte, cadre réglementaire, courses historiques et Jeux de Milano Cortina 2026."
+hero_image_id: skimo-world-cup-race
 ---
 
 <div class="callout">

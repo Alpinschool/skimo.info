@@ -8,6 +8,7 @@ eyebrow: Bereich G · Ausdauer, Kraft, Regeneration & Ernährung
 lede: "Trainingswissenschaftliche Grundlagen für Skitouren und Skibergsteigen: lange Aufstiege, effiziente Ökonomie am Ski, abfahrtsspezifische Kraft, Regeneration und Höhenanpassung."
 permalink: /de/training/
 description: "Training für Skitouren und Skibergsteigen: Grundlagenausdauer, Krafttraining, Aufstiegsökonomie, Abfahrtskontrolle, Regeneration, Ernährung und Biomechanik."
+hero_image_id: pollux-glacier-skimo
 ---
 
 <div class="callout callout--answer">

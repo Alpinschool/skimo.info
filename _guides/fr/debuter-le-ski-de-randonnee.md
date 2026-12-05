@@ -39,6 +39,7 @@ references:
   - title: Météo-France — Bulletins d'estimation du risque d'avalanche (BERA)
     url: https://meteofrance.com/
     note: Bulletins officiels de prévision nivologique en France.
+hero_image_id: lahngangkogel-skitour
 ---
 
 ## Qu'est-ce que le ski de randonnée (et son lien avec le ski-alpinisme) ?

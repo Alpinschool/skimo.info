@@ -9,6 +9,7 @@ lede: Qu'est-ce que le ski de randonnée et le ski-alpinisme (SkiMo), quelles di
 permalink: /fr/discover/
 last_modified_at: 2026-12-04
 description: "Découvrir le ski de randonnée et le ski-alpinisme : définitions, différences entre pratiques, parcours débutant, histoire alpine et éthique en montagne."
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

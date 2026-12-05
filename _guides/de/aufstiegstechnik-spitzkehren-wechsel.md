@@ -34,6 +34,7 @@ references:
 - title: Schweizer Alpen-Club (SAC) — Effiziente Aufstiegstechnik auf Skitouren
   url: https://www.sac-cas.ch/
   note: Praxisempfehlungen zur Kräfteeinteilung im Aufstieg.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## 1. Gleitschritt &amp; richtige Gewichtsverteilung

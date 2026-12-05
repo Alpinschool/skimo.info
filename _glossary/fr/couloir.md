@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: couloir-casserousse-winter
 ---
 
 Évaluez toujours la stabilité dans l'axe du couloir ainsi que les corniches et parois surplombantes avant de vous engager.

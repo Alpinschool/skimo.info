@@ -22,6 +22,7 @@ references:
   url: https://www.slf.ch/fr/
 - title: EAWS — Services européens de prévision des avalanches
   url: https://www.avalanches.org/
+hero_image_id: snow-pit-profile
 ---
 
 ## Mécanismes physiques majeurs

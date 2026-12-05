@@ -1,5 +1,10 @@
-# Licensed photographs. Alt text describes what is actually in the frame.
-# src width/height match the larger WebP. src_small is 960 px wide.
+# Verified photographs registry for SKIMO (https://skimo.info).
+# Every image must be either:
+#   - rights_type: open_license   (CC0, Public domain, CC BY, CC BY-SA with verifiable source_url & license_url)
+#   - rights_type: owner_supplied (copyrighted photograph supplied directly by the site owner; see docs/CONTENT-AUTHORING.md)
+# Alt text must describe only what is actually visible in the frame.
+# src width/height match the larger WebP (<=1800 px wide); src_small is 960 px wide.
+
 - id: alpine-skimo-hero
   src: /assets/images/hero/alpine-skimo-france-1800.webp
   src_small: /assets/images/hero/alpine-skimo-france-960.webp
@@ -11,9 +16,11 @@
   caption_en: "Ski mountaineers ascending high alpine terrain in the French Alps."
   caption_de: "Skibergsteiger beim Aufstieg im Hochgebirge der französischen Alpen."
   caption_fr: "Ski-alpinistes en progression en haute montagne dans les Alpes françaises."
+  rights_type: open_license
   photographer: "Thierry Clavel"
   license: "CC BY-SA 3.0"
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_France.jpg"
   location_en: "French Alps, France"
   location_de: "Französische Alpen, Frankreich"
@@ -30,9 +37,11 @@
   caption_en: "The Mont Blanc massif in winter (January 2024)."
   caption_de: "Das Mont-Blanc-Massiv im Winter (Januar 2024)."
   caption_fr: "Le massif du Mont-Blanc en hiver (janvier 2024)."
+  rights_type: open_license
   photographer: "Florian Pépellin"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Massif_du_Mont-Blanc_depuis_Les_Saisies_en_hiver_(janvier_2024).JPG"
   location_en: "Mont Blanc Massif, Western Alps, France"
   location_de: "Mont-Blanc-Massiv, Westalpen, Frankreich"
@@ -49,9 +58,11 @@
   caption_en: "Wildspitze, Hinterer Brochkogel, and Petersenspitze in the Ötztal Alps."
   caption_de: "Wildspitze, Hinterer Brochkogel und Petersenspitze in den Ötztaler Alpen."
   caption_fr: "Wildspitze, Hinterer Brochkogel et Petersenspitze dans les Alpes de l'Ötztal."
+  rights_type: open_license
   photographer: "Kauk0r"
   license: "CC BY-SA 3.0"
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Wildspitze_Hinterer_Brochkogel_Petersenspitze.JPG"
   location_en: "Ötztal Alps, Tyrol, Austria"
   location_de: "Ötztaler Alpen, Tirol, Österreich"
@@ -68,9 +79,11 @@
   caption_en: "The Lyngen Alps rising from sea level in northern Norway."
   caption_de: "Die Lyngenalpen unmittelbar über dem Meeresspiegel in Nordnorwegen."
   caption_fr: "Les Alpes de Lyngen dominant directement le fjord en Norvège du Nord."
+  rights_type: open_license
   photographer: "Harmish Khambhaita"
   license: "CC BY-SA 3.0"
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Lyngen_Alps_(31571701).jpeg"
   location_en: "Lyngen Alps, Troms, Norway"
   location_de: "Lyngenalpen, Troms, Norwegen"
@@ -87,9 +100,11 @@
   caption_en: "Mount Tupper near Rogers Pass in the Selkirk Mountains, British Columbia."
   caption_de: "Mount Tupper am Rogers Pass in den Selkirk Mountains, British Columbia."
   caption_fr: "Le mont Tupper près de Rogers Pass dans les monts Selkirk, Colombie-Britannique."
+  rights_type: open_license
   photographer: "Murray Foubister"
   license: "CC BY-SA 2.0"
   license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Near_Rogers_Pass_in_the_Selkirk_Mtns_-_rime_on_Mt_Tupper_at_Rogers_Pass_(13843167583).jpg"
   location_en: "Rogers Pass, Selkirk Mountains, Canada"
   location_de: "Rogers Pass, Selkirk Mountains, Kanada"
@@ -106,9 +121,11 @@
   caption_en: "Mount Ushba in Svaneti, Greater Caucasus, Georgia."
   caption_de: "Der Uschba in Swanetien, Großer Kaukasus, Georgien."
   caption_fr: "Le mont Ouchba en Svanétie, Grand Caucase, Géorgie."
+  rights_type: open_license
   photographer: "Alexey Komarov"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Mount_Ushba,_June,_2018-1.jpg"
   location_en: "Svaneti, Greater Caucasus, Georgia"
   location_de: "Swanetien, Großer Kaukasus, Georgien"
@@ -125,9 +142,11 @@
   caption_en: "Granite spires and snow gullies of Cerro Catedral near Bariloche, Argentina."
   caption_de: "Granittürme und Schneerinnen am Cerro Catedral bei Bariloche, Argentinien."
   caption_fr: "Aiguilles de granite et couloirs enneigés du Cerro Catedral près de Bariloche, Argentine."
+  rights_type: open_license
   photographer: "Alejandroravignani"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Cerro_Catedral._Torre_Principal.jpg"
   location_en: "Bariloche, Patagonian Andes, Argentina"
   location_de: "Bariloche, Patagonische Anden, Argentinien"
@@ -144,9 +163,11 @@
   caption_en: "The Toubkal massif in winter, High Atlas, Morocco."
   caption_de: "Das Toubkal-Massiv im Winter, Hoher Atlas, Marokko."
   caption_fr: "Le massif du Toubkal en hiver, Haut Atlas, Maroc."
+  rights_type: open_license
   photographer: "Anass ERRIHANI"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Mount_Toubkal_in_Winter.jpg"
   location_en: "Toubkal Massif, High Atlas, Morocco"
   location_de: "Toubkal-Massiv, Hoher Atlas, Marokko"
@@ -163,9 +184,11 @@
   caption_en: "Aoraki / Mount Cook and the Southern Alps seen across Lake Pukaki, New Zealand."
   caption_de: "Aoraki / Mount Cook und die Neuseeländischen Alpen über dem Lake Pukaki."
   caption_fr: "L'Aoraki / Mont Cook et les Alpes du Sud vus depuis le lac Pukaki, Nouvelle-Zélande."
+  rights_type: open_license
   photographer: "Bernard Spragg. NZ"
   license: "CC0"
   license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Lake_Pukaki_and_Mt_Cook_NZ._(36555432290).jpg"
   location_en: "Aoraki / Southern Alps, New Zealand"
   location_de: "Aoraki / Neuseeländische Alpen, Neuseeland"
@@ -182,9 +205,11 @@
   caption_en: "Terskey Alatau range of the Tian Shan seen across Lake Issyk-Kul, Kyrgyzstan."
   caption_de: "Terskej-Alatau im Tian Shan über dem Yssyk-Köl, Kirgisistan."
   caption_fr: "Chaîne du Terskey Alatau dans le Tian Shan vue depuis le lac Yssyk Koul, Kirghizistan."
+  rights_type: open_license
   photographer: "Tadeáš Gregor"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Terskey_Alatau_from_Isykkul.jpg"
   location_en: "Terskey Alatau, Tian Shan, Kyrgyzstan"
   location_de: "Terskej-Alatau, Tian Shan, Kirgisistan"
@@ -201,9 +226,11 @@
   caption_en: "Mount Asahi (Asahidake) in the Daisetsuzan range, Hokkaido, Japan."
   caption_de: "Asahidake im Daisetsuzan-Gebirge, Hokkaido, Japan."
   caption_fr: "Le mont Asahi (Asahidake) dans le massif de Daisetsuzan, Hokkaido, Japon."
+  rights_type: open_license
   photographer: "Tzu-hsun, Hsu"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Remote_views_of_Mount_Asahi_from_Tsudatami.jpg"
   location_en: "Daisetsuzan, Hokkaido, Japan"
   location_de: "Daisetsuzan, Hokkaido, Japan"
@@ -220,9 +247,11 @@
   caption_en: "South side of Mount Damavand in winter."
   caption_de: "Südseite des Damavand im Winter."
   caption_fr: "Versant sud du mont Damavand en hiver."
+  rights_type: open_license
   photographer: "Safa Daneshvar"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:981012-Damavand-South-IMG_9861-2.jpg"
   location_en: "Mount Damavand, Alborz, Iran"
   location_de: "Damavand, Alborz, Iran"
@@ -239,9 +268,11 @@
   caption_en: "Damavand from the Polour area, 6 December 2024."
   caption_de: "Damavand aus dem Gebiet von Polur, 6. Dezember 2024."
   caption_fr: "Le Damavand depuis le secteur de Polour, 6 décembre 2024."
+  rights_type: open_license
   photographer: "Safa Daneshvar"
   license: "CC BY 4.0"
   license_url: "https://creativecommons.org/licenses/by/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:030915-Damavand-Polour-IMG_3449-2.jpg"
   location_en: "Polour area, Mazandaran, Iran"
   location_de: "Gebiet von Polur, Māzandarān, Iran"
@@ -258,9 +289,11 @@
   caption_en: "Winter view toward Damavand, Mazandaran."
   caption_de: "Winterblick zum Damavand, Māzandarān."
   caption_fr: "Vue hivernale vers le Damavand, Mazandéran."
+  rights_type: open_license
   photographer: "Alireza Javaheri"
   license: "CC BY 3.0"
   license_url: "https://creativecommons.org/licenses/by/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Iran_-_Mazandaran_-_Damavand_view_in_cold_winter_-_panoramio.jpg"
   location_en: "Mazandaran, Iran"
   location_de: "Māzandarān, Iran"
@@ -277,9 +310,11 @@
   caption_en: "Glacial lake below the Alam Kuh wall."
   caption_de: "Gletschersee unter der Wand des Alam Kuh."
   caption_fr: "Lac glaciaire sous la paroi de l'Alam Kuh."
+  rights_type: open_license
   photographer: "Hadi Karimi"
   license: "CC BY 3.0"
   license_url: "https://creativecommons.org/licenses/by/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Glacial_lake_in_Alam_Kuh_by_Hadi_Karimi.jpg"
   location_en: "Alam Kuh, Takht-e Soleyman massif, Iran"
   location_de: "Alam Kuh, Massiv des Takht-e Soleyman, Iran"
@@ -296,9 +331,11 @@
   caption_en: "Alam Kuh wall in spring. A climbing rope is in the foreground; this is not a ski photograph."
   caption_de: "Wand des Alam Kuh im Frühling. Im Vordergrund ein Kletterseil; keine Skiaufnahme."
   caption_fr: "Paroi de l'Alam Kuh au printemps. Corde d'escalade au premier plan ; il ne s'agit pas d'une photo de ski."
+  rights_type: open_license
   photographer: "رضا قاسمی"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Alam_Kuh_wall.jpg"
   location_en: "Alam Kuh, Mazandaran, Iran"
   location_de: "Alam Kuh, Māzandarān, Iran"
@@ -315,9 +352,11 @@
   caption_en: "Moraines in Alam Chal. A person beside a boulder shows the scale."
   caption_de: "Moränen im Alamtschal. Eine Person neben einem Block zeigt den Maßstab."
   caption_fr: "Moraines à Alam Chal. Une personne près d'un bloc indique l'échelle."
+  rights_type: open_license
   photographer: "Hadi Karimi"
   license: "CC BY 3.0"
   license_url: "https://creativecommons.org/licenses/by/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Glacial_moraines_in_Alam_Chal_Hadi_Karimi.jpg"
   location_en: "Alam Chal, Takht-e Soleyman massif, Iran"
   location_de: "Alamtschal, Massiv des Takht-e Soleyman, Iran"
@@ -334,9 +373,11 @@
   caption_en: "Zard Kuh from the Bazoft side."
   caption_de: "Zard Kuh von der Bazoft-Seite."
   caption_fr: "Le Zard Kuh vu du côté de Bazoft."
+  rights_type: open_license
   photographer: "Bazofti"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:View_of_Zardkuh.jpg"
   location_en: "Zard Kuh, Zagros, Iran"
   location_de: "Zard Kuh, Zagros, Iran"
@@ -353,9 +394,11 @@
   caption_en: "From Kolunjin. Late-season snow only. Not a mid-winter photograph."
   caption_de: "Vom Kolunjin. Nur Restschnee. Keine Hochwinteraufnahme."
   caption_fr: "Depuis le Kolunjin. Neige résiduelle uniquement, hors plein hiver."
+  rights_type: open_license
   photographer: "Bazofti"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:View_from_Kolonchin.jpg"
   location_en: "Kolunjin, Zard Kuh, Iran"
   location_de: "Kolunjin, Zard Kuh, Iran"
@@ -372,9 +415,11 @@
   caption_en: "Kolunjin crest, Zard Kuh, with snow in the gullies."
   caption_de: "Kolunjin-Grat, Zard Kuh, mit Schnee in den Rinnen."
   caption_fr: "Crête du Kolunjin, Zard Kuh, neige dans les couloirs."
+  rights_type: open_license
   photographer: "Bazofti"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Kolonchin.jpg"
   location_en: "Kolunjin, Zard Kuh, Iran"
   location_de: "Kolunjin, Zard Kuh, Iran"
@@ -391,9 +436,11 @@
   caption_en: "Bazoft River in snow. A valley in the Zagros, not a summit ski line."
   caption_de: "Bazoft bei Schnee. Ein Tal im Zagros, keine Gipfelabfahrt."
   caption_fr: "Rivière Bazoft sous la neige. Une vallée du Zagros, non une ligne sommitale."
+  rights_type: open_license
   photographer: "Bazofti"
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Bazoft_river_snow.jpg"
   location_en: "Bazoft valley, Zagros, Iran"
   location_de: "Bazoft-Tal, Zagros, Iran"
@@ -410,9 +457,11 @@
   caption_en: "Dena from the Semirom road. Snow on the crest, green valleys below."
   caption_de: "Dena von der Straße nach Semirom. Schnee auf dem Kamm, grüne Täler darunter."
   caption_fr: "Le Dena depuis la route de Semirom. Neige sur la crête, vallées vertes en contrebas."
+  rights_type: open_license
   photographer: "Alireza Javaheri"
   license: "CC BY 3.0"
   license_url: "https://creativecommons.org/licenses/by/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:The_view_of_Dena_from_Semirom_road_-_panoramio.jpg"
   location_en: "Dena massif, Zagros, Iran"
   location_de: "Dena-Massiv, Zagros, Iran"
@@ -429,10 +478,852 @@
   caption_en: "Dena from the north, Yasuj–Semirom road, March 2012."
   caption_de: "Dena von Norden, Straße Yasudsch–Semirom, März 2012."
   caption_fr: "Le Dena vu du nord, route Yasuj–Semirom, mars 2012."
+  rights_type: open_license
   photographer: "Eh kia"
   license: "CC BY-SA 3.0"
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Dena_Mountain-Iran-Mar2012.JPG"
   location_en: "Dena, Kohgiluyeh and Boyer-Ahmad, Iran"
   location_de: "Dena, Kohgiluye und Boyer-Ahmad, Iran"
   location_fr: "Dena, Kohgiluyeh-et-Boyer-Ahmad, Iran"
+
+- id: julian-alps-triglav
+  src: /assets/images/destinations/julian-alps/triglav-winter-1800.webp
+  src_small: /assets/images/destinations/julian-alps/triglav-winter-960.webp
+  width: 1800
+  height: 1205
+  alt_en: "Snow-covered limestone massif of Mount Triglav rising under a clear winter sky in the Julian Alps of Slovenia."
+  alt_de: "Schneebedecktes Kalkmassiv des Triglav unter klarem Winterhimmel in den Julischen Alpen in Slowenien."
+  alt_fr: "Massif calcaire enneigé du mont Triglav sous un ciel d'hiver dégagé dans les Alpes juliennes en Slovénie."
+  caption_en: "Mount Triglav in winter, Julian Alps, Slovenia."
+  caption_de: "Triglav im Winter, Julische Alpen, Slowenien."
+  caption_fr: "Le mont Triglav en hiver, Alpes juliennes, Slovénie."
+  rights_type: open_license
+  photographer: "Matijap"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Triglav_-_winter.jpg"
+  location_en: "Triglav, Julian Alps, Slovenia"
+  location_de: "Triglav, Julische Alpen, Slowenien"
+  location_fr: "Triglav, Alpes juliennes, Slovénie"
+
+- id: kackar-winter
+  src: /assets/images/destinations/kackar/kackar-winter-1800.webp
+  src_small: /assets/images/destinations/kackar/kackar-winter-960.webp
+  width: 1800
+  height: 1201
+  alt_en: "Steep snow-covered ridges and couloirs of the Kaçkar Mountains in the Eastern Pontic Range of northeastern Turkey in winter."
+  alt_de: "Steile, schneebedeckte Grate und Rinnen des Kaçkar-Gebirges im östlichen Pontischen Gebirge der Nordosttürkei im Winter."
+  alt_fr: "Crêtes enneigées escarpées et couloirs des monts Kaçkar dans la chaîne pontique orientale, nord-est de la Turquie, en hiver."
+  caption_en: "Winter alpine ridges in the Kaçkar Mountains, northeastern Turkey."
+  caption_de: "Winterliche Hochgebirgsgrate im Kaçkar-Gebirge, Nordosttürkei."
+  caption_fr: "Arêtes hivernales dans les monts Kaçkar, nord-est de la Turquie."
+  rights_type: open_license
+  photographer: "Mustafa Orhon"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:MOKM35.jpg"
+  location_en: "Kaçkar Mountains, Rize / Artvin, Turkey"
+  location_de: "Kaçkar-Gebirge, Rize / Artvin, Türkei"
+  location_fr: "Monts Kaçkar, Rize / Artvin, Turquie"
+
+- id: pirin-vihren-winter
+  src: /assets/images/destinations/pirin/vihren-kutelo-winter-1800.webp
+  src_small: /assets/images/destinations/pirin/vihren-kutelo-winter-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Snow-covered marble pyramids of Vihren and Kutelo rising above alpine bowls in Bulgaria's Pirin Mountains."
+  alt_de: "Schneebedeckte Marmorpyramiden von Wichren und Kutelo über alpinen Karen im Piringebirge in Bulgarien."
+  alt_fr: "Pyramides de marbre enneigées du Vihren et du Kutelo dominant les combes alpines du massif du Pirin en Bulgarie."
+  caption_en: "Vihren and Kutelo in winter, Pirin Mountains, Bulgaria."
+  caption_de: "Wichren und Kutelo im Winter, Piringebirge, Bulgarien."
+  caption_fr: "Vihren et Kutelo en hiver, monts du Pirin, Bulgarie."
+  rights_type: open_license
+  photographer: "kallerna"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Vihren_%26_Kutelo_Pirin_Mountains_Bulgaria_2025.jpg"
+  location_en: "Vihren & Kutelo, Pirin Mountains, Bulgaria"
+  location_de: "Wichren & Kutelo, Piringebirge, Bulgarien"
+  location_fr: "Vihren et Kutelo, massif du Pirin, Bulgarie"
+
+- id: cosmiques-arete
+  src: /assets/images/routes/cosmiques-arete-1800.webp
+  src_small: /assets/images/routes/cosmiques-arete-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Mixed snow and granite crest of the Arête des Cosmiques in the Mont Blanc massif, with glaciated alpine slopes below."
+  alt_de: "Kombinierter Schnee- und Granitgrat der Arête des Cosmiques im Mont-Blanc-Massiv über vergletscherten Hängen."
+  alt_fr: "Arête mixte de neige et de granite des Cosmiques dans le massif du Mont-Blanc, au-dessus des pentes glaciaires."
+  caption_en: "Arête des Cosmiques in the Mont Blanc massif, France."
+  caption_de: "Arête des Cosmiques im Mont-Blanc-Massiv, Frankreich."
+  caption_fr: "Arête des Cosmiques dans le massif du Mont-Blanc, France."
+  rights_type: open_license
+  photographer: "Rémih"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ar%C3%AAte_des_Cosmiques_@_La_Jonction_01.jpg"
+  location_en: "Aiguille du Midi, Mont Blanc Massif, France"
+  location_de: "Aiguille du Midi, Mont-Blanc-Massiv, Frankreich"
+  location_fr: "Aiguille du Midi, massif du Mont-Blanc, France"
+
+- id: mont-buet-winter
+  src: /assets/images/routes/mont-buet-winter-1800.webp
+  src_small: /assets/images/routes/mont-buet-winter-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Broad snow-covered flanks and upper ridge of Mont Buet under winter sunlight in Haute-Savoie, France."
+  alt_de: "Weite, schneebedeckte Flanken und Gipfelgrat des Mont Buet im Winterlicht in der Haute-Savoie, Frankreich."
+  alt_fr: "Larges pentes enneigées et arête sommitale du mont Buet sous la lumière hivernale en Haute-Savoie, France."
+  caption_en: "Mont Buet in winter, Haute-Savoie, France."
+  caption_de: "Mont Buet im Winter, Haute-Savoie, Frankreich."
+  caption_fr: "Le mont Buet en hiver, Haute-Savoie, France."
+  rights_type: open_license
+  photographer: "Sissssou"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Mont_Buet,_winter.JPG"
+  location_en: "Mont Buet, Haute-Savoie, France"
+  location_de: "Mont Buet, Haute-Savoie, Frankreich"
+  location_fr: "Mont Buet, Haute-Savoie, France"
+
+- id: haute-route-vignettes
+  src: /assets/images/routes/haute-route-vignettes-1800.webp
+  src_small: /assets/images/routes/haute-route-vignettes-960.webp
+  width: 1800
+  height: 1013
+  alt_en: "Cabane des Vignettes perched on a rocky spur above the snow-covered glacier along the Chamonix–Zermatt Haute Route in Valais, Switzerland."
+  alt_de: "Die Cabane des Vignettes auf einem Felssporn über dem verschneiten Gletscher entlang der Haute Route Chamonix–Zermatt im Wallis."
+  alt_fr: "La cabane des Vignettes perchée sur un éperon rocheux au-dessus du glacier enneigé sur la Haute Route Chamonix–Zermatt en Valais."
+  caption_en: "Cabane des Vignettes along the Chamonix–Zermatt Haute Route, Valais."
+  caption_de: "Cabane des Vignettes an der Haute Route Chamonix–Zermatt, Wallis."
+  caption_fr: "Cabane des Vignettes sur la Haute Route Chamonix–Zermatt, Valais."
+  rights_type: open_license
+  photographer: "Capricorn4049"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Cabane_des_Vignettes.jpg"
+  location_en: "Cabane des Vignettes, Valais Alps, Switzerland"
+  location_de: "Cabane des Vignettes, Walliser Alpen, Schweiz"
+  location_fr: "Cabane des Vignettes, Alpes valaisannes, Suisse"
+
+- id: asulkan-hut-selkirks
+  src: /assets/images/routes/asulkan-hut-selkirks-1800.webp
+  src_small: /assets/images/routes/asulkan-hut-selkirks-960.webp
+  width: 1600
+  height: 1200
+  alt_en: "Asulkan Cabin sitting in deep alpine snow beneath steep glaciated peaks of the Selkirk Mountains near Rogers Pass, British Columbia."
+  alt_de: "Die Asulkan Cabin im tiefen Hochgebirgsschnee unter steilen vergletscherten Gipfeln der Selkirk Mountains nahe Rogers Pass."
+  alt_fr: "Le refuge Asulkan dans la neige profonde au pied des sommets glaciaires des monts Selkirk près de Rogers Pass, Colombie-Britannique."
+  caption_en: "Asulkan Cabin in the Selkirk Mountains near Rogers Pass, Canada."
+  caption_de: "Asulkan Cabin in den Selkirk Mountains nahe Rogers Pass, Kanada."
+  caption_fr: "Refuge Asulkan dans les monts Selkirk près de Rogers Pass, Canada."
+  rights_type: open_license
+  photographer: "CutOffTies"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Asulkan.JPG"
+  location_en: "Asulkan Valley, Selkirk Mountains, Canada"
+  location_de: "Asulkan Valley, Selkirk Mountains, Kanada"
+  location_fr: "Vallée d'Asulkan, monts Selkirk, Canada"
+
+- id: pierra-menta-winter
+  src: /assets/images/events/pierra-menta-winter-1800.webp
+  src_small: /assets/images/events/pierra-menta-winter-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "The snow-covered Beaufortain massif and the distinctive rock tooth of Pierra Menta seen from Bisanne in January 2024."
+  alt_de: "Das schneebedeckte Beaufortain-Massiv mit dem markanten Felszahn der Pierra Menta, aufgenommen von Bisanne im Januar 2024."
+  alt_fr: "Le massif du Beaufortain enneigé et la dent caractéristique de la Pierra Menta vus depuis Bisanne en janvier 2024."
+  caption_en: "Beaufortain massif and Pierra Menta in winter (January 2024)."
+  caption_de: "Beaufortain-Massiv und Pierra Menta im Winter (Januar 2024)."
+  caption_fr: "Massif du Beaufortain et Pierra Menta en hiver (janvier 2024)."
+  rights_type: open_license
+  photographer: "Florian Pépellin"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Beaufortain_et_Pierra_Menta_enneig%C3%A9s_depuis_Bisanne_(janvier_2024).JPG"
+  location_en: "Beaufortain Massif, Savoie, France"
+  location_de: "Beaufortain-Massiv, Savoyen, Frankreich"
+  location_fr: "Massif du Beaufortain, Savoie, France"
+
+- id: patrouille-des-glaciers
+  src: /assets/images/events/patrouille-des-glaciers-1800.webp
+  src_small: /assets/images/events/patrouille-des-glaciers-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Roped ski mountaineering teams advancing across high alpine snow terrain during the Patrouille des Glaciers in Valais, Switzerland."
+  alt_de: "Angeseilte Skibergsteiger-Teams im hochalpinen Schneegelände während der Patrouille des Glaciers im Wallis, Schweiz."
+  alt_fr: "Patrouilles encordées de ski-alpinistes progressant en haute montagne lors de la Patrouille des Glaciers en Valais, Suisse."
+  caption_en: "Roped teams racing in the Patrouille des Glaciers, Valais, Switzerland."
+  caption_de: "Angeseilte Teams bei der Patrouille des Glaciers, Wallis, Schweiz."
+  caption_fr: "Équipes encordées en course lors de la Patrouille des Glaciers, Valais, Suisse."
+  rights_type: open_license
+  photographer: "Dake"
+  license: "CC BY-SA 2.5"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.5/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:PDG_7305.jpg"
+  location_en: "Valais Alps, Switzerland"
+  location_de: "Walliser Alpen, Schweiz"
+  location_fr: "Alpes valaisannes, Suisse"
+
+- id: skimo-world-cup-race
+  src: /assets/images/events/skimo-world-cup-race-1800.webp
+  src_small: /assets/images/events/skimo-world-cup-race-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Competitive ski mountaineers climbing a steep skin track during the ISMF Ski Mountaineering World Cup at Font Blanca in Andorra."
+  alt_de: "Wettkampf-Skibergsteiger beim steilen Aufstieg auf Fellen beim ISMF-Weltcup Font Blanca in Andorra."
+  alt_fr: "Coureurs de ski-alpinisme gravissant une montée raide en peaux de phoque lors de la Coupe du monde ISMF de Font Blanca en Andorre."
+  caption_en: "Uphill climb at the Ski Mountaineering World Cup, Font Blanca, Andorra."
+  caption_de: "Aufstieg beim Weltcup im Skibergsteigen, Font Blanca, Andorra."
+  caption_fr: "Montée lors de la Coupe du monde de ski-alpinisme, Font Blanca, Andorre."
+  rights_type: open_license
+  photographer: "Jorge Millaruelo"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_World_Cup_Font_Blanca_20170121_072-129_(32332820111).jpg"
+  location_en: "Font Blanca, Pyrenees, Andorra"
+  location_de: "Font Blanca, Pyrenäen, Andorra"
+  location_fr: "Font Blanca, Pyrénées, Andorre"
+
+- id: tre-cime-winter
+  src: /assets/images/events/tre-cime-winter-1800.webp
+  src_small: /assets/images/events/tre-cime-winter-960.webp
+  width: 1800
+  height: 1201
+  alt_en: "The three limestone towers of Tre Cime di Lavaredo rising above snow-covered alpine slopes under a clear blue sky in the Sexten Dolomites."
+  alt_de: "Die Drei Zinnen (Tre Cime di Lavaredo) über verschneiten Hochgebirgshängen unter klarem blauem Himmel in den Sextner Dolomiten."
+  alt_fr: "Les trois tours calcaires des Tre Cime di Lavaredo dominant des pentes enneigées sous un ciel bleu dans les Dolomites de Sesto."
+  caption_en: "Tre Cime di Lavaredo (Drei Zinnen) in winter, Dolomites, Italy."
+  caption_de: "Drei Zinnen (Tre Cime di Lavaredo) im Winter, Dolomiten, Italien."
+  caption_fr: "Tre Cime di Lavaredo en hiver, Dolomites, Italie."
+  rights_type: open_license
+  photographer: "Paul Colin Hennig"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Tre_Cime_di_Lavaredo_in_winter_(2023).jpg"
+  location_en: "Sexten Dolomites, South Tyrol / Belluno, Italy"
+  location_de: "Sextner Dolomiten, Südtirol / Belluno, Italien"
+  location_fr: "Dolomites de Sesto, Tyrol du Sud / Belluno, Italie"
+
+- id: ortler-group-winter
+  src: /assets/images/events/ortler-group-winter-1800.webp
+  src_small: /assets/images/events/ortler-group-winter-960.webp
+  width: 1800
+  height: 1123
+  alt_en: "Winter panorama of the glaciated Ortler Alps near Bormio and the Stelvio Pass, seen across Val Müstair under a clear sky."
+  alt_de: "Winterpanorama der vergletscherten Ortler-Alpen nahe Bormio und dem Stilfser Joch, aufgenommen über das Val Müstair."
+  alt_fr: "Panorama hivernal des Alpes de l'Ortles près de Bormio et du col du Stelvio, vu depuis le Val Müstair sous un ciel dégagé."
+  caption_en: "The Ortler Alps above Bormio and Val Müstair in winter."
+  caption_de: "Die Ortler-Alpen über Bormio und dem Val Müstair im Winter."
+  caption_fr: "Les Alpes de l'Ortles au-dessus de Bormio et du Val Müstair en hiver."
+  rights_type: open_license
+  photographer: "Hermann Hammer"
+  license: "CC0"
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Val_M%C3%BCstair_and_Ortler_group.jpg"
+  location_en: "Ortler Alps (near Bormio / Stelvio), Italy–Switzerland"
+  location_de: "Ortler-Alpen (bei Bormio / Stilfser Joch), Italien–Schweiz"
+  location_fr: "Alpes de l'Ortles (près de Bormio / Stelvio), Italie–Suisse"
+
+- id: pollux-glacier-skimo
+  src: /assets/images/editorial/pollux-glacier-skimo-1800.webp
+  src_small: /assets/images/editorial/pollux-glacier-skimo-960.webp
+  width: 1800
+  height: 1012
+  alt_en: "Ski mountaineers ascending a glaciated snow slope toward Pollux in the Monte Rosa massif under clear high-alpine light."
+  alt_de: "Skibergsteiger beim Aufstieg über einen vergletscherten Schneehang Richtung Pollux im Monte-Rosa-Massiv."
+  alt_fr: "Ski-alpinistes remontant une pente glaciaire enneigée vers le Pollux dans le massif du Mont-Rose."
+  caption_en: "Glaciated ski mountaineering ascent toward Pollux, Monte Rosa massif."
+  caption_de: "Vergletscherter Skihochtouren-Aufstieg zum Pollux, Monte-Rosa-Massiv."
+  caption_fr: "Ascension glaciaire en ski-alpinisme vers le Pollux, massif du Mont-Rose."
+  rights_type: open_license
+  photographer: "Fuchs Robert"
+  license: "CC BY 3.0"
+  license_url: "https://creativecommons.org/licenses/by/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Aufstieg_zum_Pollux_Schweiz_Schihochtour_im_Monte_Rosa-Massiv_-_panoramio.jpg"
+  location_en: "Pollux, Monte Rosa Massif, Valais, Switzerland"
+  location_de: "Pollux, Monte-Rosa-Massiv, Wallis, Schweiz"
+  location_fr: "Pollux, massif du Mont-Rose, Valais, Suisse"
+
+- id: lahngangkogel-skitour
+  src: /assets/images/editorial/lahngangkogel-skitour-1800.webp
+  src_small: /assets/images/editorial/lahngangkogel-skitour-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Ski tourers skinning up a sunlit snow slope in the Austrian Alps on Lahngangkogel with rolling winter ridges behind."
+  alt_de: "Skitourengeher beim Aufstieg über einen sonnigen Schneehang am Lahngangkogel in den österreichischen Alpen."
+  alt_fr: "Skieurs de randonnée montant en peaux sur une pente ensoleillée au Lahngangkogel dans les Alpes autrichiennes."
+  caption_en: "Ski touring ascent on Lahngangkogel, Styria, Austria."
+  caption_de: "Skitouren-Aufstieg am Lahngangkogel, Steiermark, Österreich."
+  caption_fr: "Ascension en ski de randonnée au Lahngangkogel, Styrie, Autriche."
+  rights_type: open_license
+  photographer: "Clemens Stockner"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Lahngangkogel_18.jpg"
+  location_en: "Lahngangkogel, Styria, Austria"
+  location_de: "Lahngangkogel, Steiermark, Österreich"
+  location_fr: "Lahngangkogel, Styrie, Autriche"
+
+- id: silverton-skimo
+  src: /assets/images/editorial/silverton-skimo-1800.webp
+  src_small: /assets/images/editorial/silverton-skimo-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "A ski mountaineer climbing a steep alpine snow slope near Silverton in Colorado's San Juan Mountains beneath jagged winter peaks."
+  alt_de: "Ein Skibergsteiger beim Aufstieg über einen steilen alpinen Schneehang nahe Silverton in den San Juan Mountains, Colorado."
+  alt_fr: "Un ski-alpiniste gravissant une pente enneigée raide près de Silverton dans les monts San Juan, Colorado."
+  caption_en: "Alpine ski mountaineering ascent near Silverton, San Juan Mountains, Colorado."
+  caption_de: "Alpiner Aufstieg beim Skibergsteigen nahe Silverton, San Juan Mountains, Colorado."
+  caption_fr: "Ascension en ski-alpinisme près de Silverton, monts San Juan, Colorado."
+  rights_type: open_license
+  photographer: "Zach Dischner"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ski_Mountaineering_Silverton_Colorado.jpg"
+  location_en: "San Juan Mountains, Silverton, Colorado, USA"
+  location_de: "San Juan Mountains, Silverton, Colorado, USA"
+  location_fr: "Monts San Juan, Silverton, Colorado, États-Unis"
+
+- id: snowbird-glacier-skinning
+  src: /assets/images/editorial/snowbird-glacier-skinning-1800.webp
+  src_small: /assets/images/editorial/snowbird-glacier-skinning-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Backcountry skiers skinning in single file along a gentle snow ridge above Snowbird Glacier in Alaska's Talkeetna Mountains."
+  alt_de: "Skitourengeher beim Aufstieg auf Fellen entlang einer weiten Schneeflanke über dem Snowbird Glacier in den Talkeetna Mountains, Alaska."
+  alt_fr: "Skieurs de randonnée progressant en peaux de phoque au-dessus du glacier Snowbird dans les monts Talkeetna, Alaska."
+  caption_en: "Skiers skinning uphill above Snowbird Glacier, Talkeetna Mountains, Alaska."
+  caption_de: "Aufstieg auf Fellen über dem Snowbird Glacier, Talkeetna Mountains, Alaska."
+  caption_fr: "Progression en peaux au-dessus du glacier Snowbird, monts Talkeetna, Alaska."
+  rights_type: open_license
+  photographer: "Paxson Woelber"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Backcountry_skiers_climbing_above_Snowbird_Glacier._Talkeetna_Mountains,_Alaska.jpg"
+  location_en: "Snowbird Glacier, Talkeetna Mountains, Alaska, USA"
+  location_de: "Snowbird Glacier, Talkeetna Mountains, Alaska, USA"
+  location_fr: "Glacier Snowbird, monts Talkeetna, Alaska, États-Unis"
+
+- id: storebjorn-transition
+  src: /assets/images/editorial/storebjorn-transition-1800.webp
+  src_small: /assets/images/editorial/storebjorn-transition-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Two ski mountaineers transitioning from ascent to descent on the snow ridge of Storebjørn in Jotunheimen, Norway."
+  alt_de: "Zwei Skibergsteiger beim Umrüsten vom Aufstieg auf die Abfahrt am Schneerücken des Storebjørn in Jotunheimen, Norwegen."
+  alt_fr: "Deux ski-alpinistes effectuant la transition montée-descente sur la crête enneigée du Storebjørn dans le Jotunheimen, Norvège."
+  caption_en: "Transitioning for descent on Storebjørn, Jotunheimen, Norway."
+  caption_de: "Umrüsten für die Abfahrt am Storebjørn, Jotunheimen, Norwegen."
+  caption_fr: "Transition avant la descente sur le Storebjørn, Jotunheimen, Norvège."
+  rights_type: open_license
+  photographer: "Frankemann"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Offpiste_skiers_getting_ready_for_descent_from_Storebj%C3%B8rn.jpg"
+  location_en: "Storebjørn, Jotunheimen, Norway"
+  location_de: "Storebjørn, Jotunheimen, Norwegen"
+  location_fr: "Storebjørn, Jotunheimen, Norvège"
+
+- id: colchuck-spring-tour
+  src: /assets/images/editorial/colchuck-spring-tour-1800.webp
+  src_small: /assets/images/editorial/colchuck-spring-tour-960.webp
+  width: 1800
+  height: 1352
+  alt_en: "Ski tracks winding up the spring snowfield of Colchuck Glacier beneath granite peaks in Washington's North Cascades in late May."
+  alt_de: "Aufstiegsspuren im Frühjahrsschnee auf dem Colchuck Glacier unter Granitgipfeln in den North Cascades, Washington, im späten Mai."
+  alt_fr: "Traces de ski sur la neige de printemps du glacier Colchuck sous les sommets granitiques des North Cascades, Washington, fin mai."
+  caption_en: "Spring ski touring on Colchuck Glacier (May 2025), North Cascades."
+  caption_de: "Frühjahrsskitour am Colchuck Glacier (Mai 2025), North Cascades."
+  caption_fr: "Ski de printemps sur le glacier Colchuck (mai 2025), North Cascades."
+  rights_type: open_license
+  photographer: "Buidhe"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Colchuck_Glacier_ski_tour_(24_May_2025)_(14582).jpg"
+  location_en: "Colchuck Glacier, North Cascades, Washington, USA"
+  location_de: "Colchuck Glacier, North Cascades, Washington, USA"
+  location_fr: "Glacier Colchuck, North Cascades, Washington, États-Unis"
+
+- id: konstanzer-winterraum
+  src: /assets/images/editorial/konstanzer-winterraum-1800.webp
+  src_small: /assets/images/editorial/konstanzer-winterraum-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "The wooden winter room cabin of Konstanzer Hütte standing in snow in the Verwall Alps of Tyrol, Austria."
+  alt_de: "Der hölzerne Winterraum der Konstanzer Hütte im Schnee in der Verwallgruppe in Tirol, Österreich."
+  alt_fr: "Le refuge d'hiver en bois de la Konstanzer Hütte dans la neige, massif du Verwall, Tyrol, Autriche."
+  caption_en: "Winter room (Winterraum) of Konstanzer Hütte, Verwall Alps, Austria."
+  caption_de: "Winterraum der Konstanzer Hütte, Verwallgruppe, Österreich."
+  caption_fr: "Refuge d'hiver (Winterraum) de la Konstanzer Hütte, Verwall, Autriche."
+  rights_type: open_license
+  photographer: "Heinrich Stürzl"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Konstanzer_H%C3%BCtte_Winterraum_von_NO.JPG"
+  location_en: "Konstanzer Hütte, Verwall Alps, Tyrol, Austria"
+  location_de: "Konstanzer Hütte, Verwallgruppe, Tirol, Österreich"
+  location_fr: "Konstanzer Hütte, Alpes du Verwall, Tyrol, Autriche"
+
+- id: alpine-ibex-winter
+  src: /assets/images/editorial/alpine-ibex-winter-1800.webp
+  src_small: /assets/images/editorial/alpine-ibex-winter-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "A wild Alpine ibex standing on a snow-dusted cliff edge above winter clouds in the Swiss Alps."
+  alt_de: "Ein wilder Alpensteinbock an einer schneebedeckten Felskante über winterlichen Wolken in den Schweizer Alpen."
+  alt_fr: "Un bouquetin des Alpes sauvage sur un escarpement enneigé au-dessus des nuages d'hiver dans les Alpes suisses."
+  caption_en: "Wild Alpine ibex in winter habitat, Swiss Alps."
+  caption_de: "Alpensteinbock im winterlichen Lebensraum, Schweizer Alpen."
+  caption_fr: "Bouquetin des Alpes sauvage en habitat hivernal, Alpes suisses."
+  rights_type: open_license
+  photographer: "Giles Laurent"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:002_Wild_Alpine_Ibex_Swiss_Alps_and_Creux_du_Van_Photo_by_Giles_Laurent.jpg"
+  location_en: "Swiss Alps / Creux du Van, Switzerland"
+  location_de: "Schweizer Alpen / Creux du Van, Schweiz"
+  location_fr: "Alpes suisses / Creux du Van, Suisse"
+
+- id: ice-climbing-winter
+  src: /assets/images/editorial/ice-climbing-winter-1800.webp
+  src_small: /assets/images/editorial/ice-climbing-winter-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "A winter climber ascending steep blue-white ice curtains with ice tools and crampons in freezing winter conditions."
+  alt_de: "Ein Eiskletterer beim Aufstieg an steilen Eisformationen mit Eisgeräten und Steigeisen unter tiefwinterlichen Bedingungen."
+  alt_fr: "Un grimpeur hivernal gravissant une cascade de glace raide avec piolets techniques et crampons."
+  caption_en: "Winter ice climbing on steep frozen curtains (NPS public domain)."
+  caption_de: "Winterliches Eisklettern an steilen Eisformationen (NPS, gemeinfrei)."
+  caption_fr: "Escalade sur glace hivernale sur paroi gelée (NPS, domaine public)."
+  rights_type: open_license
+  photographer: "National Park Service (NPS)"
+  license: "Public domain"
+  license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ice_Climbing_at_Pictured_Rocks_(e1dceeca-9505-4331-bedf-bbf295f15ccb).JPG"
+  location_en: "Pictured Rocks, Michigan, USA"
+  location_de: "Pictured Rocks, Michigan, USA"
+  location_fr: "Pictured Rocks, Michigan, États-Unis"
+
+- id: south-tyrol-avalanche
+  src: /assets/images/safety/south-tyrol-avalanche-1800.webp
+  src_small: /assets/images/safety/south-tyrol-avalanche-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "A distinct slab avalanche fracture line and debris path running down a steep alpine slope in South Tyrol."
+  alt_de: "Deutliche Anrisskante und Sturzbahn einer Schneebrettlawine an einem steilen Alpenhang in Südtirol."
+  alt_fr: "Ligne de fracture nette et couloir de dépôt d'une avalanche de plaque sur une pente alpine du Tyrol du Sud."
+  caption_en: "Slab avalanche crown and track in South Tyrol, Italy."
+  caption_de: "Schneebrettlawinen-Anriss und Sturzbahn in Südtirol, Italien."
+  caption_fr: "Cassure et couloir d'avalanche de plaque au Tyrol du Sud, Italie."
+  rights_type: open_license
+  photographer: "Derrellwilliams"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_in_South_Tyrol_01.jpg"
+  location_en: "South Tyrol, Italy"
+  location_de: "Südtirol, Italien"
+  location_fr: "Tyrol du Sud, Italie"
+
+- id: avalanche-rescue-training
+  src: /assets/images/safety/avalanche-rescue-training-1800.webp
+  src_small: /assets/images/safety/avalanche-rescue-training-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Ski mountaineers practicing companion avalanche transceiver search techniques on a snowy alpine slope."
+  alt_de: "Skibergsteiger beim Üben der Kameradenrettung und LVS-Suche auf einem verschneiten Alpenhang."
+  alt_fr: "Ski-alpinistes s'entraînant à la recherche DVA et au secours par les compagnons sur une pente enneigée."
+  caption_en: "Avalanche transceiver companion-rescue training in the Alps."
+  caption_de: "LVS- und Kameradenrettungs-Ausbildung in den Alpen."
+  caption_fr: "Entraînement à la recherche DVA et au secours par les compagnons dans les Alpes."
+  rights_type: open_license
+  photographer: "Hp.Baumeler"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Ausbildung_zur_Suche_nach_Lawinenversch%C3%BCtteten.jpg"
+  location_en: "Swiss Alps, Switzerland"
+  location_de: "Schweizer Alpen, Schweiz"
+  location_fr: "Alpes suisses, Suisse"
+
+- id: avalanche-probe-training
+  src: /assets/images/safety/avalanche-probe-training-1800.webp
+  src_small: /assets/images/safety/avalanche-probe-training-960.webp
+  width: 1800
+  height: 1012
+  alt_en: "Two rescuers kneeling in deep snow inserting a bright orange avalanche probe vertically during avalanche rescue training."
+  alt_de: "Zwei Retter im tiefen Schnee beim senkrechten Sondieren mit einer orangefarbenen Lawinensonde während einer Rettungsübung."
+  alt_fr: "Deux secouristes à genoux dans la neige profonde enfonçant verticalement une sonde d'avalanche orange lors d'un exercice de secours."
+  caption_en: "Systematic snow probing during avalanche rescue training (USMC public domain)."
+  caption_de: "Systematisches Sondieren bei einer Lawinenrettungsübung (USMC, gemeinfrei)."
+  caption_fr: "Sondage systématique lors d'un exercice de secours en avalanche (USMC, domaine public)."
+  rights_type: open_license
+  photographer: "U.S. Marine Corps (Cpl. Alexander Ransom)"
+  license: "Public domain"
+  license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_Rescue_Training_(7079878).jpg"
+  location_en: "Mountain Warfare Training Center, California, USA"
+  location_de: "Mountain Warfare Training Center, Kalifornien, USA"
+  location_fr: "Mountain Warfare Training Center, Californie, États-Unis"
+
+- id: glide-snow-avalanche
+  src: /assets/images/safety/glide-snow-avalanche-1800.webp
+  src_small: /assets/images/safety/glide-snow-avalanche-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Full-depth glide-snow avalanche path and chunky debris descending from smooth grassy slopes down to bare ground in the Venediger Group."
+  alt_de: "Vollflächige Gleitschneelawine mit grobem Lawinenkegel bis auf den glatten Boden in der Venedigergruppe."
+  alt_fr: "Avalanche de glissement pleine épaisseur laissant apparaître le sol lisse et son cône de dépôt dans le massif du Venediger."
+  caption_en: "Glide-snow avalanche path and debris, Venediger Group, Austria."
+  caption_de: "Gleitschneelawine und Ablagerung, Venedigergruppe, Österreich."
+  caption_fr: "Trajectoire et dépôt d'avalanche de glissement, massif du Venediger, Autriche."
+  rights_type: open_license
+  photographer: "Tadeáš Gregor"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_debris_caused_by_glide-snow_avalanche.jpg"
+  location_en: "Venediger Group, Hohe Tauern, Austria"
+  location_de: "Venedigergruppe, Hohe Tauern, Österreich"
+  location_fr: "Massif du Venediger, Hohe Tauern, Autriche"
+
+- id: wet-snow-avalanche
+  src: /assets/images/safety/wet-snow-avalanche-1800.webp
+  src_small: /assets/images/safety/wet-snow-avalanche-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "A large natural wet-snow avalanche showing its upper start zone, grooved track, and heavy rounded debris fan in alpine terrain."
+  alt_de: "Große natürliche Nassschneelawine mit Anrisszone, gefurchter Sturzbahn und schwerem Ablagerungskegel im Hochgebirge."
+  alt_fr: "Grande avalanche spontanée de neige humide montrant sa zone de départ, son couloir et son lourd cône de dépôt."
+  caption_en: "Natural wet-snow avalanche showing start zone and debris fan."
+  caption_de: "Natürliche Nassschneelawine mit Anrissbereich und Ablagerungskegel."
+  caption_fr: "Avalanche spontanée de neige humide avec zone de départ et dépôt."
+  rights_type: open_license
+  photographer: "Ruth Hartnup"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Big_wet-snow_avalanche_at_Seventh_Heaven,_inc._start_zone_(36229597285).jpg"
+  location_en: "Coast Mountains, British Columbia, Canada"
+  location_de: "Coast Mountains, British Columbia, Kanada"
+  location_fr: "Chaîne Côtière, Colombie-Britannique, Canada"
+
+- id: snow-cornice-ridge
+  src: /assets/images/safety/snow-cornice-ridge-1800.webp
+  src_small: /assets/images/safety/snow-cornice-ridge-960.webp
+  width: 1800
+  height: 1192
+  alt_en: "A wind-sculpted overhanging snow cornice jutting out above a steep rocky ridge edge in winter."
+  alt_de: "Eine vom Wind geformte, überhängende Schneewechte über einer steilen felsigen Gratkante im Winter."
+  alt_fr: "Une corniche de neige surplombante façonnée par le vent au bord d'une crête rocheuse escarpée en hiver."
+  caption_en: "Overhanging wind-built snow cornice along a winter ridge."
+  caption_de: "Überhängende Schneewechte entlang einer winterlichen Gratkante."
+  caption_fr: "Corniche de neige surplombante formée par le vent sur une arête hivernale."
+  rights_type: open_license
+  photographer: "Andrew Tryon"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Snow_Cornice_on_Creag_an_Lochain,_Ben_Klibreck,_Sutherland_-_geograph.org.uk_-_6793697.jpg"
+  location_en: "Ben Klibreck, Scottish Highlands, UK"
+  location_de: "Ben Klibreck, Schottische Highlands, Vereinigtes Königreich"
+  location_fr: "Ben Klibreck, Highlands d'Écosse, Royaume-Uni"
+
+- id: couloir-casserousse-winter
+  src: /assets/images/safety/couloir-casserousse-winter-1800.webp
+  src_small: /assets/images/safety/couloir-casserousse-winter-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "The narrow, snow-filled Couloir de Casserousse descending between steep rock walls in the Belledonne range of France in winter."
+  alt_de: "Das enge, schneegefüllte Couloir de Casserousse zwischen steilen Felswänden in der Belledonne-Kette in Frankreich im Winter."
+  alt_fr: "Le couloir étroit et enneigé de Casserousse encadré de parois rocheuses raides dans la chaîne de Belledonne en hiver."
+  caption_en: "Couloir de Casserousse in winter, Belledonne massif, France."
+  caption_de: "Couloir de Casserousse im Winter, Belledonne-Massiv, Frankreich."
+  caption_fr: "Couloir de Casserousse en hiver, massif de Belledonne, France."
+  rights_type: open_license
+  photographer: "Rémih"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Couloir_de_Casserousse_hiver.jpg"
+  location_en: "Belledonne Massif, Isère, France"
+  location_de: "Belledonne-Massiv, Isère, Frankreich"
+  location_fr: "Massif de Belledonne, Isère, France"
+
+- id: glacier-crevasse-alpinists
+  src: /assets/images/safety/glacier-crevasse-alpinists-1800.webp
+  src_small: /assets/images/safety/glacier-crevasse-alpinists-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Two mountaineers paused beside a deep open glacier crevasse on the snowfields of the Jungfraujoch in the Bernese Alps."
+  alt_de: "Zwei Alpinisten neben einer tiefen offenen Gletscherspalte auf dem Firnfeld am Jungfraujoch in den Berner Alpen."
+  alt_fr: "Deux alpinistes arrêtés au bord d'une profonde crevasse glaciaire ouverte sur les névés du Jungfraujoch dans les Alpes bernoises."
+  caption_en: "Mountaineers beside an open glacier crevasse, Jungfraujoch, Switzerland."
+  caption_de: "Alpinisten neben einer offenen Gletscherspalte am Jungfraujoch, Schweiz."
+  caption_fr: "Alpinistes près d'une crevasse glaciaire ouverte au Jungfraujoch, Suisse."
+  rights_type: open_license
+  photographer: "Isabellamori1510"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Two_alpinists_next_to_a_crevasse_on_the_Jungfraujoch.jpg"
+  location_en: "Jungfraujoch, Bernese Alps, Switzerland"
+  location_de: "Jungfraujoch, Berner Alpen, Schweiz"
+  location_fr: "Jungfraujoch, Alpes bernoises, Suisse"
+
+- id: crevasse-rescue-pulley
+  src: /assets/images/safety/crevasse-rescue-pulley-1800.webp
+  src_small: /assets/images/safety/crevasse-rescue-pulley-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Field team practicing a rope hauling and pulley system anchored in snow during crevasse rescue training."
+  alt_de: "Ausbildungsteam beim Aufbau eines Flaschenzugsystems mit Schneeverankerung während einer Spaltenbergungsübung."
+  alt_fr: "Équipe sur le terrain pratiquant un mouflage sur corde ancré dans la neige lors d'un exercice de secours en crevasse."
+  caption_en: "Pulley hauling system setup during crevasse rescue training."
+  caption_de: "Flaschenzug-Aufbau bei einer Spaltenbergungsübung im Schnee."
+  caption_fr: "Mise en place d'un mouflage lors d'un exercice de secours en crevasse."
+  rights_type: open_license
+  photographer: "National Snow and Ice Data Center (NSIDC)"
+  license: "CC BY 2.0"
+  license_url: "https://creativecommons.org/licenses/by/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Crevasse_rescue_training_03.jpg"
+  location_en: "Alpine snowfield training site"
+  location_de: "Alpines Übungsgelände im Schnee"
+  location_fr: "Site d'entraînement alpin sur neige"
+
+- id: snow-pit-profile
+  src: /assets/images/research/snow-pit-profile-1800.webp
+  src_small: /assets/images/research/snow-pit-profile-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "An observer excavating and inspecting a vertical snowpack test pit to examine stratigraphy and weak layers in alpine terrain."
+  alt_de: "Schneeprofil-Grube zur Untersuchung von Schichtenaufbau, Korngrößen und Schwachschichten in der winterlichen Schneedecke."
+  alt_fr: "Coupe verticale d'un profil de neige réalisée pour observer la stratigraphie et les couches fragiles du manteau neigeux."
+  caption_en: "Snow-pit excavation for stratigraphy and stability assessment."
+  caption_de: "Schneeprofil zur Beurteilung von Schichtenaufbau und Stabilität."
+  caption_fr: "Coupe de neige pour l'étude de la stratigraphie et de la stabilité."
+  rights_type: open_license
+  photographer: "Clayoquot"
+  license: "CC BY-SA 3.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_testing_snow_pit.JPG"
+  location_en: "Coast Mountains, British Columbia, Canada"
+  location_de: "Coast Mountains, British Columbia, Kanada"
+  location_fr: "Chaîne Côtière, Colombie-Britannique, Canada"
+
+- id: aletsch-glacier-cryosphere
+  src: /assets/images/research/aletsch-glacier-cryosphere-1800.webp
+  src_small: /assets/images/research/aletsch-glacier-cryosphere-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Broad sweeping ice stream and medial moraines of the Great Aletsch Glacier curving through the Bernese Alps of Switzerland."
+  alt_de: "Der weite Eisstrom mit Mittelmoränen des Großen Aletschgletschers in den Berner Alpen, Schweiz."
+  alt_fr: "Le vaste fleuve de glace et les moraines médianes du grand glacier d'Aletsch dans les Alpes bernoises, Suisse."
+  caption_en: "The Great Aletsch Glacier, a long-term benchmark of Alpine cryosphere change."
+  caption_de: "Der Große Aletschgletscher als Referenzgebiet der alpinen Kryosphärenforschung."
+  caption_fr: "Le grand glacier d'Aletsch, site de référence du suivi de la cryosphère alpine."
+  rights_type: open_license
+  photographer: "Seba3mmm"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Aletsch_Glacier_view.jpg"
+  location_en: "Great Aletsch Glacier, Valais, Switzerland"
+  location_de: "Großer Aletschgletscher, Wallis, Schweiz"
+  location_fr: "Grand glacier d'Aletsch, Valais, Suisse"
+
+- id: avalanche-transceiver
+  src: /assets/images/equipment/avalanche-transceiver-1800.webp
+  src_small: /assets/images/equipment/avalanche-transceiver-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Close-up of a three-antenna digital avalanche transceiver showing directional arrows and distance display."
+  alt_de: "Nahaufnahme eines digitalen Drei-Antennen-Lawinenverschüttetensuchgeräts (LVS) mit Richtungs- und Entfernungsanzeige."
+  alt_fr: "Gros plan d'un détecteur de victimes d'avalanche (DVA) numérique trois antennes avec écran directionnel et distance."
+  caption_en: "Digital three-antenna avalanche transceiver (457 kHz standard)."
+  caption_de: "Digitales Drei-Antennen-LVS-Gerät (457-kHz-Standard)."
+  caption_fr: "DVA numérique trois antennes (norme 457 kHz)."
+  rights_type: open_license
+  photographer: "Amada44"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:LVS_-_Lawinensuchger%C3%A4t_Element_Barryvox_von_Mammut_-_0874.jpg"
+  location_en: "Studio equipment photograph"
+  location_de: "Ausrüstungsaufnahme"
+  location_fr: "Photographie d'équipement"
+
+- id: avalanche-shovel
+  src: /assets/images/equipment/avalanche-shovel-1800.webp
+  src_small: /assets/images/equipment/avalanche-shovel-960.webp
+  width: 1800
+  height: 1044
+  alt_en: "Close-up of a metal-blade avalanche rescue shovel with telescopic aluminum shaft and ergonomic grip."
+  alt_de: "Nahaufnahme einer Lawinenschaufel mit Metallblatt, Teleskopstiel aus Aluminium und T-Griff."
+  alt_fr: "Gros plan d'une pelle à neige d'avalanche à godet métallique et manche télescopique en aluminium."
+  caption_en: "Metal-blade telescopic avalanche rescue shovel."
+  caption_de: "Lawinenschaufel mit Metallblatt und Teleskopstiel."
+  caption_fr: "Pelle d'avalanche à godet métallique et manche télescopique."
+  rights_type: open_license
+  photographer: "Amada44"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Black_Diamond_Avalanche_shovel_-_0878.jpg"
+  location_en: "Studio equipment photograph"
+  location_de: "Ausrüstungsaufnahme"
+  location_fr: "Photographie d'équipement"
+
+- id: pin-binding-closeup
+  src: /assets/images/equipment/pin-binding-closeup-1800.webp
+  src_small: /assets/images/equipment/pin-binding-closeup-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "Close-up of a lightweight pin (tech) ski touring binding mounted on a ski in winter snow, showing the toe pins and heel unit."
+  alt_de: "Nahaufnahme einer leichten Pin-Bindung (Tech-Bindung) auf einem Tourenski im Schnee mit Vorderbacken-Pins und Fersenautomat."
+  alt_fr: "Gros plan d'une fixation légère à inserts (Low-Tech) montée sur un ski de randonnée dans la neige."
+  caption_en: "Pin (tech) ski touring binding mounted on a ski in snow."
+  caption_de: "Pin-Bindung (Tech-Bindung) auf einem Tourenski im Schnee."
+  caption_fr: "Fixation à inserts (Low-Tech) montée sur un ski de randonnée dans la neige."
+  rights_type: open_license
+  photographer: "Tigerente"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Tourenski_Pin_Bindung_20250201a.jpg"
+  location_en: "Austrian Alps"
+  location_de: "Österreichische Alpen"
+  location_fr: "Alpes autrichiennes"
+
+- id: ski-crampons-harscheisen
+  src: /assets/images/equipment/ski-crampons-harscheisen-1800.webp
+  src_small: /assets/images/equipment/ski-crampons-harscheisen-960.webp
+  width: 1800
+  height: 1088
+  alt_en: "A pair of anodized aluminum ski crampons (Harscheisen) showing side teeth designed to grip firm snow during traverses."
+  alt_de: "Ein Paar eloxierte Aluminium-Harscheisen mit seitlichen Zacken für sicheren Halt auf hartem Schnee beim Aufstieg."
+  alt_fr: "Paire de couteaux à ski en aluminium anodisé montrant les dents latérales destinées à l'accroche sur neige dure."
+  caption_en: "Aluminum ski crampons (Harscheisen / couteaux à ski)."
+  caption_de: "Aluminium-Harscheisen für den Aufstieg auf hartem Schnee."
+  caption_fr: "Couteaux à ski en aluminium pour la progression sur neige dure."
+  rights_type: open_license
+  photographer: "Amada44"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Harscheisen_-_0867.jpg"
+  location_en: "Studio equipment photograph"
+  location_de: "Ausrüstungsaufnahme"
+  location_fr: "Photographie d'équipement"
+
+- id: touring-boot-inserts
+  src: /assets/images/equipment/touring-boot-inserts-1800.webp
+  src_small: /assets/images/equipment/touring-boot-inserts-960.webp
+  width: 1800
+  height: 1000
+  alt_en: "Close-up of an alpine touring ski boot standing on snow, showing its rockered rubber sole, buckle shell, and metal pin-binding toe inserts."
+  alt_de: "Nahaufnahme eines Skitourenschuhs im Schnee mit Profilsohle, Schnallen-Schale und Metall-Inserts für Pin-Bindungen."
+  alt_fr: "Gros plan d'une chaussure de ski de randonnée sur la neige, montrant sa semelle crantée et ses inserts métalliques Low-Tech."
+  caption_en: "Alpine touring boot with rubber touring sole and pin-binding inserts."
+  caption_de: "Skitourenschuh mit Profilsohle und Pin-Bindungs-Inserts."
+  caption_fr: "Chaussure de ski de randonnée avec semelle crantée et inserts Low-Tech."
+  rights_type: open_license
+  photographer: "Indigo&fushia"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:20230117_135817_Ski_de_randonn%C3%A9e.jpg"
+  location_en: "French Alps"
+  location_de: "Französische Alpen"
+  location_fr: "Alpes françaises"
+
+- id: touring-boot-crampons
+  src: /assets/images/equipment/touring-boot-crampons-1800.webp
+  src_small: /assets/images/equipment/touring-boot-crampons-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "An alpine touring ski boot fitted securely with step-in mountaineering crampons on rocky alpine terrain."
+  alt_de: "Ein Skitourenschuh mit fest montierten Steigeisen auf alpinem Fels- und Schneegelände."
+  alt_fr: "Chaussure de ski de randonnée équipée de crampons d'alpinisme automatiques en terrain alpin."
+  caption_en: "Alpine touring ski boot fitted with mountaineering crampons."
+  caption_de: "Skitourenschuh mit angepassten Steigeisen."
+  caption_fr: "Chaussure de ski de randonnée équipée de crampons d'alpinisme."
+  rights_type: open_license
+  photographer: "Buidhe"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Alpine_touring_ski_boot_with_crampons.jpg"
+  location_en: "Cascade Range, USA"
+  location_de: "Kaskadenkette, USA"
+  location_fr: "Chaîne des Cascades, États-Unis"
+
+- id: touring-skis-pack
+  src: /assets/images/equipment/touring-skis-pack-1800.webp
+  src_small: /assets/images/equipment/touring-skis-pack-960.webp
+  width: 1800
+  height: 1350
+  alt_en: "A pair of touring skis with pin bindings, ski poles, and a touring backpack resting in alpine snow with mountains behind."
+  alt_de: "Tourenski mit Pin-Bindung, Skistöcke und Tourenrucksack im alpinen Schnee vor winterlicher Bergkulisse."
+  alt_fr: "Paire de skis de randonnée à inserts, bâtons et sac à dos posés dans la neige alpine devant les sommets."
+  caption_en: "Touring skis, poles, and alpine pack on a winter tour, Austrian Alps."
+  caption_de: "Tourenski, Stöcke und Rucksack auf Wintertour, Österreichische Alpen."
+  caption_fr: "Skis de randonnée, bâtons et sac lors d'une sortie hivernale, Alpes autrichiennes."
+  rights_type: open_license
+  photographer: "Tigerente"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Tourenski_Hinteregger_Alm_20050206a.jpg"
+  location_en: "Hinteregger Alm, Austrian Alps, Austria"
+  location_de: "Hinteregger Alm, Österreichische Alpen, Österreich"
+  location_fr: "Hinteregger Alm, Alpes autrichiennes, Autriche"
+
+- id: crampons-glacier
+  src: /assets/images/equipment/crampons-glacier-1800.webp
+  src_small: /assets/images/equipment/crampons-glacier-960.webp
+  width: 1800
+  height: 1200
+  alt_en: "Close-up of steel twelve-point mountaineering crampons gripping bare glacier ice."
+  alt_de: "Nahaufnahme von zwölfzackigen Stahl-Steigeisen mit sicherem Halt auf blankem Gletschereis."
+  alt_fr: "Gros plan de crampons d'alpinisme en acier à douze pointes mordant la glace vive d'un glacier."
+  caption_en: "Steel mountaineering crampons gripping bare glacier ice."
+  caption_de: "Stahl-Steigeisen im Einsatz auf blankem Gletschereis."
+  caption_fr: "Crampons d'alpinisme en acier sur glace glaciaire."
+  rights_type: open_license
+  photographer: "Liam Quinn"
+  license: "CC BY-SA 2.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Crampons_for_walking_on_the_glacier_(5465231467).jpg"
+  location_en: "Glacier terrain, Canada"
+  location_de: "Gletschergelände, Kanada"
+  location_fr: "Terrain glaciaire, Canada"

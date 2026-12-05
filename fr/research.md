@@ -9,6 +9,7 @@ lede: Synthèses scientifiques pour le ski de randonnée et le ski-alpinisme en 
 permalink: /fr/research/
 is_collection_page: true
 description: "Sciences et recherche sur le ski de randonnée et le ski-alpinisme : nivologie, avalanches, météorologie de montagne, physiologie, biomécanique et climat."
+hero_image_id: aletsch-glacier-cryosphere
 ---
 
 <div class="callout callout--answer">

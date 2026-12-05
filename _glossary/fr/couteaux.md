@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: ski-crampons-harscheisen
 ---
 
 Posez les couteaux sur terrain modéré avant d'aborder une pente dure exposée.

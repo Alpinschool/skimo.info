@@ -27,6 +27,7 @@ references:
 - title: Glossaire technique multilingue SKIMO
   url: https://skimo.info/fr/glossary/
   note: Équivalences techniques entre français, anglais et allemand.
+hero_image_id: pollux-glacier-skimo
 ---
 
 En français, *ski de randonnée* et *ski-alpinisme* sont souvent employés l'un pour l'autre, alors qu'ils recouvrent des degrés d'engagement et des compétences techniques distincts. Bien les différencier permet d'adapter son matériel et sa préparation.

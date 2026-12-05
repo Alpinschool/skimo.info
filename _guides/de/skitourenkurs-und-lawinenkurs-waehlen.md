@@ -42,6 +42,7 @@ references:
   - title: Schweizer Alpen-Club (SAC) — Kurse & Weiterbildung Skitouren
     url: https://www.sac-cas.ch/
     note: Anerkannte Schweizer Ausbildungsstandards für Wintertouren.
+hero_image_id: avalanche-rescue-training
 ---
 
 ## Warum praktische Ausbildung Online-Artikel nicht ersetzt

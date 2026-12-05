@@ -10,6 +10,7 @@ permalink: /de/learn/
 last_modified_at: 2026-12-04
 show_safety_notice: true
 description: "Lernzentrum für Skitouren und Skibergsteigen: Einsteigerleitfäden, Pistentouren-Regeln, Aufstiegs- und Spitzkehrentechnik, Wechsel und Ausbildung."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

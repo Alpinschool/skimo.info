@@ -51,6 +51,7 @@ tags:
 - terminology
 - avalanche-safety
 - eaws
+hero_image_id: glide-snow-avalanche
 ---
 
 Ces avalanches de fond mobilisent toute l'épaisseur du manteau neigeux sur un sol non gelé ou lubrifié par l'eau à l'interface sol-neige. Elles sont rarement déclenchées par le passage d'un skieur, mais leur moment de rupture demeure imprévisible.

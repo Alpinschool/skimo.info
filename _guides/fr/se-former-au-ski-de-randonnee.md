@@ -42,6 +42,7 @@ references:
   - title: Club Alpin Suisse (CAS) — Cours de ski de randonnée
     url: https://www.sac-cas.ch/
     note: Offre de formation structurée en Suisse romande.
+hero_image_id: avalanche-rescue-training
 ---
 
 ## Pourquoi une formation pratique sur le terrain est indispensable

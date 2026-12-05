@@ -9,6 +9,7 @@ lede: Core principles of avalanche awareness, snowpack stratification, mountain 
 permalink: /en/safety/
 show_safety_notice: true
 description: "Evidence-based ski mountaineering safety: avalanche terrain, snow science, weather, navigation, crevasse hazards, emergency planning, and rescue gear."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

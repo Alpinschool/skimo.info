@@ -10,6 +10,7 @@ permalink: /fr/equipment/
 last_modified_at: 2026-12-04
 is_collection_page: true
 description: "Matériel de ski de randonnée et ski-alpinisme : largeur des skis, types de fixations, chaussures, peaux de phoque, DVA, compatibilité et check-list."
+hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">

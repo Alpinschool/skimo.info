@@ -9,6 +9,7 @@ lede: "Fondamentaux de sécurité pour le ski de randonnée et le ski-alpinisme 
 permalink: /fr/safety/
 show_safety_notice: true
 description: "Sécurité en ski de randonnée et ski-alpinisme : avalanches, BERA, nivologie, gestion du risque, glaciers, météo alpine, orientation et secours DVA."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

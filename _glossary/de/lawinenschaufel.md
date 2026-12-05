@@ -47,6 +47,7 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+hero_image_id: avalanche-shovel
 ---
 
 Zusammen mit LVS-Gerät und Lawinensonde gehört die Lawinenschaufel auf jede Skitour. In der aktuellen Kameradenrettung wird das strukturierte Ausschaufeln im Förderband-Verfahren (Schneeblöcke hangabwärts wegräumen statt aus einem tiefen Loch heben) geschult.

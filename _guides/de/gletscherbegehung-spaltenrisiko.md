@@ -18,6 +18,7 @@ tags:
 - safety
 show_safety_notice: true
 direct_answer: Auf Gletschern drohen verdeckte Spalten unter Schneebrücken; Seilschaften müssen die Schneeauflage bewerten, rechtzeitig anseilen, den Gurt bereits am Gletscherrand anlegen und die Spaltenbergung praktisch beherrschen.
+hero_image_id: glacier-crevasse-alpinists
 ---
 
 ## Ski verteilen Gewicht — schließen Spaltenstürze aber nicht aus

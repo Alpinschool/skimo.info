@@ -25,6 +25,7 @@ references:
 - title: Référentiels de formation des clubs alpins (FFCAM / CAS / DAV)
   url: https://www.theuiaa.org/
   note: Parcours progressifs recommandés pour l'apprentissage du ski de montagne.
+hero_image_id: lahngangkogel-skitour
 ---
 
 Aborder le ski-alpinisme comme une progression sur plusieurs saisons permet de gagner en aisance, en autonomie et en marge de sécurité sans précipitation.

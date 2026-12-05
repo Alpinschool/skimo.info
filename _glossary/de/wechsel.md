@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: storebjorn-transition
 ---
 
 Geordnete Wechselabläufe verhindern wegfliegende Felle im Gipfelwind und Auskühlung.

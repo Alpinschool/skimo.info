@@ -23,6 +23,7 @@ related_ids:
 - article-de-wettkampfformen-im-skibergsteigen
 - event-de-pierra-menta
 - event-de-patrouille-des-glaciers
+hero_image_id: ortler-group-winter
 ---
 
 ## Historische Bedeutung

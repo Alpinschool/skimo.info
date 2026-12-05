@@ -10,6 +10,7 @@ permalink: /fr/learn/
 last_modified_at: 2026-12-04
 show_safety_notice: true
 description: "Centre de formation ski de randonnée et ski-alpinisme : guides débutants, rando sur piste balisée, montée, conversions, transitions et choix de stages."
+hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">

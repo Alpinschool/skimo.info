@@ -10,6 +10,7 @@ permalink: /fr/destinations/
 is_collection_page: true
 show_safety_notice: true
 description: "Destinations de ski de randonnée et ski-alpinisme en Europe, Amériques, Asie, Caucase, Afrique et Océanie — des grands massifs aux chaînes méconnues."
+hero_image_id: tre-cime-winter
 ---
 
 {% include views/destinations-directory.html %}

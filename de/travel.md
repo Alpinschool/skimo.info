@@ -9,6 +9,7 @@ lede: Planungsrahmen für mehrtägige Skitouren-Hüttendurchquerungen, die Zusam
 permalink: /de/travel/
 show_safety_notice: true
 description: "Reisen, Hüttentouren und Expeditionen für Skitouren und Skibergsteigen: Schutzhütten, IVBV-Bergführer, Logistik, Tourenberichte und Wintertourismus."
+hero_image_id: konstanzer-winterraum
 ---
 
 <div class="callout callout--answer">

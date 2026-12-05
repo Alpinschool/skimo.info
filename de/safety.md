@@ -9,6 +9,7 @@ lede: "Evidenzbasierte Sicherheitsgrundlagen für Skitouren und Skibergsteigen: 
 permalink: /de/safety/
 show_safety_notice: true
 description: "Sicherheit auf Skitouren und beim Skibergsteigen: Lawinenlagebericht, Schneekunde, Risikomanagement, Gletscherbegehung, Wetter und Kameradenrettung."
+hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">

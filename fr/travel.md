@@ -9,6 +9,7 @@ lede: Cadres de préparation pour les raids à ski de refuge en refuge, le ski d
 permalink: /fr/travel/
 show_safety_notice: true
 description: "Raids à ski, voyages en ski de randonnée et expéditions de ski-alpinisme : refuges, guides UIAGM/IFMGA, logistique d'altitude et tourisme responsable."
+hero_image_id: konstanzer-winterraum
 ---
 
 <div class="callout callout--answer">

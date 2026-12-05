@@ -39,6 +39,7 @@ references:
   - title: ISO 13992 — Fixations de ski de randonnée — Exigences et méthodes d'essai
     url: https://www.iso.org/
     note: Standard de sécurité et de déclenchement des fixations de randonnée.
+hero_image_id: pin-binding-closeup
 ---
 
 ## Pourquoi la compatibilité mécanique est cruciale

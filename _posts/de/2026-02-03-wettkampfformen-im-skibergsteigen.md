@@ -26,6 +26,7 @@ references:
 - title: SKIMO Wettkampf-Übersicht
   url: https://skimo.info/de/competitions/
   note: Unabhängige Darstellung der Rennformate und des olympischen Kontexts.
+hero_image_id: silverton-skimo
 ---
 
 Wer im alpinen Umfeld von „SkiMo“ spricht, meint je nach Kontext ein dreiminütiges Ausscheidungsrennen mit fliegenden Wechseln oder eine mehrtägige Hochgebirgsdurchquerung. Die klare Einordnung der Disziplinen erleichtert das Verständnis für Material, Training und Regelwerk.

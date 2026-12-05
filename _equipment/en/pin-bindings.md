@@ -39,6 +39,7 @@ related_ids:
 disciplines:
   - ski-mountaineering
   - ski-touring
+hero_image_id: pin-binding-closeup
 ---
 
 ## Pin vs. Hybrid vs. Frame Touring Bindings

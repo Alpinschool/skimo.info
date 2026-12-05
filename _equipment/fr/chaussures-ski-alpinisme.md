@@ -39,6 +39,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - technical-snow-climbing
+hero_image_id: touring-boot-inserts
 ---
 
 ## Chaussures de ski de randonnée vs chaussures de ski alpin

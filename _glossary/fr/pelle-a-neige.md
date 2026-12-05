@@ -48,6 +48,7 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+hero_image_id: avalanche-shovel
 ---
 
 Élément obligatoire du triptyque de secours (DVA, pelle, sonde), la pelle doit rester assemblable rapidement avec des gants.

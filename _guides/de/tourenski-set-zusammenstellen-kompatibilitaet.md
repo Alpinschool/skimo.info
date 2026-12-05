@@ -39,6 +39,7 @@ references:
   - title: ISO 13992 — Tourenskibindungen — Anforderungen und Prüfverfahren
     url: https://www.iso.org/
     note: Mechanische Prüf- und Auslösenorm für Tourenbindungen.
+hero_image_id: pin-binding-closeup
 ---
 
 ## Warum Systemkompatibilität sicherheitsrelevant ist

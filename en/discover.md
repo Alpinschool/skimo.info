@@ -9,6 +9,7 @@ lede: What ski touring, backcountry skiing, and ski mountaineering are, how they
 permalink: /en/discover/
 last_modified_at: 2026-12-04
 description: "Discover ski touring, backcountry skiing, and ski mountaineering: definitions, discipline comparisons, beginner pathways, alpine history, and mountain ethics."
+hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">

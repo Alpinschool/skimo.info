@@ -12,6 +12,7 @@ redirect_from:
 is_collection_page: true
 show_safety_notice: true
 description: "Explore ski mountaineering destinations across Europe, the Americas, Asia, Caucasus, Africa, and Oceania—from alpine hubs to lesser-known ranges."
+hero_image_id: tre-cime-winter
 ---
 
 {% include views/destinations-directory.html %}

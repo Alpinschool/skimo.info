@@ -10,6 +10,7 @@ permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
 description: "Skitourengebiete weltweit für Skitouren und Skibergsteigen in Europa, Amerika, Asien, Kaukasus, Afrika und Ozeanien — von Alpenzentren bis zu fernen Gebirgen."
+hero_image_id: tre-cime-winter
 ---
 
 {% include views/destinations-directory.html %}

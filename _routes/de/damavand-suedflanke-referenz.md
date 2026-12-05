@@ -53,6 +53,7 @@ disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
 - winter-mountaineering
+hero_image_id: damavand-polour
 ---
 
 ## Historischer Überblick

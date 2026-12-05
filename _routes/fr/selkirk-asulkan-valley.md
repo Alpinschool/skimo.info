@@ -45,6 +45,7 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - ski-touring
+hero_image_id: asulkan-hut-selkirks
 ---
 
 ## Présentation historique de l'itinéraire

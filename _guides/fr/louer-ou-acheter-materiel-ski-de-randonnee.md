@@ -36,6 +36,7 @@ references:
   - title: UIAA — Inspection et mise au rebut du matériel de sécurité
     url: https://www.theuiaa.org/
     note: Standards internationaux concernant casques, cordes et harnais.
+hero_image_id: touring-boot-inserts
 ---
 
 ## Location, achat neuf ou occasion : comparer sur les bons critères

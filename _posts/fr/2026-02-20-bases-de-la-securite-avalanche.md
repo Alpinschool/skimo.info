@@ -26,6 +26,7 @@ references:
 - title: WSL Institut pour l'étude de la neige et des avalanches SLF
   url: https://www.slf.ch/fr/
   note: Ressources scientifiques sur le manteau neigeux et les avalanches.
+hero_image_id: south-tyrol-avalanche
 ---
 
 <div class="callout">

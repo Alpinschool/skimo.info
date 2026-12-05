@@ -40,6 +40,7 @@ disciplines:
   - ski-mountaineering
   - ski-touring
   - snowfield-travel
+hero_image_id: ski-crampons-harscheisen
 ---
 
 ## Mohair, Mix oder Nylon: Welches Steigfell passt?

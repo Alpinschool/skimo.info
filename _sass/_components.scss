@@ -520,6 +520,15 @@
   height: auto;
 }
 
+.editorial-figure--hub {
+  margin: 0 0 1.75rem;
+}
+
+.editorial-figure--hub img {
+  max-height: 440px;
+  object-fit: cover;
+}
+
 .editorial-figure figcaption {
   padding: 0.7rem 0.95rem;
   font-size: 0.84rem;

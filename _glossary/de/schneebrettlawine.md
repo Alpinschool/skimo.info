@@ -21,6 +21,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+hero_image_id: south-tyrol-avalanche
 ---
 
 Weiterführend: [Grundlagen der Lawinenkunde]({{ '/de/blog/grundlagen-der-lawinenkunde/' | relative_url }}) und [Schneemetamorphose & Schwachschichten]({{ '/de/research/schneemetamorphose-schwachschichten/' | relative_url }}).

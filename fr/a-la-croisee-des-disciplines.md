@@ -9,6 +9,7 @@ lede: En haute montagne hivernale, le ski-alpinisme s'arrête rarement là où c
 permalink: /fr/a-la-croisee-des-disciplines/
 show_safety_notice: true
 description: "Passerelles entre ski-alpinisme, alpinisme classique et hivernal, escalade mixte, glacier, arêtes techniques, glace et expéditions sur SKIMO."
+hero_image_id: ice-climbing-winter
 ---
 
 <div class="callout callout--answer">

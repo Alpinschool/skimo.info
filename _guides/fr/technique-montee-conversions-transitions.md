@@ -34,6 +34,7 @@ references:
 - title: Club Alpin Suisse (CAS) — Efficacité à la montée en randonnée à ski
   url: https://www.sac-cas.ch/
   note: Principes d'économie gestuelle et de gestion de l'effort.
+hero_image_id: snowbird-glacier-skinning
 ---
 
 ## 1. Foulée glissée et répartition des appuis

@@ -17,6 +17,7 @@ tags:
 - trip-reports
 - expeditions
 show_safety_notice: true
+hero_image_id: storebjorn-transition
 ---
 
 ## Why SKIMO Separates Field Reports From Route Profiles

@@ -88,12 +88,18 @@
     {% assign r_season = r.season | default: r.recommended_season %}
     {% assign r_act = r.primary_activity | default: "ski-mountaineering" %}
     {% assign r_act_obj = aw.disciplines | where: "id", r_act | first %}
+    {% assign img_id = r.card_image | default: r.hero_image_id %}
     <article class="card" data-filter-item
       data-activity="{{ r_act | downcase | escape }}"
       data-country="{{ r.country | downcase | escape }}"
       data-range="{{ r_range | downcase | escape }}"
       data-difficulty="{{ r.difficulty_level | default: r.difficulty | downcase | escape }}"
       data-search="{{ r.title | escape }} {{ r_act_obj.name[current_lang] | default: r_act | escape }} {{ r_range | escape }} {{ r.country | escape }} {{ r.starting_point | escape }} {{ r.summary | escape }}">
+      {% if img_id %}
+        <a class="card__media" href="{{ r.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {% include picture.html id=img_id sizes="(min-width: 960px) 50vw, 100vw" %}
+        </a>
+      {% endif %}
       <div class="card__body">
         <div class="card__meta">
           {% if r_act_obj %}<span class="badge {{ r_act_obj.badge_style }}">{{ r_act_obj.name[current_lang] | default: r_act_obj.name.en }}</span>{% endif %}

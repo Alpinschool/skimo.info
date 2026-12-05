@@ -6,7 +6,13 @@
 {% if guides.size > 0 %}
 <div class="grid grid--3" style="margin-top: 1.5rem;">
   {% for g in guides %}
+  {% assign img_id = g.card_image | default: g.hero_image_id %}
   <article class="card">
+    {% if img_id %}
+      <a class="card__media" href="{{ g.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
+      </a>
+    {% endif %}
     <div class="card__body">
       <div class="card__meta">
         <span class="badge">{{ g.eyebrow | default: t.section_learn }}</span>
