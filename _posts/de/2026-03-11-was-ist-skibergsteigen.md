@@ -6,7 +6,7 @@ status: published
 translation_id: article-what-is-skimo
 title: Was ist Skibergsteigen?
 subtitle: Definition, alpine Wurzeln, zentrale Fähigkeiten und wie modernes SkiMo klassisches Bergsteigen mit der Winterabfahrt verbindet.
-description: 'Eine fundierte Einführung ins Skibergsteigen (SkiMo): Definition, Entstehung, nötige Kompetenzen und Abgrenzung zum Pistenskifahren.'
+description: 'Was ist Skibergsteigen (SkiMo)? Definition, Entstehung, Abgrenzung zum Skitourengehen und Pistenskifahren sowie zentrale alpine Kompetenzen.'
 date: 2026-03-11
 last_modified_at: 2026-03-28
 author: skimo-editorial

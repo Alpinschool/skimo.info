@@ -30,6 +30,16 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Owner-Approved DE/FR Localized Terminology Policy & SEO Alignment
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Section 6.4 (Localized Terminology and Discipline Accuracy Policy), Part B Section 28.1 (Subsystems 3 and 23)
+- **Summary:**
+  - Codified the owner-approved DE/FR localized terminology policy in Part A Section 6.4: use `Skitour` / `Skitouren` / `Skitourengehen` (DE) and `ski de randonnée` / `ski de rando` (FR, plus `raid à ski` and `DVA/ARVA` where natural) as primary phrases in titles and meta descriptions of broad hubs and touring/beginner/safety/equipment/destination/ski-route pages, while retaining `Skibergsteigen` (DE) and `ski-alpinisme` (FR) as secondary mentions — and keeping them primary on competition, glacier/rope/mixed, Wider Alpine World, and explicit "What is SkiMo?" / discipline-distinction pages.
+  - Applied localized titles (`title` / `seo_title`) and `<= 160`-char meta descriptions across DE/FR hub pages, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, key DE/FR blog posts, equipment guides, technique/training/travel/ethics guides, all 17 DE and 17 FR destination profiles, and all 6 DE and 6 FR ski route profiles (leaving alpine mixed routes, competition content, EN pages, URLs/permalinks, canonicals, and hreflang links intact).
+- **Reason for change:** Owner-approved terminology decision based on DE/FR/EN search-demand keyword research to align search-facing terminology with real DACH and Francophone queries while preserving accurate discipline boundaries.
+- **Related implementation paths / commits:** `de/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,jenseits-der-bekannten-gipfel,about,contact,search}.md`, `de/blog/index.md`, `fr/{index,discover,learn,safety,equipment,destinations,routes,glossary,map,training,travel,research,au-dela-des-sommets-celebres,about,contact,search}.md`, `fr/blog/index.md`, `_data/translations/{de,fr}.yml`, `_data/navigation/{de,fr}.yml`, `_posts/{de,fr}/*`, `_equipment/{de,fr}/*`, `_guides/{de,fr}/*`, `_destinations/{de,fr}/*`, `_routes/{de,fr}/*`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Measurement Setup: IndexNow Workflow, Cookieless Analytics, Sitemap Index `<lastmod>`, Verification Guard & Privacy Disclosures
 
 - **Change type:** Both (Strategic requirement clarification and Implementation status update)

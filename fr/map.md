@@ -3,13 +3,13 @@ layout: page
 lang: fr
 section: map
 translation_id: map
-title: Carte mondiale des destinations et itinéraires
+title: Carte mondiale de ski de randonnée & itinéraires
 eyebrow: Référence géographique interactive
-lede: Explorez les destinations de ski-alpinisme vérifiées et les itinéraires historiques des Alpes, de Norvège arctique et d'Iran avec filtres par massif, difficulté et coordonnées GPS vérifiées.
+lede: Explorez les massifs vérifiés de ski de randonnée et de ski-alpinisme ainsi que les itinéraires historiques sur six continents avec filtres par massif, difficulté et coordonnées GPS.
 permalink: /fr/map/
 needs_map_js: true
 is_collection_page: true
-description: "Carte mondiale interactive de ski-alpinisme avec Leaflet et OpenStreetMap : destinations, itinéraires, filtres pays et difficulté, coordonnées WGS84 et GPX."
+description: "Carte interactive de ski de randonnée et ski-alpinisme (Leaflet/OSM) : destinations, itinéraires, filtres pays et difficulté, coordonnées WGS84 et GPX."
 ---
 
 {% include views/global-map.html %}

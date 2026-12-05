@@ -4,8 +4,8 @@ lang: de
 content_type: guide
 status: published
 translation_id: guide-aerobic-endurance
-title: Grundlagenausdauer & Aufstiegsökonomie für SkiMo
-description: 'Trainingsleitfaden für Skibergsteigen: polarisierte Ausdauerstruktur, exzentrische Kraft für die Abfahrt, Regeneration und Ernährung.'
+title: Grundlagenausdauer & Training für Skitouren
+description: 'Trainingsleitfaden für Skitouren und Skibergsteigen: Grundlagenausdauer, Aufstiegsökonomie, exzentrische Kraft, Regeneration und Ernährung.'
 summary: Aufbau der aeroben Basis, abfahrtsspezifische Beinkraft sowie Flüssigkeits- und Energieversorgung bei Kälte.
 date: 2026-03-04
 last_modified_at: 2026-03-20

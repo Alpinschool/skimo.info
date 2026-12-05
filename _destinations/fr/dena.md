@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-dena
 title: Massif du Dena
-description: 'Fiche destination ski-alpinisme massif du Dena (Zagros, Iran) : Qash-Mastan, fenêtres de neige printanière, accès et sécurité.'
+seo_title: Ski de randonnée Massif du Dena (Zagros, Iran) | SKIMO
+description: 'Ski de randonnée & ski-alpinisme dans le massif du Dena (Zagros, Iran) : Qash-Mastan, fenêtres de neige de printemps, accès et sécurité.'
 summary: Crête calcaire de 80 km alignant plusieurs dizaines de sommets au-dessus de 4 000 m, au rayonnement solaire printanier intense.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

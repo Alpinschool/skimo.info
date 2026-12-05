@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-patagonian-andes-bariloche
 title: Andes de Patagonie — Bariloche & Nahuel Huapi
+seo_title: Ski de randonnée Patagonie — Bariloche & Frey | SKIMO
 local_name: Cordillera Patagónica / San Carlos de Bariloche
-description: "Profil ski-alpinisme de Bariloche et des Andes de Patagonie : couloirs granitiques du refuge Frey, refuges du CAB, bulletin CIAV et guides AAGM/UIAGM."
+description: "Ski de randonnée & ski-alpinisme à Bariloche (Patagonie, Argentine) : refuge Frey, refuges CAB, bulletin avalanche CIAV et guides AAGM/UIAGM."
 summary: Principal pôle sud-américain de ski-alpinisme de refuge en refuge autour de Bariloche et du refuge Frey, entre aiguilles de granite, forêts de lengas et saison australe.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

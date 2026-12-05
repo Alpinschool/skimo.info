@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-southern-alps-aoraki
 title: Neuseeländische Alpen — Aoraki / Tasman-Gletscher
+seo_title: Skitouren Neuseeländische Alpen (Aoraki / Tasman) | SKIMO
 local_name: Kā Tiritiri o te Moana / Aoraki
-description: "Gebietsprofil Neuseeländische Alpen (Aoraki / Tasman-Gletscher): Frühjahrsskitouren am Gletscher, DOC/NZAC-Hütten, NZ Avalanche Advisory und NZMGA/IVBV."
+description: "Skitouren & Skibergsteigen in den Neuseeländischen Alpen (Aoraki/Tasman): Frühjahrstouren, DOC/NZAC-Hütten, NZ Avalanche Advisory und NZMGA."
 summary: Stark vergletscherte Hochgebirgsregion der Südhalbkugel rund um den Tasman- und Murchison-Gletscher mit DOC/NZAC-Hütten, Frühjahrstouren und rauem Tasmansee-Wetter.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

@@ -3,11 +3,11 @@ layout: page
 lang: fr
 section: training
 translation_id: training
-title: Entraînement & Performance
+title: Entraînement ski de randonnée & performance
 eyebrow: Section G · Endurance, Force, Récupération & Nutrition
-lede: Principes de préparation physique pour les longs dénivelés, l'économie gestuelle en montée, la maîtrise en descente, la récupération et l'alimentation en milieu froid.
+lede: "Principes de préparation physique pour le ski de randonnée et le ski-alpinisme : longs dénivelés, économie gestuelle en montée, maîtrise en descente et nutrition en milieu froid."
 permalink: /fr/training/
-description: "Entraînement en ski-alpinisme : endurance aérobie, renforcement musculaire, économie de montée, récupération, nutrition et biomécanique."
+description: "Entraînement ski de randonnée et ski-alpinisme : endurance aérobie, renforcement musculaire, économie de montée, récupération, nutrition et biomécanique."
 ---
 
 <div class="callout callout--answer">

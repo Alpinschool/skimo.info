@@ -4,8 +4,8 @@ lang: fr
 content_type: guide
 status: published
 translation_id: guide-hut-trip-planning
-title: Préparer un raid à skis de refuge en refuge
-description: 'Guide pratique pour organiser un raid de ski-alpinisme en refuges : logistique, rythme collectif, gestion du poids et échappatoires.'
+title: Préparer un raid à ski de refuge en refuge
+description: 'Organiser un raid à ski de refuge en refuge (ski de randonnée et ski-alpinisme) : logistique, rythme collectif, poids du sac et échappatoires.'
 summary: 'Méthode pratique pour organiser une traversée sur plusieurs jours : dénivelé adapté au groupe, réservation des refuges, poids du sac et journées de marge.'
 date: 2026-03-05
 last_modified_at: 2026-03-21
