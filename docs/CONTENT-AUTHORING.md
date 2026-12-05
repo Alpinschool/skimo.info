@@ -1,6 +1,6 @@
 # SKIMO Content Authoring Guide
 
-SKIMO supports **fully independent publishing** in English (`en`), German (`de`), and French (`fr`). You never need to translate an article into the other two languages before publishing.
+SKIMO supports **fully independent publishing** in English (`en`), German (`de`), and French (`fr`). You never need to translate an article into the other two languages before publishing on `skimo.info`. Every published article, guide, collection item, and companion Persian note must follow the standing editorial and publishing standards documented below and enforced in `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`.
 
 ---
 
@@ -16,7 +16,10 @@ Create a Markdown file inside the target language folder under `_posts/`:
 
 ```yaml
 ---
+content_id: en-post-my-topic          # Globally unique immutable ID (see docs/EDITORIAL-WORKFLOW.md)
 lang: en                              # en | de | fr
+content_type: article
+status: published                     # draft | review | scheduled | published | archived
 translation_id: my-topic-001          # OPTIONAL: omit if no translation exists yet
 title: Your Article Title
 subtitle: Concise editorial subtitle explaining the scope.
@@ -25,13 +28,15 @@ date: 2026-04-01
 last_modified_at: 2026-04-01
 author: skimo-editorial               # ID from _data/authors/authors.yml
 reviewer: safety-review-desk          # OPTIONAL: use for safety-sensitive articles
+expert_review_status: pending_external_review  # REQUIRED on safety content lacking a credentialed human reviewer
 category: fundamentals                # Slug from _data/categories/<lang>.yml
 tags:
   - skimo
   - safety
+related_ids: []                       # Verified same-language content_id values
 featured: false                       # Set true for blog hero highlight
 editor_pick: false                    # Set true for curated picks
-hero_image_id: ""                     # OPTIONAL: ID from _data/images.yml
+hero_image_id: ""                     # OPTIONAL: verified ID from _data/images.yml
 direct_answer: "One-to-two sentence direct answer for readers and answer engines."
 references:
   - title: "Authoritative Source Title"
@@ -47,7 +52,7 @@ references:
 
 ### Blog Pagination
 
-Each language blog displays 5 posts per page (`blog_posts_per_page: 5` in `_data/site/config.yml`). When a language's post count exceeds `5 × N`, add a thin pagination file `<lang>/blog/page/<N+1>/index.md` with `layout: blog` and `blog_page: <N+1>`.
+Each language blog displays 5 posts per page (`blog_posts_per_page: 5` in `_config.yml`). When a language's post count exceeds `5 × N`, add a thin pagination file `<lang>/blog/page/<N+1>/index.md` with `layout: blog`, `blog_page: <N+1>`, and `sitemap: false`.
 
 ---
 
@@ -66,18 +71,51 @@ All collections are partitioned into `en/`, `de/`, and `fr/` subdirectories:
 | Events | `_events/<lang>/` | `/<lang>/events/<slug>/` |
 | Glossary | `_glossary/<lang>/` | `/<lang>/glossary/<slug>/` |
 
-### Editorial Guardrails
-
-- Never invent coordinates, GPX tracks, elevations, prices, product ratings, credentials, or scientific DOIs.
-- Always distinguish historical route/destination geography from live snowpack and avalanche conditions.
-- Never imply official affiliation with ISMF or any national federation.
-- Add verified photographs only through `_data/images.yml` following the image-rights standard below.
+See `docs/EDITORIAL-WORKFLOW.md` for the full metadata schema across collections.
 
 ---
 
-## 3. Image Rights, Quality Standards & Adding Photographs
+## 3. German and French Terminology Standards
+
+- **German (`de`):** Use **Skitour** / **Skitouren** as the primary terms in page titles, meta descriptions, and general ski-touring content. Keep **Skibergsteigen** as a secondary term used on pages specifically focused on the alpine mountaineering / ski-mountaineering discipline itself.
+- **French (`fr`):** Use **ski de randonnée** as the primary term in page titles, meta descriptions, and general ski-touring content. Keep **ski-alpinisme** as a secondary term used on pages specifically focused on the alpine mountaineering / ski-mountaineering discipline itself.
+
+---
+
+## 4. Companion Persian Translation & Six-Pass Review Gate
+
+Every editorial article published on `https://skimo.info` also gets a **Persian (`fa`) translation** published as a note on `https://www.kavehrs.com/notes/`.
+
+### Required Metadata and Attribution on the Persian Note
+
+Each Persian note on `https://www.kavehrs.com/notes/` must include:
+
+- A **self-referencing canonical URL** pointing to the Persian note's URL on `kavehrs.com`.
+- **Reciprocal `hreflang` annotations** (`fa` ↔ `en`/`de`/`fr`) linking the Persian note and the published `skimo.info` edition(s).
+- A **visible translation statement** stating that the note is a Persian translation.
+- **Explicit attribution** linking back to the `skimo.info` source article.
+- Proper **RTL formatting**, keeping code, filenames, commands, and URLs unchanged.
+
+### Mandatory Six-Pass Review Gate Before Publication
+
+Before a Persian translation is published, **six different agents** must independently review it using six distinct review lenses:
+
+1. **Natural fluency** — fluent, idiomatic Persian that reads naturally.
+2. **Terminology consistency** — consistent alpine, ski-touring, ski-mountaineering, and safety terminology.
+3. **Accuracy against the source** — faithful to the `skimo.info` source with zero distortion, omission, or invented claims.
+4. **Comprehension for an Iranian reader** — clear and natural for an Iranian audience.
+5. **Orthography, typography, and RTL formatting** — accurate Persian spelling, ZWNJ/half-space usage, punctuation, and RTL layout (code, filenames, commands, and URLs kept unchanged).
+6. **Tone and final proofread** — cohesive tone and clean final proofread.
+
+All findings from all six review passes must be applied before publishing.
+
+---
+
+## 5. Image Rights, Quality Standards & Adding Photographs
 
 Every published image on SKIMO must comply with the standing image-rights standard:
+
+> **Current status:** The owner has not supplied personal photographs yet. Until personal photos are supplied, use verified open-license photography only (`rights_type: open_license`). Leave pages without a verifiable relevant image blank rather than using filler photos; owner photos can be dropped in later via `rights_type: owner_supplied` as documented below.
 
 1. **Accepted Rights Sources Only:**
    - **Openly licensed photographs** (`rights_type: open_license`): `CC0`, `Public domain`, `CC BY` (any version), or `CC BY-SA` (any version) with a verifiable source page URL, license URL, and photographer attribution.
@@ -160,3 +198,37 @@ When the site owner supplies an original photograph to fill a photo gap or repla
 
 3. Reference the new `id` in the target Markdown file(s) across EN/DE/FR via `hero_image_id: owner-surface-hoar-macro`.
 4. Run `python3 scripts/validate-editorial.py` and `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` to verify disk paths, rights fields, alt text, and HTML output. Both `_includes/hero-figure.html` and `_includes/views/photo-credits-list.html` automatically render owner-supplied credits cleanly without requiring an external `source_url` or `license_url`.
+
+
+---
+
+## 6. Operator Identity, Safety Review Gate & Editorial Guardrails
+
+- **Operator:** Kaveh Rezaei Shiraz (`https://www.kavehrs.com`).
+- **No invented data:** Never invent legal disclosures (addresses, registration numbers, phone numbers), credentials, expert reviewers, coordinates, GPX tracks, elevations, prices, product ratings, event dates/results, scientific DOIs, or live snow/avalanche conditions.
+- **Safety external review flag:** Safety-sensitive articles, guides, and reference entries (including avalanche, glacier-rescue, and difficulty-scale entries) without sign-off from an independent, credentialed human expert must keep `expert_review_status: pending_external_review` in front matter and visibly rendered in the UI.
+- **Historical vs. live conditions:** Always distinguish historical route/destination geography from live snowpack, weather, and avalanche conditions.
+- **Editorial independence:** Never imply official affiliation with ISMF or any national alpine federation.
+- **Contact page scope:** Contact pages (`/{en,de,fr}/contact/`) must **not** display the International Alpine Federations news feed; the federation feed lives exclusively on `/feed/`.
+
+---
+
+## 7. Global Map & Geographic Coverage Rules
+
+- Global destination and interactive map coverage explicitly includes the **Caucasus, West Asia, Central Asia, and South Asia** alongside Europe, East Asia, North America, South America, Africa, and Oceania.
+- Publish **only real places** backed by **reputable sources** and **verified WGS84 coordinates** (`coordinates_verified: true` with `coordinates_source`). Never fabricate locations, coordinates, or GPX tracks.
+
+---
+
+## 8. SEO, GEO & Pre-Merge Quality Gates
+
+- **AI crawlers stay allowed:** Keep search, citation, grounding, and AI crawlers permitted in `robots.txt` and Cloudflare/edge settings.
+- **Measurement and indexing:** Use **cookieless, GDPR-compliant analytics** plus **Google Search Console**, **Bing Webmaster Tools**, and **IndexNow** (submitting changed URLs post-deploy). Leave verification/analytics fields blank in `_data/site/config.yml` until real, authorized values are configured.
+- **CI quality gates must pass:** Before opening or merging a PR, verify locally and in CI:
+
+```bash
+python3 scripts/validate-editorial.py
+JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
+```
+
+- **Master specification synchronization:** Whenever a change modifies architecture, content models, editorial policies, SEO/crawler policy, integrations, or implementation status, update `SKIMO_MASTER_PROMPT.txt` (keeping Part A and Part B strictly separated) and prepend an entry to `docs/MASTER_PROMPT_CHANGELOG.md` per `.cursor/rules/skimo-master-prompt-maintenance.mdc`.

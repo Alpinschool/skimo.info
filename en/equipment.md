@@ -3,21 +3,26 @@ layout: page
 lang: en
 section: equipment
 translation_id: equipment
-title: Equipment Reference
-eyebrow: Section C · Technical Hardware & Systems
-lede: Objective reference profiles for touring skis, pin bindings, boots, skins, avalanche rescue equipment, alpine hardware, clothing systems, and maintenance — without fabricated product ratings or prices.
+title: Ski Touring & Ski Mountaineering Equipment
+eyebrow: Section C · Technical Hardware, Compatibility & Care
+lede: Principles-based reference guides for touring skis, pin, hybrid, and frame bindings, boots, climbing skins, avalanche rescue gear, alpine hardware, and checklists — without fabricated ratings or prices.
 permalink: /en/equipment/
+last_modified_at: 2026-12-04
 is_collection_page: true
-description: "Ski mountaineering equipment reference: touring skis, pin bindings, boots, skins, avalanche transceiver, probe, shovel, ice axes, crampons, and guides."
+description: "Ski touring and ski mountaineering equipment guide: ski width and sizing, binding types, touring boots, skins, avalanche trio, compatibility, and checklist."
 hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Editorial Equipment Standard</p>
-  <p>SKIMO documents functional principles, sizing trade-offs, compatibility standards (such as ISO 9523 touring soles and EN standards for alpine helmets and ice axes), and field maintenance. We do not fabricate product weights, retail prices, or star ratings.</p>
+  <p>A ski touring setup works as a matched mechanical system: skis, bindings, boots, skins, and crampons must agree on sole standards, width tolerances, and intended terrain. SKIMO documents functional trade-offs, technical standards (such as ISO 9523 touring soles, EN 300 718 transceivers, UIAA 156 shovels, and EN 12492 / EN 1077 helmets), and care procedures without inventing product weights, retail prices, or star ratings.</p>
 </div>
 
-## System Weight-Class Comparison
+## Planning &amp; Buying Guides
+
+{% include views/guides-by-section.html section="equipment" %}
+
+## System Weight-Class &amp; Terrain Comparison
 
 <div class="table-wrap">
   <table>
@@ -25,6 +30,7 @@ hero_image_id: pin-binding-closeup
       <tr>
         <th>Category</th>
         <th>Typical Waist Width</th>
+        <th>Binding &amp; Boot Character</th>
         <th>Primary Use Case</th>
         <th>Uphill Efficiency</th>
         <th>Downhill Stability</th>
@@ -34,6 +40,7 @@ hero_image_id: pin-binding-closeup
       <tr>
         <td><strong>Competition / Race</strong></td>
         <td class="tabular">64–68 mm</td>
+        <td>Minimalist race pin binding; ultralight carbon boot</td>
         <td>ISMF races, fitness ascents on firm snow</td>
         <td>Very high</td>
         <td>Minimal; demands skilled balance</td>
@@ -41,6 +48,7 @@ hero_image_id: pin-binding-closeup
       <tr>
         <td><strong>Light Alpine / Classic SkiMo</strong></td>
         <td class="tabular">78–88 mm</td>
+        <td>Lightweight pin binding with release; 2-buckle touring boot</td>
         <td>Long spring traverses, high-altitude peaks, steep couloirs</td>
         <td>High</td>
         <td>Reliable edge grip on firm &amp; spring snow</td>
@@ -48,6 +56,7 @@ hero_image_id: pin-binding-closeup
       <tr>
         <td><strong>All-Round Ski Touring</strong></td>
         <td class="tabular">88–98 mm</td>
+        <td>All-round pin binding with brakes; 2–4 buckle touring boot</td>
         <td>Versatile single-quiver winter and spring touring</td>
         <td>Moderate–High</td>
         <td>Balanced across powder, corn, and mixed snow</td>
@@ -55,6 +64,7 @@ hero_image_id: pin-binding-closeup
       <tr>
         <td><strong>Freeride Touring</strong></td>
         <td class="tabular">100–112+ mm</td>
+        <td>Reinforced pin or hybrid binding; stiff 4-buckle touring boot</td>
         <td>Shorter approaches prioritizing deep snow descents</td>
         <td>Moderate</td>
         <td>High float and damping at speed</td>
@@ -63,12 +73,11 @@ hero_image_id: pin-binding-closeup
   </table>
 </div>
 
-## Essential Categories Covered
+## Essential System Architecture
 
-- **Ski System**: Touring skis, pin and hybrid bindings, articulated ski touring boots, mohair/mix climbing skins, ski crampons, and fixed or telescopic poles.
-- **Avalanche Rescue Trio (Mandatory in Avalanche Terrain)**: 3-antenna digital avalanche transceiver (457 kHz standard), rigid aluminum avalanche shovel, and collapsible avalanche probe (typically 240–300 cm).
-- **Alpine Mountaineering Hardware**: Certified ski-mountaineering helmet (dual EN 12492 / EN 1077 standard where applicable), boot crampons compatible with touring soles, lightweight ice axe, harness, and glacier rescue kit.
-- **Pack &amp; Layering**: Dedicated safety-pocket backpack (20–35 L for day tours), breathable moisture-wicking base layers, active insulation, wind/waterproof shell, and spare dry gloves.
+- **Locomotion System**: [Touring skis]({{ '/en/equipment/touring-skis/' | relative_url }}), [pin, hybrid, and frame bindings]({{ '/en/equipment/pin-bindings/' | relative_url }}), articulated [touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}), mohair or blend [climbing skins, ski crampons, and poles]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}).
+- **Avalanche Rescue Trio (Mandatory in Uncontrolled Snow Terrain)**: [3-antenna digital transceiver (457 kHz), metal shovel, and rigid probe]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}), plus objective overview of avalanche airbag principles.
+- **Alpine Hardware &amp; Layering**: [Dual-certified helmet, ice axe, boot crampons, pack, and 3-layer clothing]({{ '/en/equipment/alpine-hardware-and-layering/' | relative_url }}), plus [cross-disciplinary gear limits]({{ '/en/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
 
 ## Structured Equipment Profiles
 

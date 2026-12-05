@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Rebase onto main; Assign Heroes to Merged Beginner/Equipment Guides
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 19)
+- **Summary:** Merged latest `origin/main` (PRs #18, #19, #21) into `cursor/image-coverage-and-rights-d3b6`, resolved conflicts in `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, and `docs/CONTENT-AUTHORING.md` keeping both sides' intent (standing editorial/publishing standards + detailed open-license / owner-supplied image workflows). Assigned verified `hero_image_id` values to 15 of 18 newly merged beginner/equipment-cluster guides; left the 3 resort-uphill guides without images pending an owner-supplied piste-skinning photograph.
+- **Reason for change:** Resolve post-merge conflicts on PR #20 and complete the planned PR #19 image follow-up.
+- **Related implementation paths / commits:** `_guides/{en,de,fr}/` beginner & equipment cluster pages, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
 ## 2026-12-04 — Standing Image-Rights Policy & Site-Wide Verified Open-License Photography Expansion
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)
@@ -38,9 +46,28 @@ Each entry must include:
   - Formalized the standing image-rights and quality standard in Part A Section 18.1: every published image must be either an owner-supplied copyrighted photograph (`rights_type: owner_supplied`) or a verified openly licensed photograph (`rights_type: open_license` under CC0, Public domain, CC BY, or CC BY-SA) with license URL, source URL, and visible attribution, >= ~1600 px on the long edge for heroes, and no unclear-rights, watermarked, stock-preview, or AI-generated images of real places.
   - Curated and visually verified 40 additional openly licensed Wikimedia Commons photographs (expanding `_data/images.yml` from 23 to 63 verified entries, all responsive 1800px + 960px WebP pairs) with zero owner-supplied entries assumed.
   - Added reusable `_includes/hero-figure.html` across all content layouts (`guide`, `equipment`, `route`, `research`, `event`, `glossary`, `page`, `article`, `destination`), lazy `.card__media` rendering across directory views, `owner_supplied`-ready credit rendering in `_includes/views/photo-credits-list.html`, structured-data `"image"` emission on route/event/page JSON-LD, and automated `_data/images.yml` rights and disk-file validation in `scripts/validate-editorial.py`.
-  - Achieved 100% verified hero image coverage across all `_destinations` (51/51), `_routes` (21/21), `_posts` (23/23), `_guides` (24/24), `_equipment` (21/21), `_research` (9/9), `_events` (9/9), `_trip_reports` (3/3), and 42 editorial hubs, plus 54/120 `_glossary` pages (22 glossary concepts / 66 pages intentionally left without images pending owner-supplied photography). Documented both open-license and owner-supplied onboarding workflows in `docs/CONTENT-AUTHORING.md`.
+  - Achieved verified hero image coverage across all `_destinations` (51/51), `_routes` (21/21), `_posts` (23/23), `_equipment` (21/21), `_research` (9/9), `_events` (9/9), `_trip_reports` (3/3), and 42 editorial hubs; `_guides` at 39/42 after assigning verified heroes to 15 of 18 newly merged beginner/equipment-cluster guides (3 resort-uphill guides intentionally left without images); plus 54/120 `_glossary` pages (22 glossary concepts / 66 pages intentionally left without images pending owner-supplied photography). Documented both open-license and owner-supplied onboarding workflows in `docs/CONTENT-AUTHORING.md`.
 - **Reason for change:** Approved standing image-rights policy and comprehensive image coverage remediation across all three language editions.
 - **Related implementation paths / commits:** `_data/images.yml`, `assets/images/{destinations,routes,events,editorial,safety,research,equipment}/`, `_includes/hero-figure.html`, `_includes/views/{photo-credits-list,routes-directory,equipment-directory,guides-by-section,research-directory,events-directory,trip-reports-directory}.html`, `_includes/structured-data.html`, `_layouts/{article,destination,guide,equipment,route,research,event,glossary,page}.html`, `_sass/_components.scss`, `scripts/validate-editorial.py`, `docs/CONTENT-AUTHORING.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 6 (6.4–6.5), 7, 9, 12, 18 (18.1), 19 (19.2), 21, 22, 23 (23.1, 23.3), 24 (24.3), 26, 27; Part B Sections 28.1 (Subsystems 3, 6, 10, 13, 19, 21, 22, 23, 25) and 28.2 (Discrepancies 5–7)
+- **Summary:**
+  - Codified all standing owner decisions stated on 2026-12-04 into Part A:
+    - DE/FR primary terminology (`Skitour`/`Skitouren` and `ski de randonnée` primary in titles/descriptions; `Skibergsteigen` and `ski-alpinisme` secondary for mountaineering-discipline pages).
+    - Companion Persian (`fa`) translation on `https://www.kavehrs.com/notes/` for every published `skimo.info` article (with self-referencing canonical, reciprocal `hreflang` `fa` <-> `en`/`de`/`fr`, visible translation statement, and source attribution) gated by a mandatory six-pass review by six different agents (natural fluency, terminology consistency, source accuracy, Iranian reader comprehension, orthography/typography/RTL, and tone/final proofread).
+    - Strict image rights and quality standard: owner's own photographs (copyright documented) or verifiable open licenses only (CC0, Public Domain, CC BY, CC BY-SA) with verified license, author, and attribution, in high quality; zero images of unclear rights.
+    - Explicit operator identity (`Kaveh Rezaei Shiraz`, `https://www.kavehrs.com`), strict ban on inventing legal data, credentials, or expert reviewers, and mandatory `pending external review` flag (`expert_review_status: pending_external_review`) on safety content without a credentialed human reviewer.
+    - Exclusion of the International Alpine Federations news feed from Contact pages (`/{en,de,fr}/contact/`); feed belongs exclusively on `/feed/`.
+    - Interactive global map coverage explicitly spanning Caucasus, West Asia, Central Asia, and South Asia (alongside all other global macro-regions) using only real places, reputable sources, and verified coordinates.
+    - Standing SEO/GEO operating rules: AI crawlers stay allowed, measurement uses cookieless GDPR-compliant analytics plus Google Search Console, Bing Webmaster Tools, and IndexNow, and CI quality gates must pass before merge/release.
+  - Added always-applied Cursor project rule `.cursor/rules/skimo-editorial-and-publishing-standards.mdc` and expanded `docs/CONTENT-AUTHORING.md` with all standing publishing standards.
+  - Synchronized Part B Section 28.1 and surfaced open `main`-branch discrepancies (Discrepancies 5–7 in Section 28.2: Contact page federation card, `robots.txt` AI crawler disallows, and pending DE/FR terminology + operator disclosure alignment on `main`) without marking unmerged work as implemented.
+- **Reason for change:** Permanently record owner-approved standing publishing, governance, media, map, and SEO/GEO decisions across repository rules, authoritative master specification, and authoring documentation.
+- **Related implementation paths / commits:** `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
 
 ## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
 
