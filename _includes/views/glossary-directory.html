@@ -14,7 +14,7 @@
   <div class="grid grid--2">
     {% for term in items %}
     <article class="glossary-card" data-filter-item
-      data-search="{{ term.title | escape }} {{ term.term_en | escape }} {{ term.term_de | escape }} {{ term.term_fr | escape }} {{ term.definition | escape }}">
+      data-search="{{ term.title | escape }} {{ term.term_en | escape }} {{ term.term_de | escape }} {{ term.term_fr | escape }} {% if term.alternate_names %}{{ term.alternate_names | join: ' ' | escape }} {% endif %}{{ term.definition | escape }}">
       <h2 class="card__title" style="margin-bottom:0.35rem;"><a href="{{ term.url | relative_url }}">{{ term.title }}</a></h2>
       <div class="glossary-langs">
         <span><strong>EN</strong> {{ term.term_en }}</span>

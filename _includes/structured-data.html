@@ -165,14 +165,61 @@
 }
 </script>
 {% elsif page.layout == "glossary" %}
+  {% assign alt_list = "" | split: "," %}
+  {% if page.alternate_names %}
+    {% for an in page.alternate_names %}
+      {% assign an_trim = an | strip %}
+      {% if an_trim != "" and an_trim != page.title %}
+        {% unless alt_list contains an_trim %}{% assign alt_list = alt_list | push: an_trim %}{% endunless %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
+  {% assign lang_terms = "" | split: "," %}
+  {% if page.term_en %}{% assign lang_terms = lang_terms | push: page.term_en %}{% endif %}
+  {% if page.term_de %}{% assign lang_terms = lang_terms | push: page.term_de %}{% endif %}
+  {% if page.term_fr %}{% assign lang_terms = lang_terms | push: page.term_fr %}{% endif %}
+  {% for lt in lang_terms %}
+    {% assign lt_trim = lt | strip %}
+    {% if lt_trim != "" and lt_trim != page.title %}
+      {% unless alt_list contains lt_trim %}{% assign alt_list = alt_list | push: lt_trim %}{% endunless %}
+    {% endif %}
+  {% endfor %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "DefinedTerm",
   "name": {{ page.title | jsonify }},
+  {% if alt_list.size > 0 %}"alternateName": {{ alt_list | jsonify }},{% endif %}
   "description": {{ page.definition | default: page.description | jsonify }},
-  "inDefinedTermSet": "{{ site.url }}/{{ current_lang }}/glossary/",
+  {% if page.translation_id %}"termCode": {{ page.translation_id | jsonify }},{% endif %}
+  "inDefinedTermSet": {
+    "@type": "DefinedTermSet",
+    "@id": "{{ site.url }}/{{ current_lang }}/glossary/#definedtermset",
+    "name": {{ t.section_glossary | jsonify }},
+    "inLanguage": {{ current_lang | jsonify }},
+    "url": "{{ site.url }}/{{ current_lang }}/glossary/"
+  },
   "url": {{ canonical_url | jsonify }}
+}
+</script>
+{% elsif page.section == "glossary" and page.is_collection_page %}
+  {% assign gloss_items = site.glossary | where: "lang", current_lang | sort: "title" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "@id": "{{ site.url }}/{{ current_lang }}/glossary/#definedtermset",
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | default: site.description | jsonify }},
+  "inLanguage": {{ current_lang | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "hasDefinedTerm": [
+    {% for g in gloss_items %}{
+      "@type": "DefinedTerm",
+      "name": {{ g.title | jsonify }},
+      "url": {{ g.url | absolute_url | jsonify }}
+    }{% unless forloop.last %},{% endunless %}{% endfor %}
+  ]
 }
 </script>
 {% elsif page.layout == "event" %}

@@ -102,7 +102,7 @@ layout: default
       {% endif %}
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% if r_nav %}
       <h2>{{ t.route_navigation }}</h2>

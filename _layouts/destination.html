@@ -96,7 +96,7 @@ layout: default
       </section>
       {% endif %}
 
-      {{ content }}
+      {% include glossary-autolink.html html=content lang=current_lang %}
 
       {% if page.terrain_characteristics or page.transportation or page.accommodation_guiding or page.local_organizations or page.environmental_considerations or page.safety_considerations or page.weather_avalanche_resources %}
       <section class="dest-structured-notes" aria-labelledby="dest-field-notes-heading">
