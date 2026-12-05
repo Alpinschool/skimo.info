@@ -60,11 +60,6 @@ defaults:
       lang: en
       layout: page
   - scope:
-      path: ""
-      type: pages
-    values:
-      last_modified_at: 2026-12-04
-  - scope:
       path: "en"
     values:
       lang: en
@@ -151,7 +146,7 @@ defaults:
       section: destinations
       content_type: destination
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /en/destinations/:name/
   - scope:
       path: "_destinations/de"
@@ -162,7 +157,7 @@ defaults:
       section: destinations
       content_type: destination
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /de/destinations/:name/
   - scope:
       path: "_destinations/fr"
@@ -173,7 +168,7 @@ defaults:
       section: destinations
       content_type: destination
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /fr/destinations/:name/
 
   # Routes
@@ -186,7 +181,7 @@ defaults:
       section: routes
       content_type: route
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /en/routes/:name/
   - scope:
       path: "_routes/de"
@@ -197,7 +192,7 @@ defaults:
       section: routes
       content_type: route
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /de/routes/:name/
   - scope:
       path: "_routes/fr"
@@ -208,7 +203,7 @@ defaults:
       section: routes
       content_type: route
       status: published
-      needs_map_js: true
+      needs_map_js: lazy
       permalink: /fr/routes/:name/
 
   # Equipment
@@ -414,6 +409,7 @@ exclude:
   - SKIMO_MASTER_PROMPT.txt
   - docs
   - scripts
+  - lighthouserc.json
   - _config_dev.yml
   - assets/gpx/README.md
   - assets/fonts/NOTICE.txt

@@ -222,6 +222,7 @@ map_no_results: Keine Ziele oder Routen entsprechen den gewählten Filtern.
 map_attribution_note: Kartenkacheln von OpenStreetMap-Mitwirkenden (ODbL) und OpenTopoMap (CC-BY-SA). Kartenengine Leaflet (BSD-2-Clause).
 map_no_js_notice: Für die interaktive Kartenansicht ist JavaScript erforderlich. Alle verifizierten Orte, Koordinaten und Profillinks stehen in der folgenden Übersicht bereit.
 map_minimap_heading: Geografische Lage
+map_lazy_placeholder: Interaktive Karte wird beim Scrollen automatisch geladen.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter

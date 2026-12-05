@@ -1,0 +1,113 @@
+name: SKIMO Quality Gates (Links, SEO, JSON-LD, Hreflang, Lighthouse)
+
+on:
+  pull_request:
+    branches: ["main"]
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "quality-gates-${{ github.ref }}"
+  cancel-in-progress: true
+
+jobs:
+  seo-and-links:
+    name: Build, SEO, JSON-LD, Hreflang & Link Checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install PyYAML for editorial validation
+        run: python3 -m pip install --quiet pyyaml
+
+      - name: Run SKIMO Editorial & Metadata Validation
+        run: python3 scripts/validate-editorial.py
+
+      - name: Set up Ruby & Bundler
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.2"
+          bundler-cache: true
+
+      - name: Write commit-based asset version
+        run: |
+          mkdir -p _data/generated
+          SHA="${GITHUB_SHA:-$(git rev-parse HEAD)}"
+          printf 'sha: "%s"\n' "${SHA:0:12}" > _data/generated/asset_version.yml
+
+      - name: Build production Jekyll site
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --strict_front_matter
+
+      - name: Validate JSON-LD, Hreflang Reciprocity, Sitemaps & Lazy Maps
+        run: python3 scripts/validate-site-seo.py --site-dir ./_site
+
+      - name: Install html-proofer
+        run: gem install html-proofer --no-document
+
+      - name: Check internal links, anchors & local assets (blocking)
+        run: >-
+          htmlproofer ./_site
+          --disable-external
+          --allow-hash-href
+          --swap-urls "^https\://skimo\.info/:/"
+          --ignore-files "/404\.html/"
+
+      - name: Check external links (non-blocking report)
+        continue-on-error: true
+        run: >-
+          htmlproofer ./_site
+          --no-enforce-https
+          --no-check-external-hash
+          --ignore-files "/404\.html/"
+          --ignore-urls "/^\/|^#|^https?:\/\/skimo\.info/"
+          --ignore-status-codes "403,429,999"
+          --typhoeus '{"connecttimeout":10,"timeout":20}'
+
+      - name: Upload built _site for Lighthouse CI
+        uses: actions/upload-artifact@v4
+        with:
+          name: built-site-quality-gates
+          path: ./_site
+          retention-days: 1
+
+  lighthouse:
+    name: Lighthouse CI Performance Budget
+    runs-on: ubuntu-latest
+    needs: seo-and-links
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Download built _site
+        uses: actions/download-artifact@v4
+        with:
+          name: built-site-quality-gates
+          path: ./_site
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run Lighthouse CI
+        run: npx --yes @lhci/cli@0.15.1 autorun --config=./lighthouserc.json --upload.target=filesystem --upload.outputDir=.lighthouseci
+
+      - name: Upload Lighthouse CI reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lighthouse-reports
+          path: .lighthouseci
+          retention-days: 7

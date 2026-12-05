@@ -11,7 +11,7 @@ date: 2026-02-27
 last_modified_at: 2026-03-19
 author: skimo-editorial
 reviewer: safety-review-desk
-category: materiel
+category: equipement
 tags:
 - materiel
 - fixations-inserts

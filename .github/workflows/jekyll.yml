@@ -50,6 +50,13 @@ jobs:
         # individual source failures; committed fallback YAML keeps builds green.
         run: python3 scripts/fetch-federation-feeds.py
         continue-on-error: true
+      - name: Write commit-based asset version
+        # Pin ?v= cache-busting to the commit SHA so hourly scheduled rebuilds
+        # keep Cloudflare and browser CSS/JS caches warm.
+        run: |
+          mkdir -p _data/generated
+          SHA="${GITHUB_SHA:-$(git rev-parse HEAD)}"
+          printf 'sha: "%s"\n' "${SHA:0:12}" > _data/generated/asset_version.yml
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

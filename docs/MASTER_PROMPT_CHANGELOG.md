@@ -30,6 +30,19 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Commit-SHA Asset Cache-Busting, Lazy-Loaded Leaflet, CI Quality Gates & Truthful Page Freshness
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 4, 10, 23, 24)
+- **Summary:**
+  - Removed the global `last_modified_at: 2026-12-04` default for `type: pages` in `_config.yml` so pages only emit `<lastmod>` / modified timestamps when explicitly declared, and replaced per-build Unix timestamp `?v={{ site.time | date: '%s' }}` cache-busting in `_layouts/default.html` with a 12-character commit-SHA asset version (`_data/generated/asset_version.yml` populated from `GITHUB_SHA` in CI, falling back to `site.github.build_revision`) so hourly scheduled builds preserve CSS/JS caches.
+  - Implemented `IntersectionObserver`-based lazy loading of Leaflet (`assets/js/map-lazy.js`, `window.SkimoMap.initMinimap` in `assets/js/map.js`, `needs_map_js: lazy` for all 72 destination/route pages, fixed-height localized `.minimap-placeholder` to avoid CLS) while keeping full interactive map hubs (`/{en,de,fr}/map/`) eagerly loaded.
+  - Added a separate CI quality-gates workflow (`.github/workflows/quality-gates.yml`) running `scripts/validate-editorial.py`, `scripts/validate-site-seo.py` (784 JSON-LD blocks after glossary expansion merge, strict HTML + XML sitemap `hreflang` reciprocity, canonicals, non-timestamp `?v=`, lazy-map markup), `html-proofer` (blocking for internal links/anchors, non-blocking for external links), and Lighthouse CI (`lighthouserc.json` performance/a11y/SEO/CLS/asset-size budgets).
+  - Repaired 5 mismatched blog post `category` slugs and scoped `_layouts/article.html` tag links to `posts` so `html-proofer` passes across 1,239 internal links/anchors with 0 errors (verified after merging latest `main`).
+  - Documented recommended Cloudflare Cache Rules for versioned assets, fonts/images, and HTML/XML/JSON plus the CI quality-gates workflow in `docs/DEPLOYMENT.md`.
+- **Reason for change:** Implement `freshness-signals`, `ci-quality-gates`, and `cwv-map-lazy` from the SEO/GEO roadmap while keeping hourly scheduled deployments reliable and cache-friendly.
+- **Related implementation paths / commits:** `_config.yml`, `.gitignore`, `_layouts/{default,destination,route,article}.html`, `assets/js/{map-lazy,map}.js`, `_sass/_components.scss`, `_data/translations/{en,de,fr}.yml`, `_posts/{en,de,fr}/`, `.github/workflows/{jekyll,quality-gates}.yml`, `scripts/validate-site-seo.py`, `lighthouserc.json`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Owner-Approved DE/FR Localized Terminology Policy & SEO Alignment
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)

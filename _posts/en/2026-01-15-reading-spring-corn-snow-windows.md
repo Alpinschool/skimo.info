@@ -10,7 +10,7 @@ date: 2026-01-15
 last_modified_at: 2026-02-28
 author: science-desk
 reviewer: safety-review-desk
-category: science
+category: training-science
 tags:
 - spring-touring
 - corn-snow
