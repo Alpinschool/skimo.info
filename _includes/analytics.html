@@ -1,0 +1,22 @@
+{%- comment -%}
+  Privacy-friendly, cookieless analytics integration.
+  Emits markup ONLY in production builds when a supported provider and its
+  required configuration fields are set in _data/site/config.yml.
+  Note: When Cloudflare Proxy Automatic Setup already injects beacon.min.js at
+  the edge, keep analytics.provider empty to prevent duplicate pageview counting.
+{%- endcomment -%}
+{%- if jekyll.environment == "production" -%}
+  {%- assign cfg = site.data.site.config -%}
+  {%- assign analytics_provider = cfg.analytics.provider | default: "" | strip | downcase -%}
+  {%- assign analytics_domain = cfg.analytics.domain | default: "" | strip -%}
+  {%- assign analytics_id = cfg.analytics.tracking_id | default: "" | strip -%}
+  {%- assign analytics_src = cfg.analytics.script_url | default: "" | strip -%}
+  {%- if analytics_provider == "cloudflare" and analytics_id != "" %}
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "{{ analytics_id | escape }}"}'></script>
+  {%- elsif analytics_provider == "plausible" and analytics_domain != "" %}
+    {%- if analytics_src == "" %}{% assign analytics_src = "https://plausible.io/js/script.js" %}{% endif %}
+<script defer data-domain="{{ analytics_domain | escape }}" src="{{ analytics_src | escape }}"></script>
+  {%- elsif analytics_provider == "umami" and analytics_src != "" and analytics_id != "" %}
+<script defer src="{{ analytics_src | escape }}" data-website-id="{{ analytics_id | escape }}"></script>
+  {%- endif -%}
+{%- endif -%}

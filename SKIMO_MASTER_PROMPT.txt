@@ -995,11 +995,14 @@ SKIMO never promises guaranteed search rankings, AI indexing, or citations.
 
 24.3 Privacy
 - GDPR-conscious data minimization by default
-- Cookieless, GDPR-compliant analytics only (zero advertising or behavioral
-  tracking cookies), paired with Google Search Console, Bing Webmaster Tools,
-  and IndexNow for measurement and indexing
-- Explicit consent prior to any newsletter or analytics data processing where
-  applicable
+- Cookieless, GDPR-compliant, non-profiling aggregate web analytics only
+  (e.g., Cloudflare Web Analytics, Plausible, or Umami; zero advertising or
+  behavioral tracking cookies), paired with Google Search Console, Bing
+  Webmaster Tools, and IndexNow for measurement and indexing
+- Strictly cookieless analytics may operate without a consent banner when
+  transparently disclosed in the privacy policy; explicit consent is required
+  prior to any newsletter subscription (double opt-in) or any cookie-based or
+  personal-data analytics processing
 - Real analytics, IndexNow, or search-console verification IDs added only when
   authorized and verified (never placeholder or invented IDs)
 
@@ -1423,39 +1426,53 @@ Status Vocabulary:
     Status: Requires review
     Paths:  _includes/seo.html, _includes/structured-data.html, sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
-            _includes/sitemap-url.xml, robots.txt, llms.txt, 404.html,
-            scripts/validate-site-seo.py, .github/workflows/quality-gates.yml
+            _includes/sitemap-url.xml, _data/site/config.yml,
+            scripts/submit-indexnow.py, scripts/validate-site-seo.py,
+            .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
+            robots.txt, llms.txt, 404.html
     Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
             pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
             landing/home titles (via seo_title support and duplicate-tagline
             guard), untruncated <=160-char meta descriptions across pages
-            (including glossary definitions), truthful <lastmod> on sitemaps
-            (global type: pages last_modified_at default removed from
-            _config.yml; paginated /blog/page/N/ URLs excluded and
-            noindex,follow on blog_page > 1), Open Graph, Twitter cards, Atom
-            feeds, llms.txt, and multilingual 404 are implemented and verified
-            via production build and automated CI quality gates
-            (scripts/validate-site-seo.py verifies JSON-LD blocks, canonicals,
-            strict HTML+XML hreflang reciprocity, and non-timestamp ?v=
-            cache-busters; html-proofer verifies internal links/anchors with 0
-            errors; Lighthouse CI enforces Perf/A11y/SEO/CLS budgets). JSON-LD
-            emits Organization, WebSite, BreadcrumbList, Article, BlogPosting,
-            TouristDestination, Place, DefinedTerm (with alternateName,
-            termCode, and structured inDefinedTermSet), DefinedTermSet (on
-            glossary hubs), CollectionPage, WebPage; ItemList, Event (verified
-            dates), and Person (verified individuals) are not yet emitted.
-            Remaining discrepancies on main: (a) `robots.txt` currently
-            disallows AI training crawlers (GPTBot, Google-Extended,
-            ClaudeBot, etc.), conflicting with the approved Part A Section
-            23.3 policy that AI crawlers stay allowed (Discrepancy 6);
-            (b) Google Search Console, Bing Webmaster Tools, cookieless
-            analytics, and IndexNow deployment submission are not yet
-            configured on main.
+            (including glossary definitions), truthful <lastmod> on
+            sitemap.xml (computed per child sitemap max date) and all 6
+            segmented sitemaps (global type: pages last_modified_at default
+            removed from _config.yml; drafts and paginated /blog/page/N/
+            URLs excluded, with noindex,follow on blog_page > 1), Open Graph,
+            Twitter cards, Atom feeds, llms.txt, and multilingual 404 are
+            implemented and verified via production build and automated CI
+            quality gates (scripts/validate-site-seo.py verifies JSON-LD
+            blocks, canonicals, strict HTML+XML hreflang reciprocity, and
+            non-timestamp ?v= cache-busters; html-proofer verifies internal
+            links/anchors with 0 errors; Lighthouse CI enforces
+            Perf/A11y/SEO/CLS budgets). JSON-LD emits Organization, WebSite,
+            BreadcrumbList, Article, BlogPosting, TouristDestination, Place,
+            DefinedTerm (with alternateName, termCode, and structured
+            inDefinedTermSet), DefinedTermSet (on glossary hubs),
+            CollectionPage, WebPage; ItemList, Event (verified dates), and
+            Person (verified individuals) are not yet emitted. Search-engine
+            verification meta tags (Google / Bing) in `_includes/seo.html` and
+            `_data/site/config.yml` render only when configured (currently empty
+            pending owner GSC/Bing setup). IndexNow build-time key-file
+            generation and post-deploy changed-URL ping
+            (`scripts/submit-indexnow.py` + `.github/workflows/jekyll.yml`) are
+            implemented and pending owner configuration of the `INDEXNOW_KEY`
+            GitHub Actions secret (Blocked by external dependency for live
+            activation). Cookieless Cloudflare Web Analytics is already active
+            on live https://skimo.info via Cloudflare Proxy edge injection
+            (see Subsystem 24). Remaining discrepancies on main: (a)
+            `robots.txt` currently disallows AI training crawlers (GPTBot,
+            Google-Extended, ClaudeBot, etc.), conflicting with the approved
+            Part A Section 23.3 policy that AI crawlers stay allowed
+            (Discrepancy 6); (b) owner-side Google Search Console / Bing
+            Webmaster Tools verification + sitemap submission and live
+            IndexNow activation via `INDEXNOW_KEY` remain pending.
 
 24. Accessibility, Performance & Privacy
     Status: Implemented but not fully verified
-    Paths:  _layouts/default.html, _sass/, assets/fonts/, assets/js/main.js,
+    Paths:  _layouts/default.html, _includes/analytics.html,
+            _data/site/config.yml, _sass/, assets/fonts/, assets/js/main.js,
             assets/js/map-lazy.js, _includes/picture.html,
             _includes/lightbox.html, {en,de,fr}/privacy.md,
             lighthouserc.json, .github/workflows/quality-gates.yml,
@@ -1468,12 +1485,19 @@ Status Vocabulary:
             lazy-loaded Leaflet on destination/route pages, commit-SHA ?v=
             asset versioning, documented Cloudflare cache rules in
             docs/DEPLOYMENT.md, and zero tracking cookies are in place.
+            Cookieless Cloudflare Web Analytics is active on live
+            https://skimo.info via Cloudflare Proxy edge auto-injection
+            (disclosed in EN/DE/FR privacy.md alongside Cloudflare CDN/proxy
+            and GitHub Pages hosting); _includes/analytics.html also supports
+            opt-in production-only cookieless analytics configuration
+            (cloudflare manual beacon, plausible, umami) and emits zero scripts
+            while analytics.provider is blank to prevent double-counting.
             Lighthouse CI (lighthouserc.json) enforces Perf >= 85, A11y/BP/SEO
             >= 90, CLS <= 0.1, <= 50 KB script/stylesheet budgets, and 0
-            third-party requests (locally verified 97-100 Perf, 96-100 A11y,
-            100 BP/SEO, 0 CLS across 5 representative templates). Full WCAG 2.2
-            AA manual audit, prefers-reduced-motion verification, and live
-            deployment field Core Web Vitals measurement remain to be verified.
+            third-party requests in the quality-gates workflow (edge analytics
+            is not present in local LHCI runs). Full WCAG 2.2 AA manual audit,
+            prefers-reduced-motion verification, and live deployment field
+            Core Web Vitals measurement remain to be verified.
 
 25. Specification Maintenance Infrastructure
     Status: Implemented and verified
