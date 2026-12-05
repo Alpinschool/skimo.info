@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-chamonix-mont-blanc
 title: Chamonix & Massif du Mont-Blanc
-description: 'Fiche destination ski-alpinisme Chamonix et Mont-Blanc : glaciers, fenêtres saisonnières, refuges, accès et dangers alpins.'
+seo_title: Ski de randonnée Chamonix & Mont-Blanc | SKIMO
+description: 'Ski de randonnée & ski-alpinisme à Chamonix et dans le massif du Mont-Blanc : glaciers, Haute Route, refuges, accès et dangers alpins.'
 summary: Massif granitique glaciaire emblématique réunissant grandes courses sur glacier, couloirs raides et départ occidental de la Haute Route Chamonix–Zermatt.
 date: 2026-03-20
 last_modified_at: '2026-12-04'

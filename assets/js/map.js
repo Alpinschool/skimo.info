@@ -414,10 +414,19 @@
   }
 
   // 2. Embedded Mini-Map on Destination & Route detail pages
-  document.querySelectorAll("[data-skimo-minimap]").forEach(function (el) {
+  function initMinimap(el) {
+    if (!el || el.getAttribute("data-map-initialized") === "true") return;
     var lat = parseFloat(el.getAttribute("data-lat"));
     var lng = parseFloat(el.getAttribute("data-lng"));
     if (isNaN(lat) || isNaN(lng)) return;
+
+    el.setAttribute("data-map-initialized", "true");
+    el.removeAttribute("aria-busy");
+
+    var placeholder = el.querySelector(".minimap-placeholder");
+    if (placeholder && placeholder.parentNode === el) {
+      el.removeChild(placeholder);
+    }
 
     var title = el.getAttribute("data-title") || "";
     var type = el.getAttribute("data-type") || "destination";
@@ -449,5 +458,14 @@
         escapeHtml(formatCoords(lat, lng)) +
         "</span></div>"
     );
+  }
+
+  window.SkimoMap = {
+    initMinimap: initMinimap
+  };
+
+  document.querySelectorAll("[data-skimo-minimap]").forEach(function (el) {
+    if (el.getAttribute("data-map-lazy") === "true") return;
+    initMinimap(el);
   });
 })();

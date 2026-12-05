@@ -1,5 +1,5 @@
-site_tagline: Internationale Referenzplattform für Skibergsteigen & Winteralpinismus
-site_footer_desc: Unabhängige internationale Fachplattform mit Skibergsteigen im Kern und weiter Perspektive auf Winter- und Hochalpinismus, Bergsicherheit, Ausrüstung, weltweite Gebirgsziele, Routen und Forschung.
+site_tagline: Internationale Referenzplattform für Skitouren, Skibergsteigen & Winteralpinismus
+site_footer_desc: "Unabhängige internationale Fachplattform für Skitouren, Skibergsteigen und Winteralpinismus: Bergsicherheit, Ausrüstung, weltweite Skitourengebiete, Routen, Ausbildung und Forschung."
 skip_to_content: Zum Hauptinhalt springen
 home: Startseite
 menu: Menü
@@ -20,13 +20,13 @@ search_placeholder: Artikel, Ratgeber, Ausrüstung, Ziele, Routen, Glossar durch
 search_scope_lang: Nur Deutsch
 search_scope_all: Alle Sprachen (EN / DE / FR)
 search_button: Suchen
-search_no_results: Keine passenden Einträge gefunden. Versuchen Sie allgemeinere Begriffe aus dem Skibergsteigen.
+search_no_results: Keine passenden Einträge gefunden. Versuchen Sie allgemeinere Begriffe aus Skitourengehen und Skibergsteigen.
 search_results_count: Ergebnisse
 search_loading: Suchindex wird geladen...
 
 # Blog & editorial metadata
 blog_title: SKIMO Journal
-blog_subtitle: Unabhängige deutschsprachige Fachbeiträge, Grundlagenartikel, Sicherheitsanalysen und Berichte aus dem Skibergsteigen.
+blog_subtitle: Unabhängige deutschsprachige Fachbeiträge, Grundlagenartikel, Sicherheitsanalysen und Berichte zu Skitouren und Skibergsteigen.
 featured_article: Schwerpunktthema
 editor_picks: Redaktionsempfehlungen
 latest_articles: Aktuelle Beiträge
@@ -68,7 +68,7 @@ editorial_sample_notice: Redaktioneller Referenzartikel — eigenständige deuts
 
 # Safety & integrity notices
 safety_disclaimer_title: Hinweis zur Bergsicherheit
-safety_disclaimer_body: Skibergsteigen ist mit alpinen Gefahren durch Lawinen, Gletscher, Gelände und Wetter verbunden. Online-Artikel ersetzen weder eine qualifizierte Ausbildung noch das Üben der Kameradenrettung oder aktuelle amtliche Lawinenlageberichte.
+safety_disclaimer_body: Skitourengehen und Skibergsteigen sind mit alpinen Gefahren durch Lawinen, Gletscher, Gelände und Wetter verbunden. Online-Artikel ersetzen weder eine qualifizierte Ausbildung noch das Üben der Kameradenrettung oder aktuelle amtliche Lawinenlageberichte.
 route_disclaimer_title: Historische Routenreferenz — kein Zustandsbericht
 route_disclaimer_body: Routenprofile dokumentieren allgemeinen geografischen und historischen Kontext. Sie sind keine aktuellen Schnee-, Gletscher- oder Lawinenlageberichte. Verlassen Sie sich bei der Navigation niemals allein auf statische Beschreibungen oder ungeprüfte Tracks.
 ismf_disclaimer: SKIMO ist eine unabhängige Publikation und steht in keiner offiziellen Verbindung zur International Ski Mountaineering Federation (ISMF) oder einem nationalen Verband.
@@ -76,7 +76,7 @@ no_gpx: Keine verifizierte GPX-Datei hinterlegt
 gpx_download: Verifizierte GPX-Datei herunterladen
 
 # Collection labels
-section_discover: Skibergsteigen entdecken
+section_discover: Skitouren & Skibergsteigen entdecken
 section_learn: Lernzentrum
 section_equipment: Ausrüstung
 section_safety: Bergsicherheit
@@ -200,8 +200,8 @@ not_found_body: Die aufgerufene Adresse existiert nicht auf skimo.info. Wählen 
 
 # Interactive Global Map
 section_map: Interaktive Karte
-map_title: Globale Ziel- & Routenkarte
-map_subtitle: Erkunden Sie verifizierte Skibergsteigen-Regionen und historische Routenkorridore in den Alpen, Nordeuropa und im Iran.
+map_title: Globale Skitouren- & Routenkarte
+map_subtitle: Erkunden Sie verifizierte Skitouren- und Skibergsteiger-Regionen sowie historische Routenkorridore auf sechs Kontinenten.
 map_filter_type: Ebene
 map_type_all: Ziele & Routen
 map_type_destinations: Nur Ziele
@@ -222,6 +222,7 @@ map_no_results: Keine Ziele oder Routen entsprechen den gewählten Filtern.
 map_attribution_note: Kartenkacheln von OpenStreetMap-Mitwirkenden (ODbL) und OpenTopoMap (CC-BY-SA). Kartenengine Leaflet (BSD-2-Clause).
 map_no_js_notice: Für die interaktive Kartenansicht ist JavaScript erforderlich. Alle verifizierten Orte, Koordinaten und Profillinks stehen in der folgenden Übersicht bereit.
 map_minimap_heading: Geografische Lage
+map_lazy_placeholder: Interaktive Karte wird beim Scrollen automatisch geladen.
 
 # Multilingual Newsletter & Engagement
 section_newsletter: Newsletter

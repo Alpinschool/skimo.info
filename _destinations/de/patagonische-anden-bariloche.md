@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-patagonian-andes-bariloche
 title: Patagonische Anden — Bariloche & Nahuel Huapi
+seo_title: Skitouren Patagonien — Bariloche & Refugio Frey | SKIMO
 local_name: Cordillera Patagónica / San Carlos de Bariloche
-description: 'Gebietsprofil Bariloche / Patagonische Anden (Argentinien): Refugio Frey, Hütten des Club Andino Bariloche, CIAV-Lawinenbericht und AAGM/IVBV-Bergführer.'
+description: 'Skitouren & Skibergsteigen in Bariloche / Patagonische Anden (Argentinien): Refugio Frey, CAB-Hütten, CIAV-Lawinenbericht und AAGM-Führer.'
 summary: Südamerikas bedeutendstes Hütten-Skitourenzentrum rund um Bariloche und das Refugio Frey mit Granittürmen, Lenga-Wäldern und Südhalbkugel-Saison von Juli bis Oktober.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

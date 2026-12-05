@@ -3,12 +3,12 @@ layout: page
 lang: de
 section: travel
 translation_id: travel
-title: Reisen & Expeditionen
+title: Skitouren-Reisen, Hüttentouren & Expeditionen
 eyebrow: Bereich J · Hüttentouren, Führungen & Fernziele
-lede: Planungsrahmen für mehrtägige Hüttentouren, die Zusammenarbeit mit staatlich geprüften Berg- und Skiführern, hochalpine Fernreisen und verantwortungsvollen Bergtourismus.
+lede: Planungsrahmen für mehrtägige Skitouren-Hüttendurchquerungen, die Zusammenarbeit mit staatlich geprüften Berg- und Skiführern, hochalpine Fernreisen und verantwortungsvollen Bergtourismus.
 permalink: /de/travel/
 show_safety_notice: true
-description: "Reisen und Expeditionen im Skibergsteigen: Schutzhütten, Bergführer, Expeditionslogistik, Tourenberichte und verantwortungsvoller Wintertourismus."
+description: "Reisen, Hüttentouren und Expeditionen für Skitouren und Skibergsteigen: Schutzhütten, IVBV-Bergführer, Logistik, Tourenberichte und Wintertourismus."
 ---
 
 <div class="callout callout--answer">

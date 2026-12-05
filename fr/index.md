@@ -4,23 +4,23 @@ lang: fr
 is_home: true
 section: home
 translation_id: home
-title: SKIMO — Plateforme internationale de ski-alpinisme
+title: SKIMO — Ski de randonnée & ski-alpinisme mondial
 permalink: /fr/
 last_modified_at: 2026-12-04
-eyebrow: Plateforme internationale de ski-alpinisme · Édition française
-hero_title: Découvrez le monde du ski-alpinisme
+eyebrow: Ski de randonnée & ski-alpinisme · Édition française
+hero_title: Découvrez le ski de randonnée et le ski-alpinisme
 hero_lede: >-
-  Découvrez le monde du ski-alpinisme. Explorez les grands massifs alpins, les
-  régions montagneuses méconnues, les itinéraires, le matériel, les techniques,
-  la sécurité, la science et la communauté internationale du SkiMo.
+  Explorez l'univers du ski de randonnée et du ski-alpinisme. Découvrez les
+  grands massifs alpins, les régions montagneuses méconnues, les itinéraires, le
+  matériel, les techniques, la sécurité avalanche, la science et le journal SkiMo.
 cta_primary: Au-delà des sommets célèbres
 cta_primary_url: /fr/au-dela-des-sommets-celebres/
 cta_secondary: Sécurité en montagne
 hero_image: alpine-skimo-hero
 destinations_heading: Massifs & destinations à explorer
 description: >-
-  Le ski-alpinisme mondial sur SKIMO : massifs sur six continents, itinéraires,
-  sécurité avalanche, équipement, science et journal francophone indépendant.
+  Ski de randonnée, ski de rando et ski-alpinisme sur SKIMO : massifs sur six
+  continents, itinéraires, sécurité avalanche, matériel, science et journal.
 ---
 
 <section aria-labelledby="pillars-heading-fr">

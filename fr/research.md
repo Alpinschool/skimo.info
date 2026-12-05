@@ -3,12 +3,12 @@ layout: page
 lang: fr
 section: research
 translation_id: research
-title: Sciences & Recherche
+title: Sciences & recherche en ski de randonnée & SkiMo
 eyebrow: Section H · Nivologie, Météorologie & Physiologie
-lede: Synthèses scientifiques fondées sur les connaissances établies en physique de la neige, dynamique des avalanches, météorologie alpine, physiologie de l'effort, biomécanique et évolution climatique.
+lede: Synthèses scientifiques pour le ski de randonnée et le ski-alpinisme en physique de la neige, dynamique des avalanches, météorologie alpine, physiologie, biomécanique et climat.
 permalink: /fr/research/
 is_collection_page: true
-description: "Ressources scientifiques sur le ski-alpinisme : nivologie, recherche avalanche, météorologie de montagne, physiologie, biomécanique et climat alpin."
+description: "Sciences et recherche sur le ski de randonnée et le ski-alpinisme : nivologie, avalanches, météorologie de montagne, physiologie, biomécanique et climat."
 ---
 
 <div class="callout callout--answer">

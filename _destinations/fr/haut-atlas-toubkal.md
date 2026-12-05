@@ -5,8 +5,9 @@ content_type: destination
 status: published
 translation_id: dest-high-atlas-toubkal
 title: Haut Atlas — Massif du Toubkal
+seo_title: Ski de randonnée Haut Atlas & Toubkal (Maroc) | SKIMO
 local_name: جبل توبقال / Adrar n Tubqal
-description: "Profil ski-alpinisme du Haut Atlas et du Toubkal (Maroc) : pratique hivernale et printanière, variabilité neigeuse, refuges CAF, guides diplômés et sécurité."
+description: "Ski de randonnée & ski-alpinisme dans le Haut Atlas et au Toubkal (Maroc) : enneigement, refuges CAF, guides diplômés, saison et sécurité."
 summary: Point culminant d'Afrique du Nord (4 167 m) offrant une pratique documentée du ski-alpinisme depuis les refuges gardés à 3 207 m lors des hivers bien enneigés.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'

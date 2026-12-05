@@ -3,11 +3,11 @@ layout: page
 lang: de
 section: training
 translation_id: training
-title: Training & Leistungsfähigkeit
+title: Skitouren-Training & Leistungsfähigkeit
 eyebrow: Bereich G · Ausdauer, Kraft, Regeneration & Ernährung
-lede: Trainingswissenschaftliche Grundlagen für lange Aufstiege, effiziente Ökonomie am Ski, abfahrtsspezifische Kraft, Regeneration und Höhenanpassung.
+lede: "Trainingswissenschaftliche Grundlagen für Skitouren und Skibergsteigen: lange Aufstiege, effiziente Ökonomie am Ski, abfahrtsspezifische Kraft, Regeneration und Höhenanpassung."
 permalink: /de/training/
-description: "Training für Skibergsteigen: Grundlagenausdauer, Krafttraining, Aufstiegsökonomie, Abfahrtskontrolle, Regeneration, Ernährung und Biomechanik."
+description: "Training für Skitouren und Skibergsteigen: Grundlagenausdauer, Krafttraining, Aufstiegsökonomie, Abfahrtskontrolle, Regeneration, Ernährung und Biomechanik."
 ---
 
 <div class="callout callout--answer">

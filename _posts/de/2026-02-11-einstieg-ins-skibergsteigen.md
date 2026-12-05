@@ -4,9 +4,9 @@ lang: de
 content_type: article
 status: published
 translation_id: article-how-to-start
-title: Einstieg ins Skibergsteigen
-subtitle: Ein sinnvoller Ausbildungsweg vom sicheren Geländefahren und Lawinenkurs bis zu den ersten eigenen Skihochtouren.
-description: 'Strukturierter Leitfaden für den Einstieg ins Skibergsteigen: Voraussetzungen, Kurse, Leihmaterial, Ausdaueraufbau und einfache erste Ziele.'
+title: 'Skitouren für Anfänger: Einstieg ins Skitourengehen'
+subtitle: Ein sinnvoller Ausbildungsweg vom sicheren Geländefahren und Lawinenkurs bis zu den ersten eigenen Skitouren und Skihochtouren.
+description: 'Skitouren für Anfänger — Leitfaden für den Einstieg ins Skitourengehen und Skibergsteigen: Kurse, Leihmaterial, Ausdauer und erste Touren.'
 date: 2026-02-11
 last_modified_at: 2026-03-14
 author: skimo-editorial

@@ -1,0 +1,424 @@
+#!/usr/bin/env python3
+"""
+SKIMO Built-Site SEO, JSON-LD & Hreflang Reciprocity Validator.
+
+Audits the generated `_site/` directory for:
+1. JSON-LD syntax and Schema.org structural validity across every HTML page.
+2. Strict canonical + reciprocal hreflang consistency across indexable HTML pages
+   and XML sitemaps (including x-default and non-broken targets).
+3. Built JSON (search/map indexes) and XML (sitemaps/Atom feeds) well-formedness.
+4. Commit-SHA asset versioning (no Unix timestamp `?v=`) and lazy Leaflet loading
+   on destination and route pages.
+"""
+
+from __future__ import annotations
+
+import argparse
+from html.parser import HTMLParser
+import json
+from pathlib import Path
+import re
+import sys
+from urllib.parse import urlparse
+import xml.etree.ElementTree as ET
+
+SITE_ORIGIN = "https://skimo.info"
+UNIX_TS_ASSET_RE = re.compile(r"\?v=\d{10}(?:[\"'\s&]|$)")
+REQUIRED_FIELDS_BY_TYPE: dict[str, tuple[str, ...]] = {
+    "Organization": ("name", "url"),
+    "WebSite": ("name", "url"),
+    "BreadcrumbList": ("itemListElement",),
+    "Article": ("headline", "url", "author", "publisher"),
+    "BlogPosting": ("headline", "url", "author", "publisher"),
+    "TechArticle": ("headline", "url"),
+    "ScholarlyArticle": ("headline", "url"),
+    "TouristDestination": ("name", "url"),
+    "Place": ("name", "url"),
+    "DefinedTerm": ("name", "description", "inDefinedTermSet", "url"),
+    "DefinedTermSet": ("name", "url"),
+    "CollectionPage": ("name", "url"),
+    "ItemList": ("itemListElement",),
+    "WebPage": ("name", "url"),
+    "SportsEvent": ("name", "startDate"),
+    "Event": ("name", "startDate"),
+    "Person": ("name",),
+    "Dataset": ("name", "description"),
+}
+
+
+class PageMetadataParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.html_lang: str | None = None
+        self.canonical: str | None = None
+        self.robots: list[str] = []
+        self.is_redirect = False
+        self.hreflangs: list[tuple[str, str]] = []
+        self.jsonld_blocks: list[str] = []
+        self.stylesheets: list[str] = []
+        self.scripts: list[str] = []
+        self.has_minimap = False
+        self._in_jsonld = False
+        self._jsonld_buf: list[str] = []
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attr_map = {k.lower(): (v or "") for k, v in attrs}
+        t = tag.lower()
+
+        if t == "html" and "lang" in attr_map:
+            self.html_lang = attr_map["lang"].strip().lower()
+        elif t == "meta":
+            name = attr_map.get("name", "").strip().lower()
+            http_equiv = attr_map.get("http-equiv", "").strip().lower()
+            content = attr_map.get("content", "").strip()
+            if name == "robots" and content:
+                self.robots.append(content.lower())
+            if http_equiv == "refresh":
+                self.is_redirect = True
+        elif t == "link":
+            rels = {r.lower() for r in attr_map.get("rel", "").split() if r}
+            href = attr_map.get("href", "").strip()
+            if "canonical" in rels and href:
+                self.canonical = href
+            if "alternate" in rels and "hreflang" in attr_map and href:
+                self.hreflangs.append((attr_map["hreflang"].strip().lower(), href))
+            if "stylesheet" in rels and href:
+                self.stylesheets.append(href)
+        elif t == "script":
+            stype = attr_map.get("type", "").strip().lower()
+            src = attr_map.get("src", "").strip()
+            if src:
+                self.scripts.append(src)
+            if stype == "application/ld+json":
+                self._in_jsonld = True
+                self._jsonld_buf = []
+        if "data-skimo-minimap" in attr_map:
+            self.has_minimap = True
+
+    def handle_data(self, data: str) -> None:
+        if self._in_jsonld:
+            self._jsonld_buf.append(data)
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag.lower() == "script" and self._in_jsonld:
+            self.jsonld_blocks.append("".join(self._jsonld_buf).strip())
+            self._in_jsonld = False
+            self._jsonld_buf = []
+
+
+def file_to_expected_url(site_dir: Path, html_path: Path) -> str:
+    rel = html_path.relative_to(site_dir).as_posix()
+    if rel == "index.html":
+        return f"{SITE_ORIGIN}/"
+    if rel.endswith("/index.html"):
+        return f"{SITE_ORIGIN}/{rel[:-len('index.html')]}"
+    return f"{SITE_ORIGIN}/{rel}"
+
+
+def url_to_site_file(site_dir: Path, url: str) -> Path | None:
+    parsed = urlparse(url)
+    if f"{parsed.scheme}://{parsed.netloc}" != SITE_ORIGIN:
+        return None
+    path = parsed.path
+    if not path or path == "/":
+        cand = site_dir / "index.html"
+        return cand if cand.is_file() else None
+    rel = path.lstrip("/")
+    if rel.endswith("/"):
+        cand = site_dir / rel / "index.html"
+    else:
+        cand = site_dir / rel
+        if cand.is_dir():
+            cand = cand / "index.html"
+    return cand if cand.is_file() else None
+
+
+def validate_jsonld_node(node: object, rel: str, idx: int, errors: list[str]) -> None:
+    if not isinstance(node, dict):
+        errors.append(f"{rel}: JSON-LD block #{idx} node must be a JSON object")
+        return
+
+    raw_type = node.get("@type")
+    if isinstance(raw_type, list):
+        types = [t for t in raw_type if isinstance(t, str) and t.strip()]
+    elif isinstance(raw_type, str) and raw_type.strip():
+        types = [raw_type.strip()]
+    else:
+        types = []
+
+    if not types:
+        errors.append(f"{rel}: JSON-LD block #{idx} missing @type")
+        return
+
+    for tname in types:
+        required = REQUIRED_FIELDS_BY_TYPE.get(tname, ())
+        for field in required:
+            val = node.get(field)
+            if val is None or val == "" or val == []:
+                errors.append(f"{rel}: JSON-LD block #{idx} ({tname}) missing required field '{field}'")
+
+        if tname == "BreadcrumbList":
+            items = node.get("itemListElement")
+            if isinstance(items, list):
+                for pos, item in enumerate(items, start=1):
+                    if not isinstance(item, dict):
+                        errors.append(f"{rel}: JSON-LD BreadcrumbList item #{pos} is not an object")
+                        continue
+                    for f in ("position", "name", "item"):
+                        if not item.get(f):
+                            errors.append(f"{rel}: JSON-LD BreadcrumbList item #{pos} missing '{f}'")
+
+
+def validate_jsonld_block(raw: str, rel: str, idx: int, errors: list[str]) -> None:
+    if not raw:
+        errors.append(f"{rel}: JSON-LD block #{idx} is empty")
+        return
+    try:
+        data = json.loads(raw)
+    except json.JSONDecodeError as exc:
+        errors.append(f"{rel}: JSON-LD block #{idx} invalid JSON: {exc}")
+        return
+
+    roots = data if isinstance(data, list) else [data]
+    if not roots:
+        errors.append(f"{rel}: JSON-LD block #{idx} is an empty array")
+        return
+
+    for root in roots:
+        if not isinstance(root, dict):
+            errors.append(f"{rel}: JSON-LD block #{idx} root entry must be an object")
+            continue
+        ctx = root.get("@context")
+        ctx_str = json.dumps(ctx) if ctx is not None else ""
+        if "schema.org" not in ctx_str:
+            errors.append(f"{rel}: JSON-LD block #{idx} missing schema.org @context")
+        if "@graph" in root:
+            graph = root["@graph"]
+            if not isinstance(graph, list) or not graph:
+                errors.append(f"{rel}: JSON-LD block #{idx} @graph must be a non-empty list")
+            else:
+                for node in graph:
+                    validate_jsonld_node(node, rel, idx, errors)
+        else:
+            validate_jsonld_node(root, rel, idx, errors)
+
+
+def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int, int]:
+    json_checked = 0
+    for jrel in (
+        "search.json",
+        "en/search.json",
+        "de/search.json",
+        "fr/search.json",
+        "en/map-data.json",
+        "de/map-data.json",
+        "fr/map-data.json",
+    ):
+        jpath = site_dir / jrel
+        if not jpath.is_file():
+            errors.append(f"{jrel}: expected built JSON file is missing")
+            continue
+        try:
+            parsed = json.loads(jpath.read_text(encoding="utf-8"))
+            if not isinstance(parsed, list) or len(parsed) == 0:
+                errors.append(f"{jrel}: expected non-empty JSON array")
+        except Exception as exc:
+            errors.append(f"{jrel}: invalid JSON: {exc}")
+        json_checked += 1
+
+    xml_checked = 0
+    xml_files = sorted(
+        list(site_dir.glob("sitemap*.xml"))
+        + [site_dir / lang / "blog" / "feed.xml" for lang in ("en", "de", "fr")]
+    )
+    ns = {
+        "sm": "http://www.sitemaps.org/schemas/sitemap/0.9",
+        "xhtml": "http://www.w3.org/1999/xhtml",
+    }
+
+    sitemap_hreflangs: dict[str, dict[str, str]] = {}
+    for xpath in xml_files:
+        rel = xpath.relative_to(site_dir).as_posix()
+        if not xpath.is_file():
+            errors.append(f"{rel}: expected XML file is missing")
+            continue
+        try:
+            tree = ET.parse(xpath)
+            root = tree.getroot()
+        except Exception as exc:
+            errors.append(f"{rel}: invalid XML: {exc}")
+            continue
+        xml_checked += 1
+
+        if rel.startswith("sitemap-") and rel.endswith(".xml"):
+            for url_el in root.findall("sm:url", ns):
+                loc_el = url_el.find("sm:loc", ns)
+                if loc_el is None or not (loc_el.text or "").strip():
+                    errors.append(f"{rel}: <url> missing <loc>")
+                    continue
+                loc = loc_el.text.strip()
+                if url_to_site_file(site_dir, loc) is None:
+                    errors.append(f"{rel}: sitemap <loc> does not resolve in _site: {loc}")
+                links: dict[str, str] = {}
+                for xel in url_el.findall("xhtml:link", ns):
+                    if xel.attrib.get("rel") == "alternate" and "hreflang" in xel.attrib:
+                        hl = xel.attrib["hreflang"].strip().lower()
+                        href = xel.attrib.get("href", "").strip()
+                        if hl in links:
+                            errors.append(f"{rel}: duplicate xhtml:link hreflang='{hl}' on {loc}")
+                        links[hl] = href
+                        if url_to_site_file(site_dir, href) is None:
+                            errors.append(f"{rel}: xhtml:link hreflang='{hl}' target missing in _site: {href}")
+                if links:
+                    sitemap_hreflangs[loc] = links
+
+    # Verify XML sitemap hreflang reciprocity
+    for loc, links in sitemap_hreflangs.items():
+        if "x-default" not in links:
+            errors.append(f"sitemap XML: {loc} missing x-default xhtml:link")
+        for hl, target in links.items():
+            target_links = sitemap_hreflangs.get(target)
+            if target_links is None:
+                errors.append(f"sitemap XML: {loc} hreflang='{hl}' points to {target} which is not in any child sitemap")
+                continue
+            if target_links != links:
+                errors.append(
+                    f"sitemap XML: non-reciprocal hreflang cluster between {loc} and {target}"
+                )
+
+    return json_checked, xml_checked
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Validate SKIMO built _site SEO, JSON-LD, and hreflang reciprocity.")
+    parser.add_argument("--site-dir", default="_site", help="Path to built Jekyll _site directory")
+    args = parser.parse_args()
+
+    site_dir = Path(args.site_dir).resolve()
+    if not site_dir.is_dir():
+        print(f"ERROR: Site directory not found: {site_dir}", file=sys.stderr)
+        return 1
+
+    errors: list[str] = []
+    html_files = sorted(site_dir.rglob("*.html"))
+    if not html_files:
+        print(f"ERROR: No HTML files found under {site_dir}", file=sys.stderr)
+        return 1
+
+    indexable_hreflangs: dict[str, dict[str, str]] = {}
+    indexable_files: dict[str, str] = {}
+    jsonld_count = 0
+    redirect_count = 0
+    noindex_count = 0
+    lazy_map_pages = 0
+
+    for html_path in html_files:
+        rel = html_path.relative_to(site_dir).as_posix()
+        raw_html = html_path.read_text(encoding="utf-8", errors="replace")
+
+        if UNIX_TS_ASSET_RE.search(raw_html):
+            errors.append(f"{rel}: found 10-digit Unix timestamp cache-buster (?v=...) instead of commit SHA")
+
+        hp = PageMetadataParser()
+        hp.feed(raw_html)
+        hp.close()
+
+        if hp.is_redirect:
+            redirect_count += 1
+            continue
+
+        # Validate every JSON-LD block even on noindex pages
+        for idx, block in enumerate(hp.jsonld_blocks, start=1):
+            validate_jsonld_block(block, rel, idx, errors)
+            jsonld_count += 1
+
+        # Lazy Leaflet verification on destination & route detail pages with minimaps
+        if hp.has_minimap:
+            lazy_map_pages += 1
+            if any("leaflet.css" in s for s in hp.stylesheets):
+                errors.append(f"{rel}: minimap page eagerly loads leaflet.css in <head> (should be lazy-loaded)")
+            if any("leaflet.js" in s for s in hp.scripts):
+                errors.append(f"{rel}: minimap page eagerly loads leaflet.js (should be lazy-loaded)")
+            if not any("map-lazy.js" in s for s in hp.scripts):
+                errors.append(f"{rel}: minimap page missing map-lazy.js loader")
+
+        is_noindex = any("noindex" in r for r in hp.robots) or rel == "404.html"
+        if is_noindex:
+            noindex_count += 1
+            continue
+
+        expected_url = file_to_expected_url(site_dir, html_path)
+        if not hp.canonical:
+            errors.append(f"{rel}: missing <link rel='canonical'>")
+        elif hp.canonical != expected_url:
+            errors.append(f"{rel}: canonical '{hp.canonical}' != expected '{expected_url}'")
+
+        if not hp.jsonld_blocks:
+            errors.append(f"{rel}: indexable page emits 0 JSON-LD blocks")
+
+        hreflang_map: dict[str, str] = {}
+        for hl, href in hp.hreflangs:
+            if hl in hreflang_map:
+                errors.append(f"{rel}: duplicate hreflang='{hl}'")
+            hreflang_map[hl] = href
+            if url_to_site_file(site_dir, href) is None:
+                errors.append(f"{rel}: hreflang='{hl}' target does not exist in _site: {href}")
+
+        if not hreflang_map:
+            errors.append(f"{rel}: indexable page missing hreflang annotations")
+        else:
+            if "x-default" not in hreflang_map:
+                errors.append(f"{rel}: missing hreflang='x-default'")
+            if expected_url == f"{SITE_ORIGIN}/":
+                if hreflang_map.get("x-default") != expected_url:
+                    errors.append(f"{rel}: root landing x-default must point to {expected_url}")
+            else:
+                if hp.html_lang and hreflang_map.get(hp.html_lang) != expected_url:
+                    errors.append(
+                        f"{rel}: missing or mismatched self-referencing hreflang='{hp.html_lang}' "
+                        f"(got '{hreflang_map.get(hp.html_lang)}', expected '{expected_url}')"
+                    )
+
+        indexable_hreflangs[expected_url] = hreflang_map
+        indexable_files[expected_url] = rel
+
+    # Strict HTML hreflang reciprocity across all indexable pages
+    for url, hl_map in indexable_hreflangs.items():
+        rel = indexable_files[url]
+        for hl, target in hl_map.items():
+            target_map = indexable_hreflangs.get(target)
+            if target_map is None:
+                errors.append(
+                    f"{rel}: hreflang='{hl}' points to {target} which is not an indexable page "
+                    f"(missing, redirect, or noindex)"
+                )
+                continue
+            if target_map != hl_map:
+                errors.append(
+                    f"{rel}: non-reciprocal hreflang cluster with {target} "
+                    f"({sorted(hl_map.items())} != {sorted(target_map.items())})"
+                )
+
+    json_checked, xml_checked = validate_xml_and_json_files(site_dir, errors)
+
+    print(
+        f"Audited {len(html_files)} HTML files "
+        f"({len(indexable_hreflangs)} indexable, {noindex_count} noindex, {redirect_count} redirects), "
+        f"{jsonld_count} JSON-LD blocks, {lazy_map_pages} lazy-minimap pages, "
+        f"{json_checked} JSON indexes, and {xml_checked} XML files."
+    )
+
+    if errors:
+        print(f"SEO/JSON-LD/Hreflang validation failed with {len(errors)} error(s):", file=sys.stderr)
+        for err in errors[:100]:
+            print(f"  ERROR: {err}", file=sys.stderr)
+        if len(errors) > 100:
+            print(f"  ... and {len(errors) - 100} more error(s).", file=sys.stderr)
+        return 1
+
+    print("SEO, JSON-LD, hreflang reciprocity, and lazy-map validation passed with 0 errors.")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

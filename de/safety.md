@@ -3,12 +3,12 @@ layout: page
 lang: de
 section: safety
 translation_id: safety
-title: Sicherheit im Gebirge
+title: Lawinen- & Bergsicherheit auf Skitour
 eyebrow: Bereich D · Lawinenkunde, Schnee, Gletscher & Risikomanagement
-lede: Evidenzbasierte Grundlagen zu Lawinenkunde, Schneedeckenaufbau, Gebirgswetter, Orientierung, Spaltengefahr, Risikomanagement und Kameradenrettung.
+lede: "Evidenzbasierte Sicherheitsgrundlagen für Skitouren und Skibergsteigen: Lawinenkunde, Schneedeckenaufbau, Gebirgswetter, Orientierung, Spaltengefahr und Kameradenrettung."
 permalink: /de/safety/
 show_safety_notice: true
-description: "Sicherheit beim Skibergsteigen: Lawinenlagebericht, Schneekunde, Risikomanagement, Gletscherbegehung, Wetter, Orientierung und Kameradenrettung."
+description: "Sicherheit auf Skitouren und beim Skibergsteigen: Lawinenlagebericht, Schneekunde, Risikomanagement, Gletscherbegehung, Wetter und Kameradenrettung."
 ---
 
 <div class="callout callout--answer">

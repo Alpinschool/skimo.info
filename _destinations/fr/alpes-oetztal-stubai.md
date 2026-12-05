@@ -5,7 +5,8 @@ content_type: destination
 status: published
 translation_id: dest-oetztal-stubai
 title: Alpes de l'Ötztal & de Stubai
-description: 'Guide destination ski-alpinisme Alpes de l''Ötztal et de Stubai : Wildspitze, neige de printemps, refuges ÖAV/DAV et accès ferroviaire.'
+seo_title: "Ski de randonnée Alpes de l'Ötztal & Stubai | SKIMO"
+description: "Ski de randonnée & ski-alpinisme dans l'Ötztal et le Stubai (Autriche) : Wildspitze, raids printaniers, refuges ÖAV/DAV et accès ferroviaire."
 summary: Vaste ensemble glaciaire des Alpes orientales doté d'un remarquable réseau de refuges gardés adapté aux grands raids printaniers.
 date: 2026-03-20
 last_modified_at: 2026-03-22
