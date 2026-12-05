@@ -30,6 +30,17 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Merge main (#18/#19/#21) into Caucasus–Asia Map PR and Resync Combined Counts
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 1, 6, 7, 9, 10, 11, 12, 20, 21) and Section 28.2 (Discrepancy 5)
+- **Summary:**
+  - Merged latest `origin/main` (PRs #18 contact federation-card removal, #19 beginner/equipment SEO/GEO clusters, #21 standing editorial/publishing standards) into the Caucasus/West/Central/South Asia map expansion branch.
+  - Kept both sides' destination/route/map expansion notes and both changelog intents; marked Discrepancy 5 resolved after PR #18 removed the Contact-page Federation News Feed card.
+  - Synced combined verified counts after re-validation: 14 guides/language (was 8), expanded equipment profile bodies (still 7 profiles/language), 389 content items, 498 HTML / 10 XML / 8 JSON, search index 389 entries (130 EN, 130 DE, 129 FR), and unchanged map coverage of 54 markers/language (41 destinations + 13 routes).
+- **Reason for change:** Resolve merge conflicts with newly merged `main` work while preserving map expansion and editorial-standards intents, then re-verify production build counts.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `_guides/{en,de,fr}/`, `_equipment/{en,de,fr}/`, `_includes/views/contact-form.html`, `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`
+
 ## 2026-12-04 — Caucasus, West, Central & South Asia Map & Destination/Route Expansion + Filter Fixes
 
 - **Change type:** Implementation status update
@@ -38,9 +49,28 @@ Each entry must include:
   - Expanded verified destination profiles from 17 to 41 per language (123 files across EN/DE/FR) and verified route profiles from 7 to 13 per language (39 files), growing interactive map coverage in `/{en,de,fr}/map-data.json` from 24 to 54 coordinate-verified markers per language (`caucasus-west-asia`: 6→20 destinations, 1→5 routes across 8 countries; `central-south-asia`: 1→11 destinations, 0→2 routes across 8 countries).
   - Promoted 4 verified candidates from `_data/discovery/backlog.yml` (`cand-sabalan-iran`, `cand-aragats-armenia`, `cand-tavan-bogd-altai`, `cand-gulmarg-pir-panjal`); 6 candidates remain in backlog.
   - Fixed country substring-matching (`Iran` matching `Iraq`) in `assets/js/map.js`, difficulty substring-matching (`intermediate` matching `intermediate-advanced`) in `assets/js/main.js`, broken Damavand DE/FR `known_routes` links, missing draft guards in `_includes/views/global-map.html`, canonical `known_routes` validation in `scripts/validate-editorial.py`, and outdated map ledes/subtitles across EN/DE/FR.
-  - Verified with `python3 scripts/validate-editorial.py` (371 content items across 9 collections, 0 errors) and `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` (480 HTML, 10 XML, 8 JSON; search index 371 entries: 124 EN, 124 DE, 123 FR) on merged `main`.
+  - Initially verified at 371 content items / 480 HTML on prior `main`; after merging PRs #18/#19/#21, re-verified at 389 content items / 498 HTML (see 2026-12-05 entry).
 - **Reason for change:** Completed regional audit, bug fixes, and verified destination/route expansion across Caucasus, West Asia, Central Asia (including Mongolian Altai), and South Asia.
 - **Related implementation paths / commits:** `_destinations/{en,de,fr}/`, `_routes/{en,de,fr}/`, `_data/discovery/backlog.yml`, `assets/js/map.js`, `assets/js/main.js`, `_includes/views/global-map.html`, `scripts/validate-editorial.py`, `{en,de,fr}/map.md`, `_data/translations/{en,de,fr}.yml`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 6 (6.4–6.5), 7, 9, 12, 18 (18.1), 19 (19.2), 21, 22, 23 (23.1, 23.3), 24 (24.3), 26, 27; Part B Sections 28.1 (Subsystems 3, 6, 10, 13, 19, 21, 22, 23, 25) and 28.2 (Discrepancies 5–7)
+- **Summary:**
+  - Codified all standing owner decisions stated on 2026-12-04 into Part A:
+    - DE/FR primary terminology (`Skitour`/`Skitouren` and `ski de randonnée` primary in titles/descriptions; `Skibergsteigen` and `ski-alpinisme` secondary for mountaineering-discipline pages).
+    - Companion Persian (`fa`) translation on `https://www.kavehrs.com/notes/` for every published `skimo.info` article (with self-referencing canonical, reciprocal `hreflang` `fa` <-> `en`/`de`/`fr`, visible translation statement, and source attribution) gated by a mandatory six-pass review by six different agents (natural fluency, terminology consistency, source accuracy, Iranian reader comprehension, orthography/typography/RTL, and tone/final proofread).
+    - Strict image rights and quality standard: owner's own photographs (copyright documented) or verifiable open licenses only (CC0, Public Domain, CC BY, CC BY-SA) with verified license, author, and attribution, in high quality; zero images of unclear rights.
+    - Explicit operator identity (`Kaveh Rezaei Shiraz`, `https://www.kavehrs.com`), strict ban on inventing legal data, credentials, or expert reviewers, and mandatory `pending external review` flag (`expert_review_status: pending_external_review`) on safety content without a credentialed human reviewer.
+    - Exclusion of the International Alpine Federations news feed from Contact pages (`/{en,de,fr}/contact/`); feed belongs exclusively on `/feed/`.
+    - Interactive global map coverage explicitly spanning Caucasus, West Asia, Central Asia, and South Asia (alongside all other global macro-regions) using only real places, reputable sources, and verified coordinates.
+    - Standing SEO/GEO operating rules: AI crawlers stay allowed, measurement uses cookieless GDPR-compliant analytics plus Google Search Console, Bing Webmaster Tools, and IndexNow, and CI quality gates must pass before merge/release.
+  - Added always-applied Cursor project rule `.cursor/rules/skimo-editorial-and-publishing-standards.mdc` and expanded `docs/CONTENT-AUTHORING.md` with all standing publishing standards.
+  - Synchronized Part B Section 28.1 and surfaced open `main`-branch discrepancies (Discrepancies 5–7 in Section 28.2: Contact page federation card, `robots.txt` AI crawler disallows, and pending DE/FR terminology + operator disclosure alignment on `main`) without marking unmerged work as implemented.
+- **Reason for change:** Permanently record owner-approved standing publishing, governance, media, map, and SEO/GEO decisions across repository rules, authoritative master specification, and authoring documentation.
+- **Related implementation paths / commits:** `.cursor/rules/skimo-editorial-and-publishing-standards.mdc`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`, `docs/CONTENT-AUTHORING.md`
+
 
 ## 2026-12-04 — Trilingual Glossary Expansion (12 → 40 Terms/Language) & Build-Time Autolinker
 
