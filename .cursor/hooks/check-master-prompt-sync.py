@@ -367,11 +367,27 @@ def classify_change(
             return f"Reference collection coverage ({top})"
         return None
 
-    # Documentation affecting authoring or deployment
-    if rel_path in {"docs/DEPLOYMENT.md", "docs/CONTENT-AUTHORING.md"}:
+    # Local validation / safety automation
+    if rel_path.startswith("scripts/"):
+        if is_added_or_deleted or rel_path.endswith(
+            ("validate_project.py", "validate-editorial.py", "git_safety_check.py")
+        ):
+            return "Local validation & git safety automation"
+        lines = get_changed_line_count(repo_root, rel_path)
+        if lines is None or lines > SMALL_EDIT_LINE_THRESHOLD:
+            return "Local validation & automation scripts"
+        return None
+
+    # Documentation affecting authoring, deployment, or local development
+    if rel_path in {
+        "docs/DEPLOYMENT.md",
+        "docs/CONTENT-AUTHORING.md",
+        "docs/LOCAL-DEVELOPMENT.md",
+        "docs/EDITORIAL-WORKFLOW.md",
+    }:
         lines = get_changed_line_count(repo_root, rel_path)
         if is_added_or_deleted or lines is None or lines > SMALL_EDIT_LINE_THRESHOLD:
-            return "Deployment or editorial authoring documentation"
+            return "Deployment, local development, or editorial documentation"
         return None
 
     return None

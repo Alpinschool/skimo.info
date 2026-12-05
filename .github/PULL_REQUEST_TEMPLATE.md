@@ -11,6 +11,10 @@
 - [ ] Any GPX track with `gpx_verified: true` is committed under `assets/gpx/<lang>/` and has verified provenance (no fabricated tracks or live snow conditions).
 
 ### Quality & Compliance Checks
-- [ ] `python3 scripts/validate-editorial.py` exits with `0`.
-- [ ] `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` succeeds cleanly.
+- [ ] `python scripts/validate_project.py` exits with `0` (local-first essential validation; do **not** use bare `--skip-build` for this checkbox).
+- [ ] Optional: `python scripts/validate_project.py --full` reviewed for warnings.
+- [ ] `python3 scripts/validate-editorial.py` exits with `0` (also enforced in CI).
+- [ ] `JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter` succeeds cleanly (covered by `validate_project.py` when Ruby/Bundler are available).
 - [ ] No subscriber PII or secret keys are committed to the repository.
+- [ ] Optional: `python scripts/git_safety_check.py` working-tree review before commit.
+- [ ] If this PR introduces local-first validation, it includes **together**: `scripts/validate_project.py`, `scripts/git_safety_check.py`, `scripts/test_validate_project.py`, and `docs/LOCAL-DEVELOPMENT.md` (no partial commit of docs/workflow without those scripts).

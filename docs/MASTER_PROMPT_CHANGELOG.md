@@ -30,6 +30,45 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-05 — Merge main into Local-First Validation PR (#13); Integrate SEO Quality Gates
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 27.1 (Build and Deployment Process), Part B Section 28.1 (Subsystem 1)
+- **Summary:**
+  - Merged latest `origin/main` (quality-gates CI, commit-SHA cache-busting, `validate-site-seo.py`, IndexNow/analytics, Schema `@graph`, standing editorial rules, Caucasus–Asia map expansion, and related SEO/GEO work) into `cursor/local-first-validation-66cf`.
+  - Kept both sides: local-first `scripts/validate_project.py` / `git_safety_check.py` / `docs/LOCAL-DEVELOPMENT.md` plus main's Pages IndexNow path, asset-version cache-busting, and `.github/workflows/quality-gates.yml`.
+  - Wired `validate_project.py` to write commit-SHA `asset_version.yml` before local production builds and to invoke `scripts/validate-site-seo.py` as the SEO/JSON-LD/hreflang gate instead of duplicating those checks.
+- **Reason for change:** Clear post-merge conflicts on PR #13 after sibling PRs landed on `main`, while preserving local-first and remote quality-gate intents.
+- **Related implementation paths / commits:** `scripts/validate_project.py`, `scripts/validate-site-seo.py`, `.github/workflows/{jekyll,quality-gates}.yml`, `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
+## 2026-12-04 — Commit Local-First Validation Deliverables
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 1)
+- **Summary:** Updated Subsystem 1 notes after landing the coherent local-first commit: `scripts/validate_project.py`, `scripts/git_safety_check.py`, `scripts/test_validate_project.py`, and `docs/LOCAL-DEVELOPMENT.md` are now present in repository history. Status remains "Implemented but not fully verified" pending clean-clone and remote GitHub Actions confirmation.
+- **Reason for change:** Commit packaging completed; prior untracked/uncommitted notes would otherwise be inaccurate.
+- **Related implementation paths / commits:** `scripts/validate_project.py`, `scripts/git_safety_check.py`, `scripts/test_validate_project.py`, `docs/LOCAL-DEVELOPMENT.md`, `SKIMO_MASTER_PROMPT.txt`
+
+## 2026-12-04 — Correct Local-First Status; Validator Gate Hardening
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 1)
+- **Summary:** Downgraded Core Jekyll / local-first validation status from "Implemented and verified" to "Implemented but not fully verified" because `scripts/validate_project.py`, `scripts/git_safety_check.py`, and `docs/LOCAL-DEVELOPMENT.md` remain untracked/uncommitted and have not been verified on a clean clone or via remote CI. Recorded corrective hardening (`--skip-build`/`--allow-skip-build` exit semantics, Gemfile.lock content-hash integrity, PR-scoped Actions permissions) as local work still pending a single coherent commit.
+- **Reason for change:** Independent code review found premature verification claims and high-priority gate defects.
+- **Related implementation paths / commits:** `SKIMO_MASTER_PROMPT.txt`, `scripts/validate_project.py`, `scripts/git_safety_check.py`, `.github/workflows/jekyll.yml`, `docs/LOCAL-DEVELOPMENT.md`, `docs/DEPLOYMENT.md`
+
+## 2026-12-04 — Local-First Validation & GitHub Free Compatibility
+
+- **Change type:** Both (Strategic requirement update and Implementation status update)
+- **Sections affected:** Part A Sections 25–27 (Technical Architecture; Deployment & QA), Part B Section 28.1 (Subsystem 1)
+- **Summary:**
+  - Established local-first validation as the primary quality-control mechanism via portable `scripts/validate_project.py` (standard + `--full`), reusing `scripts/validate-editorial.py`, with optional `scripts/git_safety_check.py`.
+  - Clarified that GitHub Actions remains optional remote verification and GitHub Pages deployment; routine editing must not depend on Actions.
+  - Documented GitHub Free / public-repo Actions and Pages compatibility (no paid runners; local validation works without Actions).
+  - Updated deployment docs and added `docs/LOCAL-DEVELOPMENT.md`; optimized `.github/workflows/jekyll.yml` least-privilege permissions and PR concurrency without removing deployment or the hourly federation schedule.
+- **Reason for change:** Improve reliable, cost-conscious development on the owner’s free GitHub account while preserving GitHub Pages deployment.
+- **Related implementation paths / commits:** `scripts/validate_project.py`, `scripts/git_safety_check.py`, `.github/workflows/jekyll.yml`, `docs/DEPLOYMENT.md`, `docs/LOCAL-DEVELOPMENT.md`, `docs/EDITORIAL-WORKFLOW.md`, `README.md`, `.github/PULL_REQUEST_TEMPLATE.md`, `.cursor/hooks/check-master-prompt-sync.py`, `SKIMO_MASTER_PROMPT.txt`
+
 ## 2026-12-05 — Re-merge main (#11/#14/#15/#16/#20) into Caucasus–Asia Map PR
 
 - **Change type:** Implementation status update

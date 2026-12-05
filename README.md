@@ -17,20 +17,33 @@ International, trilingual Ski Mountaineering (SkiMo) knowledge, education, resea
 - **Interactive Global Destination & Route Map:** Self-hosted Leaflet 1.9.4 with OpenStreetMap and OpenTopoMap tiles (`/en/map/`, `/de/map/`, `/fr/map/`), continent/classification/country/mountain-range/difficulty filtering, verified WGS84 coordinates, GPX download support for verified tracks, responsive mobile UI, and embedded detail-page mini-maps.
 - **Federation Feed Hub:** Public alpine federation headline hub at `/feed/` (ISMF, UIAA, UIAA Ice Climbing, FIS, World Climbing, IFMGA/UIAGM, UIMLA, ICAR/IKAR). Newsletter subscription forms remain in `_drafts/` until a mailing provider is connected.
 - **Advanced Content Discovery:** Global and language-scoped multi-facet search (`/en/search/`, `/de/search/`, `/fr/search/`) filtering by language, content type, category, tag, country, mountain range, equipment type, and route difficulty, plus editor-selected featured content, recently published streams, and multi-signal related content.
-- **Professional Editorial Infrastructure & Expansion Blueprint:** Standardized front-matter schema (`content_id`, `lang`, `content_type`, `status`, `author`, `reviewer`, `date`, `last_modified_at`, `categories`, `tags`, `related_ids`, `sources`, optional `translation_id`), `_drafts/` workflow, scheduled publishing (`future: false` + hourly GitHub Actions cron), automated validation (`scripts/validate-editorial.py`), and transparent future expansion registry (`/en/community/`, `/de/community/`, `/fr/community/`).
-- **GitHub Pages Compatible:** Uses only the `github-pages` gem and supported plugin `jekyll-redirect-from`; zero JavaScript framework dependencies.
+- **Professional Editorial Infrastructure & Expansion Blueprint:** Standardized front-matter schema (`content_id`, `lang`, `content_type`, `status`, `author`, `reviewer`, `date`, `last_modified_at`, `categories`, `tags`, `related_ids`, `sources`, optional `translation_id`), `_drafts/` workflow, scheduled publishing (`future: false` + hourly GitHub Actions cron), local-first validation (`scripts/validate_project.py` + `scripts/validate-editorial.py`), and transparent future expansion registry (`/en/community/`, `/de/community/`, `/fr/community/`).
+- **GitHub Pages Compatible:** Uses only the `github-pages` gem and supported plugin `jekyll-redirect-from`; zero JavaScript framework dependencies. Local validation is the primary quality gate; Actions remains optional remote verification and deployment.
 
 ## Quick Start (Local Development)
 
-Requirements: Ruby 3.2+ and Bundler.
+Requirements: Ruby 3.2+, Bundler, Python 3.10+, and PyYAML.
 
 ```bash
 bundle config set --local path 'vendor/bundle'
 bundle install
+python3 -m pip install pyyaml
 bundle exec jekyll serve --config _config.yml,_config_dev.yml
 ```
 
-Production build check:
+Local-first validation (preferred before every substantive commit). Include
+`scripts/validate_project.py`, `scripts/git_safety_check.py`,
+`scripts/test_validate_project.py`, and `docs/LOCAL-DEVELOPMENT.md` together
+when committing this subsystem:
+
+```bash
+python scripts/validate_project.py
+python scripts/validate_project.py --full
+# Incomplete only (nonzero unless --allow-skip-build):
+# python scripts/validate_project.py --skip-build --allow-skip-build
+```
+
+Production build only:
 
 ```bash
 JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
@@ -38,13 +51,14 @@ JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 
 ## Documentation
 
+- [Local Development & Validation](docs/LOCAL-DEVELOPMENT.md) — Tooling, portable validation modes, git safety checks, and troubleshooting.
 - [Global Destination Discovery Engine](docs/DESTINATION-DISCOVERY.md) — Geographic neutrality principles, 6-tier editorial classification system, structured destination schema, 8-stage research pipeline, and homepage rotation.
 - [Expanded Editorial Scope: SkiMo & The Wider Alpine World](docs/ALPINE-WORLD-SCOPE.md) — 3-tier discipline taxonomy, "Where Disciplines Meet" stage-by-stage framework, equipment non-interchangeability rules, and explicit route activity labeling.
 - [Content Authoring Guide](docs/CONTENT-AUTHORING.md) — Publishing independent articles in English, German, or French, using `translation_id`, and adding collection items.
-- [Editorial Workflow & Metadata Schema](docs/EDITORIAL-WORKFLOW.md) — Git-based peer review, drafts, scheduled publication, front-matter contract, and automated validation (`scripts/validate-editorial.py`).
+- [Editorial Workflow & Metadata Schema](docs/EDITORIAL-WORKFLOW.md) — Git-based peer review, drafts, scheduled publication, front-matter contract, and automated validation.
 - [Newsletter & Audience Integration](docs/NEWSLETTER-INTEGRATION.md) — Connecting external GDPR-compliant double opt-in email providers (Listmonk, MailerLite, Buttondown, Brevo) with EN/DE/FR segmentation.
 - [Platform Expansion Architecture](docs/ARCHITECTURE-EXPANSION.md) — Blueprint for future community contributions, interviews, verified guides, clubs, manufacturers, courses, and downloadable resources.
-- [Build & Deployment Guide](docs/DEPLOYMENT.md) — GitHub Pages configuration, DNS/CNAME setup, analytics/search-console hooks, and verification checks.
+- [Build & Deployment Guide](docs/DEPLOYMENT.md) — GitHub Pages configuration, DNS/CNAME setup, GitHub Free notes, analytics/search-console hooks, and verification checks.
 
 ## Repository Structure
 

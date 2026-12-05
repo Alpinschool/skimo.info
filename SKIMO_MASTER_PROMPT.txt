@@ -1063,6 +1063,10 @@ Engineering standards:
   data files (_data/), and SCSS design tokens (_sass/_tokens.scss).
 - Maintainable, accessible, strictly validated builds
   (JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter).
+- Local-first validation is the primary development and quality-control
+  mechanism (scripts/validate_project.py, reusing scripts/validate-editorial.py).
+  GitHub Actions remains an optional remote verification and deployment
+  mechanism; routine content editing must not depend on Actions.
 
 
 --------------------------------------------------------------------------------
@@ -1091,14 +1095,32 @@ Engineering standards:
 
 27.1 Build and Deployment Process
 - Deployed via GitHub Pages using .github/workflows/jekyll.yml (GitHub Actions
-  Pages workflow on push to main and manual workflow_dispatch) with
-  JEKYLL_ENV=production.
-- CI quality gates (editorial and metadata validation via
-  scripts/validate-editorial.py, strict production Jekyll builds, and any
-  configured link-integrity, JSON-LD, hreflang parity, and performance checks)
-  must pass before merging or releasing changes.
-- Documentation for local preview, production build validation, DNS/HTTPS
-  configuration, and integration activation is maintained in docs/DEPLOYMENT.md.
+  Pages workflow on push to main, pull_request validation without deploy,
+  hourly schedule for federation feed / future-dated content refresh, and
+  manual workflow_dispatch) with JEKYLL_ENV=production. Production builds write
+  a commit-SHA asset version for cache-busting and may submit IndexNow URL
+  updates after deploy when INDEXNOW_KEY is configured.
+- Local-first quality gate: python scripts/validate_project.py (standard) and
+  python scripts/validate_project.py --full (extended). The orchestrator reuses
+  scripts/validate-editorial.py and scripts/validate-site-seo.py (JSON-LD,
+  hreflang reciprocity, sitemaps, commit-SHA cache-busting, lazy maps) rather
+  than duplicating those gates. Documentation for local preview, validation
+  modes, production builds, DNS/HTTPS, GitHub Free considerations, and
+  integration activation is maintained in docs/DEPLOYMENT.md and
+  docs/LOCAL-DEVELOPMENT.md.
+- Remote CI quality gates (`.github/workflows/quality-gates.yml`) must pass
+  before merging or releasing changes: editorial validation, strict production
+  Jekyll builds, scripts/validate-site-seo.py, html-proofer link checks, and
+  Lighthouse CI performance budgets. These gates run on PR/push only and are
+  intentionally decoupled from the hourly Pages deploy cron.
+- Optional local git safety review via scripts/git_safety_check.py (manual or
+  optional pre-commit hook; never blocks ordinary commits unexpectedly; never
+  auto-commits or auto-pushes).
+- GitHub Free compatibility principle: while the repository remains public,
+  standard GitHub-hosted Actions and GitHub Pages are usable without paid
+  runners or paid Pages plans. No paid CI provider is mandatory. If the
+  repository becomes private, Actions minute limits apply and local validation
+  plus workflow_dispatch should be preferred over high-frequency schedules.
 
 27.2 Quality Assurance Scope
 Pre-release and post-change verification covers all 18 operational areas:
@@ -1152,29 +1174,37 @@ Status Vocabulary:
 28.1 Subsystem Status Matrix
 
 1. Core Jekyll & GitHub Pages Architecture
-   Status: Implemented and verified
+   Status: Implemented but not fully verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
            .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
            scripts/validate-editorial.py, scripts/validate-site-seo.py,
-           lighthouserc.json, docs/DEPLOYMENT.md
-   Notes:  Uses github-pages gem and jekyll-redirect-from only; GitHub Actions
-           Pages workflow runs editorial validation (scripts/validate-editorial.py),
-           writes commit-SHA asset version (_data/generated/asset_version.yml
-           from GITHUB_SHA), and runs production Jekyll build. Separate CI
-           quality-gates workflow runs editorial validation, JSON-LD/hreflang/
-           sitemap/lazy-map validation (scripts/validate-site-seo.py),
-           html-proofer (blocking for internal links/anchors, non-blocking for
-           external links), and Lighthouse CI budgets (lighthouserc.json) on
-           PR/push without adding flakiness to hourly deploys. Global default
-           last_modified_at for type: pages removed from _config.yml so pages
-           report genuine dates rather than a single global date.
+           scripts/validate_project.py, scripts/git_safety_check.py,
+           scripts/test_validate_project.py, lighthouserc.json,
+           docs/DEPLOYMENT.md, docs/LOCAL-DEVELOPMENT.md
+   Notes:  Uses github-pages gem and jekyll-redirect-from only. Local-first
+           validation orchestrator (scripts/validate_project.py) reuses
+           scripts/validate-editorial.py and scripts/validate-site-seo.py,
+           writes commit-SHA asset version before local production builds,
+           and is documented in docs/LOCAL-DEVELOPMENT.md with regression
+           tests in scripts/test_validate_project.py and optional
+           scripts/git_safety_check.py. Status remains Implemented but not
+           fully verified until a clean remote GitHub Actions run confirms
+           the merged suite after integrating main's quality gates.
+           Pages workflow remains optional remote verification + deploy
+           (editorial validate, federation feed refresh in CI only,
+           commit-SHA asset version, production Jekyll build, IndexNow on
+           push/dispatch; PR builds do not deploy). Least-privilege
+           permissions grant pages/id-token write only off pull_request;
+           production deploy concurrency preserved; hourly schedule remains
+           cron "0 * * * *". Separate quality-gates.yml runs editorial,
+           validate-site-seo.py, html-proofer, and Lighthouse CI on PR/push
+           without adding flakiness to hourly deploys. Global default
+           last_modified_at for type: pages removed from _config.yml.
            SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
-           _config.yml exclude[]. Production build passes with zero errors
-           across 500 HTML pages, 10 XML files, and 8 JSON files; editorial
-           validator passes with 0 errors across 389 content items in 9
-           collections (including strict canonical `translation_id` validation
-           on `known_routes`). Counts re-verified after merging latest main
-           (#11/#14/#15/#16/#20) into the Caucasus–Asia map expansion.
+           _config.yml exclude[]. Latest main-verified baseline: production
+           build 500 HTML / 10 XML / 8 JSON; editorial 389 content items in
+           9 collections (including strict canonical `translation_id`
+           validation on `known_routes`).
 
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified

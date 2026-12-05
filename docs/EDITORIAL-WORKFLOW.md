@@ -51,12 +51,25 @@ To publish scheduled items without manual intervention, `.github/workflows/jekyl
 
 1. **Branch**: Create a topic branch from `main` (e.g., `editorial/de-glacier-rescue-update`).
 2. **Author & Verify**: Draft the document, verify all factual claims, citations, WGS84 coordinates, and open-license media in `_data/images.yml`.
-3. **Validate Locally**: Run the automated editorial validator and strict Jekyll build:
+3. **Validate Locally** (primary quality gate — do not rely on GitHub Actions for routine checks):
+
+```bash
+python scripts/validate_project.py
+# Extended (external link sample + broader a11y heuristics):
+python scripts/validate_project.py --full
+```
+
+Editorial-only subset (still used by CI as a remote safety net):
 
 ```bash
 python3 scripts/validate-editorial.py
-JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 ```
 
-4. **Pull Request & Peer Review**: Open a Pull Request using `.github/PULL_REQUEST_TEMPLATE.md`. GitHub Actions automatically executes `scripts/validate-editorial.py` and builds the site on every PR.
+Optional pre-commit safety review (never auto-commits):
+
+```bash
+python scripts/git_safety_check.py
+```
+
+4. **Pull Request & Peer Review**: Open a Pull Request using `.github/PULL_REQUEST_TEMPLATE.md`. GitHub Actions optionally re-runs editorial validation and a production Jekyll build on every PR (no deploy). Prefer green local `validate_project.py` before opening the PR.
 5. **Approval & Merge**: Assign a domain reviewer (`reviewer` field matches reviewer profile). Merging to `main` triggers automated production deployment to `https://skimo.info`.
