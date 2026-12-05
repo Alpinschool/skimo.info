@@ -18,14 +18,24 @@ social:
   mastodon: ""
   github: ""
 
-# Search engine verification meta tag placeholders (leave empty until verified)
+# Search engine verification meta tag placeholders (leave empty until verified;
+# rendered by _includes/seo.html only when non-empty. For Google Search Console
+# Domain properties, Cloudflare DNS TXT verification is preferred.)
 verification:
   google: ""
   bing: ""
 
-# Privacy-friendly analytics integration placeholders (leave empty until configured)
+# Privacy-friendly, cookieless analytics integration (emitted by _includes/analytics.html
+# in production builds only when configured; never insert fake tokens or cookie trackers).
+# Supported providers:
+#   - cloudflare : manual Cloudflare Web Analytics beacon (set tracking_id to your token;
+#                  leave provider empty when Cloudflare Proxy Automatic Setup already
+#                  injects beacon.min.js to avoid double-counting pageviews)
+#   - plausible  : Plausible Analytics (uses domain; script_url defaults to
+#                  https://plausible.io/js/script.js when omitted)
+#   - umami      : Umami Analytics (requires both script_url and tracking_id)
 analytics:
-  provider: "" # e.g. plausible, matomo, ga4
+  provider: "" # cloudflare | plausible | umami
   domain: "skimo.info"
   tracking_id: ""
   script_url: ""

@@ -30,6 +30,20 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-04 — Measurement Setup: IndexNow Workflow, Cookieless Analytics, Sitemap Index `<lastmod>`, Verification Guard & Privacy Disclosures
+
+- **Change type:** Both (Strategic requirement clarification and Implementation status update)
+- **Sections affected:** Part A Section 24.3 (Privacy), Part B Section 28.1 (Subsystems 23 and 24)
+- **Summary:**
+  - Clarified Part A Section 24.3 so strictly cookieless, non-profiling aggregate web analytics (Cloudflare Web Analytics, Plausible, Umami) may operate without a consent banner when transparently disclosed in the privacy policy, while preserving explicit consent requirements for newsletter double opt-in and any cookie-based or personal-data analytics, and pairing measurement with Google Search Console, Bing Webmaster Tools, and IndexNow.
+  - Added `_includes/analytics.html` (included via `_layouts/default.html`) supporting production-only, cookieless `cloudflare`, `plausible`, and `umami` integrations when configured in `_data/site/config.yml`, emitting zero script tags by default so live Cloudflare Proxy auto-injected `beacon.min.js` is not double-counted.
+  - Hardened `_includes/seo.html` search-engine verification meta tags (`google-site-verification`, `msvalidate.01`) with whitespace stripping and strict empty checks.
+  - Updated `sitemap.xml` to compute true per-child-sitemap max `<lastmod>` dates and added `status != "draft"` guards across all 6 child sitemaps (`sitemap-*.xml`).
+  - Implemented IndexNow support via `scripts/submit-indexnow.py` and `.github/workflows/jekyll.yml`: writes `_site/<INDEXNOW_KEY>.txt` at build time from the `INDEXNOW_KEY` GitHub Actions secret (never committed or logged) and submits changed/removed indexable URLs after `push` deploys (skipping hourly scheduled rebuilds, with optional manual `workflow_dispatch` full-sitemap submission).
+  - Updated `{en,de,fr}/privacy.md` to transparently disclose Cloudflare CDN/proxy hosting and active cookieless Cloudflare Web Analytics, and updated `docs/DEPLOYMENT.md` Section 3.
+- **Reason for change:** Implement repository-side SEO/GEO measurement infrastructure (GSC/Bing verification readiness, IndexNow automation, sitemap index accuracy, cookieless analytics, and GDPR privacy disclosures).
+- **Related implementation paths / commits:** `_data/site/config.yml`, `_includes/seo.html`, `_includes/analytics.html`, `_layouts/default.html`, `sitemap.xml`, `sitemap-{pages,articles,guides,destinations,routes,reference}.xml`, `scripts/submit-indexnow.py`, `.github/workflows/jekyll.yml`, `{en,de,fr}/privacy.md`, `docs/DEPLOYMENT.md`, `SKIMO_MASTER_PROMPT.txt`, `docs/MASTER_PROMPT_CHANGELOG.md`
+
 ## 2026-12-04 — Codify Standing Editorial, Publishing, Media, Map, and SEO/GEO Decisions
 
 - **Change type:** Both (Strategic requirement update and Implementation status update)

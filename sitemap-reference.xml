@@ -5,9 +5,9 @@ sitemap: false
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
-{% for doc in site.equipment %}{% if doc.sitemap != false and doc.noindex != true %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
-{% for doc in site.research %}{% if doc.sitemap != false and doc.noindex != true %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
-{% for doc in site.events %}{% if doc.sitemap != false and doc.noindex != true %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
-{% for doc in site.glossary %}{% if doc.sitemap != false and doc.noindex != true %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
-{% for doc in site.trip_reports %}{% if doc.sitemap != false and doc.noindex != true %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
+{% for doc in site.equipment %}{% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
+{% for doc in site.research %}{% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
+{% for doc in site.events %}{% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
+{% for doc in site.glossary %}{% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
+{% for doc in site.trip_reports %}{% if doc.sitemap != false and doc.noindex != true and doc.status != "draft" %}{% include sitemap-url.xml item=doc %}{% endif %}{% endfor %}
 </urlset>
