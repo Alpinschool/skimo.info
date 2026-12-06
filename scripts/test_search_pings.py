@@ -323,5 +323,132 @@ class HubDeclarationTests(unittest.TestCase):
         self.assertIn('rel="self"', text)
 
 
+SAMPLE_KAVEHRS_SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://www.kavehrs.com/</loc>
+    <lastmod>2026-12-06T00:00:00+00:00</lastmod>
+  </url>
+  <url>
+    <loc>https://www.kavehrs.com/blog/2026-12-06-five-eaws-avalanche-problems-explained/</loc>
+    <lastmod>2026-12-06T00:00:00+03:30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.kavehrs.com/blog/2007-12-13-fahishe-to-tanha-nisti/</loc>
+    <lastmod>2007-12-13T00:00:00+03:30</lastmod>
+  </url>
+  <url>
+    <loc>https://www.kavehrs.com/blog/2019-02-16-tidy-living-space/</loc>
+    <lastmod>2019-02-16T00:00:00+03:30</lastmod>
+  </url>
+</urlset>
+"""
+
+SAMPLE_KAVEHRS_ATOM = """<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="fa-IR">
+  <title>kavehrs</title>
+  <link href="https://www.kavehrs.com/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
+  <id>https://www.kavehrs.com/feed.xml</id>
+  <updated>2026-12-06T00:00:00+00:00</updated>
+  <entry>
+    <title>EAWS</title>
+    <link href="https://www.kavehrs.com/blog/2026-12-06-five-eaws-avalanche-problems-explained/" rel="alternate"/>
+    <id>https://www.kavehrs.com/blog/2026-12-06-five-eaws-avalanche-problems-explained/</id>
+    <published>2026-12-06T00:00:00+00:00</published>
+    <updated>2026-12-06T00:00:00+00:00</updated>
+  </entry>
+</feed>
+"""
+
+
+class KavehrsProfileTests(unittest.TestCase):
+    def test_sitemap_articles_sorted_include_eaws(self):
+        arts = sp.list_articles_from_sitemap(
+            SAMPLE_KAVEHRS_SITEMAP,
+            host="www.kavehrs.com",
+        )
+        self.assertEqual(len(arts), 3)
+        self.assertTrue(arts[0].url.endswith("/2007-12-13-fahishe-to-tanha-nisti/"))
+        self.assertTrue(arts[-1].url.endswith("/2026-12-06-five-eaws-avalanche-problems-explained/"))
+        self.assertTrue(any("eaws" in a.url for a in arts))
+
+    def test_kavehrs_article_cursor_uses_their_start(self):
+        arts = sp.list_articles_from_sitemap(SAMPLE_KAVEHRS_SITEMAP, host="www.kavehrs.com")
+        # At START+0h → oldest
+        a0, i0, n0 = sp.select_article(
+            arts,
+            now=datetime(2026, 12, 5, 20, 30, tzinfo=timezone.utc),
+            start=sp.KAVEHRS_SEARCH_PING_START,
+        )
+        self.assertEqual((i0, n0), (0, 0))
+        self.assertIn("2007-12-13", a0.url)
+        # Far future → newest (EAWS)
+        aN, iN, nN = sp.select_article(
+            arts,
+            now=datetime(2027, 1, 1, 0, 0, tzinfo=timezone.utc),
+            start=sp.KAVEHRS_SEARCH_PING_START,
+        )
+        self.assertEqual(iN, 2)
+        self.assertIn("eaws", aN.url)
+        self.assertGreater(nN, 2)
+
+    def test_kavehrs_feed_dry_run_uses_public_key(self):
+        bodies = {"https://www.kavehrs.com/feed.xml": SAMPLE_KAVEHRS_ATOM.encode()}
+        results = sp.run_feed_pings(
+            dry_run=True,
+            feed_bodies=bodies,
+            profile=sp.KAVEHRS_PROFILE,
+        )
+        indexnow = [r for r in results if r.action == "indexnow"]
+        targets = {r.target for r in indexnow}
+        self.assertIn("https://www.kavehrs.com/feed.xml", targets)
+        self.assertIn("https://www.kavehrs.com/sitemap.xml", targets)
+        self.assertTrue(all(r.status == "dry-run" for r in indexnow))
+        self.assertEqual(sp.resolve_indexnow_key(sp.KAVEHRS_PROFILE), sp.KAVEHRS_INDEXNOW_KEY)
+
+    def test_kavehrs_article_dry_run_from_sitemap_body(self):
+        results = sp.run_article_ping(
+            dry_run=True,
+            now=datetime(2026, 12, 5, 20, 30, tzinfo=timezone.utc),
+            profile=sp.KAVEHRS_PROFILE,
+            sitemap_body=SAMPLE_KAVEHRS_SITEMAP.encode(),
+        )
+        select = next(r for r in results if r.action == "article-select")
+        self.assertEqual(select.status, "ok")
+        self.assertIn("2007-12-13", select.target)
+        self.assertTrue(any(r.action == "indexnow" and r.status == "dry-run" for r in results))
+
+    def test_main_kavehrs_article_dry_run(self):
+        # Patch fetch so main() does not hit the network for the sitemap.
+        fake_sitemap = SAMPLE_KAVEHRS_SITEMAP.encode()
+
+        def fake_fetch(url, *, http=None, user_agent=None):
+            return 200, fake_sitemap
+
+        with mock.patch.object(sp, "fetch_bytes", side_effect=fake_fetch):
+            code = sp.main(
+                [
+                    "article",
+                    "--site",
+                    "kavehrs",
+                    "--dry-run",
+                    "--now",
+                    "2026-12-05T20:30:00+00:00",
+                ]
+            )
+        self.assertEqual(code, 0)
+
+    def test_workflow_file_exists_and_is_separate(self):
+        wf = ROOT / ".github" / "workflows" / "kavehrs-search-pings.yml"
+        self.assertTrue(wf.is_file())
+        text = wf.read_text(encoding="utf-8")
+        self.assertIn("TEMPORARY FALLBACK", text)
+        self.assertIn("--site kavehrs", text)
+        self.assertIn("group: kavehrs-search-pings-", text)
+        # Must not reuse skimo.info's exact concurrency group name
+        self.assertNotRegex(text, r"(?m)^  group: search-pings-")
+
+
 if __name__ == "__main__":
     unittest.main()

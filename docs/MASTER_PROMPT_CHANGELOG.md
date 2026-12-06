@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-06 — Temporary kavehrs.com search-ping fallback on skimo.info Actions
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 1 / search pings)
+- **Summary:** Added removable `.github/workflows/kavehrs-search-pings.yml` and `--site kavehrs` profile in `scripts/search_pings.py` so kavehrs.com WebSub + IndexNow pings can run from Alpinschool/skimo.info while KavehRS/website Actions is billing-locked. Articles come from the live kavehrs.com sitemap (no other-repo checkout). Documented disable steps and GitHub cron throttle (~3 scheduled runs / 8 hours observed).
+- **Reason for change:** Owner-approved workaround after KavehRS account billing lock blocked website Actions jobs.
+- **Related implementation paths / commits:** `.github/workflows/kavehrs-search-pings.yml`, `scripts/search_pings.py`, `scripts/test_search_pings.py`, `docs/SEARCH-PINGS.md`, `docs/DEPLOYMENT.md`
+
 ## 2026-12-06 — EAWS avalanche-problems article + article pending-review UI
 
 - **Change type:** Implementation status update
