@@ -4,24 +4,30 @@ lang: en
 is_home: true
 translation_id: home
 title: SKIMO
-seo_title: "SKIMO — Ski Mountaineering Knowledge, Safety & Routes"
+seo_title: "SKIMO — Ski Mountaineering (Skimo) Knowledge, Safety & Routes"
 eyebrow: International Ski Mountaineering Platform · English Edition
 hero_title: Discover the World of Ski Mountaineering
 hero_lede: >-
-  Discover the world of Ski Mountaineering. Explore iconic alpine destinations,
-  hidden mountain regions, routes, equipment, techniques, safety, science, and
-  the international SkiMo community.
+  Discover ski mountaineering—also called skimo—worldwide. Explore iconic alpine
+  destinations, hidden mountain regions, routes, equipment, techniques, safety,
+  science, and the international SkiMo community.
 cta_primary: Beyond the Famous Peaks
 cta_primary_url: /en/beyond-the-peaks/
 cta_secondary: Mountain Safety
 hero_image: alpine-skimo-hero
 destinations_heading: Featured Mountain Destinations
 permalink: /en/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 description: >-
-  Explore ski mountaineering worldwide on SKIMO: global destinations across six
-  continents, routes, avalanche safety, equipment, science, and English journal.
+  Explore ski mountaineering (skimo) worldwide on SKIMO: destinations, routes,
+  avalanche safety, equipment, science, and the English journal.
 ---
+
+<section aria-labelledby="start-here-heading">
+  <p class="eyebrow">Start Here</p>
+  <h2 id="start-here-heading">What Is Ski Mountaineering?</h2>
+  <p>New to the sport? Read <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> fundamentals, or open the glossary entry for <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a> as the common English abbreviation.</p>
+</section>
 
 <section aria-labelledby="pillars-heading">
   <p class="eyebrow">Information Architecture</p>

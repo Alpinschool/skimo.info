@@ -5,17 +5,17 @@ section: learn
 translation_id: learn
 title: Ski Touring & Ski Mountaineering Learning Center
 eyebrow: Section B · Beginner & Technical Progression
-lede: Structured educational guides covering beginner ski touring, resort uphill practice, uphill skinning, kick turns, transitions, route planning, and alpine progression.
+lede: Structured educational guides covering beginner ski touring, resort uphill practice, uphill skinning, kick turns, transitions, route planning, and alpine ski mountaineering (skimo) progression.
 permalink: /en/learn/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 show_safety_notice: true
-description: "SKIMO Learning Center: beginner ski touring guides, resort uphill etiquette, skinning, kick turns, transitions, courses, and alpine skill progression."
+description: "SKIMO Learning Center for ski mountaineering (skimo): beginner ski touring guides, uphill etiquette, skinning, kick turns, transitions, and courses."
 hero_image_id: snowbird-glacier-skinning
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Structured Progression</p>
-  <p>Safe progression in ski touring and ski mountaineering builds in layers: reliable downhill ski control on uneven snow and certified avalanche education come first, followed by efficient uphill skinning, kick turns, and transitions on low-angle terrain below 30°, before advancing into glaciated, steep, or remote alpine peaks.</p>
+  <p>Safe progression in ski touring and <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> (also called <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a>) builds in layers: reliable downhill ski control on uneven snow and certified avalanche education come first, followed by efficient uphill skinning, kick turns, and transitions on low-angle terrain below 30°, before advancing into glaciated, steep, or remote alpine peaks.</p>
 </div>
 
 ## Core Skill Pillars

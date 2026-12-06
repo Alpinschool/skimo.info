@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-06 — EN skimo / ski mountaineering on-page targeting
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystems 3 Language Architecture, 18 Multilingual Technical Glossary, 23 International SEO / JSON-LD)
+- **Summary:** Recorded owner-approved English dual targeting of "ski mountaineering" and "skimo" on the home page, hubs, and key fundamentals articles (natural titles/descriptions/intros; internal links to the What-is article and new glossary head term); added trilingual glossary entries (EN Ski Mountaineering / DE Skibergsteigen / FR Ski-alpinisme) with `skimo` / `SkiMo` synonyms; Organization and WebSite JSON-LD `alternateName` now include `skimo`; `llms.txt` documents the synonym and definition entry points. DE/FR hub primary terms (Skitouren / ski de randonnée) unchanged; URLs and hreflang unchanged. Glossary count updated to 41 terms per language (123 total).
+- **Reason for change:** Owner-approved on-page audit and fixes for EN keyword targeting of "skimo" and "ski mountaineering".
+- **Related implementation paths / commits:** `_glossary/{en,de,fr}/` discipline head terms, `en/{index,discover,learn,equipment,safety,destinations,routes,glossary,competitions,training,research}.md`, key `_posts/en/*ski-mountaineering*`, `_includes/structured-data.html`, `llms.txt`, `_config.yml`
+
 ## 2026-12-06 — Temporary kavehrs.com search-ping fallback on skimo.info Actions
 
 - **Change type:** Implementation status update

@@ -5,10 +5,10 @@ content_type: article
 status: published
 translation_id: article-skimo-vs-touring
 title: 'Ski Mountaineering vs Ski Touring: Key Differences Explained'
-subtitle: Understanding where ski touring, alpine touring (AT), freeride touring, and true ski mountaineering overlap and diverge.
-description: A practical comparison of ski mountaineering versus ski touring across terrain, equipment weight, mountaineering skills, and risk management.
+subtitle: Understanding where ski touring, alpine touring (AT), freeride touring, and true ski mountaineering (skimo) overlap and diverge.
+description: "Ski mountaineering (skimo) vs ski touring: terrain, equipment weight, mountaineering skills, and risk management compared clearly."
 date: 2026-03-04
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 author: skimo-editorial
 category: fundamentals
 tags:
@@ -18,7 +18,7 @@ tags:
 - terminology
 - alpine-touring
 editor_pick: true
-direct_answer: Ski touring (backcountry skiing) focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats. Freeride touring shifts weight toward powder descents, while cross-country (Nordic) skiing stays on rolling terrain with permanently free heels.
+direct_answer: Ski touring (backcountry skiing) focuses on self-propelled ascents and descents on snow-covered mountain terrain without technical climbing, whereas ski mountaineering (skimo) adds alpine climbing objectives—such as glaciers, exposed ridges, steep couloirs, crampons, ice axes, and rope systems—or competitive race formats. Freeride touring shifts weight toward powder descents, while cross-country (Nordic) skiing stays on rolling terrain with permanently free heels.
 related_ids:
 - article-en-what-is-ski-mountaineering
 - guide-en-ski-touring-for-beginners
@@ -31,7 +31,7 @@ references:
 hero_image_id: pollux-glacier-skimo
 ---
 
-Across English, German, and French mountain literature, the boundary between *ski touring* and *ski mountaineering* is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.
+Across English, German, and French mountain literature, the boundary between *ski touring* and *[ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }})* (also called *[skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})*) is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.
 
 ## Direct Comparison
 
