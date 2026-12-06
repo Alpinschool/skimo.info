@@ -16,8 +16,14 @@ Facts encoded here (do not invent retired endpoints):
   - Google has no general URL-ping API (Indexing API is JobPosting/livestream
     only), so the :30 article slot is IndexNow-only and is not delivered to Google.
 
-Key resolution: committed public <key>.txt at repo root, with optional
-INDEXNOW_KEY env override (see scripts/indexnow_key.py).
+Key resolution for skimo.info: committed public <key>.txt at repo root, with
+optional INDEXNOW_KEY env override (see scripts/indexnow_key.py).
+
+Site profiles (`--site skimo|kavehrs`):
+  skimo   — this repository's own pings (default)
+  kavehrs — temporary fallback for https://www.kavehrs.com while KavehRS/website
+            GitHub Actions is billing-locked (public IndexNow key; articles from
+            the live sitemap — no checkout of the other repo)
 """
 
 from __future__ import annotations
@@ -57,19 +63,27 @@ _ikey = _load_indexnow_key_mod()
 # at the oldest article (owner-approved search-ping schedule: 2026-12-05).
 SEARCH_PING_START = datetime(2026, 12, 6, 0, 0, 0, tzinfo=timezone.utc)
 
+# Matches KavehRS/website .github/scripts/search_pings.py START constant.
+KAVEHRS_SEARCH_PING_START = datetime(2026, 12, 5, 20, 0, 0, tzinfo=timezone.utc)
+
 DEFAULT_HOST = "skimo.info"
 DEFAULT_BASE_URL = f"https://{DEFAULT_HOST}"
 WEBSUB_HUB = "https://pubsubhubbub.appspot.com/"
 INDEXNOW_ENDPOINT = "https://api.indexnow.org/indexnow"
 USER_AGENT = "SKIMO-SearchPings/1.0 (+https://skimo.info)"
 ATOM_NS = {"a": "http://www.w3.org/2005/Atom"}
+SITEMAP_NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 POST_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
+BLOG_SLUG_DATE_RE = re.compile(r"/blog/(\d{4}-\d{2}-\d{2})-")
 
 FEED_PATHS = (
     "/en/blog/feed.xml",
     "/de/blog/feed.xml",
     "/fr/blog/feed.xml",
 )
+
+# Public IndexNow key already hosted on kavehrs.com (keys are public by design).
+KAVEHRS_INDEXNOW_KEY = "c8e4f0a1b2d39567e8f1a0c4b7d6e529"
 
 HttpPoster = Callable[[str, bytes | None, dict[str, str], str], tuple[int, str]]
 
@@ -90,12 +104,67 @@ class PingResult:
     detail: str = ""
 
 
+@dataclass(frozen=True)
+class SiteProfile:
+    """Per-site ping configuration."""
+
+    name: str
+    host: str
+    base_url: str
+    feed_urls: tuple[str, ...]
+    # Extra URLs IndexNow'd alongside feeds (e.g. sitemap.xml for kavehrs).
+    feed_extra_indexnow_urls: tuple[str, ...] = ()
+    article_start: datetime = SEARCH_PING_START
+    # How to build the article list: "posts" = local _posts; "sitemap" = live sitemap.
+    article_source: str = "posts"
+    sitemap_url: str = ""
+    blog_path_prefix: str = "/blog/"
+    # Explicit IndexNow key (public). Empty → resolve via scripts/indexnow_key.py.
+    indexnow_key: str = ""
+    user_agent: str = USER_AGENT
+
+
+SKIMO_PROFILE = SiteProfile(
+    name="skimo",
+    host=DEFAULT_HOST,
+    base_url=DEFAULT_BASE_URL,
+    feed_urls=tuple(f"{DEFAULT_BASE_URL}{p}" for p in FEED_PATHS),
+    article_start=SEARCH_PING_START,
+    article_source="posts",
+)
+
+KAVEHRS_PROFILE = SiteProfile(
+    name="kavehrs",
+    host="www.kavehrs.com",
+    base_url="https://www.kavehrs.com",
+    feed_urls=("https://www.kavehrs.com/feed.xml",),
+    feed_extra_indexnow_urls=("https://www.kavehrs.com/sitemap.xml",),
+    article_start=KAVEHRS_SEARCH_PING_START,
+    article_source="sitemap",
+    sitemap_url="https://www.kavehrs.com/sitemap.xml",
+    blog_path_prefix="/blog/",
+    indexnow_key=KAVEHRS_INDEXNOW_KEY,
+    user_agent="SKIMO-SearchPings/1.0 (+https://skimo.info/; temporary kavehrs.com fallback)",
+)
+
+PROFILES: dict[str, SiteProfile] = {
+    "skimo": SKIMO_PROFILE,
+    "kavehrs": KAVEHRS_PROFILE,
+}
+
+
 def get_indexnow_key() -> str:
     return _ikey.get_indexnow_key()
 
 
 def validate_key(key: str) -> bool:
     return _ikey.validate_key(key)
+
+
+def resolve_indexnow_key(profile: SiteProfile) -> str:
+    if profile.indexnow_key:
+        return profile.indexnow_key
+    return get_indexnow_key()
 
 
 def default_http(
@@ -117,6 +186,60 @@ def default_http(
 def feed_urls(base_url: str = DEFAULT_BASE_URL) -> list[str]:
     base = base_url.rstrip("/")
     return [f"{base}{path}" for path in FEED_PATHS]
+
+
+def list_articles_from_sitemap(
+    sitemap_xml: bytes | str,
+    *,
+    host: str,
+    blog_path_prefix: str = "/blog/",
+) -> list[Article]:
+    """Parse a sitemap urlset into blog articles sorted by publish date ascending.
+
+    Prefers YYYY-MM-DD embedded in `/blog/<date>-slug/` URLs; falls back to
+    <lastmod>. Used for remote sites (kavehrs.com) without a local checkout.
+    """
+    if isinstance(sitemap_xml, str):
+        sitemap_xml = sitemap_xml.encode("utf-8")
+    try:
+        root = ET.fromstring(sitemap_xml)
+    except ET.ParseError:
+        return []
+
+    articles: list[Article] = []
+    prefix = f"https://{host}{blog_path_prefix}"
+    for url_el in root.findall("sm:url", SITEMAP_NS):
+        loc = (url_el.findtext("sm:loc", default="", namespaces=SITEMAP_NS) or "").strip()
+        if not loc.startswith(prefix):
+            continue
+        lastmod = (url_el.findtext("sm:lastmod", default="", namespaces=SITEMAP_NS) or "").strip()
+        m = BLOG_SLUG_DATE_RE.search(loc)
+        published: datetime | None = None
+        if m:
+            published = datetime.strptime(m.group(1), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+        elif lastmod:
+            try:
+                published = datetime.fromisoformat(lastmod.replace("Z", "+00:00")).astimezone(
+                    timezone.utc
+                )
+            except ValueError:
+                published = None
+        if published is None:
+            continue
+        articles.append(Article(url=loc if loc.endswith("/") else loc + "/", published=published, path="sitemap"))
+
+    articles.sort(key=lambda a: (a.published, a.url))
+    return articles
+
+
+def fetch_bytes(url: str, *, http: HttpPoster = default_http, user_agent: str = USER_AGENT) -> tuple[int, bytes]:
+    status, text = http(
+        url,
+        None,
+        {"User-Agent": user_agent, "Accept": "application/xml, text/xml, */*"},
+        "GET",
+    )
+    return status, text.encode("utf-8")
 
 
 def parse_front_matter_date(text: str) -> datetime | None:
@@ -361,12 +484,15 @@ def indexnow_submit(
     dry_run: bool = False,
     http: HttpPoster = default_http,
     endpoint: str = INDEXNOW_ENDPOINT,
+    key: str | None = None,
+    key_location: str | None = None,
+    user_agent: str = USER_AGENT,
 ) -> list[PingResult]:
-    key = get_indexnow_key()
+    resolved_key = (key if key is not None else get_indexnow_key()).strip()
     url_list = [u for u in urls if isinstance(u, str) and u.startswith(f"https://{host}/")]
     results: list[PingResult] = []
 
-    if not key:
+    if not resolved_key:
         for u in url_list or ["(none)"]:
             results.append(
                 PingResult(
@@ -381,7 +507,7 @@ def indexnow_submit(
             )
         return results
 
-    if not validate_key(key):
+    if not validate_key(resolved_key):
         results.append(
             PingResult(
                 action="indexnow",
@@ -408,12 +534,12 @@ def indexnow_submit(
             )
         return results
 
-    key_location = f"https://{host}/{key}.txt"
+    resolved_key_location = key_location or f"https://{host}/{resolved_key}.txt"
     payload = json.dumps(
         {
             "host": host,
-            "key": key,
-            "keyLocation": key_location,
+            "key": resolved_key,
+            "keyLocation": resolved_key_location,
             "urlList": url_list,
         }
     ).encode("utf-8")
@@ -422,7 +548,7 @@ def indexnow_submit(
         payload,
         {
             "Content-Type": "application/json; charset=utf-8",
-            "User-Agent": USER_AGENT,
+            "User-Agent": user_agent,
         },
         "POST",
     )
@@ -448,9 +574,14 @@ def run_feed_pings(
     require_hub: bool = False,
     http: HttpPoster = default_http,
     feed_bodies: dict[str, bytes] | None = None,
+    profile: SiteProfile | None = None,
 ) -> list[PingResult]:
+    profile = profile or SKIMO_PROFILE
     results: list[PingResult] = []
-    urls = feed_urls(base_url)
+    if profile.name == "skimo":
+        urls = feed_urls(base_url)
+    else:
+        urls = list(profile.feed_urls)
     publishable: list[str] = []
     for feed_url in urls:
         body = feed_bodies.get(feed_url) if feed_bodies else None
@@ -471,27 +602,69 @@ def run_feed_pings(
         publishable.append(feed_url)
         results.append(websub_publish(feed_url, dry_run=dry_run, http=http))
 
-    if publishable:
-        results.extend(indexnow_submit(publishable, dry_run=dry_run, http=http))
+    indexnow_urls = list(publishable) + list(profile.feed_extra_indexnow_urls)
+    if indexnow_urls:
+        results.extend(
+            indexnow_submit(
+                indexnow_urls,
+                host=profile.host,
+                dry_run=dry_run,
+                http=http,
+                key=resolve_indexnow_key(profile) or None,
+                key_location=(
+                    f"https://{profile.host}/{profile.indexnow_key}.txt"
+                    if profile.indexnow_key
+                    else None
+                ),
+                user_agent=profile.user_agent,
+            )
+        )
     return results
 
 
 def run_article_ping(
     *,
     now: datetime | None = None,
-    start: datetime = SEARCH_PING_START,
+    start: datetime | None = None,
     posts_dir: Path | None = None,
     dry_run: bool = False,
     http: HttpPoster = default_http,
+    profile: SiteProfile | None = None,
+    sitemap_body: bytes | None = None,
 ) -> list[PingResult]:
-    articles = list_articles_from_posts(posts_dir=posts_dir)
+    profile = profile or SKIMO_PROFILE
+    start = start if start is not None else profile.article_start
+
+    if profile.article_source == "sitemap":
+        if sitemap_body is None:
+            status, sitemap_body = fetch_bytes(
+                profile.sitemap_url, http=http, user_agent=profile.user_agent
+            )
+            if status != 200:
+                return [
+                    PingResult(
+                        action="article-select",
+                        target=profile.sitemap_url,
+                        status="error",
+                        http_status=status,
+                        detail=f"failed to fetch sitemap (HTTP {status})",
+                    )
+                ]
+        articles = list_articles_from_sitemap(
+            sitemap_body, host=profile.host, blog_path_prefix=profile.blog_path_prefix
+        )
+        empty_detail = f"no /blog/ URLs found in {profile.sitemap_url}"
+    else:
+        articles = list_articles_from_posts(posts_dir=posts_dir, host=profile.host)
+        empty_detail = "no published articles found under _posts/"
+
     if not articles:
         return [
             PingResult(
                 action="article-select",
                 target="(none)",
                 status="error",
-                detail="no published articles found under _posts/",
+                detail=empty_detail,
             )
         ]
     article, idx, n = select_article(articles, now=now, start=start)
@@ -501,13 +674,27 @@ def run_article_ping(
             target=article.url,
             status="ok",
             detail=(
-                f"index={idx}/{len(articles) - 1} whole_hours_n={n} "
+                f"site={profile.name} index={idx}/{len(articles) - 1} whole_hours_n={n} "
                 f"published={article.published.date().isoformat()} "
                 f"start={start.isoformat()}"
             ),
         )
     ]
-    results.extend(indexnow_submit([article.url], dry_run=dry_run, http=http))
+    results.extend(
+        indexnow_submit(
+            [article.url],
+            host=profile.host,
+            dry_run=dry_run,
+            http=http,
+            key=resolve_indexnow_key(profile) or None,
+            key_location=(
+                f"https://{profile.host}/{profile.indexnow_key}.txt"
+                if profile.indexnow_key
+                else None
+            ),
+            user_agent=profile.user_agent,
+        )
+    )
     return results
 
 
@@ -537,8 +724,14 @@ def build_parser() -> argparse.ArgumentParser:
             "auto = feeds at minute 0, article at minute 30 (UTC)"
         ),
     )
+    p.add_argument(
+        "--site",
+        choices=sorted(PROFILES.keys()),
+        default="skimo",
+        help="Site profile: skimo (default) or kavehrs (temporary fallback for kavehrs.com)",
+    )
     p.add_argument("--dry-run", action="store_true", help="Validate/select without network POSTs")
-    p.add_argument("--base-url", default=DEFAULT_BASE_URL, help="Canonical site base URL")
+    p.add_argument("--base-url", default="", help="Canonical site base URL (skimo profile override)")
     p.add_argument("--posts-dir", default="", help="Override _posts directory (tests)")
     p.add_argument(
         "--now",
@@ -548,7 +741,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument(
         "--start",
         default="",
-        help="Override SEARCH_PING_START ISO-8601 (tests only)",
+        help="Override article-slot START ISO-8601 (tests only)",
     )
     p.add_argument(
         "--skip-validate",
@@ -571,9 +764,11 @@ def parse_now(raw: str) -> datetime:
 
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
+    profile = PROFILES[args.site]
     now = parse_now(args.now)
-    start = parse_now(args.start) if args.start else SEARCH_PING_START
+    start = parse_now(args.start) if args.start else profile.article_start
     posts_dir = Path(args.posts_dir) if args.posts_dir else None
+    base_url = args.base_url.strip() or profile.base_url
 
     mode = args.mode
     if mode == "auto":
@@ -587,14 +782,20 @@ def main(argv: list[str] | None = None) -> int:
             mode = "feeds" if minute >= 45 else "article"
         print(f"auto mode resolved to '{mode}' at {now.isoformat()}")
 
+    print(f"site={profile.name} host={profile.host} mode={mode} dry_run={args.dry_run}")
+
     if mode == "feeds":
         results = run_feed_pings(
-            base_url=args.base_url,
+            base_url=base_url,
             dry_run=args.dry_run,
             skip_validate=args.skip_validate,
+            profile=profile,
         )
         if args.write_urls_json:
-            payload = {"host": DEFAULT_HOST, "urls": feed_urls(args.base_url)}
+            urls = list(profile.feed_urls) + list(profile.feed_extra_indexnow_urls)
+            if profile.name == "skimo":
+                urls = feed_urls(base_url)
+            payload = {"host": profile.host, "urls": urls}
             Path(args.write_urls_json).write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     else:
         results = run_article_ping(
@@ -602,17 +803,20 @@ def main(argv: list[str] | None = None) -> int:
             start=start,
             posts_dir=posts_dir,
             dry_run=args.dry_run,
+            profile=profile,
         )
         if args.write_urls_json:
-            arts = list_articles_from_posts(posts_dir=posts_dir)
-            art, _, _ = select_article(arts, now=now, start=start)
-            payload = {"host": DEFAULT_HOST, "urls": [art.url]}
+            selected = next((r for r in results if r.action == "article-select"), None)
+            payload = {
+                "host": profile.host,
+                "urls": [selected.target] if selected and selected.status == "ok" else [],
+            }
             Path(args.write_urls_json).write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
 
     log_results(results)
 
     skipped_indexnow = any(r.action == "indexnow" and r.status == "skipped" for r in results)
-    if skipped_indexnow and not get_indexnow_key():
+    if skipped_indexnow and not resolve_indexnow_key(profile):
         print(
             "NOTE: IndexNow delivery skipped — no committed key file and no INDEXNOW_KEY override. "
             "WebSub feed publishes (Google/subscribers) still run when mode=feeds."

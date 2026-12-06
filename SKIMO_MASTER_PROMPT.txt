@@ -1205,7 +1205,8 @@ Status Vocabulary:
    Status: Implemented but not fully verified
    Paths:  _config.yml, _config_dev.yml, Gemfile, Gemfile.lock, CNAME,
            .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
-           .github/workflows/search-pings.yml, scripts/search_pings.py,
+           .github/workflows/search-pings.yml,
+           .github/workflows/kavehrs-search-pings.yml, scripts/search_pings.py,
            scripts/test_search_pings.py, scripts/indexnow_key.py,
            scripts/submit-indexnow.py, 18c2ecb3af70154ef88ef681434e729d.txt,
            scripts/validate-editorial.py, scripts/validate-site-seo.py,
@@ -1236,7 +1237,12 @@ Status Vocabulary:
            scripts/test_search_pings.py; Atom feeds declare WebSub hub in
            `_includes/atom-feed.xml`. IndexNow uses committed public key
            file `18c2ecb3af70154ef88ef681434e729d.txt` via
-           scripts/indexnow_key.py (optional INDEXNOW_KEY override). Global
+           scripts/indexnow_key.py (optional INDEXNOW_KEY override).
+           Temporary owner-approved fallback
+           `.github/workflows/kavehrs-search-pings.yml` (`--site kavehrs`)
+           runs kavehrs.com WebSub+IndexNow from this repo while
+           KavehRS/website Actions is billing-locked (removable; documented
+           in docs/SEARCH-PINGS.md; GitHub cron throttle noted). Global
            default last_modified_at for type: pages removed from _config.yml.
            SKIMO_MASTER_PROMPT.txt and lighthouserc.json are excluded via
            _config.yml exclude[]. Latest main-verified baseline: production
@@ -1654,7 +1660,11 @@ Status Vocabulary:
             share the same key resolution; WebSub hub is declared in
             `_includes/atom-feed.xml`. Google delivery for feeds is WebSub
             only; `:30` article pings are IndexNow-only (not Google).
-            Cookieless Cloudflare Web Analytics is already active on live
+            Temporary kavehrs.com fallback workflow
+            (`kavehrs-search-pings.yml`, `--site kavehrs`) is Implemented but
+            not fully verified until a green scheduled/dispatch run is
+            observed; remove when KavehRS billing lock clears. Cookieless
+            Cloudflare Web Analytics is already active on live
             https://skimo.info via Cloudflare Proxy edge injection (see
             Subsystem 24). Remaining owner-side gaps: Google Search Console /
             Bing Webmaster Tools verification + sitemap submission.

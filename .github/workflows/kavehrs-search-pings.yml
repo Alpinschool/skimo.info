@@ -1,0 +1,105 @@
+# TEMPORARY FALLBACK — kavehrs.com search-engine pings
+#
+# KavehRS/website GitHub Actions is blocked by an account billing lock (jobs
+# never start). Owner-approved workaround (2026-12-06): run the equivalent
+# WebSub + IndexNow schedule from Alpinschool/skimo.info runners.
+#
+# Removable: delete this workflow file (and the --site kavehrs docs/tests) once
+# KavehRS/website Actions are billing-unlocked again. skimo.info's own
+# .github/workflows/search-pings.yml is intentionally separate and unaffected.
+#
+# Schedule (UTC), main only — same shape as KavehRS/website search-pings.yml:
+#   :00  — WebSub publish https://www.kavehrs.com/feed.xml
+#          + IndexNow([feed.xml, sitemap.xml]) with public key
+#          https://www.kavehrs.com/c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt
+#   :30  — IndexNow exactly one /blog/ article from the live sitemap
+#          (oldest→newest cursor; START = 2026-12-05T20:00:00Z)
+#
+# Known limit: GitHub may throttle scheduled crons (this repo has been observed
+# at roughly ~3 scheduled runs per 8 hours). Prefer workflow_dispatch for
+# ad-hoc verification. No secrets required (IndexNow key is public by design).
+#
+name: KavehRS Search Pings (temporary fallback)
+
+on:
+  schedule:
+    - cron: "0 * * * *"
+    - cron: "30 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Ping mode (auto resolves :00→feeds, :30→article)"
+        type: choice
+        options:
+          - auto
+          - feeds
+          - article
+        default: auto
+      dry_run:
+        description: "Dry run — select/validate without POSTing to hubs/APIs"
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+# Separate concurrency from skimo.info's own search-pings-*.
+concurrency:
+  group: kavehrs-search-pings-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    name: kavehrs.com search pings
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event_name == 'schedule' && github.ref == 'refs/heads/main')
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Unit tests for search_pings
+        run: python3 scripts/test_search_pings.py
+
+      - name: Resolve ping mode
+        id: mode
+        env:
+          INPUT_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'auto' }}
+          EVENT_SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          set -euo pipefail
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            case "${EVENT_SCHEDULE}" in
+              "0 * * * *") MODE=feeds ;;
+              "30 * * * *") MODE=article ;;
+              *)
+                MINUTE=$(date -u +%M)
+                if [ "$MINUTE" -lt 15 ] || [ "$MINUTE" -ge 45 ]; then
+                  MODE=feeds
+                else
+                  MODE=article
+                fi
+                ;;
+            esac
+          else
+            MODE="${INPUT_MODE}"
+          fi
+          echo "mode=${MODE}" >> "$GITHUB_OUTPUT"
+          echo "Resolved mode: ${MODE}"
+
+      - name: Run kavehrs.com search pings
+        run: |
+          set -euo pipefail
+          EXTRA=()
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.dry_run }}" = "true" ]; then
+            EXTRA+=(--dry-run)
+            echo "Dry-run enabled: no WebSub/IndexNow POSTs will be sent."
+          fi
+          python3 scripts/search_pings.py "${{ steps.mode.outputs.mode }}" --site kavehrs "${EXTRA[@]+"${EXTRA[@]}"}"

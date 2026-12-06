@@ -149,6 +149,11 @@ concurrency group `search-pings-*`; never cancels Pages or quality-gates):
 Full detail, feed URLs, IndexNow key setup, and Google vs Bing delivery matrix:
 [SEARCH-PINGS.md](SEARCH-PINGS.md).
 
+A separate temporary workflow (`.github/workflows/kavehrs-search-pings.yml`) may
+also run kavehrs.com WebSub/IndexNow pings from this repository while
+`KavehRS/website` Actions is billing-locked — see [SEARCH-PINGS.md](SEARCH-PINGS.md)
+(“Temporary kavehrs.com fallback”). Disable by deleting that workflow file.
+
 Classic branch-based GitHub Pages remains technically possible via the `github-pages` gem, but Actions Pages is the supported path.
 
 ## 10. GitHub Free considerations

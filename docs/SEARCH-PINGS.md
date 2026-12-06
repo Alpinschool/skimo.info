@@ -8,7 +8,8 @@ quality gates.
 | --- | --- | --- |
 | Build and Deploy | `.github/workflows/jekyll.yml` | Jekyll build, Pages deploy, post-deploy IndexNow for **changed** URLs |
 | Quality Gates | `.github/workflows/quality-gates.yml` | PR/push SEO, links, Lighthouse |
-| **Search Engine Pings** | `.github/workflows/search-pings.yml` | Hourly feed WebSub + IndexNow; `:30` single-article IndexNow |
+| **Search Engine Pings** | `.github/workflows/search-pings.yml` | Hourly feed WebSub + IndexNow; `:30` single-article IndexNow for **skimo.info** |
+| **KavehRS Search Pings (temporary)** | `.github/workflows/kavehrs-search-pings.yml` | Temporary fallback for **kavehrs.com** while KavehRS/website Actions is billing-locked |
 
 ## What is and is not delivered to Google
 
@@ -72,6 +73,10 @@ python3 scripts/search_pings.py feeds --dry-run
 
 # Dry-run article slot at a fixed time
 python3 scripts/search_pings.py article --dry-run --now 2026-12-06T00:30:00+00:00
+
+# Temporary kavehrs.com fallback (same script, --site kavehrs)
+python3 scripts/search_pings.py feeds --site kavehrs --dry-run
+python3 scripts/search_pings.py article --site kavehrs --dry-run --now 2026-12-05T20:30:00+00:00
 ```
 
 Manual Actions run: **Actions → Search Engine Pings → Run workflow** with
@@ -82,3 +87,41 @@ Manual Actions run: **Actions → Search Engine Pings → Run workflow** with
 - Cron jobs execute only when `github.ref == refs/heads/main`.
 - `workflow_dispatch` is allowed from any ref for dry-run testing.
 - Concurrency group: `search-pings-${{ github.ref }}` (isolated from `pages-*` and `quality-gates-*`).
+
+## Known GitHub Actions cron throttle
+
+GitHub does **not** guarantee every scheduled cron fires on time. On this
+repository, scheduled workflows have been observed at roughly **~3 runs per
+8 hours** under load/throttling (far fewer than the nominal 24× `:00` + 24×
+`:30` per day). Prefer `workflow_dispatch` for ad-hoc verification. The
+stateless article cursor (`whole hours since START`) still advances correctly
+when a slot is skipped — it simply jumps ahead by the elapsed hours.
+
+## Temporary kavehrs.com fallback (billing lock)
+
+**Why:** `KavehRS/website` GitHub Actions is blocked by an account billing lock
+(jobs never start), so the site’s own `.github/workflows/search-pings.yml`
+cannot run. Owner-approved workaround (2026-12-06): run the equivalent pings
+from `Alpinschool/skimo.info` runners.
+
+**Workflow:** `.github/workflows/kavehrs-search-pings.yml`  
+**Script:** `python3 scripts/search_pings.py <mode> --site kavehrs`  
+**Concurrency:** `kavehrs-search-pings-*` (does **not** share skimo.info’s
+`search-pings-*` group).
+
+| Cron (UTC) | Action |
+| --- | --- |
+| `0 * * * *` | Validate + WebSub publish `https://www.kavehrs.com/feed.xml`; IndexNow(`[feed.xml, sitemap.xml]`) |
+| `30 * * * *` | IndexNow one `/blog/` article from the **live sitemap** (oldest→newest; `START=2026-12-05T20:00:00Z`) |
+
+- IndexNow key (public): `https://www.kavehrs.com/c8e4f0a1b2d39567e8f1a0c4b7d6e529.txt` — **no repo secret**.
+- Articles are discovered from `https://www.kavehrs.com/sitemap.xml` (all `/blog/` URLs, including the 2026-12-06 EAWS note). No checkout of `KavehRS/website` is required.
+- Google delivery remains WebSub-only for the feed; `:30` article pings are IndexNow-only.
+
+### How to disable / remove
+
+When `KavehRS/website` Actions are billing-unlocked again:
+
+1. Delete `.github/workflows/kavehrs-search-pings.yml`.
+2. Optionally drop `--site kavehrs` docs/tests and the `KAVEHRS_*` profile constants in `scripts/search_pings.py` (skimo.info’s own pings keep working either way).
+3. Confirm `KavehRS/website` `.github/workflows/search-pings.yml` is running again.
