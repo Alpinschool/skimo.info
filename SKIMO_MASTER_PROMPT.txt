@@ -1431,15 +1431,19 @@ Status Vocabulary:
 13. Mountain Safety
     Status: Partially implemented
     Paths:  {en,de,fr}/safety.md, safety guides/posts,
+            _layouts/article.html, _layouts/glossary.html,
             _data/authors/authors.yml (safety-review-desk)
     Notes:  Core avalanche and glacier safety guides/articles and consistent
             safety disclaimers exist. Explicit `expert_review_status:
             pending_external_review` flagging is live on 19 safety/scale
-            glossary terms per language; safety guides and articles without a
-            verified credentialed human reviewer still require this explicit
-            flag. Needs deeper coverage of weather, navigation, emergency
-            planning, ice/mixed hazards, rope systems, cold exposure/
-            hypothermia, and decision-making frameworks.
+            glossary terms per language and is now also rendered in
+            `_layouts/article.html` (header badge + sidebar note) for safety
+            articles that set the flag—including the 2026-12-06 trilingual
+            EAWS avalanche-problems deep dive. Safety guides and articles
+            without a verified credentialed human reviewer still require this
+            explicit flag. Needs deeper coverage of weather, navigation,
+            emergency planning, ice/mixed hazards, rope systems, cold
+            exposure/hypothermia, and decision-making frameworks.
 
 14. Training & Performance
     Status: Partially implemented
@@ -1515,7 +1519,7 @@ Status Vocabulary:
             destinations × 3 langs and 7 routes × 3 langs retain heroes; the
             newly added 24 destinations × 3 and 6 routes × 3 use clean
             topo-card fallback pending geographically accurate open-license
-            or owner-supplied photography). Full hero coverage remains for 23
+            or owner-supplied photography). Full hero coverage remains for 26
             blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
             trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
             beginner/equipment-cluster guides received verified heroes; 3

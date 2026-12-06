@@ -50,6 +50,9 @@ layout: default
         {% if page.status and page.status != "published" %}
           <span class="badge badge--orange">{{ page.status | upcase }}</span>
         {% endif %}
+        {% if page.expert_review_status == "pending_external_review" %}
+          <span class="badge badge--orange">{{ t.glossary_expert_review_pending }}</span>
+        {% endif %}
       </div>
       <h1>{{ page.title }}</h1>
       {% if page.subtitle or page.summary %}
@@ -162,6 +165,12 @@ layout: default
 
     <aside class="article-sidebar">
       {% include table-of-contents.html %}
+      {% if page.expert_review_status == "pending_external_review" %}
+      <div class="callout">
+        <p class="callout__title">{{ t.glossary_expert_review_pending }}</p>
+        <p style="font-size:0.86rem;">{{ t.glossary_expert_review_note }}</p>
+      </div>
+      {% endif %}
       <div class="callout">
         <p class="callout__title">{{ t.blog_title }}</p>
         <p style="font-size:0.88rem;">{{ t.editorial_sample_notice }}</p>
