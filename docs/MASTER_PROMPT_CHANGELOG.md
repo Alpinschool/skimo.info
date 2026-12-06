@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-06 — EAWS avalanche-problems article + article pending-review UI
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 13 Mountain Safety; Subsystem 19 Media counts)
+- **Summary:** Published a trilingual in-depth article on the five EAWS avalanche problems for ski tourers (`Skitouren` / `ski de randonnée` primary terms), with `callout--answer` via `direct_answer`, cited EAWS/SLF sources, `expert_review_status: pending_external_review`, and reused verified open-license hero `south-tyrol-avalanche`. Extended `_layouts/article.html` so pending-external-review safety articles render the same badge and sidebar note already used on glossary entries. Blog hero-coverage count updated 23 → 26.
+- **Reason for change:** Peak-season safety-cluster publishing cadence; Part A already required visible pending-review flagging on safety content lacking a credentialed reviewer.
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2026-12-06-*-eaws-*`, `_layouts/article.html`
+
 ## 2026-12-05 — IndexNow write-key tolerates read-only Jekyll `_site/`
 
 - **Change type:** Implementation status update
