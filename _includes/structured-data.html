@@ -177,7 +177,7 @@
       "@type": "Organization",
       "@id": "{{ site.url }}/#organization",
       "name": {{ cfg.brand | default: site.title | jsonify }},
-      "alternateName": "skimo.info",
+      "alternateName": ["skimo", "skimo.info"],
       "url": {{ site.url | jsonify }},
       "description": {{ site.description | jsonify }},
       "logo": {
@@ -217,6 +217,7 @@
       "@type": "WebSite",
       "@id": "{{ site.url }}/#website",
       "name": {{ site.title | jsonify }},
+      "alternateName": ["skimo", "skimo.info"],
       "url": {{ site.url | jsonify }},
       "description": {{ site.description | jsonify }},
       "inLanguage": ["en", "de", "fr"],

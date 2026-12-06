@@ -5,17 +5,17 @@ section: equipment
 translation_id: equipment
 title: Ski Touring & Ski Mountaineering Equipment
 eyebrow: Section C · Technical Hardware, Compatibility & Care
-lede: Principles-based reference guides for touring skis, pin, hybrid, and frame bindings, boots, climbing skins, avalanche rescue gear, alpine hardware, and checklists — without fabricated ratings or prices.
+lede: Principles-based reference guides for ski touring and ski mountaineering (skimo) hardware—skis, bindings, boots, skins, avalanche rescue gear, and checklists—without fabricated ratings or prices.
 permalink: /en/equipment/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-06
 is_collection_page: true
-description: "Ski touring and ski mountaineering equipment guide: ski width and sizing, binding types, touring boots, skins, avalanche trio, compatibility, and checklist."
+description: "Ski touring and ski mountaineering (skimo) equipment: ski width, binding types, touring boots, skins, avalanche trio, compatibility, and checklist."
 hero_image_id: pin-binding-closeup
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Editorial Equipment Standard</p>
-  <p>A ski touring setup works as a matched mechanical system: skis, bindings, boots, skins, and crampons must agree on sole standards, width tolerances, and intended terrain. SKIMO documents functional trade-offs, technical standards (such as ISO 9523 touring soles, EN 300 718 transceivers, UIAA 156 shovels, and EN 12492 / EN 1077 helmets), and care procedures without inventing product weights, retail prices, or star ratings.</p>
+  <p>A ski touring or <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> (<a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a>) setup works as a matched mechanical system: skis, bindings, boots, skins, and crampons must agree on sole standards, width tolerances, and intended terrain. SKIMO documents functional trade-offs, technical standards (such as ISO 9523 touring soles, EN 300 718 transceivers, UIAA 156 shovels, and EN 12492 / EN 1077 helmets), and care procedures without inventing product weights, retail prices, or star ratings.</p>
 </div>
 
 ## Planning &amp; Buying Guides

@@ -4,11 +4,11 @@ lang: en
 content_type: article
 status: published
 translation_id: article-disciplines
-title: Understanding Ski Mountaineering Disciplines
+title: Understanding Ski Mountaineering (Skimo) Disciplines
 subtitle: From Olympic Sprint and Mixed Relay courses to multi-day alpine traverses and technical steep skiing.
-description: Complete breakdown of ski mountaineering disciplines—Sprint, Individual, Vertical, Relay, Mixed Relay, Team Races, Alpine SkiMo, and Steep Skiing.
+description: "Ski mountaineering (skimo) disciplines: Sprint, Individual, Vertical, Relay, Mixed Relay, Team Races, Alpine SkiMo, and Steep Skiing."
 date: 2026-02-02
-last_modified_at: 2026-03-11
+last_modified_at: 2026-12-06
 author: skimo-editorial
 category: competitions
 tags:
@@ -17,7 +17,8 @@ tags:
 - sprint
 - vertical
 - alpine-skimo
-direct_answer: Ski mountaineering spans both non-competitive mountain disciplines (classic alpine ski mountaineering, ski touring, multi-day traverses, steep skiing) and standardized competitive race formats (Sprint, Individual, Vertical, Relay, Mixed Relay, and Team races).
+- skimo
+direct_answer: Ski mountaineering (skimo) spans both non-competitive mountain disciplines (classic alpine ski mountaineering, ski touring, multi-day traverses, steep skiing) and standardized competitive race formats (Sprint, Individual, Vertical, Relay, Mixed Relay, and Team races).
 related_ids:
 - event-en-milano-cortina-2026-skimo-debut
 - event-en-pierra-menta
@@ -29,7 +30,7 @@ references:
 hero_image_id: silverton-skimo
 ---
 
-Whether someone says "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of the sport. Understanding each discipline clarifies equipment choices, training priorities, and safety demands.
+Whether someone says "[skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})" or "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of [ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}). Understanding each discipline clarifies equipment choices, training priorities, and safety demands.
 
 ## Competitive Race Formats
 

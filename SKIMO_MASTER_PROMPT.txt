@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (/en/), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed:     2026-12-05
+Last Reviewed:     2026-12-06
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1275,10 +1275,14 @@ Status Vocabulary:
            Skitouren / Skitourengehen in DE and ski de randonnée / ski de rando
            in FR; secondary Skibergsteigen / ski-alpinisme retained and kept
            primary on competition, glacier/rope/mixed, and discipline-explainer
-           pages) without changing URLs or permalinks. Companion Persian (fa)
-           article translations on https://www.kavehrs.com/notes/ with
-           reciprocal fa hreflang and six-pass review (Section 6.5) remain to
-           be implemented.
+           pages) without changing URLs or permalinks. English hubs and key
+           fundamentals articles now dual-target "ski mountaineering" and
+           "skimo" naturally in titles/descriptions/intros with internal links
+           to /en/blog/what-is-ski-mountaineering/ and
+           /en/glossary/ski-mountaineering/ (owner-approved 2026-12-06).
+           Companion Persian (fa) article translations on
+           https://www.kavehrs.com/notes/ with reciprocal fa hreflang and
+           six-pass review (Section 6.5) remain to be implemented.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1487,13 +1491,15 @@ Status Vocabulary:
 
 18. Multilingual Technical Glossary
     Status: Implemented but not fully verified
-    Paths:  _glossary/{en,de,fr}/ (40 terms per language; 120 entries total),
+    Paths:  _glossary/{en,de,fr}/ (41 terms per language; 123 entries total),
             _layouts/glossary.html, _includes/glossary-autolink.html,
             _includes/views/glossary-directory.html, {en,de,fr}/glossary.md
-    Notes:  Trilingual glossary expanded from 12 to 40 terms per language
-            (+28 new terms covering EAWS avalanche problems/forecasting,
+    Notes:  Trilingual glossary expanded from 12 to 41 terms per language
+            (+28 earlier terms covering EAWS avalanche problems/forecasting,
             avalanche & glacier rescue, bindings/skins/hardware, SAC &
-            Toponeige difficulty scales, and multi-day/winter-room logistics)
+            Toponeige difficulty scales, and multi-day/winter-room logistics;
+            +1 discipline head term EN Ski Mountaineering / DE Skibergsteigen /
+            FR Ski-alpinisme with alternate_names including skimo / SkiMo)
             with cross-language alternateName equivalents, DefinedTerm +
             DefinedTermSet JSON-LD, build-time Liquid glossary autolinking
             (capped at 6 links/page, first-mention only) across content
@@ -1530,9 +1536,11 @@ Status Vocabulary:
             trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
             beginner/equipment-cluster guides received verified heroes; 3
             resort-uphill guides intentionally remain without images); plus
-            54/120 glossary entries (22 glossary concepts / 66 pages remain
+            57/123 glossary entries (22 glossary concepts / 66 pages remain
             intentionally without images awaiting owner-supplied photos,
-            including resort-piste uphill skinning). Educational diagrams,
+            including resort-piste uphill skinning; the new ski-mountaineering
+            / Skibergsteigen / ski-alpinisme head term reuses alpine-skimo-hero).
+            Educational diagrams,
             videos, interviews, and future community architecture modules
             remain to be added.
 
@@ -1629,7 +1637,8 @@ Status Vocabulary:
             @id nodes for Organization (populated with verified legalName,
             founder Person Kaveh Rezaei Shiraz linking to
             https://www.kavehrs.com/, email, Tehran/Iran locality, verified
-            sameAs links from kavehrs.com, and live-verified Wikidata
+            sameAs links from kavehrs.com, Organization/WebSite alternateName
+            including "skimo" and "skimo.info", and live-verified Wikidata
             knowsAbout), WebSite, ImageObject (open-license credit/license/
             source metadata), BreadcrumbList, WebPage/CollectionPage/
             AboutPage/ContactPage/SearchResultsPage (with reviewedBy/

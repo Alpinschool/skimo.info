@@ -2,14 +2,16 @@
 # Supplementary discovery file for search engines, answer engines, and language models.
 # Not a substitute for robots.txt, sitemap.xml, canonical HTML, or structured data.
 
-> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to Ski Mountaineering (SkiMo). Published independently in English (/en/), German (/de/), and French (/fr/).
+> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to ski mountaineering (also written skimo / SkiMo). Published independently in English (/en/), German (/de/), and French (/fr/).
 
 ## Identity
-- Brand: SKIMO
+- Brand: SKIMO (distinct from the sport abbreviation skimo / SkiMo)
 - Canonical Domain: https://skimo.info
-- Subject: Ski Mountaineering (SkiMo) — central discipline — plus The Wider Alpine World: Alpine Mountaineering, Mixed Climbing, Ice Climbing, Glacier Travel, Winter Mountaineering, Alpine Rock, Technical Equipment, Safety & Interdisciplinary Routes ("Where Disciplines Meet")
+- Subject: Ski mountaineering (skimo / SkiMo) — central discipline — plus The Wider Alpine World: Alpine Mountaineering, Mixed Climbing, Ice Climbing, Glacier Travel, Winter Mountaineering, Alpine Rock, Technical Equipment, Safety & Interdisciplinary Routes ("Where Disciplines Meet")
+- Synonyms (EN): ski mountaineering ≈ skimo ≈ SkiMo; DE primary touring term Skitour/Skitouren (Skibergsteigen secondary); FR primary touring term ski de randonnée (ski-alpinisme secondary)
 - Languages: English (en), German (de), French (fr)
 - Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins.
+- Definition entry points: What Is Ski Mountaineering? — /en/blog/what-is-ski-mountaineering/ (DE /de/blog/was-ist-skibergsteigen/, FR /fr/blog/quest-ce-que-le-ski-alpinisme/); Glossary — /en/glossary/ski-mountaineering/ (DE /de/glossary/skibergsteigen/, FR /fr/glossary/ski-alpinisme/)
 
 ## Primary Language Entry Points
 - English: https://skimo.info/en/

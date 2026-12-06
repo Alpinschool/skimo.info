@@ -3,11 +3,12 @@ layout: page
 lang: en
 section: training
 translation_id: training
-title: Training & Performance
+title: Ski Mountaineering Training & Performance
 eyebrow: Section G · Endurance, Strength & Alpine Physiology
-lede: Evidence-based training principles for ski mountaineers—aerobic base development, muscular endurance, uphill efficiency, eccentric downhill resilience, nutrition, and recovery.
+lede: Evidence-based training principles for ski mountaineering (skimo)—aerobic base development, muscular endurance, uphill efficiency, eccentric downhill resilience, nutrition, and recovery.
 permalink: /en/training/
-description: "Ski mountaineering training and performance: aerobic endurance, strength, uphill economy, downhill skills, physiological adaptations, nutrition, and recovery."
+last_modified_at: 2026-12-06
+description: "Ski mountaineering (skimo) training: aerobic endurance, strength, uphill economy, downhill skills, physiology, nutrition, and recovery."
 hero_image_id: pollux-glacier-skimo
 ---
 

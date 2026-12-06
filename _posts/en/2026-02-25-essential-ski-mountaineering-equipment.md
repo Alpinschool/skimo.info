@@ -4,11 +4,11 @@ lang: en
 content_type: article
 status: published
 translation_id: article-essential-equipment
-title: Essential Ski Mountaineering Equipment
+title: Essential Ski Mountaineering (Skimo) Equipment
 subtitle: A structured, system-based overview of the gear every ski mountaineer needs—without fabricated weights or commercial hype.
-description: "Complete guide to essential ski mountaineering gear: touring skis, pin bindings, boots, skins, avalanche rescue kit, alpine hardware, and layering."
+description: "Essential ski mountaineering (skimo) gear: touring skis, pin bindings, boots, skins, avalanche rescue kit, alpine hardware, and layering."
 date: 2026-02-25
-last_modified_at: 2026-03-19
+last_modified_at: 2026-12-06
 author: skimo-editorial
 reviewer: safety-review-desk
 category: equipment
@@ -17,7 +17,8 @@ tags:
 - pin-bindings
 - skins
 - rescue-gear
-direct_answer: 'Essential ski mountaineering equipment falls into four interconnected systems: locomotion (touring skis, pin bindings, touring boots, climbing skins, poles), mandatory avalanche rescue gear (digital 457 kHz transceiver, metal shovel, probe), alpine progression hardware (ski crampons, boot crampons, ice axe, helmet, harness/rope on glaciers), and cold-weather clothing and navigation.'
+- skimo
+direct_answer: 'Essential ski mountaineering (skimo) equipment falls into four interconnected systems: locomotion (touring skis, pin bindings, touring boots, climbing skins, poles), mandatory avalanche rescue gear (digital 457 kHz transceiver, metal shovel, probe), alpine progression hardware (ski crampons, boot crampons, ice axe, helmet, harness/rope on glaciers), and cold-weather clothing and navigation.'
 related_ids:
 - equipment-en-touring-skis
 - equipment-en-pin-bindings
@@ -28,7 +29,7 @@ references:
 hero_image_id: touring-skis-pack
 ---
 
-Choosing ski mountaineering gear is an exercise in **system balance**. Every gram on your feet costs disproportionately more metabolic energy uphill than weight in a backpack, yet overly fragile or under-built gear compromises safety in wind-scoured snow or emergencies.
+Choosing [ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}) ([skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})) gear is an exercise in **system balance**. Every gram on your feet costs disproportionately more metabolic energy uphill than weight in a backpack, yet overly fragile or under-built gear compromises safety in wind-scoured snow or emergencies.
 
 ## 1. Locomotion System
 

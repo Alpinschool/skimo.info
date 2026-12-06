@@ -5,10 +5,10 @@ content_type: article
 status: published
 translation_id: article-what-is-skimo
 title: What Is Ski Mountaineering?
-subtitle: Definition, alpine roots, core skills, and how modern SkiMo connects mountaineering with winter descent.
-description: "Clear, evidence-based introduction to Ski Mountaineering (SkiMo): what it is, origins, core skills, and how it differs from resort skiing."
+subtitle: Definition, alpine roots, core skills, and how modern skimo / SkiMo connects mountaineering with winter descent.
+description: "Clear introduction to ski mountaineering (skimo / SkiMo): what it is, origins, core skills, and how it differs from resort skiing."
 date: 2026-03-10
-last_modified_at: 2026-03-28
+last_modified_at: 2026-12-06
 author: skimo-editorial
 category: fundamentals
 tags:
@@ -18,7 +18,7 @@ tags:
 - disciplines
 featured: true
 editor_pick: true
-direct_answer: Ski mountaineering (SkiMo) is the mountain discipline of climbing unmaintained snow-covered terrain on skis with climbing skins—and on foot with crampons, ice axe, and rope when terrain steepens or crosses glaciers—in order to ski down the descent.
+direct_answer: Ski mountaineering (also called skimo or SkiMo) is the mountain discipline of climbing unmaintained snow-covered terrain on skis with climbing skins—and on foot with crampons, ice axe, and rope when terrain steepens or crosses glaciers—in order to ski down the descent.
 related_ids:
 - article-en-ski-mountaineering-vs-ski-touring
 - article-en-how-to-start-ski-mountaineering
@@ -43,9 +43,9 @@ A typical ski mountaineering ascent combines four technical phases:
 3. **Transition at the high point**: At a col or summit, skins are removed, boots are locked from walk mode into ski mode, bindings are switched to downhill position, and wind protection is adjusted.
 4. **Unmaintained descent**: The skier descends variable natural snow—ranging from dry powder and wind-pressed slab to spring corn snow—managing route-finding and group spacing all the way to the valley.
 
-## Why Is It Called "SkiMo"?
+## Why Is It Called "SkiMo" or "skimo"?
 
-"SkiMo" is the widely used international abbreviation for *ski mountaineering*. In everyday usage it spans two complementary worlds:
+"SkiMo" and lowercase "skimo" are the widely used international abbreviations for *ski mountaineering* (see also the glossary entry for [skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})). In everyday usage the term spans two complementary worlds:
 
 - **Alpine Ski Mountaineering**: Multi-hour or multi-day ascents of peaks, passes, glaciers, and couloirs where route-finding, snow science, and mountaineering judgment are central.
 - **Competitive SkiMo**: Timed races governed by standardized rules (Sprint, Individual, Vertical, Relay, and Mixed Relay) that emphasize aerobic capacity and rapid equipment transitions, culminating in the sport's Olympic debut at Milano Cortina 2026.

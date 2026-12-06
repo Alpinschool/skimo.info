@@ -5,16 +5,16 @@ section: discover
 translation_id: discover
 title: Discover Ski Touring & Ski Mountaineering
 eyebrow: Section A · Foundations, Terminology & Entry Pathways
-lede: What ski touring, backcountry skiing, and ski mountaineering are, how they differ from freeride and Nordic skiing, and how to begin responsibly.
+lede: What ski touring, backcountry skiing, and ski mountaineering (skimo) are, how they differ from freeride and Nordic skiing, and how to begin responsibly.
 permalink: /en/discover/
-last_modified_at: 2026-12-04
-description: "Discover ski touring, backcountry skiing, and ski mountaineering: definitions, discipline comparisons, beginner pathways, alpine history, and mountain ethics."
+last_modified_at: 2026-12-06
+description: "Discover ski touring, backcountry skiing, and ski mountaineering (skimo): definitions, comparisons, beginner pathways, alpine history, and mountain ethics."
 hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Direct Answer</p>
-  <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong>Ski mountaineering (SkiMo)</strong> builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
+  <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong><a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">Ski mountaineering</a></strong> (also called <strong><a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a></strong> or SkiMo) builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
 </div>
 
 ## Start Here: Beginner Pathway
@@ -90,7 +90,7 @@ You can also practice skinning, transitions, and layering in controlled environm
   </table>
 </div>
 
-For a deeper breakdown of how terminology varies across English, German (*Skitour* vs. *Skibergsteigen*), and French (*ski de randonnée* vs. *ski-alpinisme*), read [Ski Mountaineering vs. Ski Touring]({{ '/en/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
+Start with [What Is Ski Mountaineering?]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}) or the glossary entry for [skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }}). For a deeper breakdown of how terminology varies across English, German (*Skitour* vs. *Skibergsteigen*), and French (*ski de randonnée* vs. *ski-alpinisme*), read [Ski Mountaineering vs. Ski Touring]({{ '/en/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
 
 ## History and Evolution
 

@@ -3,18 +3,19 @@ layout: page
 lang: en
 section: safety
 translation_id: safety
-title: Mountain Safety
+title: Mountain Safety for Ski Mountaineering
 eyebrow: Section D · Evidence-Based Alpine Risk Management
-lede: Core principles of avalanche awareness, snowpack stratification, mountain weather, glacier hazards, emergency planning, and companion rescue.
+lede: Core principles of avalanche awareness, snowpack stratification, mountain weather, glacier hazards, emergency planning, and companion rescue for ski mountaineering (skimo).
 permalink: /en/safety/
 show_safety_notice: true
-description: "Evidence-based ski mountaineering safety: avalanche terrain, snow science, weather, navigation, crevasse hazards, emergency planning, and rescue gear."
+last_modified_at: 2026-12-06
+description: "Evidence-based ski mountaineering (skimo) safety: avalanche terrain, snow science, weather, navigation, crevasse hazards, and companion rescue."
 hero_image_id: avalanche-rescue-training
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Four Pillars of Winter Risk Management</p>
-  <p>Effective risk reduction in ski mountaineering integrates four inputs before and during every tour: (1) the official regional avalanche bulletin and meteorological forecast, (2) terrain selection and slope-angle management, (3) snowpack and field observations, and (4) disciplined human-factor and group communication.</p>
+  <p>Effective risk reduction in <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> (also called <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a>) integrates four inputs before and during every tour: (1) the official regional avalanche bulletin and meteorological forecast, (2) terrain selection and slope-angle management, (3) snowpack and field observations, and (4) disciplined human-factor and group communication.</p>
 </div>
 
 ## The European Avalanche Danger Scale (EAWS) Overview
