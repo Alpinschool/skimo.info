@@ -6,10 +6,10 @@ status: published
 translation_id: dest-suusamyr-valley
 title: Suusamyr-Tal (Westlicher / Innerer Tian Shan)
 local_name: Суусамыр өрөөнү (Suusamyr Valley)
-description: 'Gebietsprofil Suusamyr-Tal (Kirgisistan): Hochtal auf 2.200–3.750 m, trockener Kontinentalschnee, Töö-Aschuu-Pass und IVBV/KMGA-Bergführer.'
+description: 'Skitouren & Skibergsteigen in Suusamyr-Tal (Kirgisistan): Hochtal auf 2.200–3.750 m, trockener Kontinentalschnee, Töö-Aschuu-Pass und IVBV/KMGA-Bergführer.'
 summary: Hochgelegenes 2.200 m-Tal 2,5 Std. ab Bischkek entlang der M41 — bekannt für trockenen Kontinentalschnee und weite, baumfreie Skitouren bis 3.750 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

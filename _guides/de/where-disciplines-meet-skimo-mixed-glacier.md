@@ -5,7 +5,7 @@ content_id: guide-de-where-disciplines-meet
 content_type: guide
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-04-07'
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: learn
@@ -18,7 +18,7 @@ disciplines:
 - technical-ridge-climbing
 - alpine-rock-climbing
 translation_id: guide-where-disciplines-meet
-title: 'Wo sich Disziplinen treffen: Skibergsteigen, Gletscherbegehung & Mixed-Klettern kombinieren'
+title: 'Wo sich Disziplinen treffen: Skitouren, Gletscher & Mixed'
 eyebrow: Die weitere alpine Welt · Interdisziplinäre Praxis
 lede: Wie anspruchsvolle Winter- und Frühjahrstouren etappenweise zwischen Skizustieg, angeseilter Gletscherbegehung, Steilschnee- oder Mixed-Klettern und gesicherter Abfahrt wechseln — ohne Disziplingrenzen zu verwischen.
 summary: Etappenweiser Leitfaden für kombinierte Hochgebirgstouren an der Schnittstelle von Skibergsteigen, Gletscherbegehung, Steilschnee- und Mixed-Klettern.
@@ -31,6 +31,7 @@ references:
 - title: UIAA Mountaineering & Safety Commission Resources
   url: https://www.theuiaa.org/safety/
 hero_image_id: cosmiques-arete
+description: Wo Skitouren und Skibergsteigen auf Gletscherbegehung und Mixed-Klettern treffen — Grenzen der Ausrüstungsüberlappung.
 ---
 
 ## Warum klare Disziplingrenzen auf kombinierten Touren entscheidend sind

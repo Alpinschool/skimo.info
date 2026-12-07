@@ -4,12 +4,12 @@ lang: en
 content_type: equipment
 status: published
 translation_id: equip-avalanche-rescue-trio
-title: Avalanche Transceiver, Shovel, Probe & Airbag — Selection Criteria
-description: 'Objective selection criteria for the mandatory avalanche rescue trio (457 kHz 3-antenna transceiver, metal shovel, probe) and avalanche airbag principles.'
+title: 'Avalanche Rescue Trio for Ski Touring: Transceiver, Shovel, Probe'
+description: 'Ski touring avalanche kit criteria: 457 kHz 3-antenna transceiver, metal UIAA 156 shovel, probe, and how airbags help—and their limits.'
 summary: Equipment standards and selection criteria for digital 457 kHz avalanche transceivers (beacons), UIAA 156 metal shovels, probes, and avalanche airbag systems.
-direct_answer: "Every backcountry skier entering uncontrolled snow terrain must carry—and train with—the three mandatory companion-rescue tools: a digital 3-antenna 457 kHz avalanche transceiver (also called a beacon), a rigid metal shovel (UIAA 156 certified where available), and a quick-locking 240–300 cm probe. Avalanche airbags are an optional addition that never replaces the rescue trio or conservative terrain judgment."
+direct_answer: 'Every backcountry skier entering uncontrolled snow terrain must carry—and train with—the three mandatory companion-rescue tools: a digital 3-antenna 457 kHz avalanche transceiver (also called a beacon), a rigid metal shovel (UIAA 156 certified where available), and a quick-locking 240–300 cm probe. Avalanche airbags are an optional addition that never replaces the rescue trio or conservative terrain judgment.'
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: rescue
@@ -20,28 +20,28 @@ typical_weight_class: Standard Safety Kit
 compatibility: Universal 457 kHz international transceiver frequency (EN 300 718)
 maintenance: Check batteries before every tour; inspect probe cable, shovel lock, and firmware updates
 specs:
-  - label: Transceiver Standard
-    value: Digital 3-antenna · 457 kHz (EN 300 718) · Multi-burial marking
-  - label: Shovel Standard
-    value: Metal blade + telescoping shaft (UIAA 156 recommended)
-  - label: Probe Standard
-    value: Rigid aluminum or carbon · 240–300 cm · Quick-lock tension cable
-  - label: Interference Margin
-    value: Keep electronics ≥20 cm away in transmit & ≥50 cm in search (per SLF/DAV)
+- label: Transceiver Standard
+  value: Digital 3-antenna · 457 kHz (EN 300 718) · Multi-burial marking
+- label: Shovel Standard
+  value: Metal blade + telescoping shaft (UIAA 156 recommended)
+- label: Probe Standard
+  value: Rigid aluminum or carbon · 240–300 cm · Quick-lock tension cable
+- label: Interference Margin
+  value: Keep electronics ≥20 cm away in transmit & ≥50 cm in search (per SLF/DAV)
 tags:
-  - equipment
-  - rescue
-  - avalanche-transceiver
-  - avalanche-airbag
+- equipment
+- rescue
+- avalanche-transceiver
+- avalanche-airbag
 related_ids:
-  - guide-en-ski-touring-equipment-checklist
-  - guide-en-choosing-ski-touring-avalanche-courses
-  - article-en-introduction-to-avalanche-safety
+- guide-en-ski-touring-equipment-checklist
+- guide-en-choosing-ski-touring-avalanche-courses
+- article-en-introduction-to-avalanche-safety
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - winter-mountaineering
-  - technical-rescue-safety
+- ski-mountaineering
+- ski-touring
+- winter-mountaineering
+- technical-rescue-safety
 hero_image_id: avalanche-transceiver
 ---
 

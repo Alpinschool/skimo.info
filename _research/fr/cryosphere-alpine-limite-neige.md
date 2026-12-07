@@ -4,11 +4,11 @@ lang: fr
 content_type: research
 status: published
 translation_id: research-alpine-cryosphere
-title: Évolution de la cryosphère alpine, limite pluie-neige & redoux hivernaux
-description: Synthèse environnementale sur le recul glaciaire, la hausse de l'isotherme 0 °C et les épisodes de pluie sur neige en ski-alpinisme.
+title: Cryosphère alpine & limite de neige — ski de randonnée
+description: Tendances de la cryosphère et de la limite de neige utiles pour planifier saisons et raids de ski de randonnée.
 summary: Comment le réchauffement des massifs modifie la géométrie des glaciers, l'enneigement saisonnier et la dynamique des avalanches de neige humide.
 date: 2026-02-12
-last_modified_at: 2026-03-18
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: climat-meteorologie

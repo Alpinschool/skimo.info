@@ -6,10 +6,10 @@ status: published
 translation_id: dest-aragats-armenia
 title: Aragaz (Armenisches Hochland)
 local_name: Արագած (Aragats)
-description: 'Gebietsprofil Aragaz (Armenien): 4.090 m hoher Viergipfel-Vulkan, Zustiege ab Geghadsor und Kari-See, Frühjahrsfirn und Windaussetzung.'
+description: 'Skitouren & Skibergsteigen in Aragaz (Armenien): 4.090 m hoher Viergipfel-Vulkan, Zustiege ab Geghadsor und Kari-See, Frühjahrsfirn und Windaussetzung.'
 summary: Höchstes Massiv Armeniens — freistehender 4.090 m hoher Viergipfel-Stratovulkan mit langen Frühjahrsskitouren unweit von Jerewan.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

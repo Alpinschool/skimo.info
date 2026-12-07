@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-kazbek-gergeti-glacier
-title: Mont Kazbek par le glacier de Guerguéti & refuge Bethlemi
-description: 'Fiche itinéraire mont Kazbek (5 054 m, Géorgie) : glacier de Guerguéti, refuge Bethlemi (~3 653 m), crevasses, glace sommitale et haute altitude.'
+title: Itinéraire ski de randonnée Kazbek via Guerguéti
+description: 'Itinéraire de ski de randonnée / ski-alpinisme au Kazbek (5 054 m) : glacier de Guerguéti, refuge Bethlemi, crevasses et altitude.'
 summary: Grande course glaciaire à ski du Grand Caucase oriental au départ de Stepantsminda et du refuge Bethlemi (~3 653 m) par le glacier de Guerguéti jusqu'à 5 054 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

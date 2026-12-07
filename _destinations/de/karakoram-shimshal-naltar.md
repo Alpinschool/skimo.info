@@ -6,10 +6,10 @@ status: published
 translation_id: dest-karakoram-shimshal-naltar
 title: Karakorum — Shimshal-Tal & Naltar (Gilgit-Baltistan)
 local_name: قراقرم / شمشال (Karakoram / Shimshal & Naltar)
-description: 'Gebietsprofil Karakorum (Pakistan): Shimshal-Tal (3.100 m) & Naltar, Minglik Sar (6.050 m), ISMF-Mitgliedschaft und hochalpine Expeditionslogistik.'
+description: 'Skitouren & Skibergsteigen im Karakorum (Pakistan): Shimshal & Naltar, Minglik Sar (6.050 m), ISMF-Mitgliedschaft und Expeditionslogistik.'
 summary: Hochalpiner Karakorum-Korridor in Gilgit-Baltistan zwischen subalpinen Touren in Naltar und 5.000–6.000 m hohen Gletscherzielen oberhalb von Shimshal.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

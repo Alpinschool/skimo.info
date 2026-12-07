@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-kazbek-gergeti-glacier
-title: Kasbek über Gergeti-Gletscher & Bethlemi-Hütte
-description: 'Referenz-Routenprofil Kasbek (5.054 m, Georgien): Zustieg über Gergeti-Gletscher und Bethlemi-Hütte (~3.653 m), Spalten-, Eis- und Höhenrisiken.'
+title: Skitour Kasbek über Gergeti-Gletscher
+description: 'Skitour Kasbek (5.054 m, Georgien) über Gergeti-Gletscher und Bethlemi-Hütte (~3.653 m): Spalten-, Eis- und Höhenrisiken.'
 summary: Klassische vergletscherte 5.000er-Skitour im östlichen Großen Kaukasus ab Stepanzminda über Gergeti-Gletscher und Bethlemi-Hütte (~3.653 m) zum Gipfel.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

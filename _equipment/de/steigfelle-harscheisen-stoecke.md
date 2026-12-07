@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-skins-crampons-poles
-title: Steigfelle pflegen & wählen, Harscheisen & Tourenstöcke
-description: 'Leitfaden zu Steigfellen (Mohair vs. Mix), Steigfelle imprägnieren, Kleber erneuern und zuschneiden, Harscheisen-Breite und Tourenstöcken.'
+title: Steigfelle, Harscheisen & Stöcke für Skitouren — Wahl & Pflege
+description: 'Skitouren-Leitfaden: Steigfelle wählen und pflegen (Mohair vs. Mix), Harscheisen-Breite und Tourenstöcke.'
 summary: Sachlicher Vergleich von Mohair-, Mix- und Nylonfellen, Praxispflege gegen Stollenbildung, richtige Harscheisen-Breite und Anforderungen an Tourenstöcke.
 direct_answer: Für die meisten Skitouren ist ein Mohair-Nylon-Mischfell (z. B. 65/35 oder 70/30) der vielseitigste Standard aus Gleiten, Halt und Lebensdauer. Felle werden so zugeschnitten, dass beide Stahlkanten (ca. 2 mm je Seite) frei bleiben; Harscheisen sollten etwa 4–8 mm breiter als die Skimitte sein und zur Bindungsaufnahme passen.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
@@ -19,27 +19,27 @@ typical_weight_class: Je nach Skibreite und Fellaufbau
 compatibility: Felle ca. 2 mm innerhalb der Stahlkanten; Harscheisen ~4–8 mm breiter als die Skimitte
 maintenance: Felle abseits direkter Hitze trocknen; regelmäßig imprägnieren; Haftschicht rechtzeitig erneuern
 specs:
-  - label: Fellmaterial
-    value: 100 % Mohair · Mohair-Nylon-Mix (65/35–70/30) · 100 % Nylon
-  - label: Haftsysteme
-    value: Klassischer Schmelzkleber vs. Hybrid- / Adhäsionshaftung
-  - label: Harscheisen-Breite
-    value: ca. 4–8 mm breiter als Skimitte; passend zur Bindungsaufnahme
-  - label: Tourenstöcke
-    value: Fixlänge oder 2-teilig mit Außenklemmung; 80–95-mm-Teller & Griffverlängerung
+- label: Fellmaterial
+  value: 100 % Mohair · Mohair-Nylon-Mix (65/35–70/30) · 100 % Nylon
+- label: Haftsysteme
+  value: Klassischer Schmelzkleber vs. Hybrid- / Adhäsionshaftung
+- label: Harscheisen-Breite
+  value: ca. 4–8 mm breiter als Skimitte; passend zur Bindungsaufnahme
+- label: Tourenstöcke
+  value: Fixlänge oder 2-teilig mit Außenklemmung; 80–95-mm-Teller & Griffverlängerung
 tags:
-  - equipment
-  - fortbewegung
-  - steigfelle
-  - harscheisen
+- equipment
+- fortbewegung
+- steigfelle
+- harscheisen
 related_ids:
-  - equipment-de-tourenski
-  - guide-de-aufstiegstechnik-spitzkehren-wechsel
-  - guide-de-skitouren-ausruestung-checkliste
+- equipment-de-tourenski
+- guide-de-aufstiegstechnik-spitzkehren-wechsel
+- guide-de-skitouren-ausruestung-checkliste
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - snowfield-travel
+- ski-mountaineering
+- ski-touring
+- snowfield-travel
 hero_image_id: ski-crampons-harscheisen
 ---
 

@@ -4,11 +4,11 @@ lang: en
 content_type: research
 status: published
 translation_id: research-snow-metamorphism
-title: Snowpack Metamorphism & Persistent Weak Layer Formation
-description: Scientific summary of snowpack metamorphism, temperature-gradient faceting, depth hoar, surface hoar, and slab fracture mechanics.
+title: Snowpack Metamorphism & Weak Layers for Ski Touring
+description: How snow metamorphism creates persistent weak layers that ski touring and ski mountaineering parties must manage in avalanche terrain.
 summary: How temperature gradients inside seasonal snowpacks drive destructive (rounding) vs. constructive (faceting) crystal evolution and govern slab avalanche stability.
 date: 2026-03-01
-last_modified_at: 2026-03-22
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: snow-science

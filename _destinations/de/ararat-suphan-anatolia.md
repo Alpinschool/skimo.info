@@ -6,10 +6,10 @@ status: published
 translation_id: dest-ararat-suphan-anatolia
 title: Ararat & Vansee-Vulkane (Süphan – Artos)
 local_name: Ağrı Dağı & Süphan Dağı
-description: 'Gebietsprofil Ostanatolien (Türkei): Ararat 5.137 m, Süphan 4.058 m und Artos 3.537 m — Genehmigungen, Akklimatisation und Frühjahrs-Skibergsteigen.'
+description: 'Skitouren & Skibergsteigen in Ostanatolien (Türkei): Ararat 5.137 m, Süphan 4.058 m und Artos 3.537 m — Genehmigungen, Akklimatisation und Frühjahrs-Skitouren.'
 summary: Ostanatoliens markanter Vulkankorridor vom 5.137 m hohen, vergletscherten Ararat bis zu den Vansee-Frühjahrsvulkanen Süphan (4.058 m) und Artos (3.537 m).
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

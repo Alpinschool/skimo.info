@@ -4,11 +4,11 @@ lang: de
 content_type: guide
 status: published
 translation_id: guide-glacier-travel-basics
-title: Gletscherbegehung & Spaltenrisiko beim Skibergsteigen
-description: 'Grundlagen der Gletscherbegehung mit Ski: Schneebrücken, Anseilen, Gurt-Setup und Vorbereitung auf die Spaltenbergung.'
+title: Gletscherbegehung & Spaltenrisiko auf Skitour
+description: Grundlagen der Gletscherbegehung und des Spaltenrisikos für Skitouren und Skibergsteigen — ohne Ersatz für Ausbildung vor Ort.
 summary: Warum vergletschertes Gelände die Gefahrenlage verändert, wann angeseilt wird und weshalb praktisches Spaltenbergungstraining Pflicht ist.
 date: 2026-03-03
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: safety

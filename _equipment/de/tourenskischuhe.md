@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-touring-boots
-title: Tourenskischuhe — Passform, Sohlennormen & Vergleich zum Alpinschuh
-description: 'Leitfaden zu Tourenskischuhen: Unterschied zu Alpinskischuhen, breite Füße, Schaftrotation, ISO-9523-Sohlennorm, Steigeisen und Pflege.'
+title: Tourenskischuhe für Skitouren — Passform, Sohlennormen & Vergleich
+description: 'Skitouren-Leitfaden zu Tourenskischuhen: Unterschied zu Alpinskischuhen, Passform, ISO-9523, Steigeisen und Pflege.'
 summary: Wie Passform, Schaftrotation, Schalenmaterial, ISO-9523-Sohlennorm und Steigeisen-Kompatibilität zusammenspielen — und wann Tourenschuhe auf der Piste passen.
 direct_answer: Kein Ausrüstungsteil prägt Aufstiegskomfort und Abfahrtskontrolle stärker als der Tourenskischuh. Gegenüber Alpinskischuhen bietet er eine bewegliche Gehfunktion (oft 55°–75°+ Schaftrotation), profilierte Gummisohlen (ISO 9523), Metall-Inserts für Pin-Bindungen und geringeres Gewicht — die genaue Passform hat dabei stets Vorrang vor der Gewichtsersparnis.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
@@ -19,26 +19,26 @@ typical_weight_class: Ultraleicht-Carbon bis 2–4-Schnallen-Allrounder
 compatibility: Insert-Schnittstelle, Sohlennorm (ISO 9523 / GripWalk / Alpin) und Steigeisenbügel vorab prüfen
 maintenance: Innenschuhe nach jeder Tour vollständig trocknen; Inserts und Gehmechanismus kontrollieren
 specs:
-  - label: Einsatzbereich
-    value: Fellaufstieg, Tragepassagen, Steigeisen & Abfahrt
-  - label: Schaftrotation (Gehmodus)
-    value: ca. 55°–75°+ je nach Kategorie
-  - label: Sohlennormen
-    value: ISO 9523 (Touring) · ISO 23223 (GripWalk) · ISO 5355 (Alpin)
-  - label: Pflege
-    value: Innenschuh herausnehmen, schonend trocknen & Schnallen leicht schließen
+- label: Einsatzbereich
+  value: Fellaufstieg, Tragepassagen, Steigeisen & Abfahrt
+- label: Schaftrotation (Gehmodus)
+  value: ca. 55°–75°+ je nach Kategorie
+- label: Sohlennormen
+  value: ISO 9523 (Touring) · ISO 23223 (GripWalk) · ISO 5355 (Alpin)
+- label: Pflege
+  value: Innenschuh herausnehmen, schonend trocknen & Schnallen leicht schließen
 tags:
-  - equipment
-  - fortbewegung
-  - tourenskischuhe
+- equipment
+- fortbewegung
+- tourenskischuhe
 related_ids:
-  - equipment-de-pin-bindungen
-  - equipment-de-tourenski
-  - guide-de-tourenski-set-zusammenstellen-kompatibilitaet
+- equipment-de-pin-bindungen
+- equipment-de-tourenski
+- guide-de-tourenski-set-zusammenstellen-kompatibilitaet
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - technical-snow-climbing
+- ski-mountaineering
+- ski-touring
+- technical-snow-climbing
 hero_image_id: touring-boot-inserts
 ---
 

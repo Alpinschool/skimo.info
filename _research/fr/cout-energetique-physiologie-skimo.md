@@ -4,11 +4,11 @@ lang: fr
 content_type: research
 status: published
 translation_id: research-skimo-physiology
-title: Coût énergétique, masse aux pieds & physiologie aérobie en SkiMo
-description: 'Synthèse en physiologie et biomécanique du ski-alpinisme : coût du poids distal, économie de glisse, hypoxie d''altitude et endurance.'
+title: Coût énergétique & physiologie du ski de randonnée / SkiMo
+description: Synthèse scientifique sur le coût énergétique et la physiologie du ski de randonnée et du ski-alpinisme.
 summary: Pourquoi le poids porté aux pieds pénalise beaucoup plus la dépense énergétique en montée que le poids dans le sac à dos.
 date: 2026-02-20
-last_modified_at: 2026-03-20
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: physiologie

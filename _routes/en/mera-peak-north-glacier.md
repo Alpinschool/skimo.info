@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-mera-peak-north-glacier
-title: Mera Peak North Glacier High Route (6,476 m)
-description: 'High-altitude Himalayan ski-mountaineering route on Mera Peak (6,476 m, Nepal): Khare to Mera La (5,415 m), High Camp (5,780 m), and glacier ski descent.'
+title: Mera Peak North Glacier Ski Mountaineering Route
+description: 'High-altitude ski mountaineering on Mera Peak (6,476 m, Nepal): Khare–Mera La–High Camp and glacier ski descent.'
 summary: Nepal's benchmark 6,400 m+ glacier ski-mountaineering route from Khare (4,950 m) across Mera La and High Camp to Mera Central/North with continuous 1,400 m glacier skiing.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-mera-peak-hinku

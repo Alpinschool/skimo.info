@@ -4,11 +4,11 @@ lang: de
 content_type: research
 status: published
 translation_id: research-alpine-cryosphere
-title: Alpiner Gletscherschwund, Schneegrenze & Regen-auf-Schnee-Ereignisse
-description: Umweltwissenschaftliche Übersicht zu Gletscherrückgang, steigender Nullgradgrenze und Regen-auf-Schnee-Dynamik für Skibergsteiger.
+title: Alpine Kryosphäre & Schneegrenze — Kontext für Skitouren
+description: Forschungstrends zu Schneegrenze und Kryosphäre als Kontext für Skitouren-Saisons und Hochtourenplanung.
 summary: Wie steigende Wintertemperaturen Gletschergeometrie, Schneesicherheit und Nassschneelawinen in Hochgebirgen weltweit verändern.
 date: 2026-02-12
-last_modified_at: 2026-03-18
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: klima-meteorologie

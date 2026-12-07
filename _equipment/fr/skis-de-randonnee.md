@@ -5,11 +5,11 @@ content_type: equipment
 status: published
 translation_id: equip-touring-skis
 title: Choisir ses skis de randonnée — Largeur, taille, poids & entretien
-description: 'Comment choisir ses skis de randonnée et ski-alpinisme : largeur au patin, taille selon le gabarit, construction, usage sur piste et entretien.'
+description: 'Comment choisir ses skis de randonnée : largeur au patin, taille, construction, usage sur piste et entretien du fartage.'
 summary: Principes techniques pour choisir la largeur au patin, la taille, le profil rocker et le rayon d'un ski de randonnée, et bien entretenir semelles et carres.
 direct_answer: Pour une pratique polyvalente du ski de randonnée, une largeur au patin comprise entre 85 et 98 mm et une longueur proche de sa taille (5 à 10 cm de moins pour débuter ou en pente raide) constituent le compromis le plus équilibré. Les skis plus étroits (78–88 mm) privilégient l'endurance et la neige dure, tandis que les skis larges (100+ mm) favorisent la portance en poudreuse au prix d'un surpoids à la montée.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: locomotion
 category_label: Locomotion
@@ -19,25 +19,25 @@ typical_weight_class: Léger à intermédiaire
 compatibility: Fixations à inserts ou hybrides, peaux taillées, couteaux adaptés
 maintenance: Fartage à chaud régulier ; contrôle des carres et semelles après les sorties printanières
 specs:
-  - label: Usage principal
-    value: Montée autonome en peaux & descentes toutes neiges
-  - label: Largeurs au patin usuelles
-    value: 64–68 mm (course) · 78–88 mm (alpin) · 88–98 mm (polyvalent) · 100+ mm (freerando)
-  - label: Compatibilité système
-    value: Largeur stop-skis/couteaux adaptée & peaux à 2 mm des carres
-  - label: Entretien clé
-    value: Fartage à chaud, ébavurage des carres & rebouchage des semelles
+- label: Usage principal
+  value: Montée autonome en peaux & descentes toutes neiges
+- label: Largeurs au patin usuelles
+  value: 64–68 mm (course) · 78–88 mm (alpin) · 88–98 mm (polyvalent) · 100+ mm (freerando)
+- label: Compatibilité système
+  value: Largeur stop-skis/couteaux adaptée & peaux à 2 mm des carres
+- label: Entretien clé
+  value: Fartage à chaud, ébavurage des carres & rebouchage des semelles
 tags:
-  - equipment
-  - locomotion
-  - skis-de-randonnee
+- equipment
+- locomotion
+- skis-de-randonnee
 related_ids:
-  - equipment-fr-fixations-a-inserts
-  - equipment-fr-chaussures-ski-alpinisme
-  - guide-fr-composer-equipement-ski-de-randonnee
+- equipment-fr-fixations-a-inserts
+- equipment-fr-chaussures-ski-alpinisme
+- guide-fr-composer-equipement-ski-de-randonnee
 disciplines:
-  - ski-mountaineering
-  - ski-touring
+- ski-mountaineering
+- ski-touring
 hero_image_id: touring-skis-pack
 ---
 

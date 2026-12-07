@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-mera-peak-north-glacier
-title: Mera Peak Nordgletscher-Hochroute (6.476 m)
-description: 'Höhen-Skibergsteigerroute Mera Peak (6.476 m, Nepal): Khare über Mera La (5.415 m) und High Camp (5.780 m) auf die 6.400er Gletscherflanke.'
+title: Skibergsteigen Mera Peak Nordgletscher (6.476 m)
+description: 'Skibergsteigen/Skitour Mera Peak (6.476 m, Nepal): Khare–Mera La (5.415 m)–High Camp (5.780 m) auf die Gletscherflanke.'
 summary: Nepals bekannteste 6.400 m-Gletscher-Skibesteigung ab Khare (4.950 m) über Mera La und High Camp mit rund 1.400 Hm zusammenhängender Gletscherabfahrt.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-mera-peak-hinku

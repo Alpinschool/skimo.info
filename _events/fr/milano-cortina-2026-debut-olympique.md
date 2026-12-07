@@ -4,11 +4,11 @@ lang: fr
 content_type: event
 status: published
 translation_id: event-milano-cortina-2026
-title: Milano Cortina 2026 — Entrée olympique du ski-alpinisme
-description: Fiche de référence sur les débuts olympiques du ski-alpinisme à Milano Cortina 2026 à Bormio.
+title: Ski-alpinisme aux JO Milano Cortina 2026
+description: 'Fiche indépendante : début olympique du ski-alpinisme (SkiMo) à Milano Cortina 2026.'
 summary: Entrée historique du ski-alpinisme au programme des Jeux Olympiques d'hiver à Bormio avec le Sprint femmes, le Sprint hommes et le Relais mixte.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 format: Sprint & Relais mixte (Jeux Olympiques d'hiver)
 event_period: Février 2026 (Jalon historique)

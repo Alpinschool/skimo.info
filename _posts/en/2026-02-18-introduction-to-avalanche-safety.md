@@ -4,11 +4,11 @@ lang: en
 content_type: article
 status: published
 translation_id: article-avalanche-safety
-title: Introduction to Avalanche Safety for Ski Mountaineers
+title: Introduction to Avalanche Safety for Ski Touring & Skimo
 subtitle: Snowpack fundamentals, the five typical avalanche problems, terrain selection, and why practical training cannot be replaced by reading.
-description: Evidence-based introduction to avalanche awareness, slope-angle thresholds, bulletin reading, terrain management, and companion rescue fundamentals.
+description: 'Avalanche awareness for ski touring and ski mountaineering (skimo): slope angle, bulletins, terrain habits, and companion rescue basics.'
 date: 2026-02-18
-last_modified_at: 2026-03-25
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: safety

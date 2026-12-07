@@ -4,11 +4,11 @@ lang: de
 content_type: research
 status: published
 translation_id: research-snow-metamorphism
-title: Schneemetamorphose & Entstehung langlebiger Schwachschichten
-description: Wissenschaftliche Zusammenfassung zu Schneemetamorphose, aufbauender Umwandlung, Schwimmschnee, Oberflächenreif und Bruchausbreitung.
+title: Schneemetamorphose & Schwachschichten für Skitouren
+description: 'Wissenschaftliche Zusammenfassung: Schneemetamorphose und Schwachschichten — relevant für Lawinenbeurteilung auf Skitour.'
 summary: Wie Temperaturgradienten in der Schneedecke abbauende und aufbauende Kristallumwandlung steuern und die Schneebrett-Stabilität bestimmen.
 date: 2026-03-01
-last_modified_at: 2026-03-22
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: schneeforschung

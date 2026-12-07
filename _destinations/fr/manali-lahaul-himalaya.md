@@ -6,10 +6,10 @@ status: published
 translation_id: dest-manali-lahaul-himalaya
 title: Manali, Lahaul & Confins du Zanskar (Himalaya de l'Himachal)
 local_name: मनाली / लाहौल (Manali & Lahaul Valley)
-description: 'Profil ski-alpinisme Manali & Lahaul (Himachal Pradesh, Inde) : tunnel d''Atal, combes de Sethan et Sissu, sommets de 5 000 m et alertes DGRE.'
+description: 'Ski de randonnée & ski-alpinisme — Manali & Lahaul (Himachal Pradesh, Inde) : tunnel d''Atal, combes de Sethan et Sissu, sommets de 5 000 m et alertes DGRE.'
 summary: Corridor himalayen ouvert tout l'hiver grâce au tunnel d'Atal, reliant les forêts enneigées de Manali/Sethan aux hauts bassins secs de 4 000–5 500 m du Lahaul.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

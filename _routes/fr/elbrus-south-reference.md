@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-elbrus-south-reference
-title: Mont Elbrouz — Versant Sud (itinéraire de référence)
-description: 'Fiche itinéraire mont Elbrouz versant Sud (5 642 m, Russie) : refuges Garabashi, rochers Pastoukhov, col (5 416 m), glace vive et haute altitude.'
+title: Itinéraire ski de randonnée Elbrouz — versant Sud
+description: 'Itinéraire de ski de randonnée / ski-alpinisme Elbrouz Sud (5 642 m) : Garabashi, Pastoukhov, col 5 416 m, glace vive et altitude.'
 summary: Ascension glaciaire à ski classique du point culminant d'Europe depuis les refuges Garabashi (~3 800 m) via les rochers Pastoukhov et le col (5 416 m) jusqu'à 5 642 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

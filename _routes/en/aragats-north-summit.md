@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-aragats-north-summit
-title: Mount Aragats — North Summit via Geghadzor
-description: 'Reference ski route for Mount Aragats North Summit (4,090 m, Armenia) via Geghadzor: ~1,850 m vertical gain, spring window, wind slabs, and logistics.'
+title: Mount Aragats North Summit Ski Tour via Geghadzor
+description: 'Ski mountaineering route on Mount Aragats North Summit (4,090 m, Armenia) via Geghadzor: ~1,850 m gain, spring window, wind slabs, logistics.'
 summary: Documented winter and spring ski mountaineering ascent of Armenia's highest peak (4,090 m) from Geghadzor up the open northern volcanic valleys and ridge.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

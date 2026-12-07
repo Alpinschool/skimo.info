@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-elbrus-south-reference
-title: Elbrus — Südflanke (Referenzkorridor)
-description: 'Referenz-Routenprofil Elbrus-Südflanke (5.642 m, Russland): Garabaschi-Hütten, Pastuchow-Felsen, Sattel (5.416 m), Blankeis- und Höhenrisiken.'
+title: Skitour Elbrus-Südflanke (Referenzkorridor)
+description: 'Skitouren-Referenz Elbrus-Südflanke (5.642 m): Garabaschi-Hütten, Pastuchow-Felsen, Sattel (5.416 m), Blankeis und Höhenrisiko.'
 summary: Klassischer vergletscherter Höhenski-Anstieg auf Europas höchsten Berg ab Garabaschi (~3.800 m) über Pastuchow-Felsen und Sattel (5.416 m) zum 5.642 m-Westgipfel.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

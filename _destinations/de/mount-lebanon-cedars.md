@@ -6,10 +6,10 @@ status: published
 translation_id: dest-mount-lebanon-cedars
 title: Libanongebirge — Qurnat as-Sauda, Die Zedern & Sannin
 local_name: جبل لبنان / القرنة السوداء (Qurnat as-Sawda)
-description: 'Gebietsprofil Libanongebirge (Qurnat as-Sauda 3.088 m & Sannin): Höchste Gipfel der Levante, ISMF-Vollmitglied, Karstplateau und Schneevariabilität.'
+description: 'Skitouren im Libanongebirge (Qurnat as-Sauda 3.088 m & Sannin): höchste Levante-Gipfel, ISMF-Vollmitglied und Schneevariabilität.'
 summary: Höchstes Karstmassiv der Levante (Qurnat as-Sauda 3.088 m) oberhalb von Bscharri und den Zedern mit dokumentierten Mittelmeer-Skitouren und ISMF-Mitgliedschaft.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

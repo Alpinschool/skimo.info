@@ -4,11 +4,11 @@ lang: en
 content_type: event
 status: published
 translation_id: event-patrouille-des-glaciers
-title: Patrouille des Glaciers (PdG)
-description: 'Reference overview of the Patrouille des Glaciers (PdG) in Valais, Switzerland: Zermatt–Verbier glacier course, 3-person team rules, and alpine heritage.'
+title: Patrouille des Glaciers — Classic Ski Mountaineering Race
+description: Reference profile of the Patrouille des Glaciers, a classic team ski mountaineering (skimo) race in the Swiss Valais Alps.
 summary: Historic Swiss high-alpine glacier patrol race connecting Zermatt and Arolla to Verbier across glaciated cols in three-person roped teams.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 format: High-Alpine 3-Person Team Race (Biennial)
 event_period: Biennial in April (Confirm official Swiss organizer schedule)

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-almaty-ile-alatau
 title: Ile-Alatau & Tujuk-Su (Almaty, Nördlicher Tian Shan)
 local_name: Іле Алатауы / Шымбұлақ (Ile-Alatau / Shymbulak)
-description: 'Gebietsprofil Ile-Alatau / Almaty (Kasachstan): Schymbulak, Tujuk-Su-Gletscher, Großer Almaty-See, Tourist Peak (3.954 m) und 4.000er-Frühjahrstouren.'
+description: 'Skitouren in Ile-Alatau/Almaty (Kasachstan): Schymbulak, Tujuk-Su-Gletscher, Tourist Peak (3.954 m) und 4.000er-Frühjahrstouren.'
 summary: Vergletscherter Nördlicher Tian Shan direkt südlich von Almaty mit Wintertouren bei Schymbulak und Großem Almaty-See sowie 4.000er-Gletschertouren im Tujuk-Su.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

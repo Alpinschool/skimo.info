@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-avalanche-rescue-trio
-title: LVS-Gerät, Schaufel, Sonde & Lawinenairbag — Auswahlkriterien
-description: 'Sachliche Auswahlkriterien für LVS-Gerät (457 kHz, 3 Antennen), UIAA-156-Metallschaufel, Sonde und Funktionsweise von Lawinenairbags.'
+title: LVS, Schaufel, Sonde & Airbag für Skitouren — Auswahlkriterien
+description: 'Auswahlkriterien für Skitouren: LVS-Gerät (457 kHz, 3 Antennen), UIAA-156-Schaufel, Sonde und Lawinenairbag-Funktion.'
 summary: Technische Mindestanforderungen an digitales 3-Antennen-LVS, Metallschaufel und Lawinensonde sowie objektive Einordnung von Kartuschen- und Elektro-Lawinenairbags.
-direct_answer: "Zur obligatorischen Notfallausrüstung auf jeder Skitour im freien Gelände gehören drei aufeinander abgestimmte Werkzeuge: ein digitales 3-Antennen-LVS-Gerät (457 kHz), eine stabile Metallschaufel (möglichst UIAA 156) und eine verwindungssteife Sonde (240–300 cm). Ein Lawinenairbag kann dieses Set ergänzen, ersetzt aber niemals LVS, Schaufel, Sonde oder defensive Tourenplanung."
+direct_answer: 'Zur obligatorischen Notfallausrüstung auf jeder Skitour im freien Gelände gehören drei aufeinander abgestimmte Werkzeuge: ein digitales 3-Antennen-LVS-Gerät (457 kHz), eine stabile Metallschaufel (möglichst UIAA 156) und eine verwindungssteife Sonde (240–300 cm). Ein Lawinenairbag kann dieses Set ergänzen, ersetzt aber niemals LVS, Schaufel, Sonde oder defensive Tourenplanung.'
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: notfall
@@ -20,28 +20,28 @@ typical_weight_class: Standard-Sicherheitsset
 compatibility: International einheitliche LVS-Frequenz 457 kHz (EN 300 718)
 maintenance: Batteriestand vor jeder Tour prüfen; Spannseil, Schaufelarretierung und Software-Updates kontrollieren
 specs:
-  - label: LVS-Standard
-    value: Digitales 3-Antennen-Gerät · 457 kHz (EN 300 718) · Markierfunktion
-  - label: Lawinenschaufel
-    value: Metallblatt + Teleskopstiel (UIAA-156-Norm empfohlen)
-  - label: Lawinensonde
-    value: Steifes Aluminium oder Carbon · 240–300 cm · Schnellspannsystem
-  - label: Störquellenabstand
-    value: Mind. 20 cm beim Senden & mind. 50 cm beim Suchen (SLF/DAV)
+- label: LVS-Standard
+  value: Digitales 3-Antennen-Gerät · 457 kHz (EN 300 718) · Markierfunktion
+- label: Lawinenschaufel
+  value: Metallblatt + Teleskopstiel (UIAA-156-Norm empfohlen)
+- label: Lawinensonde
+  value: Steifes Aluminium oder Carbon · 240–300 cm · Schnellspannsystem
+- label: Störquellenabstand
+  value: Mind. 20 cm beim Senden & mind. 50 cm beim Suchen (SLF/DAV)
 tags:
-  - equipment
-  - notfall
-  - lvs-geraet
-  - lawinenairbag
+- equipment
+- notfall
+- lvs-geraet
+- lawinenairbag
 related_ids:
-  - guide-de-skitouren-ausruestung-checkliste
-  - guide-de-skitourenkurs-und-lawinenkurs-waehlen
-  - article-de-grundlagen-der-lawinenkunde
+- guide-de-skitouren-ausruestung-checkliste
+- guide-de-skitourenkurs-und-lawinenkurs-waehlen
+- article-de-grundlagen-der-lawinenkunde
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - winter-mountaineering
-  - technical-rescue-safety
+- ski-mountaineering
+- ski-touring
+- winter-mountaineering
+- technical-rescue-safety
 hero_image_id: avalanche-transceiver
 ---
 

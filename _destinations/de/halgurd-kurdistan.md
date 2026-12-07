@@ -6,10 +6,10 @@ status: published
 translation_id: dest-halgurd-kurdistan
 title: Halgurd & Tschoman (Region Kurdistan, Irak)
 local_name: هەڵگورد / چۆمان (Halgurd / Choman)
-description: 'Gebietsprofil Halgurd & Tschoman (Kurdistan, Irak): 3.607 m Zagros-Gipfel, AAJ-dokumentierte Skibefahrungen sowie strikte Minen-/UXO-Sicherheitsregeln.'
+description: 'Skitouren am Halgurd & Tschoman (Kurdistan, Irak): 3.607-m-Zagros-Gipfel, AAJ-dokumentierte Abfahrten und strikte Minen-/UXO-Regeln.'
 summary: Nördliches Zagros-Expeditionsmassiv bis 3.607 m oberhalb von Tschoman in Irakisch-Kurdistan — im American Alpine Journal dokumentiert, strikte Führer- und Minenregeln.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-tavan-bogd-altai
 title: Tavan Bogd (Mongolian Altai, Khüiten Peak)
 local_name: Таван Богд / Хүйтэн оргил (Tavan Bogd / Khüiten)
-description: 'Tavan Bogd (Mongolian Altai, Bayan-Ölgii) ski expedition profile: Khüiten Peak (4,356–4,374 m), Potanin Glacier, border permits, and spring expeditions.'
+description: 'Ski mountaineering expedition profile — Tavan Bogd (Mongolian Altai): Khüiten (4,356–4,374 m), Potanin Glacier, border permits, spring windows.'
 summary: Glaciated tri-border massif of western Mongolia crowned by Khüiten Peak (4,356–4,374 m) and the 14 km Potanin Glacier—an expedition ski-mountaineering classic.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

@@ -5,7 +5,7 @@ content_id: guide-de-rope-systems-rescue-awareness
 content_type: guide
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-04-07'
+last_modified_at: '2026-12-07'
 author: safety-review-desk
 reviewer: skimo-editorial
 guide_section: safety
@@ -17,11 +17,11 @@ disciplines:
 - ski-mountaineering
 - alpine-mountaineering
 translation_id: guide-rope-systems-rescue-awareness
-title: Seilsysteme für alpines Skibergsteigen, technische Abfahrten & Rettungsgrundlagen
+title: Seilsysteme für Skitouren & alpines Skibergsteigen
 eyebrow: Gemeinsamer Sicherheitsrahmen · Seil- & Rettungstechnik
 lede: Klare Abgrenzung zwischen dynamischen EN-892-Kletterseilen und ultraleichten statischen Gletscher-/Abseilleinen, Ankerbau in Schnee, Eis und Fels sowie Grenze zwischen Theorie und praktischer Rettungsausbildung.
 summary: Technischer Überblick zu Seilnormen, alpinen Sicherungs- und Abseilprinzipien, Schnee-/Eisankern und Spaltenbergungsgrundlagen zwischen Skibergsteigen und Alpinismus.
-description: "Überblick zu Seilnormen, alpinen Sicherungs- und Abseilprinzipien, Schnee-/Eisankern und Spaltenbergung zwischen Skibergsteigen und Alpinismus."
+description: 'Seilsysteme für Skitouren und Skibergsteigen: alpine Reise, technische Abfahrten und Rettungsgrundlagen — Ausbildungsersatz ausgeschlossen.'
 direct_answer: 'Die Seilwahl richtet sich strikt nach dem Sturzpotenzial: Sobald Vorstiegsklettern oder harte Stürze möglich sind, sind dynamische EN-892-Seile Pflicht; ultraleichte statische Leinen bleiben kontrollierten Abseil- und speziellen Gletschersystemen vorbehalten.'
 safety_notice: true
 permalink: /de/guides/rope-systems-alpine-travel-rescue-awareness/

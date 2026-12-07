@@ -4,11 +4,11 @@ lang: de
 content_type: research
 status: published
 translation_id: research-skimo-physiology
-title: Energieverbrauch, Fußgewicht & Aerobe Physiologie im Skibergsteigen
-description: Sportwissenschaftliche Einordnung von Fußgewicht, Aufstiegsökonomie, aerober Ausdauer und Höhenphysiologie im Skibergsteigen.
+title: Energieverbrauch & Physiologie beim Skibergsteigen/Skitouren
+description: Wissenschaftliche Zusammenfassung zum Energieverbrauch und zur Physiologie von Skitouren und Skibergsteigen.
 summary: Warum Zusatzgewicht am Fuß den metabolischen Aufwand im Aufstieg überproportional stärker erhöht als Rucksackgewicht und wie Höhe die Leistung prägt.
 date: 2026-02-20
-last_modified_at: 2026-03-20
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: physiologie

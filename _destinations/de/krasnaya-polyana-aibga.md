@@ -6,10 +6,10 @@ status: published
 translation_id: dest-krasnaya-polyana-aibga
 title: Krasnaja Poljana & Aibga-Kamm (Westkaukasus)
 local_name: Красная Поляна / Аибга (Krasnaya Polyana / Aibga)
-description: 'Gebietsprofil Krasnaja Poljana & Aibga (Westkaukasus, Russland): Schwarzmeer-Schneedecke, 560–2.509 m Gelände, Zugang ab Sotschi und Schutzgebietsregeln.'
+description: 'Skitouren in Krasnaja Poljana & Aibga (Westkaukasus): Schwarzmeer-Schnee, Gelände 560–2.509 m, Zugang ab Sotschi und Schutzgebietsregeln.'
 summary: Maritimes Westkaukasus-Massiv 40 km vom Schwarzen Meer entfernt mit tiefem Hochwinterschnee am Aibga-Kamm (2.509 m) und Psechako-Plateau.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

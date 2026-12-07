@@ -5,7 +5,7 @@ content_id: guide-en-winter-ice-mixed-hazards
 content_type: guide
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-04-07'
+last_modified_at: '2026-12-07'
 author: safety-review-desk
 reviewer: skimo-editorial
 guide_section: safety
@@ -18,11 +18,11 @@ disciplines:
 - mountain-navigation
 - expedition-mountaineering
 translation_id: guide-winter-ice-mixed-hazards
-title: Winter Mountaineering, Ice & Mixed Hazards, Cold Exposure & Decision-Making
+title: Winter Mountaineering Hazards for Ski Mountaineers
 eyebrow: Shared Safety Framework · Winter & Technical Alpinism
 lede: Evidence-based safety orientation covering ice and mixed-climbing objective hazards, hypothermia and frostbite prevention, alpine weather forecasting, winter navigation, and structured field decision-making.
 summary: Connected safety reference for ski mountaineers and winter alpinists covering ice/mixed hazards, cold exposure, mountain meteorology, whiteout navigation, and conservative decision-making.
-description: "Safety reference for ski mountaineers and winter alpinists: ice and mixed hazards, cold exposure, mountain weather, whiteout navigation, and turn-back rules."
+description: Ice, mixed, and cold-exposure hazards where ski mountaineering meets winter alpinism—decision frameworks without inventing conditions.
 direct_answer: Winter mountaineering, ice climbing, and Ski Mountaineering share overlapping objective hazards—avalanche paths above climbs, rapid thermal changes, whiteouts, and severe cold exposure—requiring disciplined turn-around criteria and certified hands-on training.
 safety_notice: true
 permalink: /en/guides/winter-mountaineering-ice-mixed-hazards/

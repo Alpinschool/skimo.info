@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-suphan-east-flank
-title: Süphan Dağı — Ostflanke ab Aydınlar (Vansee)
-description: 'Referenz-Routenprofil Süphan-Ostflanke (4.058 m, Vansee, Türkei): ~1.700 Hm ab Aydınlar, Frühjahrsfirn und Kraterrand-Anforderungen.'
+title: Skitour Süphan-Ostflanke ab Aydınlar
+description: 'Skitour Süphan-Ostflanke (4.058 m, Vansee) ab Aydınlar: ~1.700 Hm, Frühjahrsfirn und Kraterrand-Anforderungen.'
 summary: Klassische ostanatolische 4.000er-Vulkanskitour über dem Vansee mit ~1.700 Hm ab Aydınlar/Kışkılı über weite Ostflanken bis zum 4.058 m hohen Kraterrand.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

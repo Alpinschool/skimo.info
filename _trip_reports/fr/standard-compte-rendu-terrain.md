@@ -5,10 +5,10 @@ content_type: trip_report
 status: published
 translation_id: tripreport-standard
 title: Standard des comptes rendus de terrain — Documenter sans induire en erreur
-description: Cadre éditorial de SKIMO pour les comptes rendus vérifiés de sorties et d'expéditions en ski-alpinisme.
+description: 'Récit de ski de randonnée : Cadre éditorial de SKIMO pour les comptes rendus vérifiés de sorties et d''expéditions en ski-alpinisme.'
 summary: Comment SKIMO structure les récits d'expédition et comptes rendus datés afin que des observations ponctuelles ne soient jamais prises pour des conditions permanentes.
 date: 2026-03-10
-last_modified_at: 2026-03-20
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 region: Standard international

@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-suphan-east-flank
-title: Mount Süphan — East Flank from Aydınlar (Lake Van)
-description: 'Reference ski route for Mount Süphan East Flank (4,058 m, Lake Van, Turkey): ~1,700 m vertical gain from Aydınlar, spring firn, and crater rim hazards.'
+title: Mount Süphan East Flank Ski Tour from Aydınlar
+description: 'Ski mountaineering route on Mount Süphan East Flank (4,058 m, Lake Van, Turkey): ~1,700 m gain, spring firn, crater-rim hazards.'
 summary: Classic Eastern Anatolian 4,000 m volcano ski ascent above Lake Van, climbing ~1,700 m from Aydınlar/Kışkılı up broad eastern slopes to the 4,058 m crater rim.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

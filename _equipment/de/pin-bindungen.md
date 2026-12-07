@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-pin-bindings
-title: Tourenbindungen — Pin-, Hybrid- & Rahmenbindung im Vergleich
-description: 'Technischer Vergleich von Tourenbindungen: Pin-Bindung, Hybrid- und Rahmenbindung, Schuhkompatibilität, Auslösesicherheit, Stopper vs. Fangriemen.'
+title: Skitouren-Bindungen — Pin-, Hybrid- & Rahmenbindung im Vergleich
+description: 'Skitouren-Bindungen im Vergleich: Pin-, Hybrid- und Rahmenbindung, Schuhkompatibilität, Auslösung, Stopper vs. Fangriemen.'
 summary: Sachlicher Vergleich von Pin-, Hybrid- und Rahmenbindungen hinsichtlich Aufstiegseffizienz, Schuhkompatibilität, Auslösemechanik und sicherer Handhabung.
 direct_answer: Pin-Bindungen (Tech-Bindungen) sind der Standard für regelmäßige Skitouren und Skibergsteigen, weil sie leicht sind und direkt an der Schuhspitze drehen. Hybridbindungen ergänzen im Abstieg eine elastische Alpin-Ferse für abfahrtsorientierten Einsatz, während Rahmenbindungen auch klassische Alpinskischuhe aufnehmen, im Aufstieg aber deutlich schwerer sind.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
@@ -19,25 +19,25 @@ typical_weight_class: Ultraleicht-Pin bis Hybrid / Rahmen
 compatibility: Pin-/Hybridbindungen erfordern Schuhe mit Metall-Inserts; Rahmenbindungen passen für Alpin- und viele Tourensohlen
 maintenance: Schnee und Eis vor dem Einstieg entfernen; Auslösewerte im Fachbetrieb prüfen lassen
 specs:
-  - label: Bauarten
-    value: Renn-Pin · Touren-Pin · Hybrid / Freetour · Rahmenbindung
-  - label: Schnittstelle
-    value: Metall-Inserts (Pin/Hybrid) vs. Sohlenklemme (Rahmen)
-  - label: Relevante Norm
-    value: ISO 13992 (Skitourenbindungen, je nach Zertifizierung)
-  - label: Sicherheitsregel
-    value: Fachgerechte Einstellung & unverriegelter Vorderbacken in der Abfahrt
+- label: Bauarten
+  value: Renn-Pin · Touren-Pin · Hybrid / Freetour · Rahmenbindung
+- label: Schnittstelle
+  value: Metall-Inserts (Pin/Hybrid) vs. Sohlenklemme (Rahmen)
+- label: Relevante Norm
+  value: ISO 13992 (Skitourenbindungen, je nach Zertifizierung)
+- label: Sicherheitsregel
+  value: Fachgerechte Einstellung & unverriegelter Vorderbacken in der Abfahrt
 tags:
-  - equipment
-  - fortbewegung
-  - pin-bindung
+- equipment
+- fortbewegung
+- pin-bindung
 related_ids:
-  - equipment-de-tourenski
-  - equipment-de-tourenskischuhe
-  - guide-de-tourenski-set-zusammenstellen-kompatibilitaet
+- equipment-de-tourenski
+- equipment-de-tourenskischuhe
+- guide-de-tourenski-set-zusammenstellen-kompatibilitaet
 disciplines:
-  - ski-mountaineering
-  - ski-touring
+- ski-mountaineering
+- ski-touring
 hero_image_id: pin-binding-closeup
 ---
 

@@ -4,11 +4,11 @@ lang: fr
 content_type: guide
 status: published
 translation_id: guide-glacier-travel-basics
-title: Déplacement sur glacier & gestion du risque de crevasse
-description: 'Fondamentaux du ski-alpinisme glaciaire : ponts de neige, encordement à skis, préparation du baudrier et secours en crevasse.'
+title: Déplacement sur glacier en ski de randonnée & crevasses
+description: Bases du déplacement sur glacier et du risque de crevasse en ski de randonnée / ski-alpinisme — sans remplacer une formation terrain.
 summary: Pourquoi le terrain glaciaire modifie l'analyse du risque, quand s'encorder et pourquoi l'entraînement pratique au secours en crevasse est indispensable.
 date: 2026-03-03
-last_modified_at: 2026-03-24
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: safety

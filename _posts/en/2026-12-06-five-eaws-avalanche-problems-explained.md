@@ -4,11 +4,11 @@ lang: en
 content_type: article
 status: published
 translation_id: article-eaws-avalanche-problems
-title: The Five EAWS Avalanche Problems Explained for Ski Tourers
+title: The Five EAWS Avalanche Problems for Ski Touring
 subtitle: How new snow, wind slab, persistent weak layers, wet snow, and gliding snow change terrain choices on a ski tour.
-description: How ski tourers use the five EAWS avalanche problems—new snow, wind slab, persistent weak layers, wet snow, and gliding snow—to match terrain to the bulletin.
+description: How ski tourers use the five EAWS avalanche problems—new snow, wind slab, persistent weak layers, wet snow, gliding snow—with the bulletin.
 date: 2026-12-06
-last_modified_at: 2026-12-06
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 expert_review_status: pending_external_review

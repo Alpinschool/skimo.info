@@ -6,10 +6,10 @@ status: published
 translation_id: dest-palandoken-erzurum
 title: Monts Palandöken (Erzurum, Anatolie orientale)
 local_name: Palandöken Dağı (Erzurum)
-description: 'Profil ski-alpinisme Palandöken (Erzurum, Turquie) : sommet à 3 271 m, neige continentale sèche, site de formation et compétitions TDF.'
+description: 'Ski de randonnée & ski-alpinisme — Palandöken (Erzurum, Turquie) : sommet à 3 271 m, neige continentale sèche, site de formation et compétitions TDF.'
 summary: Massif froid d'Anatolie orientale dominant Erzurum (1 950 m) jusqu'à 3 271 m, site d'entraînement et de championnats TDF sur neige continentale sèche.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

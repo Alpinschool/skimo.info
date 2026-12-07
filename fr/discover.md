@@ -7,15 +7,19 @@ title: Découvrir le ski de randonnée & le ski-alpinisme
 eyebrow: Section A · Fondamentaux, Disciplines & Débuter
 lede: Qu'est-ce que le ski de randonnée et le ski-alpinisme (SkiMo), quelles différences avec le freerando ou le ski nordique, et comment débuter avec méthode.
 permalink: /fr/discover/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 description: "Découvrir le ski de randonnée et le ski-alpinisme : définitions, différences entre pratiques, parcours débutant, histoire alpine et éthique en montagne."
 hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Réponse directe</p>
-  <p>Le <strong>ski de randonnée</strong> (ou <strong>ski de rando</strong>) consiste à gravir des pentes enneigées à skis munis de peaux de phoque puis à descendre en terrain naturel non damé. Le <strong>ski-alpinisme (SkiMo)</strong> prolonge cette pratique vers la haute montagne technique — glaciers, arêtes, couloirs raides, crampons, piolet et corde — ainsi que vers la compétition internationale normée.</p>
+  <p>Le <strong>ski de randonnée</strong> (ou <strong>ski de rando</strong>) consiste à gravir des pentes enneigées à skis munis de peaux de phoque puis à descendre en terrain naturel non damé. Le <strong><a href="{{ '/fr/glossary/ski-alpinisme/' | relative_url }}">ski-alpinisme</a> (SkiMo / skimo)</strong> prolonge cette pratique vers la haute montagne technique — glaciers, arêtes, couloirs raides, crampons, piolet et corde — ainsi que vers la compétition internationale normée. Voir aussi <a href="{{ '/fr/blog/quest-ce-que-le-ski-alpinisme/' | relative_url }}">Qu’est-ce que le ski-alpinisme&nbsp;?</a>.</p>
 </div>
+
+## Quelle différence entre ski de randonnée et ski-alpinisme&nbsp;?
+
+En bref&nbsp;: le <strong>ski de randonnée</strong> est la pratique générale (peaux, choix du terrain, nivologie). Le <strong>ski-alpinisme</strong> désigne les objectifs techniques de haute montagne ou la compétition — détails dans <a href="{{ '/fr/blog/ski-alpinisme-et-ski-de-randonnee-differences/' | relative_url }}">ski-alpinisme et ski de randonnée&nbsp;: différences</a>.
 
 ## Par où commencer : parcours débutant
 

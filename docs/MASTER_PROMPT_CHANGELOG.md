@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-07 — Trilingual keyword map & on-page targeting rewrite
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Subsystem 6 (Multilingual Architecture); Part B Section 23 (International SEO)
+- **Summary:** Full EN/DE/FR keyword-and-content targeting review produced a user-facing keyword map aligned with the one-year SEO/GEO article roadmap. On-page rewrites applied native primary terms to previously weak DE/FR destination, route, and equipment titles/descriptions (Skitouren / ski de randonnée), refreshed EN safety/map/travel dual ski-touring wording, added DE/FR discover H2/answer-box anchors to definition pages, and updated alpine-skimo-hero DE/FR alt/caption terminology. Schema `alternateName` and glossary discipline synonyms from PR #27 left intact. No invented facts; Cosmiques mixed routes remain non-ski-tour targets.
+- **Reason for change:** Owner task for full keyword map + on-page rewrite after PR #27 EN targeting; closes terminology gaps flagged in `docs/keyword-research.md` §6.2 for destinations/equipment/routes.
+- **Related implementation paths / commits:** Project store `docs/skimo-keyword-map.md`; `_destinations/{de,fr,en}/`, `_routes/{en,de,fr}/`, `_equipment/{de,fr,en}/`, `_posts/en/`, `_guides/{en,de,fr}/`, `_research/{en,de,fr}/`, `_events/{en,de,fr}/`, `{en,de,fr}/discover.md`, `en/safety.md`, `en/map.md`, `en/travel.md`, `_data/images.yml`, `SKIMO_MASTER_PROMPT.txt`
+
 ## 2026-12-07 — Avalanche transceiver-search article (EN/DE/FR)
 
 - **Change type:** Implementation status update

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-pamir-tajikistan
 title: Pamir — Ostpamir (Murghob) & Wandsch-Gebirge
 local_name: Помир / Мурғоб (Pamir / Murghob)
-description: 'Expeditionsprofil Pamir (Tadschikistan): Ostpamir um Murghob (3.618 m) und Wandsch-Tal, 4.000–6.000er Gletscher, GBAO-Genehmigung und Expeditionsautarkie.'
+description: 'Skitouren-Expedition Pamir (Tadschikistan): Ostpamir um Murghob (3.618 m) und Wandsch-Tal, 4.000–6.000er Gletscher, GBAO-Genehmigung und Expeditionsautarkie.'
 summary: Hochalpiner Expeditionsraum in Tadschikistans Berg-Badachschan (GBAO) — vom 3.618 m hohen Murghob bis zu vergletscherten 5.000er- und 6.000er-Gipfeln.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

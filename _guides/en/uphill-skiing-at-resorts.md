@@ -4,12 +4,12 @@ lang: en
 content_type: guide
 status: published
 translation_id: guide-resort-uphill
-title: 'Uphill Skiing at Resorts: Rules, Etiquette & Gear Setup'
-description: 'How to skin uphill safely at ski resorts: checking local uphill policies, avoiding snowcat winch cables, single-file etiquette, and streamlined gear.'
+title: Uphill Skiing at Resorts for Ski Tourers
+description: 'Uphill skiing (skinning) at ski resorts: rules, etiquette, and ski-touring gear setup for practicing before true backcountry tours.'
 summary: Principles-based guide to inbound resort skinning for beginners and fitness touring—covering access rules, grooming-closure hazards, right-of-way etiquette, and practical gear.
 direct_answer: Uphill skiing inside a ski resort is only allowed where the resort operator explicitly permits it. Always verify the resort's current uphill policy, stay strictly off closed pistes during snow-grooming operations because winch cables can be lethal, climb single-file along the visible edge of open trails, and descend only on designated open runs.
 date: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: learn
@@ -17,27 +17,27 @@ order: 2
 level: Beginner
 safety_notice: true
 tags:
-  - uphill-skiing
-  - resort-skinning
-  - beginners
-  - etiquette
+- uphill-skiing
+- resort-skinning
+- beginners
+- etiquette
 related_ids:
-  - guide-en-ski-touring-for-beginners
-  - guide-en-uphill-skinning-kick-turns-transitions
-  - guide-en-ski-touring-equipment-checklist
+- guide-en-ski-touring-for-beginners
+- guide-en-uphill-skinning-kick-turns-transitions
+- guide-en-ski-touring-equipment-checklist
 disciplines:
-  - ski-touring
-  - ski-mountaineering
+- ski-touring
+- ski-mountaineering
 references:
-  - title: National Ski Areas Association (NSAA) — Uphill Travel Policies & Safety
-    url: https://www.nsaa.org/
-    note: Industry principles for checking resort uphill access policies and safety rules.
-  - title: International Ski Federation (FIS) — 10 Rules of Conduct for Skiers and Snowboarders
-    url: https://www.fis-ski.com/
-    note: Baseline slope-etiquette framework applicable on shared resort runs.
-  - title: German Alpine Club (DAV) — 10 Rules for Resort Ski Touring
-    url: https://www.alpenverein.de/
-    note: Widely adopted European model for safe inbound uphill travel.
+- title: National Ski Areas Association (NSAA) — Uphill Travel Policies & Safety
+  url: https://www.nsaa.org/
+  note: Industry principles for checking resort uphill access policies and safety rules.
+- title: International Ski Federation (FIS) — 10 Rules of Conduct for Skiers and Snowboarders
+  url: https://www.fis-ski.com/
+  note: Baseline slope-etiquette framework applicable on shared resort runs.
+- title: German Alpine Club (DAV) — 10 Rules for Resort Ski Touring
+  url: https://www.alpenverein.de/
+  note: Widely adopted European model for safe inbound uphill travel.
 ---
 
 ## Why Resort Uphill Travel Is an Ideal Starting Point

@@ -5,7 +5,7 @@ content_id: equip-de-ice-axes-crampons-protection
 content_type: equipment
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: alpine-hardware
@@ -13,16 +13,16 @@ equipment_category: Disziplinübergreifende Hartware
 interdisciplinary: true
 order: 7
 disciplines:
-  - ski-mountaineering
-  - alpine-mountaineering
-  - mixed-climbing
-  - ice-climbing
-  - glacier-travel
-  - advanced-equipment-techniques
+- ski-mountaineering
+- alpine-mountaineering
+- mixed-climbing
+- ice-climbing
+- glacier-travel
+- advanced-equipment-techniques
 translation_id: equip-ice-axes-crampons-protection
-title: 'Eispickel, Steigeisen, Schuhe & Sicherungsmittel: SkiMo vs. Alpinismus'
+title: 'Pickel, Steigeisen & Sicherung: Skibergsteigen vs. Alpinismus'
 summary: Wo sich Pickel, Steigeisen, Schuhe, Seile und Eisschrauben zwischen Skibergsteigen und Alpin-/Mixed-Klettern überschneiden — und wo sie strikt NICHT austauschbar sind.
-description: "Wo Pickel, Steigeisen, Schuhe, Seile und Eisschrauben zwischen Skibergsteigen und Alpin-/Mixed-Klettern überlappen — und wo sie nicht austauschbar sind."
+description: Wo Pickel, Steigeisen und Seile zwischen Skitouren/Skibergsteigen und Alpin-/Mixed-Klettern überlappen — und wo nicht.
 direct_answer: Ultraleichte SkiMo-Hartware (Alu-Steigeisen, Typ-1-Pickel, statische 6-mm-Leinen) optimiert Firn- und Schneepassagen, ersetzt aber niemals Stahlsteigeisen, Typ-2-Eisgeräte oder dynamische EN-892-Seile im Eis-, Fels- oder Mixed-Gelände.
 specs:
 - label: Pickel-Normen

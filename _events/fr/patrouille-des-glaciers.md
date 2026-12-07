@@ -4,11 +4,11 @@ lang: fr
 content_type: event
 status: published
 translation_id: event-patrouille-des-glaciers
-title: Patrouille des Glaciers (PdG)
-description: Fiche de référence de la Patrouille des Glaciers (PdG) entre Zermatt et Verbier.
+title: Patrouille des Glaciers — Classique de ski-alpinisme
+description: 'Fiche de référence Patrouille des Glaciers : course classique de ski-alpinisme par équipes dans les Alpes valaisannes.'
 summary: Course historique de haute montagne en Valais reliant Zermatt ou Arolla à Verbier par des cols glaciaires de nuit en patrouilles de trois.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 format: Course glaciaire par patrouilles de 3 (biennale)
 event_period: Tous les deux ans en avril (vérifier le calendrier officiel)

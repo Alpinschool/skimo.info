@@ -4,11 +4,11 @@ lang: en
 content_type: research
 status: published
 translation_id: research-alpine-cryosphere
-title: Alpine Cryosphere Changes, Snowline Elevation & Rain-on-Snow Events
-description: Environmental science overview of alpine glacier retreat, rising winter freezing levels, rain-on-snow instability, and adaptation for ski mountaineers.
+title: Alpine Cryosphere & Snowline Trends for Ski Mountaineering
+description: Peer-reviewed context on alpine snowline and cryosphere trends relevant to ski mountaineering seasons and high routes.
 summary: How warming winter baselines reshape glacier geometry, seasonal snowline reliability, and wet-snow avalanche dynamics across international mountain ranges.
 date: 2026-02-12
-last_modified_at: 2026-03-18
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: climate-meteorology

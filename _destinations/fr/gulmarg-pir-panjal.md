@@ -6,10 +6,10 @@ status: published
 translation_id: dest-gulmarg-pir-panjal
 title: Gulmarg & Chaîne du Pir Panjal (Himalaya occidental, Cachemire)
 local_name: गुलमर्ग / گُلمَرگ (Gulmarg / Pir Panjal)
-description: 'Profil ski-alpinisme Gulmarg & Pir Panjal (Inde) : mont Apharwat (4 210 m), neiges abondantes, alertes DGRE et hors-piste himalayen non sécurisé.'
+description: 'Ski de randonnée & ski-alpinisme — Gulmarg & Pir Panjal (Inde) : mont Apharwat (4 210 m), neiges abondantes, alertes DGRE et hors-piste himalayen non sécurisé.'
 summary: Haut lieu très enneigé de l'Himalaya occidental dans le Pir Panjal, mêlant télécabine d'altitude à l'Apharwat et vaste ski de randonnée non sécurisé.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

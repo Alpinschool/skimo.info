@@ -6,10 +6,10 @@ status: published
 translation_id: dest-elbrus-baksan
 title: Mont Elbrouz & Haute vallée du Baksan (Prielbroussié)
 local_name: Эльбрус / Приэльбрусье (Elbrus / Prielbrusye)
-description: 'Profil ski-alpinisme Elbrouz & Prielbroussié (Caucase Nord, Russie) : volcan de 5 642 m, vallées d''Adyl-Su/Adyr-Su, permis frontaliers et haute altitude.'
+description: 'Ski de randonnée & ski-alpinisme à l’Elbrouz/Prielbroussié (Caucase Nord) : volcan 5 642 m, vallées Adyl-Su/Adyr-Su et haute altitude.'
 summary: Massif central du Caucase Nord dominé par le mont Elbrouz (5 642 m), complété par le ski de randonnée glaciaire dans les vallées d'Adyl-Su, Adyr-Su et Cheget.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia
