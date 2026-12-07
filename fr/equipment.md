@@ -9,7 +9,7 @@ lede: Guides de référence fondés sur les principes techniques pour les skis d
 permalink: /fr/equipment/
 last_modified_at: 2026-12-07
 is_collection_page: true
-description: "Matériel de ski de randonnée et ski-alpinisme : largeur des skis, types de fixations, chaussures, peaux de phoque, DVA, compatibilité et check-list."
+description: "Choisir son matériel de ski de randonnée et de ski-alpinisme — skis, fixations, chaussures, peaux et DVA — sans notes ni prix inventés."
 hero_image_id: pin-binding-closeup
 ---
 
@@ -80,17 +80,17 @@ hero_image_id: pin-binding-closeup
 - **Matériel alpin &amp; habillement** : [piolet, crampons, casque double norme, sac et système 3 couches]({{ '/fr/equipment/piolet-crampons-casque-habillement/' | relative_url }}) ainsi que les [limites d'interchangeabilité entre ski-alpinisme et alpinisme]({{ '/fr/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
 
 
-## Quelle largeur / taille de ski de randonnée choisir&nbsp;?
+## Quelle largeur de ski choisir&nbsp;?
 
-Pour un usage polyvalent, ~85–98&nbsp;mm au patin convient souvent&nbsp;; plus étroit (78–88&nbsp;mm) pour les longs raids, plus large (100&nbsp;mm+) pour prioriser la neige profonde. Voir [skis de randonnée]({{ '/fr/equipment/skis-de-randonnee/' | relative_url }}).
+Pour un usage polyvalent, environ 85–98&nbsp;mm au patin convient souvent&nbsp;; plus étroit (78–88&nbsp;mm) pour les longs raids, plus large (100&nbsp;mm+) si la priorité est la neige profonde. Voir les [skis de randonnée]({{ '/fr/equipment/skis-de-randonnee/' | relative_url }}).
 
-## Quelle fixation pour le ski de randonnée&nbsp;?
+## Quelle fixation choisir&nbsp;?
 
-Inserts (Low Tech), hybrides ou à plaque&nbsp;: poids, déclenchement et compatibilité chaussures diffèrent — comparer les [fixations]({{ '/fr/equipment/fixations-a-inserts/' | relative_url }}) et les [chaussures]({{ '/fr/equipment/chaussures-ski-alpinisme/' | relative_url }}).
+Inserts (Low Tech), hybrides ou à plaque&nbsp;: le poids, le déclenchement et la compatibilité avec les chaussures changent. Comparez les [fixations]({{ '/fr/equipment/fixations-a-inserts/' | relative_url }}) et les [chaussures]({{ '/fr/equipment/chaussures-ski-alpinisme/' | relative_url }}).
 
-## Que mettre sur une liste de matériel ski de randonnée&nbsp;?
+## Que mettre dans le sac pour une sortie&nbsp;?
 
-Locomotion, triptyque DVA–pelle–sonde, couches, orientation et réparation — [liste de matériel]({{ '/fr/guides/liste-materiel-ski-de-randonnee/' | relative_url }}).
+Skis, fixations, chaussures et peaux&nbsp;; DVA, pelle et sonde&nbsp;; couches&nbsp;; orientation&nbsp;; un peu de réparation — voir la [liste de matériel]({{ '/fr/guides/liste-materiel-ski-de-randonnee/' | relative_url }}).
 
 ## Parcourir les fiches matériel
 

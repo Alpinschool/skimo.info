@@ -7,7 +7,7 @@ title: Skitouren-Training & Leistungsfähigkeit
 eyebrow: Bereich G · Ausdauer, Kraft, Regeneration & Ernährung
 lede: "Trainingswissenschaftliche Grundlagen für Skitouren und Skibergsteigen: lange Aufstiege, effiziente Ökonomie am Ski, abfahrtsspezifische Kraft, Regeneration und Höhenanpassung."
 permalink: /de/training/
-description: "Training für Skitouren und Skibergsteigen: Grundlagenausdauer, Krafttraining, Aufstiegsökonomie, Abfahrtskontrolle, Regeneration, Ernährung und Biomechanik."
+description: "Trainingsprinzipien für Skitouren und Skibergsteigen: Grundlagenausdauer, Kraft, Aufstiegsökonomie, Abfahrt und Regeneration."
 hero_image_id: pollux-glacier-skimo
 last_modified_at: 2026-12-07
 
@@ -42,13 +42,13 @@ last_modified_at: 2026-12-07
 </div>
 
 
-## Wie trainiere ich für die Skitourensaison?
+## Wie trainiere ich für die Saison?
 
-Lange Grundlagenausdauer (GA1/Zone 1–2) mit regelmäßigem Höhenmetervolumen, Kraft und exzentrisches Abfahrtstraining, später Intervalle am Berg. Vertiefung: [Grundlagenausdauer &amp; Training für Skitouren]({{ '/de/guides/grundlagenausdauer-aufstiegsoekonomie/' | relative_url }}). Ein detaillierter 12-Wochen-Plan steht auf der Roadmap.
+Lange Grundlagenausdauer mit regelmäßigem Höhenmetervolumen, dazu Kraft und exzentrisches Abfahrtstraining; später Intervalle am Berg. Vertiefung: [Grundlagenausdauer und Aufstiegsökonomie]({{ '/de/guides/grundlagenausdauer-aufstiegsoekonomie/' | relative_url }}). Ein ausgearbeiteter 12-Wochen-Plan steht noch auf der Redaktionsroadmap.
 
 ## Wie viele Höhenmeter pro Stunde sind realistisch?
 
-Hm/h hängen stark von Fitness, Packgewicht, Schnee und Höhe ab — Zahlen sind Planungshilfen, keine Zwangsvorgaben. Glossar: [Höhenmeter pro Stunde]({{ '/de/glossary/hoehenmeter-pro-stunde/' | relative_url }}).
+Das hängt stark von Fitness, Packgewicht, Schnee und Höhe ab. Zahlen sind Planungshilfen, keine Vorgaben. Siehe [Höhenmeter pro Stunde]({{ '/de/glossary/hoehenmeter-pro-stunde/' | relative_url }}).
 
 ## Trainingsleitfäden
 

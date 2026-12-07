@@ -8,7 +8,7 @@ eyebrow: Bereich I · Rennformate, Reglement & Olympischer Kontext
 lede: Überblick über internationale Wettkampfformen im Skibergsteigen, das Regelwerk im ISMF-Kontext, klassische hochalpine Mannschaftsrennen und das olympische Debüt bei Milano Cortina 2026.
 permalink: /de/competitions/
 is_collection_page: true
-description: "Wettkampf-Skibergsteigen: Sprint, Individual, Vertical, Relay, Mixed Relay, Regelrahmen, klassische Alpenrennen und Olympische Winterspiele Milano Cortina 2026."
+description: "Wettkampfformen im Skibergsteigen, klassische Alpenrennen und das olympische Debüt bei Milano Cortina 2026 — unabhängiger Überblick."
 hero_image_id: skimo-world-cup-race
 last_modified_at: 2026-12-07
 
@@ -22,11 +22,11 @@ last_modified_at: 2026-12-07
 
 ## Ist Skibergsteigen olympisch?
 
-Ja — Skibergsteigen (SkiMo) debütierte bei den Olympischen Winterspielen Milano Cortina 2026 mit Sprint- und Mixed-Relay-Entscheidungen. Freizeit-Skitouren bleiben eine eigene Praxis; Details unten und im [Olympia-Referenzprofil]({{ '/de/events/milano-cortina-2026-olympia-debuet/' | relative_url }}).
+Ja. Bei Milano Cortina 2026 gab es Sprint- und Mixed-Relay-Entscheidungen. Die Freizeit-Skitour bleibt eine eigene Praxis. Details unten und im [Olympia-Referenzprofil]({{ '/de/events/milano-cortina-2026-olympia-debuet/' | relative_url }}).
 
-## Welche Wettkampfformen gibt es im Skibergsteigen?
+## Welche Wettkampfformen gibt es?
 
-Üblich sind Sprint, Individual, Vertical, Relay und Mixed Relay sowie Mehrtages-Klassiker wie [Pierra Menta]({{ '/de/events/pierra-menta/' | relative_url }}) und [Patrouille des Glaciers]({{ '/de/events/patrouille-des-glaciers/' | relative_url }}). Überblick: [Wettkampfformen im Skibergsteigen]({{ '/de/blog/wettkampfformen-im-skibergsteigen/' | relative_url }}).
+Üblich sind Sprint, Individual, Vertical, Relay und Mixed Relay sowie Mehrtages-Klassiker wie [Pierra Menta]({{ '/de/events/pierra-menta/' | relative_url }}) und die [Patrouille des Glaciers]({{ '/de/events/patrouille-des-glaciers/' | relative_url }}). Mehr im Beitrag zu den [Wettkampfformen]({{ '/de/blog/wettkampfformen-im-skibergsteigen/' | relative_url }}).
 
 ## Internationale Wettkampfformate
 

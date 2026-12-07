@@ -9,7 +9,7 @@ lede: Principles-based reference guides for ski touring and ski mountaineering (
 permalink: /en/equipment/
 last_modified_at: 2026-12-07
 is_collection_page: true
-description: "Ski touring and ski mountaineering (skimo) equipment: ski width, binding types, touring boots, skins, avalanche trio, compatibility, and checklist."
+description: "How to choose ski touring and ski mountaineering gear—ski width, bindings, boots, skins, and the avalanche rescue trio—without invented ratings or prices."
 hero_image_id: pin-binding-closeup
 ---
 
@@ -80,17 +80,17 @@ hero_image_id: pin-binding-closeup
 - **Alpine Hardware &amp; Layering**: [Dual-certified helmet, ice axe, boot crampons, pack, and 3-layer clothing]({{ '/en/equipment/alpine-hardware-and-layering/' | relative_url }}), plus [cross-disciplinary gear limits]({{ '/en/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
 
 
-## What Width Should Touring Skis Be?
+## What width should touring skis be?
 
-For most all-round ski touring, an ~85–98&nbsp;mm waist balances climb and descent; narrower (~78–88&nbsp;mm) suits long alpine / skimo days, wider (100&nbsp;mm+) prioritizes soft-snow descents. Details: [touring skis]({{ '/en/equipment/touring-skis/' | relative_url }}).
+For most all-round tours, an ~85–98&nbsp;mm waist balances climb and descent; narrower (~78–88&nbsp;mm) suits long alpine days, wider (100&nbsp;mm+) prioritizes soft snow. See [touring skis]({{ '/en/equipment/touring-skis/' | relative_url }}).
 
-## Pin, Hybrid, or Frame Bindings for Ski Touring?
+## Pin, hybrid, or frame bindings?
 
-Pin (tech) bindings dominate modern ski touring for weight; hybrids trade some weight for alpine-boot compatibility on some models; frame bindings are heavier legacy options. Compare [binding types]({{ '/en/equipment/pin-bindings/' | relative_url }}) and match [touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}).
+Pin (tech) bindings dominate when weight matters; some hybrids trade a little weight for broader boot options; frame bindings are heavier legacy designs. Compare [binding types]({{ '/en/equipment/pin-bindings/' | relative_url }}) and match them to your [boots]({{ '/en/equipment/touring-boots/' | relative_url }}).
 
-## What Belongs on a Ski Touring Equipment Checklist?
+## What should you pack for a day tour?
 
-Locomotion (skis, bindings, boots, skins), mandatory avalanche trio, layering, navigation, and repair—see the [complete ski touring equipment checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}).
+Skis, bindings, boots, and skins; the avalanche trio; layers; navigation; and a small repair kit—see the [full packing checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}).
 
 ## Structured Equipment Profiles
 

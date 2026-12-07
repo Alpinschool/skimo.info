@@ -12,21 +12,17 @@ redirect_from:
 is_collection_page: true
 show_safety_notice: true
 last_modified_at: 2026-12-07
-description: "Ski touring and ski mountaineering destinations worldwide on SKIMO: Alps benchmarks plus Caucasus, West, Central and South Asia, and beyond."
+description: "Verified mountain ranges for ski touring worldwide—from Alps classics to the Caucasus and West, Central, and South Asia—without live snow conditions."
 hero_image_id: tre-cime-winter
 ---
 
 <div class="callout callout--answer">
-  <p class="callout__title">Where can you ski tour beyond the famous peaks?</p>
-  <p>SKIMO maps verified ski touring and ski mountaineering destinations across six continents—including the Caucasus, West, Central, and South Asia—alongside classic Alps benchmarks. Profiles use verified coordinates and reputable sources only; they never publish live snow or avalanche conditions.</p>
+  <p class="callout__title">Beyond the famous peaks</p>
+  <p>These profiles span six continents: familiar Alps benchmarks beside the Caucasus and West, Central, and South Asia. Every place uses verified coordinates and reputable sources. We never publish live snow or avalanche conditions. For terminology, see the <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering primer</a> or <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a> in the glossary.</p>
 </div>
 
-## Can You Ski Tour in Iran?
+## Can you ski tour in Iran?
 
-Yes—ranges such as the Alborz (e.g. [Damavand]({{ '/en/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/en/destinations/alam-kuh/' | relative_url }})) and Zagros host established spring ski-touring corridors. Start with geography and access notes in [Ski Mountaineering in Iran]({{ '/en/blog/ski-mountaineering-in-iran-geography/' | relative_url }}), then open the matching destination profiles below.
-
-
-
-<p>Browse verified ranges worldwide, then return to the <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> primer or the glossary entry for <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a> if you need terminology first.</p>
+Yes. Ranges such as the Alborz—[Damavand]({{ '/en/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/en/destinations/alam-kuh/' | relative_url }})—and the Zagros have established spring corridors. Start with the geographic overview in [Ski Mountaineering in Iran]({{ '/en/blog/ski-mountaineering-in-iran-geography/' | relative_url }}), then open the matching profiles below.
 
 {% include views/destinations-directory.html %}

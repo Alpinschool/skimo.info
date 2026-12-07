@@ -8,7 +8,7 @@ eyebrow: Section G · Endurance, Strength & Alpine Physiology
 lede: Evidence-based training principles for ski mountaineering (skimo)—aerobic base development, muscular endurance, uphill efficiency, eccentric downhill resilience, nutrition, and recovery.
 permalink: /en/training/
 last_modified_at: 2026-12-07
-description: "Ski mountaineering (skimo) training: aerobic endurance, strength, uphill economy, downhill skills, physiology, nutrition, and recovery."
+description: "Training principles for ski mountaineering: aerobic base, strength, uphill economy, downhill resilience, nutrition, and recovery."
 hero_image_id: pollux-glacier-skimo
 ---
 
@@ -47,13 +47,13 @@ hero_image_id: pollux-glacier-skimo
 </div>
 
 
-## How Do You Train for Ski Touring Season?
+## How do you train for the season?
 
-Build a long aerobic base (Zone 1–2) with regular vertical volume, add strength and eccentric downhill work, then sharpen with uphill intervals closer to season. See [aerobic endurance &amp; uphill economy]({{ '/en/guides/aerobic-endurance-uphill-economy/' | relative_url }}). A full 12-week plan is on the publishing roadmap—this hub covers principles only.
+Build a long aerobic base with regular vertical volume, add strength and eccentric downhill work, then sharpen with uphill intervals closer to winter. See [aerobic endurance and uphill economy]({{ '/en/guides/aerobic-endurance-uphill-economy/' | relative_url }}). A detailed 12-week plan is still on the editorial roadmap; this hub covers principles only.
 
-## What Is a Realistic Vertical per Hour for Ski Touring?
+## What vertical per hour is realistic?
 
-Sustainable vertical rates vary widely with fitness, pack weight, snow, and altitude; treat any single number as a planning heuristic, not a target to force. Glossary: [vertical per hour]({{ '/en/glossary/vertical-per-hour/' | relative_url }}).
+Sustainable rates vary with fitness, pack weight, snow, and altitude. Treat any single number as a planning aid, not a quota. See [vertical per hour]({{ '/en/glossary/vertical-per-hour/' | relative_url }}).
 
 ## Training Guides
 

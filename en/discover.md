@@ -17,13 +17,9 @@ hero_image_id: kackar-winter
   <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong><a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">Ski mountaineering</a></strong> (also called <strong><a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a></strong> or SkiMo) builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
 </div>
 
-## How Good Do You Need to Be to Start Ski Touring?
-
-Confident skiing on intermediate and easy advanced piste terrain in variable snow is the usual baseline—then progress via the beginner pathway below and a certified avalanche course. Details live in the [Learning Center]({{ '/en/learn/' | relative_url }}).
-
 ## Start Here: Beginner Pathway
 
-New to skinning uphill and skiing unpatrolled winter terrain? Follow a structured progression before stepping onto steep or glaciated peaks:
+New to skinning uphill and skiing unpatrolled winter terrain? Begin with solid piste control in variable snow, then follow a structured progression before steep or glaciated peaks. Skill baselines and course advice live in the [Learning Center]({{ '/en/learn/' | relative_url }}):
 
 <div class="grid grid--3">
   <article class="card">

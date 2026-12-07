@@ -9,7 +9,7 @@ lede: Objektive Fachreferenz für Tourenski, Pin-, Hybrid- und Rahmenbindungen, 
 permalink: /de/equipment/
 last_modified_at: 2026-12-07
 is_collection_page: true
-description: "Skitouren-Ausrüstung & Materialkunde: Tourenski wählen, Bindungstypen, Tourenskischuhe, Steigfelle pflegen, LVS-Auswahl, Kompatibilität und Checkliste."
+description: "Tourenski, Bindungen, Schuhe, Felle und LVS für Skitouren und Skibergsteigen — Materialkunde ohne erfundene Preise oder Bewertungen."
 hero_image_id: pin-binding-closeup
 ---
 
@@ -82,15 +82,15 @@ hero_image_id: pin-binding-closeup
 
 ## Welche Tourenski-Breite passt zu mir?
 
-Für die meisten Allround-Skitouren liegen etwa 85–98&nbsp;mm Mittelbreite im Sweet Spot; schmaler (78–88&nbsp;mm) für lange Hochtouren, breiter (100&nbsp;mm+) für Tiefschnee-Priorität. Details: [Tourenski wählen]({{ '/de/equipment/tourenski/' | relative_url }}).
+Für die meisten Allround-Touren liegen etwa 85–98&nbsp;mm Mittelbreite im guten Kompromiss; schmaler (78–88&nbsp;mm) für lange Hochtouren, breiter (100&nbsp;mm+) wenn die Abfahrt im Tiefschnee zählt. Mehr dazu unter [Tourenski wählen]({{ '/de/equipment/tourenski/' | relative_url }}).
 
 ## Welche Tourenbindungen gibt es?
 
-Pin-, Hybrid- und Rahmenbindungen unterscheiden sich in Gewicht, Auslösung und Schuhkompatibilität — Überblick unter [Tourenbindungen]({{ '/de/equipment/pin-bindungen/' | relative_url }}) und [Tourenskischuhe]({{ '/de/equipment/tourenskischuhe/' | relative_url }}).
+Pin-, Hybrid- und Rahmenbindungen unterscheiden sich in Gewicht, Auslösung und Schuhkompatibilität. Überblick: [Tourenbindungen]({{ '/de/equipment/pin-bindungen/' | relative_url }}) und [Tourenskischuhe]({{ '/de/equipment/tourenskischuhe/' | relative_url }}).
 
-## Was gehört auf die Skitouren-Ausrüstungs-Checkliste?
+## Was gehört in den Rucksack zur Skitour?
 
-Fortbewegung, LVS–Schaufel–Sonde, Bekleidung, Navigation und Reparatur — siehe [Skitouren-Ausrüstung Checkliste]({{ '/de/guides/skitouren-ausruestung-checkliste/' | relative_url }}).
+Ski, Bindung, Schuhe und Felle; LVS, Schaufel und Sonde; Bekleidung; Navigation; etwas Reparaturmaterial — siehe die [Ausrüstungs-Checkliste]({{ '/de/guides/skitouren-ausruestung-checkliste/' | relative_url }}).
 
 ## Ausrüstungsprofile durchsuchen
 

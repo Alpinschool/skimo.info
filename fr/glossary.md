@@ -14,8 +14,8 @@ last_modified_at: 2026-12-07
 ---
 
 <div class="callout callout--answer">
-  <p class="callout__title">Comment faire une conversion en ski de rando&nbsp;?</p>
-  <p>La conversion change de direction en montée en pivotant un ski après l'autre — geste clé en pente raide. Voir <a href="{{ '/fr/glossary/conversion/' | relative_url }}">conversion</a> et le guide <a href="{{ '/fr/guides/technique-montee-conversions-transitions/' | relative_url }}">technique de montée</a>. Pour plaque à vent et autres termes, ouvrez les entrées ci-dessous.</p>
+  <p class="callout__title">Comment faire une conversion&nbsp;?</p>
+  <p>La conversion change de direction en montée en pivotant un ski après l'autre — utile en pente raide. Voir <a href="{{ '/fr/glossary/conversion/' | relative_url }}">conversion</a> et le guide de <a href="{{ '/fr/guides/technique-montee-conversions-transitions/' | relative_url }}">technique de montée</a>. Plaque à vent et autres termes ont leurs entrées ci-dessous.</p>
 </div>
 
 

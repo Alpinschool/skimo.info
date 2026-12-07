@@ -9,21 +9,19 @@ lede: Strukturierte Gebietsprofile für Skitouren und Skibergsteigen auf sechs K
 permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Skitourengebiete weltweit: Alpen-Referenzen sowie Kaukasus, West-, Zentral- und Südasien — geprüfte Profile ohne Live-Schneebedingungen."
+description: "Geprüfte Skitourengebiete weltweit — von Alpenklassikern bis Kaukasus und West-, Zentral- und Südasien, ohne Live-Schneebedingungen."
 hero_image_id: tre-cime-winter
 last_modified_at: 2026-12-07
 
 ---
 
 <div class="callout callout--answer">
-  <p class="callout__title">Welche Skitourengebiete liegen jenseits der bekannten Alpengipfel?</p>
-  <p>SKIMO dokumentiert geprüfte Skitouren- und Skibergsteiger-Regionen auf sechs Kontinenten — inklusive Kaukasus sowie West-, Zentral- und Südasien — neben klassischen Alpenräumen. Alle Profile nutzen verifizierte Koordinaten und seriöse Quellen; Live-Schnee- oder Lawinenlagen werden nicht veröffentlicht.</p>
+  <p class="callout__title">Jenseits der bekannten Alpengipfel</p>
+  <p>Die Profile reichen über sechs Kontinente: vertraute Alpenräume neben Kaukasus sowie West-, Zentral- und Südasien. Überall gelten verifizierte Koordinaten und seriöse Quellen — aktuelle Schnee- oder Lawinenlagen veröffentlichen wir nicht.</p>
 </div>
 
 ## Kann man im Iran Skitouren gehen?
 
-Ja — unter anderem im Elburs (z.&nbsp;B. [Damavand]({{ '/de/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/de/destinations/alam-kuh/' | relative_url }})) und Zagros. Einstieg: [Skibergsteigen im Iran — Geografie]({{ '/de/blog/skibergsteigen-im-iran-geografie/' | relative_url }}), danach die Gebietsprofile unten.
-
-
+Ja. Im Elburs — etwa [Damavand]({{ '/de/destinations/damavand/' | relative_url }}) und [Alam-Kuh]({{ '/de/destinations/alam-kuh/' | relative_url }}) — und im Zagros gibt es etablierte Frühjahrskorridore. Zuerst den Überblick [Skibergsteigen im Iran]({{ '/de/blog/skibergsteigen-im-iran-geografie/' | relative_url }}), danach die Gebietsprofile unten.
 
 {% include views/destinations-directory.html %}

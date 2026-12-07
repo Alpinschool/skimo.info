@@ -34,8 +34,8 @@ Each entry must include:
 
 - **Change type:** Implementation status update
 - **Sections affected:** Part B Subsystem 6 (Multilingual Architecture); Part B Section 23 (International SEO)
-- **Summary:** Extended the trilingual keyword map with 201 long-tail and question keywords (67 EN / 67 DE / 67 FR) across start, safety, equipment, destinations, routes, training, competitions, and glossary clusters; assigned a primary native keyword to every planned yearly-roadmap article (40 rows). Applied FAQ answer boxes, question-form H2s, internal anchors, and meta polish on cluster pillars in EN/DE/FR without inventing facts or removing safety flags.
-- **Reason for change:** Owner-approved expansion phase after primary-term rewrite (#29).
+- **Summary:** Extended the trilingual keyword map with 201 long-tail and question keywords (67 EN / 67 DE / 67 FR) across start, safety, equipment, destinations, routes, training, competitions, and glossary clusters; assigned a primary native keyword to every planned yearly-roadmap article (40 rows). Applied FAQ answer boxes, question-form H2s, internal anchors, and meta polish on cluster pillars in EN/DE/FR without inventing facts or removing safety flags. Fluency pass under the owner eloquence rule rewrote stuffed FAQ H2s and list-like metas so long-tails appear only where they read naturally; remaining phrases stay map-only.
+- **Reason for change:** Owner-approved expansion phase after primary-term rewrite (#29); owner eloquence rule before merge of PR #30.
 - **Related implementation paths / commits:** Project store `docs/skimo-keyword-map.md` §§8–9; `{en,de,fr}/{discover,learn,safety,equipment,destinations,routes,training,competitions,glossary}.md`
 
 ## 2026-12-07 — Trilingual keyword map & on-page targeting rewrite

@@ -9,21 +9,19 @@ lede: Fiches géographiques structurées de ski de randonnée et de ski-alpinism
 permalink: /fr/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Destinations de ski de randonnée mondiales : Alpes et au-delà (Caucase, Asie de l’Ouest, centrale et du Sud) — fiches vérifiées sans conditions live."
+description: "Massifs vérifiés pour le ski de randonnée dans le monde — Alpes, Caucase, Asie de l’Ouest, centrale et du Sud — sans conditions en direct."
 hero_image_id: tre-cime-winter
 last_modified_at: 2026-12-07
 
 ---
 
 <div class="callout callout--answer">
-  <p class="callout__title">Quelles destinations de ski de rando hors sommets célèbres&nbsp;?</p>
-  <p>SKIMO cartographie des destinations de ski de randonnée et de ski-alpinisme sur six continents — Caucase, Asie de l'Ouest, centrale et du Sud inclus — aux côtés des massifs alpins de référence. Coordonnées vérifiées et sources réputées uniquement&nbsp;; aucun bulletin neige/avalanche en direct.</p>
+  <p class="callout__title">Au-delà des sommets les plus connus</p>
+  <p>Les fiches couvrent six continents&nbsp;: massifs alpins de référence, mais aussi Caucase et Asie de l'Ouest, centrale et du Sud. Coordonnées vérifiées, sources réputées — jamais de bulletin neige ou avalanche en direct.</p>
 </div>
 
-## Peut-on faire du ski de randonnée en Iran&nbsp;?
+## Peut-on skier en Iran&nbsp;?
 
-Oui — notamment dans l'Elbourz (p.&nbsp;ex. [Damavand]({{ '/fr/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/fr/destinations/alam-kuh/' | relative_url }})) et le Zagros. Ouvrez les fiches destinations ci-dessous (pas de conditions live).
-
-
+Oui. Dans l'Elbourz — [Damavand]({{ '/fr/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/fr/destinations/alam-kuh/' | relative_url }}) — et dans le Zagros, des couloirs de printemps sont bien établis. Ouvrez les fiches ci-dessous (toujours sans conditions en direct).
 
 {% include views/destinations-directory.html %}

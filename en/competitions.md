@@ -9,7 +9,7 @@ lede: Overview of international ski mountaineering (skimo) competition formats, 
 permalink: /en/competitions/
 is_collection_page: true
 last_modified_at: 2026-12-07
-description: "Competitive ski mountaineering (skimo) guide: Sprint, Individual, Vertical, Relay, Mixed Relay, ISMF rules, classic races, and Milano Cortina 2026."
+description: "Competitive ski mountaineering formats, classic alpine races, and the sport’s Olympic debut at Milano Cortina 2026—independent editorial overview."
 hero_image_id: skimo-world-cup-race
 ---
 
@@ -19,13 +19,13 @@ hero_image_id: skimo-world-cup-race
 </div>
 
 
-## Is Ski Mountaineering in the Olympics?
+## Is ski mountaineering in the Olympics?
 
-Yes—ski mountaineering (skimo) debuted as an Olympic Winter sport at Milano Cortina 2026 with Sprint and Mixed Relay medal events. Recreational ski touring remains a separate practice; see formats below and the [Milano Cortina 2026 reference]({{ '/en/events/milano-cortina-2026-skimo-debut/' | relative_url }}).
+Yes. It debuted at Milano Cortina 2026 with Sprint and Mixed Relay medal events. Everyday touring remains a separate practice. See the formats below and the [Milano Cortina 2026 reference]({{ '/en/events/milano-cortina-2026-skimo-debut/' | relative_url }}).
 
-## What Are the Main Skimo Race Formats?
+## What are the main race formats?
 
-International racing commonly includes Sprint, Individual, Vertical, Relay, and Mixed Relay, plus multi-day alpine classics such as [Pierra Menta]({{ '/en/events/pierra-menta/' | relative_url }}) and [Patrouille des Glaciers]({{ '/en/events/patrouille-des-glaciers/' | relative_url }}). Overview article: [Understanding Ski Mountaineering Disciplines]({{ '/en/blog/understanding-ski-mountaineering-disciplines/' | relative_url }}).
+International racing commonly includes Sprint, Individual, Vertical, Relay, and Mixed Relay, plus multi-day alpine classics such as [Pierra Menta]({{ '/en/events/pierra-menta/' | relative_url }}) and the [Patrouille des Glaciers]({{ '/en/events/patrouille-des-glaciers/' | relative_url }}). For a fuller overview, see [Understanding Ski Mountaineering Disciplines]({{ '/en/blog/understanding-ski-mountaineering-disciplines/' | relative_url }}).
 
 ## International Competition Formats
 

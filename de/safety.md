@@ -8,7 +8,7 @@ eyebrow: Bereich D · Lawinenkunde, Schnee, Gletscher & Risikomanagement
 lede: "Evidenzbasierte Sicherheitsgrundlagen für Skitouren und Skibergsteigen: Lawinenkunde, Schneedeckenaufbau, Gebirgswetter, Orientierung, Spaltengefahr und Kameradenrettung."
 permalink: /de/safety/
 show_safety_notice: true
-description: "Sicherheit auf Skitour: Lawinenlagebericht lesen, Warnstufen, fünf Lawinenprobleme, LVS-Suche und Kameradenrettung — ohne Live-Bedingungen."
+description: "Lawinenkunde und Bergsicherheit für Skitouren: Bulletin lesen, Warnstufen, typische Probleme und Kameradenrettung — ohne Live-Bedingungen."
 hero_image_id: avalanche-rescue-training
 last_modified_at: 2026-12-07
 
@@ -48,25 +48,25 @@ last_modified_at: 2026-12-07
   </article>
 </div>
 
-## Wie liest man einen Lawinenlagebericht richtig?
+## Wie liest man einen Lawinenlagebericht?
 
-Vor jeder Skitour den aktuellen regionalen Lawinenlagebericht und die Wetterprognose lesen: Gefahrenstufe, kritische Expositionen und Höhenlagen sowie die genannten Lawinenprobleme mit der geplanten Route abgleichen. Online-Texte ersetzen weder den Live-Bericht noch eine Ausbildung vor Ort.
+Vor jeder Tour den aktuellen regionalen Bericht und die Wetterprognose lesen: Gefahrenstufe, kritische Expositionen und Höhenlagen sowie die genannten Probleme mit der geplanten Route abgleichen. Online-Texte ersetzen weder den Live-Bericht noch eine Ausbildung vor Ort.
 
-## Was bedeutet Lawinenwarnstufe 3?
+## Was bedeutet Warnstufe 3?
 
-Stufe **3 (erheblich)** heißt nach EAWS: Die Schneedecke ist an vielen Steilhängen nur mäßig bis schwach verfestigt; Auslösung schon durch geringe Zusatzbelastung (einzelne Person) ist möglich, und spontane Lawinen können auftreten. Stufe 3 ist ein Filter für Geländewahl — kein Freibrief.
+Stufe **3 (erheblich)** bedeutet nach EAWS: An vielen Steilhängen ist die Schneedecke nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, und spontane Lawinen sind möglich. Die Stufe filtert die Geländewahl — sie ist kein Freibrief.
 
-## Welche Lawinenprobleme gibt es (EAWS)?
+## Welche Lawinenprobleme gibt es?
 
-Die fünf typischen Probleme — Neuschnee, Triebschnee, Altschnee, Nassschnee, Gleitschnee — erklären *wo* und *wie* die Gefahr wirkt. Vertiefung: [Die fünf EAWS-Lawinenprobleme]({{ '/de/blog/fuenf-eaws-lawinenprobleme-fuer-skitouren/' | relative_url }}) und Glossar [Triebschnee]({{ '/de/glossary/triebschnee/' | relative_url }}).
+Die fünf typischen Situationen — Neuschnee, Triebschnee, Altschnee, Nassschnee, Gleitschnee — erklären, *wo* und *wie* die Gefahr wirkt. Vertiefung im Beitrag zu den [fünf EAWS-Problemen]({{ '/de/blog/fuenf-eaws-lawinenprobleme-fuer-skitouren/' | relative_url }}) und im Glossar unter [Triebschnee]({{ '/de/glossary/triebschnee/' | relative_url }}).
 
-## Wie funktioniert die LVS-Suche Schritt für Schritt?
+## Wie läuft die LVS-Suche ab?
 
-Kameradenrettung auf Skitour folgt Signal- → Grob- → Feinsuche → Sondieren (danach strategisches Ausschaufeln). Übe mit deiner Gruppe unter Zeitdruck; siehe [LVS-Suche bei Skitouren]({{ '/de/blog/lvs-suche-bei-skitouren/' | relative_url }}) und [Grobsuche &amp; Feinsuche]({{ '/de/glossary/grobsuche-feinsuche/' | relative_url }}).
+Kameradenrettung folgt Signal-, Grob- und Feinsuche, dann Sondieren und strategisches Ausschaufeln. Übt unter Zeitdruck; siehe [LVS-Suche bei Skitouren]({{ '/de/blog/lvs-suche-bei-skitouren/' | relative_url }}) und [Grobsuche &amp; Feinsuche]({{ '/de/glossary/grobsuche-feinsuche/' | relative_url }}).
 
-## Ist Skitourengehen gefährlich — auch allein?
+## Ist allein unterwegs riskanter?
 
-Allein unterwegs entfällt die Kameradenrettung nach Verschüttung; Navigations- und medizinische Risiken steigen. Gruppen mit Sichtkontakt, funktionierendem LVS–Schaufel–Sonde-Set und klaren Umkehrkriterien reduzieren Risiken — risikofrei ist keine Skitour. Einstieg: [Grundlagen der Lawinenkunde]({{ '/de/blog/grundlagen-der-lawinenkunde/' | relative_url }}).
+Ohne Partner entfällt die Kameradenrettung nach einer Verschüttung; Navigation und medizinische Notfälle werden schwerer. Gruppen mit Sichtkontakt, funktionierendem LVS–Schaufel–Sonde-Set und klaren Umkehrkriterien reduzieren das Risiko — risikofrei ist keine Tour. Einstieg: [Grundlagen der Lawinenkunde]({{ '/de/blog/grundlagen-der-lawinenkunde/' | relative_url }}).
 
 ## Sicherheitsleitfäden
 

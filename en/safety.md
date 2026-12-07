@@ -9,7 +9,7 @@ lede: Core principles of avalanche awareness, snowpack stratification, mountain 
 permalink: /en/safety/
 show_safety_notice: true
 last_modified_at: 2026-12-07
-description: "Evidence-based ski touring and ski mountaineering (skimo) safety: avalanche terrain, snow science, weather, navigation, crevasse hazards, and companion rescue."
+description: "Mountain safety for ski touring: how to read avalanche bulletins, understand danger levels and problems, and practice companion rescue—without live conditions."
 hero_image_id: avalanche-rescue-training
 ---
 
@@ -18,9 +18,9 @@ hero_image_id: avalanche-rescue-training
   <p>Effective risk reduction in <strong>ski touring</strong> and <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> (also called <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a>) integrates four inputs before and during every tour: (1) the official regional avalanche bulletin and meteorological forecast, (2) terrain selection and slope-angle management, (3) snowpack and field observations, and (4) disciplined human-factor and group communication.</p>
 </div>
 
-## How Do Ski Tourers Use Avalanche Bulletins?
+## How do you use an avalanche bulletin?
 
-Always read the official regional avalanche bulletin on the morning of departure, match the listed avalanche problems and danger elevations/aspects to your planned terrain, and treat the danger scale as a decision input—not a green light. Online articles never replace a live forecast or field training.
+Read the official regional bulletin on the morning of departure. Match listed problems, elevations, and aspects to your planned terrain, and treat the danger scale as a decision filter—not a green light. Online articles never replace a live forecast or field training.
 
 ## The European Avalanche Danger Scale (EAWS) Overview
 
@@ -34,21 +34,21 @@ Always read the official regional avalanche bulletin on the morning of departure
 
 *Always consult your official national or regional avalanche warning service (e.g., SLF, Météo-France, Lawinenwarndienst Tirol, Avalanche Canada, or USFS forecast centers) on the morning of departure.*
 
-## What Does Avalanche Danger Level 3 Mean?
+## What does danger level 3 mean?
 
-On the EAWS scale, **level 3 (Considerable)** means the snowpack is only moderately to weakly bonded on many steep slopes; triggering is possible even from low additional loads such as a single skier, and some natural avalanches are possible. Treat it as a terrain-and-problem filter—not permission to travel everywhere. See the table above and your regional bulletin for elevations and aspects.
+On the EAWS scale, **level 3 (Considerable)** means the snowpack is only moderately to weakly bonded on many steep slopes. A single skier can be enough to trigger, and some natural avalanches are possible. Treat it as a filter for terrain choice—not permission to travel everywhere. Use the table above with your regional bulletin’s elevations and aspects.
 
-## What Are the Five EAWS Avalanche Problems?
+## What are the five EAWS avalanche problems?
 
-The five standardized problems—new snow, wind slab, persistent weak layers, wet snow, and gliding snow—tell ski tourers *where* and *how* the danger manifests. Read the deep dive in [The Five EAWS Avalanche Problems for Ski Touring]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) and related glossary terms such as [wind slab]({{ '/en/glossary/wind-slab/' | relative_url }}).
+The five standardized problems—new snow, wind slab, persistent weak layers, wet snow, and gliding snow—explain *where* and *how* the danger shows up. See the [EAWS problems article]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) and glossary entries such as [wind slab]({{ '/en/glossary/wind-slab/' | relative_url }}).
 
-## How Does an Avalanche Transceiver Search Work?
+## How does a transceiver search work?
 
-Companion rescue for ski touring follows signal → coarse → fine → probing (then strategic shoveling). Practice with your partners under time pressure; see [Avalanche Transceiver Search for Ski Tourers]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) and [coarse &amp; fine search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}). Online steps never replace a certified course.
+Companion rescue follows signal → coarse → fine → probing, then strategic shoveling. Practice with your partners under time pressure; see the [transceiver search article]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) and [coarse &amp; fine search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}). Online steps never replace a certified course.
 
-## Is Ski Touring Dangerous If You Go Alone?
+## Is touring alone more dangerous?
 
-Solo ski touring removes companion rescue capacity after burial and raises navigation and medical risk. Groups that stay within sight, carry a working transceiver–shovel–probe set, and reverse early when conditions degrade manage risk more effectively—but no practice is risk-free. Start with [Introduction to Avalanche Safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}).
+Going solo removes companion rescue after a burial and raises navigation and medical risk. Groups that stay in sight, carry a working transceiver–shovel–probe set, and turn back early when conditions worsen manage risk better—but no winter travel is risk-free. Start with the [avalanche safety introduction]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}).
 
 ## Key Safety Topics
 

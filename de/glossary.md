@@ -15,7 +15,7 @@ last_modified_at: 2026-12-07
 
 <div class="callout callout--answer">
   <p class="callout__title">Was ist eine Spitzkehre?</p>
-  <p>Die Spitzkehre dreht die Aufstiegsrichtung, indem ein Ski nach dem anderen geschwenkt wird — zentral auf steilen Spuren. Siehe <a href="{{ '/de/glossary/spitzkehre/' | relative_url }}">Spitzkehre</a> und <a href="{{ '/de/guides/aufstiegstechnik-spitzkehren-wechsel/' | relative_url }}">Aufstiegstechnik</a>. Lawinenbegriffe wie Triebschnee finden Sie in den Einträgen unten.</p>
+  <p>Mit der Spitzkehre drehst du im Aufstieg, indem ein Ski nach dem anderen geschwenkt wird — hilfreich auf steilen Spuren. Siehe <a href="{{ '/de/glossary/spitzkehre/' | relative_url }}">Spitzkehre</a> und den Leitfaden zur <a href="{{ '/de/guides/aufstiegstechnik-spitzkehren-wechsel/' | relative_url }}">Aufstiegstechnik</a>. Lawinenbegriffe wie Triebschnee stehen in den Einträgen darunter.</p>
 </div>
 
 

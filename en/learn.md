@@ -9,7 +9,7 @@ lede: Structured educational guides covering beginner ski touring, resort uphill
 permalink: /en/learn/
 last_modified_at: 2026-12-07
 show_safety_notice: true
-description: "SKIMO Learning Center for ski mountaineering (skimo): beginner ski touring guides, uphill etiquette, skinning, kick turns, transitions, and courses."
+description: "Guides for learning ski touring and ski mountaineering—beginner pathways, resort uphill practice, skinning technique, and how to choose a course."
 hero_image_id: snowbird-glacier-skinning
 ---
 
@@ -53,13 +53,13 @@ hero_image_id: snowbird-glacier-skinning
 - **Equipment essentials:** [Complete Ski Touring Equipment Checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}) · [Ski Touring Setup &amp; System Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}) · [Renting vs. Buying Ski Touring Gear]({{ '/en/guides/renting-vs-buying-ski-touring-gear/' | relative_url }})
 
 
-## How Good Do You Need to Be to Start Ski Touring?
+## How good do you need to be to start?
 
-Most beginner pathways assume confident skiing on intermediate (blue) and easy advanced (easy black / red) piste terrain in variable snow—not race-level freeride. Build that control first, then follow [Ski Touring for Beginners]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) and a certified [ski touring &amp; avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
+Most pathways assume confident skiing on intermediate and easy advanced piste runs in variable snow—not competition freeride. Build that control first, then follow [Ski Touring for Beginners]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) and a certified [introductory course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
 
-## Where Should Beginners Practice Skinning Before True Backcountry?
+## Where can beginners practice skinning safely?
 
-Designated resort [uphill skiing]({{ '/en/guides/uphill-skiing-at-resorts/' | relative_url }}) routes let you rehearse skinning, kick turns, and transitions without avalanche terrain—while respecting resort rules and closing times.
+Designated resort [uphill routes]({{ '/en/guides/uphill-skiing-at-resorts/' | relative_url }}) let you rehearse skinning, kick turns, and transitions away from avalanche terrain—while respecting resort rules and closing times.
 
 ## Educational Guides
 

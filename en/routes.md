@@ -9,21 +9,17 @@ lede: Structured profiles documenting classic ski mountaineering (skimo) routes 
 permalink: /en/routes/
 is_collection_page: true
 last_modified_at: 2026-12-07
-description: "Ski touring and ski mountaineering route database: Haute Route and classic corridors with grades, elevation, and safety notes—never live conditions."
+description: "Classic ski routes and corridors with elevation, grades, and safety notes—historical reference only, never live conditions."
 hero_image_id: haute-route-vignettes
 ---
 
 <div class="callout callout--answer">
-  <p class="callout__title">How hard is the Haute Route ski tour?</p>
-  <p>The classic Chamonix–Zermatt Haute Route is a multi-day glaciated ski mountaineering traverse requiring alpine travel skills, crevasse awareness, and seasonal timing—not a beginner ski tour. See the [Haute Route corridor profile]({{ '/en/routes/chamonix-zermatt-haute-route/' | relative_url }}) for historical reference facts only (no live conditions or unverified GPX).</p>
+  <p class="callout__title">How hard is the Haute Route?</p>
+  <p>The classic Chamonix–Zermatt Haute Route is a multi-day glaciated traverse: alpine travel skills, crevasse awareness, and careful seasonal timing—not a first tour. The [Haute Route profile]({{ '/en/routes/chamonix-zermatt-haute-route/' | relative_url }}) records historical reference facts only (no live conditions, no unverified GPX). Build the basics first via the <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering primer</a>.</p>
 </div>
 
-## What Do SAC / Toponeige Ski-Tour Ratings Mean?
+## What do SAC and Toponeige ratings mean?
 
-Difficulty scales (SAC in the Alps, Toponeige in French-language topos, and others) summarize ascent/descent technicality and exposure—but they are not a substitute for local knowledge or a current avalanche bulletin. Compare route grades only after reading [mountain safety for ski touring]({{ '/en/safety/' | relative_url }}).
-
-
-
-<p>Route profiles assume readers already understand <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">ski mountaineering</a> fundamentals; see also <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a> in the glossary.</p>
+Scales such as SAC (Alps) and Toponeige (French-language topos) summarize technical difficulty and exposure. They do not replace local knowledge or a current avalanche bulletin. Read [mountain safety]({{ '/en/safety/' | relative_url }}) before comparing grades.
 
 {% include views/routes-directory.html %}
