@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-07 — Avalanche transceiver-search article (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 4 Independent Language Blogs; Subsystem 13 Mountain Safety; Subsystem 19 Media counts)
+- **Summary:** Published a trilingual in-depth article on avalanche transceiver (LVS/DVA) search phases for ski tourers (`Skitouren` / `ski de randonnée` primary terms)—signal, coarse, fine, and probing—with `callout--answer` via `direct_answer`, cited SLF KAT / Avalanche Canada / ANENA / EAWS sources, `expert_review_status: pending_external_review`, and reused verified open-license hero `avalanche-rescue-training` (CC BY-SA 4.0). Blog post counts updated to 10 EN / 10 DE / 9 FR; blog hero-coverage count updated 26 → 29.
+- **Reason for change:** Peak-season safety-cluster publishing cadence (next unpublished roadmap topic after the EAWS problems article).
+- **Related implementation paths / commits:** `_posts/en/2026-12-07-avalanche-transceiver-search-for-ski-tourers.md`, `_posts/de/2026-12-07-lvs-suche-bei-skitouren.md`, `_posts/fr/2026-12-07-recherche-dva-ski-de-randonnee.md`
+
 ## 2026-12-06 — EN skimo / ski mountaineering on-page targeting
 
 - **Change type:** Implementation status update
