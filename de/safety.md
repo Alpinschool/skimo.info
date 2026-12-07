@@ -8,8 +8,10 @@ eyebrow: Bereich D · Lawinenkunde, Schnee, Gletscher & Risikomanagement
 lede: "Evidenzbasierte Sicherheitsgrundlagen für Skitouren und Skibergsteigen: Lawinenkunde, Schneedeckenaufbau, Gebirgswetter, Orientierung, Spaltengefahr und Kameradenrettung."
 permalink: /de/safety/
 show_safety_notice: true
-description: "Sicherheit auf Skitouren und beim Skibergsteigen: Lawinenlagebericht, Schneekunde, Risikomanagement, Gletscherbegehung, Wetter und Kameradenrettung."
+description: "Sicherheit auf Skitour: Lawinenlagebericht lesen, Warnstufen, fünf Lawinenprobleme, LVS-Suche und Kameradenrettung — ohne Live-Bedingungen."
 hero_image_id: avalanche-rescue-training
+last_modified_at: 2026-12-07
+
 ---
 
 <div class="callout callout--answer">
@@ -45,6 +47,26 @@ hero_image_id: avalanche-rescue-training
     </div>
   </article>
 </div>
+
+## Wie liest man einen Lawinenlagebericht richtig?
+
+Vor jeder Skitour den aktuellen regionalen Lawinenlagebericht und die Wetterprognose lesen: Gefahrenstufe, kritische Expositionen und Höhenlagen sowie die genannten Lawinenprobleme mit der geplanten Route abgleichen. Online-Texte ersetzen weder den Live-Bericht noch eine Ausbildung vor Ort.
+
+## Was bedeutet Lawinenwarnstufe 3?
+
+Stufe **3 (erheblich)** heißt nach EAWS: Die Schneedecke ist an vielen Steilhängen nur mäßig bis schwach verfestigt; Auslösung schon durch geringe Zusatzbelastung (einzelne Person) ist möglich, und spontane Lawinen können auftreten. Stufe 3 ist ein Filter für Geländewahl — kein Freibrief.
+
+## Welche Lawinenprobleme gibt es (EAWS)?
+
+Die fünf typischen Probleme — Neuschnee, Triebschnee, Altschnee, Nassschnee, Gleitschnee — erklären *wo* und *wie* die Gefahr wirkt. Vertiefung: [Die fünf EAWS-Lawinenprobleme]({{ '/de/blog/fuenf-eaws-lawinenprobleme-fuer-skitouren/' | relative_url }}) und Glossar [Triebschnee]({{ '/de/glossary/triebschnee/' | relative_url }}).
+
+## Wie funktioniert die LVS-Suche Schritt für Schritt?
+
+Kameradenrettung auf Skitour folgt Signal- → Grob- → Feinsuche → Sondieren (danach strategisches Ausschaufeln). Übe mit deiner Gruppe unter Zeitdruck; siehe [LVS-Suche bei Skitouren]({{ '/de/blog/lvs-suche-bei-skitouren/' | relative_url }}) und [Grobsuche &amp; Feinsuche]({{ '/de/glossary/grobsuche-feinsuche/' | relative_url }}).
+
+## Ist Skitourengehen gefährlich — auch allein?
+
+Allein unterwegs entfällt die Kameradenrettung nach Verschüttung; Navigations- und medizinische Risiken steigen. Gruppen mit Sichtkontakt, funktionierendem LVS–Schaufel–Sonde-Set und klaren Umkehrkriterien reduzieren Risiken — risikofrei ist keine Skitour. Einstieg: [Grundlagen der Lawinenkunde]({{ '/de/blog/grundlagen-der-lawinenkunde/' | relative_url }}).
 
 ## Sicherheitsleitfäden
 

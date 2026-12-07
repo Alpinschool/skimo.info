@@ -9,6 +9,8 @@ lede: "Trainingswissenschaftliche Grundlagen für Skitouren und Skibergsteigen: 
 permalink: /de/training/
 description: "Training für Skitouren und Skibergsteigen: Grundlagenausdauer, Krafttraining, Aufstiegsökonomie, Abfahrtskontrolle, Regeneration, Ernährung und Biomechanik."
 hero_image_id: pollux-glacier-skimo
+last_modified_at: 2026-12-07
+
 ---
 
 <div class="callout callout--answer">
@@ -38,6 +40,15 @@ hero_image_id: pollux-glacier-skimo
     </div>
   </article>
 </div>
+
+
+## Wie trainiere ich für die Skitourensaison?
+
+Lange Grundlagenausdauer (GA1/Zone 1–2) mit regelmäßigem Höhenmetervolumen, Kraft und exzentrisches Abfahrtstraining, später Intervalle am Berg. Vertiefung: [Grundlagenausdauer &amp; Training für Skitouren]({{ '/de/guides/grundlagenausdauer-aufstiegsoekonomie/' | relative_url }}). Ein detaillierter 12-Wochen-Plan steht auf der Roadmap.
+
+## Wie viele Höhenmeter pro Stunde sind realistisch?
+
+Hm/h hängen stark von Fitness, Packgewicht, Schnee und Höhe ab — Zahlen sind Planungshilfen, keine Zwangsvorgaben. Glossar: [Höhenmeter pro Stunde]({{ '/de/glossary/hoehenmeter-pro-stunde/' | relative_url }}).
 
 ## Trainingsleitfäden
 

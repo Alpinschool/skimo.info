@@ -34,6 +34,22 @@ Always read the official regional avalanche bulletin on the morning of departure
 
 *Always consult your official national or regional avalanche warning service (e.g., SLF, Météo-France, Lawinenwarndienst Tirol, Avalanche Canada, or USFS forecast centers) on the morning of departure.*
 
+## What Does Avalanche Danger Level 3 Mean?
+
+On the EAWS scale, **level 3 (Considerable)** means the snowpack is only moderately to weakly bonded on many steep slopes; triggering is possible even from low additional loads such as a single skier, and some natural avalanches are possible. Treat it as a terrain-and-problem filter—not permission to travel everywhere. See the table above and your regional bulletin for elevations and aspects.
+
+## What Are the Five EAWS Avalanche Problems?
+
+The five standardized problems—new snow, wind slab, persistent weak layers, wet snow, and gliding snow—tell ski tourers *where* and *how* the danger manifests. Read the deep dive in [The Five EAWS Avalanche Problems for Ski Touring]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) and related glossary terms such as [wind slab]({{ '/en/glossary/wind-slab/' | relative_url }}).
+
+## How Does an Avalanche Transceiver Search Work?
+
+Companion rescue for ski touring follows signal → coarse → fine → probing (then strategic shoveling). Practice with your partners under time pressure; see [Avalanche Transceiver Search for Ski Tourers]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) and [coarse &amp; fine search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}). Online steps never replace a certified course.
+
+## Is Ski Touring Dangerous If You Go Alone?
+
+Solo ski touring removes companion rescue capacity after burial and raises navigation and medical risk. Groups that stay within sight, carry a working transceiver–shovel–probe set, and reverse early when conditions degrade manage risk more effectively—but no practice is risk-free. Start with [Introduction to Avalanche Safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}).
+
 ## Key Safety Topics
 
 - **Avalanche Rescue Readiness**: Carrying a 457 kHz 3-antenna transceiver, metal shovel, and probe is necessary but insufficient without regular timed search and strategic-shoveling drills with your actual touring partners.

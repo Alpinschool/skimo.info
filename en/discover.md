@@ -7,7 +7,7 @@ title: Discover Ski Touring & Ski Mountaineering
 eyebrow: Section A · Foundations, Terminology & Entry Pathways
 lede: What ski touring, backcountry skiing, and ski mountaineering (skimo) are, how they differ from freeride and Nordic skiing, and how to begin responsibly.
 permalink: /en/discover/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 description: "Discover ski touring, backcountry skiing, and ski mountaineering (skimo): definitions, comparisons, beginner pathways, alpine history, and mountain ethics."
 hero_image_id: kackar-winter
 ---
@@ -16,6 +16,10 @@ hero_image_id: kackar-winter
   <p class="callout__title">Direct Answer</p>
   <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong><a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">Ski mountaineering</a></strong> (also called <strong><a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a></strong> or SkiMo) builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
 </div>
+
+## How Good Do You Need to Be to Start Ski Touring?
+
+Confident skiing on intermediate and easy advanced piste terrain in variable snow is the usual baseline—then progress via the beginner pathway below and a certified avalanche course. Details live in the [Learning Center]({{ '/en/learn/' | relative_url }}).
 
 ## Start Here: Beginner Pathway
 

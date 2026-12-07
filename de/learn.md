@@ -7,7 +7,7 @@ title: Lernzentrum für Skitouren & Skibergsteigen
 eyebrow: Bereich B · Technik, Einstieg & Progression
 lede: "Strukturierte Bildungsleitfäden für Skitourengehen lernen und hochalpines Skibergsteigen: Einstieg, Pistentouren, Spurwahl, Spitzkehren, Wechsel und Kursauswahl."
 permalink: /de/learn/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 show_safety_notice: true
 description: "Lernzentrum für Skitouren und Skibergsteigen: Einsteigerleitfäden, Pistentouren-Regeln, Aufstiegs- und Spitzkehrentechnik, Wechsel und Ausbildung."
 hero_image_id: snowbird-glacier-skinning
@@ -51,6 +51,15 @@ hero_image_id: snowbird-glacier-skinning
 
 - **Einstieg &amp; Ausbildung:** [Skitouren für Anfänger]({{ '/de/guides/skitouren-fuer-anfaenger/' | relative_url }}) · [Skitourenkurs &amp; Lawinenkurs wählen]({{ '/de/guides/skitourenkurs-und-lawinenkurs-waehlen/' | relative_url }}) · [Pistentouren: Regeln &amp; Fairness]({{ '/de/guides/pistentouren-regeln-ausruestung/' | relative_url }})
 - **Ausrüstung verstehen:** [Skitouren-Ausrüstung Checkliste]({{ '/de/guides/skitouren-ausruestung-checkliste/' | relative_url }}) · [Tourenski-Set zusammenstellen &amp; Kompatibilität]({{ '/de/guides/tourenski-set-zusammenstellen-kompatibilitaet/' | relative_url }}) · [Ausrüstung leihen, kaufen oder gebraucht?]({{ '/de/guides/skitourenausruestung-leihen-oder-kaufen/' | relative_url }})
+
+
+## Wie gut muss ich Skifahren können für die erste Skitour?
+
+Für den Einstieg reicht in der Regel sicheres Fahren auf mittelschweren Pisten (blaue bis leichte rote/schwarze) in wechselndem Schnee — kein Freeride-Wettkampfniveau. Danach: [Skitouren für Anfänger]({{ '/de/guides/skitouren-fuer-anfaenger/' | relative_url }}) und ein anerkannter [Skitouren- &amp; Lawinenkurs]({{ '/de/guides/skitourenkurs-und-lawinenkurs-waehlen/' | relative_url }}).
+
+## Sind Pistentouren ein sinnvoller Einstieg?
+
+Ja als Technik- und Ausdauertraining: freigegebene [Pistentouren]({{ '/de/guides/pistentouren-regeln-ausruestung/' | relative_url }}) üben Felltechnik, Spitzkehren und Wechsel — ohne Lawinengelände, aber mit Respekt vor Pistenregeln und Sperrzeiten.
 
 ## Bildungsleitfäden
 
