@@ -6,10 +6,10 @@ status: published
 translation_id: dest-mera-peak-hinku
 title: Mera Peak & Hinku-Tal (Khumbu / Mahalangur-Himalaya)
 local_name: मेरा पिक / हिङ्कु उपत्यका (Mera Peak / Hinku Valley)
-description: 'Gebietsprofil Mera Peak & Hinku-Tal (Nepal): 6.476 m hoher Gletschergipfel, NMA-Permits, NNMGA/IVBV-Bergführer und Vor-/Nachmonsun-Saison.'
+description: 'Skitouren & Skibergsteigen in Mera Peak & Hinku-Tal (Nepal): 6.476 m hoher Gletschergipfel, NMA-Permits, NNMGA/IVBV-Bergführer und Vor-/Nachmonsun-Saison.'
 summary: Nepals bekanntester 6.476 m-Gipfel für Höhen-Skibergsteigen im Hinku-Tal mit weiten Gletscherflanken, NMA-Permit-System und IVBV-zertifizierten nepalesischen Führern.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

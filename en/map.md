@@ -9,7 +9,7 @@ lede: Explore verified ski mountaineering destinations and documented route corr
 permalink: /en/map/
 needs_map_js: true
 is_collection_page: true
-description: "Interactive global ski mountaineering map built with Leaflet and OpenStreetMap: verified destination and route markers, filters, WGS84 coordinates, and GPX."
+description: "Interactive global ski touring and ski mountaineering (skimo) map: verified destinations and routes on Leaflet/OpenStreetMap with filters."
 ---
 
 {% include views/global-map.html %}

@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-suphan-east-flank
-title: Mont Süphan — Versant Est depuis Aydınlar (lac de Van)
-description: 'Fiche itinéraire versant Est du mont Süphan (4 058 m, lac de Van, Turquie) : ~1 700 m D+ depuis Aydınlar, neige de printemps et crête sommitale.'
+title: Itinéraire ski de randonnée Süphan Est depuis Aydınlar
+description: 'Itinéraire de ski de randonnée au Süphan Est (4 058 m, lac de Van) : ~1 700 m D+ depuis Aydınlar, neige de printemps.'
 summary: Classique volcanique de 4 000 m au-dessus du lac de Van en Anatolie orientale, gravissant ~1 700 m depuis Aydınlar/Kışkılı jusqu'au cratère sommital à 4 058 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

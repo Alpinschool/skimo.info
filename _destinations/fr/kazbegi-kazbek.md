@@ -6,10 +6,10 @@ status: published
 translation_id: dest-kazbegi-kazbek
 title: Kazbegi & Mont Kazbek (Stepantsminda – Guerguéti)
 local_name: ყაზბეგი / მყინვარწვერი (Kazbegi / Mqinvartsveri)
-description: 'Profil ski-alpinisme Kazbegi & Mont Kazbek (Géorgie) : Stepantsminda, col de la Croix, glacier de Guerguéti, refuge Bethlemi et guides UIAGM/GMGA.'
+description: 'Ski de randonnée & ski-alpinisme — Kazbegi & Mont Kazbek (Géorgie) : Stepantsminda, col de la Croix, glacier de Guerguéti, refuge Bethlemi et guides UIAGM/GMGA.'
 summary: Pôle du Grand Caucase oriental autour de Stepantsminda et du mont Kazbek (5 054 m), combinant randonnée hivernale au col de la Croix et ascensions glaciaires.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

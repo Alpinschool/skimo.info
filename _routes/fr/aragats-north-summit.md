@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-aragats-north-summit
-title: Mont Aragats — Sommet Nord par Geghadzor
-description: 'Fiche itinéraire sommet Nord du mont Aragats (4 090 m, Arménie) via Geghadzor : ~1 500–1 890 m D+, fenêtre printanière, vent et logistique.'
+title: Itinéraire ski de randonnée Aragats Nord via Geghadzor
+description: 'Itinéraire de ski de randonnée au sommet Nord d’Aragats (4 090 m, Arménie) via Geghadzor : ~1 500–1 890 m D+, printemps, vent.'
 summary: Ascension à ski documentée du point culminant de l'Arménie (4 090 m) depuis Geghadzor par les larges vallons volcaniques du versant Nord.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

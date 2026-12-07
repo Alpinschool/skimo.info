@@ -6,10 +6,10 @@ status: published
 translation_id: dest-sabalan-iran
 title: Sabalan (Savalan, Nordwest-Iran)
 local_name: سبلان / ساوالان (Sabalan / Savalan)
-description: 'Gebietsprofil Sabalan (Ardabil, Iran): 4.811 m hoher Stratovulkan, Kratersee, Nordost-Zustieg ab Schabil, Schutzhütte und Frühjahrsfenster.'
+description: 'Skitouren & Skibergsteigen in Sabalan (Ardabil, Iran): 4.811 m hoher Stratovulkan, Kratersee, Nordost-Zustieg ab Schabil, Schutzhütte und Frühjahrsfenster.'
 summary: Dritthöchster Berg Irans — 4.811 m hoher Stratovulkan in der Provinz Ardabil mit zugefrorenem Kratersee und langen Frühjahrsskiabfahrten.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

@@ -7,15 +7,19 @@ title: Skitouren & Skibergsteigen entdecken
 eyebrow: Bereich A · Grundlagen, Disziplinen & Einstieg
 lede: Was Skitourengehen und Skibergsteigen (SkiMo) ausmacht, wie sich Skitour, Pistentour, Freetouring und Hochtour unterscheiden und wie der sichere Einstieg gelingt.
 permalink: /de/discover/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 description: "Skitouren & Skibergsteigen entdecken: Definition, Unterschied Skitour vs. Skibergsteigen, Einstiegsleitfaden für Anfänger, Geschichte und alpine Ethik."
 hero_image_id: kackar-winter
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Kurzantwort</p>
-  <p><strong>Skitourengehen (Skitouren)</strong> bezeichnet den eigenständigen Aufstieg auf Skiern mit Steigfellen und die anschließende Abfahrt im unpräparierten Gelände. <strong>Skibergsteigen (SkiMo)</strong> erweitert die klassische Skitour um hochalpines Gelände — Gletscher, Grate, steile Rinnen, Steigeisen, Pickel und Seiltechnik — oder den normierten internationalen Wettkampfsport.</p>
+  <p><strong>Skitourengehen (Skitouren)</strong> bezeichnet den eigenständigen Aufstieg auf Skiern mit Steigfellen und die anschließende Abfahrt im unpräparierten Gelände. <strong><a href="{{ '/de/glossary/skibergsteigen/' | relative_url }}">Skibergsteigen</a> (SkiMo / skimo)</strong> erweitert die klassische Skitour um hochalpines Gelände — Gletscher, Grate, steile Rinnen, Steigeisen, Pickel und Seiltechnik — oder den normierten internationalen Wettkampfsport. Mehr dazu im Beitrag <a href="{{ '/de/blog/was-ist-skibergsteigen/' | relative_url }}">Was ist Skibergsteigen?</a>.</p>
 </div>
+
+## Was ist der Unterschied zwischen Skitour und Skibergsteigen?
+
+Kurz: Die <strong>Skitour</strong> ist die breite Alltags- und Einstiegspraxis (Felle, Geländewahl, Lawinenkunde). <strong>Skibergsteigen</strong> meint technischere alpine Ziele oder den Wettkampfsport — siehe den Vergleich unter <a href="{{ '/de/blog/skibergsteigen-und-skitourengehen-unterschiede/' | relative_url }}">Skibergsteigen und Skitourengehen: Die Unterschiede</a>.
 
 ## Einstieg: Dein Weg zur ersten Skitour
 

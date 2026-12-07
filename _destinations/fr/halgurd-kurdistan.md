@@ -6,10 +6,10 @@ status: published
 translation_id: dest-halgurd-kurdistan
 title: Mont Halgurd & Choman (Région du Kurdistan, Irak)
 local_name: هەڵگورد / چۆمان (Halgurd / Choman)
-description: 'Profil ski-alpinisme mont Halgurd & Choman (Kurdistan, Irak) : sommet du Zagros à 3 607 m, descentes documentées (AAJ) et alertes strictes mines/UXO.'
+description: 'Ski de randonnée & ski-alpinisme au mont Halgurd (Kurdistan, Irak) : sommet du Zagros 3 607 m, descentes AAJ et alertes mines/UXO.'
 summary: Massif d'expédition du Zagros septentrional culminant à 3 607 m au-dessus de Choman au Kurdistan irakien, documenté dans l'American Alpine Journal sous protocoles stricts.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

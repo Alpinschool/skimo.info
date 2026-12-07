@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-gulmarg-apharwat-ridge
-title: Mount Apharwat Ridge & Kongdoori Backcountry Reference
-description: 'Reference ski-mountaineering profile for Mount Apharwat (4,210 m, Gulmarg, India): unpatrolled Himalayan bowls, corniced crest, and avalanche hazards.'
+title: Mount Apharwat Ridge Ski Tour — Gulmarg Backcountry
+description: 'Ski mountaineering profile for Mount Apharwat (4,210 m, Gulmarg, India): unpatrolled Himalayan bowls, cornices, and avalanche hazards.'
 summary: Classic Western Himalayan ski-mountaineering ridge rising above Gulmarg to 4,210 m, spanning unpatrolled alpine bowls and demanding strict avalanche discipline.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-gulmarg-pir-panjal

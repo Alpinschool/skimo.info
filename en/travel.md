@@ -11,7 +11,7 @@ redirect_from:
   - /travel-guide/
   - /expeditions/
 show_safety_notice: true
-description: "Ski mountaineering travel and expeditions: mountain huts, hiring IFMGA guides, multi-day expedition logistics, trip reports, and responsible winter tourism."
+description: "Ski touring and ski mountaineering travel: mountain huts, IFMGA guides, multi-day expedition logistics, and trip-report standards on SKIMO."
 hero_image_id: konstanzer-winterraum
 ---
 

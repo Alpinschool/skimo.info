@@ -6,10 +6,10 @@ status: published
 translation_id: dest-erciyes-anatolia
 title: Erciyes Dağı (Zentralanatolien, Kayseri)
 local_name: Erciyes Dağı
-description: 'Gebietsprofil Erciyes Dağı (Kayseri, Türkei): 3.917 m hoher Stratovulkan, TDF-/ISMF-Wettkampfort, Gipfelrinnen und Frühjahrsskitouren.'
+description: 'Skitouren & Skibergsteigen in Erciyes Dağı (Kayseri, Türkei): 3.917 m hoher Stratovulkan, TDF-/ISMF-Wettkampfort, Gipfelrinnen und Frühjahrsskitouren.'
 summary: Höchster Vulkan Zentralanatoliens (3.917 m) — ISMF-akkreditierter Austragungsort türkischer SkiMo-Meisterschaften mit steilen Gipfelrinnen und Nordflankentouren.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

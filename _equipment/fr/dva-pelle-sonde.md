@@ -4,12 +4,12 @@ lang: fr
 content_type: equipment
 status: published
 translation_id: equip-avalanche-rescue-trio
-title: DVA (ARVA), pelle, sonde & sac airbag — Critères de choix
-description: 'Critères objectifs pour choisir un DVA 457 kHz 3 antennes, une pelle métallique UIAA 156, une sonde rigide et comprendre le sac airbag avalanche.'
+title: DVA (ARVA), pelle, sonde & airbag pour le ski de randonnée
+description: 'Critères de choix en ski de randonnée : DVA 457 kHz 3 antennes, pelle UIAA 156, sonde et fonctionnement du sac airbag.'
 summary: Standards techniques du triptyque DVA (ARVA), pelle métallique et sonde, gestion des interférences électroniques et principes de fonctionnement des sacs airbag.
 direct_answer: Le triptyque obligatoire pour toute sortie hors des pistes sécurisées réunit un DVA numérique 3 antennes (457 kHz, souvent appelé ARVA dans le langage courant), une pelle métallique robuste (norme UIAA 156 recommandée) et une sonde rigide de 240 à 300 cm. Le sac airbag avalanche est un complément facultatif qui ne remplace jamais ni ce triptyque ni des choix d'itinéraire prudents.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: secours
@@ -20,28 +20,28 @@ typical_weight_class: Kit de sécurité standard
 compatibility: Fréquence internationale universelle 457 kHz (EN 300 718)
 maintenance: Contrôler les piles avant chaque sortie ; vérifier câble de sonde, blocage de pelle et mises à jour
 specs:
-  - label: Standard DVA (ARVA)
-    value: Numérique 3 antennes · 457 kHz (EN 300 718) · Marquage multi-victimes
-  - label: Pelle d'avalanche
-    value: Godet métallique + manche télescopique (UIAA 156 recommandé)
-  - label: Sonde d'avalanche
-    value: Aluminium ou carbone rigide · 240–300 cm · Verrouillage rapide
-  - label: Interférences
-    value: Au moins 20 cm en émission & 50 cm en recherche (SLF/ANENA)
+- label: Standard DVA (ARVA)
+  value: Numérique 3 antennes · 457 kHz (EN 300 718) · Marquage multi-victimes
+- label: Pelle d'avalanche
+  value: Godet métallique + manche télescopique (UIAA 156 recommandé)
+- label: Sonde d'avalanche
+  value: Aluminium ou carbone rigide · 240–300 cm · Verrouillage rapide
+- label: Interférences
+  value: Au moins 20 cm en émission & 50 cm en recherche (SLF/ANENA)
 tags:
-  - equipment
-  - secours
-  - dva
-  - sac-airbag
+- equipment
+- secours
+- dva
+- sac-airbag
 related_ids:
-  - guide-fr-liste-materiel-ski-de-randonnee
-  - guide-fr-se-former-au-ski-de-randonnee
-  - article-fr-bases-de-la-securite-avalanche
+- guide-fr-liste-materiel-ski-de-randonnee
+- guide-fr-se-former-au-ski-de-randonnee
+- article-fr-bases-de-la-securite-avalanche
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - winter-mountaineering
-  - technical-rescue-safety
+- ski-mountaineering
+- ski-touring
+- winter-mountaineering
+- technical-rescue-safety
 hero_image_id: avalanche-transceiver
 ---
 

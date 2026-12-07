@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-alpine-hardware-clothing
-title: Rucksack, Zwiebelprinzip, Helm, Pickel & Steigeisen
-description: 'Leitfaden zu Skitouren-Bekleidung nach dem Zwiebelprinzip, Rucksackgröße (20–45 l), doppelt zertifizierten Helmen sowie Pickel und Steigeisen.'
+title: Skitouren-Bekleidung, Rucksack, Helm, Pickel & Steigeisen
+description: 'Skitouren-Leitfaden: Zwiebelprinzip, Rucksackgröße (20–45 l), doppelt zertifizierte Helme sowie Pickel und Steigeisen.'
 summary: Funktionsprinzipien für atmungsaktive Schichtbekleidung, passende Skitourenrucksäcke, Helmnormen (EN 12492 / EN 1077) und zielabhängige Hochtouren-Hardware.
 direct_answer: Auf Skitour gilt beim Anziehen das atmungsaktive Zwiebelprinzip — im Aufstieg bewusst leicht kühl starten, um Durchschwitzen zu vermeiden, und eine warme Isolationsjacke griffbereit oben im 25–35-Liter-Tagesrucksack (35–45 l für Hoch- und Mehrtagestouren) mit eigenem Notfallfach mitführen. Doppelt zertifizierte Helme, Pickel und Steigeisen ergänzen das System je nach Gelände.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: hochtour-bekleidung
 category_label: Hochtouren-Hardware & Bekleidung
@@ -19,27 +19,27 @@ typical_weight_class: Zielabhängig
 compatibility: Doppelt zertifizierte Helme (EN 12492 / EN 1077); Steigeisen exakt auf Schuhsohle abgestimmt
 maintenance: Hardshell schonend waschen und imprägnieren; Spitzen, Haue und Helmschale nach Stößen prüfen
 specs:
-  - label: Tagesrucksack
-    value: ca. 25–35 l (separates Notfallfach + Skibefestigung)
-  - label: Hochtour / Mehrtagestour
-    value: ca. 35–45 l (Platz für Seil, Gurt, Steigeisen & Reserve-Isolation)
-  - label: Helmnormen
-    value: EN 12492 (Bergsteigen/Steinschlag) + EN 1077 (Skifahren)
-  - label: Bekleidungsprinzip
-    value: Atmungsaktive Aufstiegsschichten + warme Pausen-/Gipfelisolation
+- label: Tagesrucksack
+  value: ca. 25–35 l (separates Notfallfach + Skibefestigung)
+- label: Hochtour / Mehrtagestour
+  value: ca. 35–45 l (Platz für Seil, Gurt, Steigeisen & Reserve-Isolation)
+- label: Helmnormen
+  value: EN 12492 (Bergsteigen/Steinschlag) + EN 1077 (Skifahren)
+- label: Bekleidungsprinzip
+  value: Atmungsaktive Aufstiegsschichten + warme Pausen-/Gipfelisolation
 tags:
-  - equipment
-  - hochtour-bekleidung
-  - zwiebelprinzip
-  - tourenrucksack
+- equipment
+- hochtour-bekleidung
+- zwiebelprinzip
+- tourenrucksack
 related_ids:
-  - equip-de-ice-axes-crampons-protection
-  - guide-de-skitouren-ausruestung-checkliste
-  - equipment-de-lvs-schaufel-sonde
+- equip-de-ice-axes-crampons-protection
+- guide-de-skitouren-ausruestung-checkliste
+- equipment-de-lvs-schaufel-sonde
 disciplines:
-  - ski-mountaineering
-  - ski-touring
-  - winter-mountaineering
+- ski-mountaineering
+- ski-touring
+- winter-mountaineering
 hero_image_id: touring-boot-crampons
 ---
 

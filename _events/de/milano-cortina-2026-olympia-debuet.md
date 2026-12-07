@@ -4,11 +4,11 @@ lang: de
 content_type: event
 status: published
 translation_id: event-milano-cortina-2026
-title: Milano Cortina 2026 — Olympisches Debüt des Skibergsteigens
-description: Referenzprofil zum olympischen Debüt des Skibergsteigens bei Milano Cortina 2026 in Bormio.
+title: Skibergsteigen bei Olympia Milano Cortina 2026
+description: 'Unabhängiges Referenzprofil: Skibergsteigen (SkiMo) als olympische Disziplin bei Milano Cortina 2026.'
 summary: Olympische Premiere des Skibergsteigens bei den Winterspielen Milano Cortina 2026 in Bormio mit den Wettbewerben Sprint Frauen, Sprint Männer und Mixed Relay.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 format: Sprint & Mixed Relay (Olympische Winterspiele)
 event_period: Februar 2026 (Historischer Meilenstein)

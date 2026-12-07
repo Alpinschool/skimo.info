@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-high-atlas-toubkal-ikhibi
-title: Jebel Toubkal via South Cirque (Ikhibi South)
-description: "Reference route profile for skiing Jebel Toubkal via Ikhibi South in Morocco's High Atlas: elevation, refuges, licensed guide rules, and snow hazards."
+title: Jebel Toubkal Ski Tour via Ikhibi South (High Atlas)
+description: 'Ski touring / ski mountaineering route on Jebel Toubkal via Ikhibi South (Morocco): elevation, refuges, guide rules, and snow hazards.'
 summary: North Africa's highest documented ski mountaineering ascent, climbing the broad South Cirque (Ikhibi South) above the 3,207 m refuges to the 4,167 m summit ridge of Jebel Toubkal.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: africa

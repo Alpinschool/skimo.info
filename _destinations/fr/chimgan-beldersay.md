@@ -6,10 +6,10 @@ status: published
 translation_id: dest-chimgan-beldersay
 title: Chimgan & Beldersay (Tian Shan occidental, Tachkent)
 local_name: Chimgon / Beldersoy (Чимган / Бельдерсай)
-description: 'Profil ski-alpinisme Chimgan & Beldersay (Ouzbékistan) : Grand Chimgan (3 309 m), crête de Kumbel, fédération membre ISMF et sorties près de Tachkent.'
+description: 'Ski de randonnée & ski-alpinisme à Chimgan & Beldersay (Ouzbékistan) : Grand Chimgan (3 309 m), crête de Kumbel et sorties près de Tachkent.'
 summary: Pôle du Tian Shan occidental à 85 km à l'est de Tachkent au pied du Grand Chimgan (3 309 m), soutenu par la fédération ouzbèke membre titulaire de l'ISMF.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

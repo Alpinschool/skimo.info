@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-mera-peak-north-glacier
-title: Mera Peak — Haute Route du Glacier Nord (6 476 m)
-description: 'Itinéraire de ski-alpinisme de haute altitude au Mera Peak (6 476 m, Népal) : Khare, Mera La (5 415 m), High Camp (5 780 m) et descente glaciaire.'
+title: Ski-alpinisme Mera Peak — glacier Nord (6 476 m)
+description: 'Itinéraire de ski de randonnée / ski-alpinisme au Mera Peak (6 476 m) : Khare, Mera La, High Camp et descente glaciaire.'
 summary: Course glaciaire de référence à plus de 6 400 m au Népal depuis Khare (4 950 m) via le Mera La et le High Camp, avec près de 1 400 m de descente glaciaire continue.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-mera-peak-hinku

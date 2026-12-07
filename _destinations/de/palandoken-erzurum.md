@@ -6,10 +6,10 @@ status: published
 translation_id: dest-palandoken-erzurum
 title: Palandöken-Gebirge (Erzurum, Ostanatolien)
 local_name: Palandöken Dağı (Erzurum)
-description: 'Gebietsprofil Palandöken (Erzurum, Türkei): 3.271 m Gipfelhöhe, trockener Kontinentalschnee sowie TDF-Ausbildungs- und Wettkampfzentrum.'
+description: 'Skitouren & Skibergsteigen in Palandöken (Erzurum, Türkei): 3.271 m Gipfelhöhe, trockener Kontinentalschnee sowie TDF-Ausbildungs- und Wettkampfzentrum.'
 summary: Kaltes ostanatolisches Hochgebirge direkt über Erzurum (1.950 m) bis 3.271 m — TDF-Ausbildungs- und Meisterschaftsort mit trockenem Kontinentalschnee.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

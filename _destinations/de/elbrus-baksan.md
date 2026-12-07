@@ -6,10 +6,10 @@ status: published
 translation_id: dest-elbrus-baksan
 title: Elbrus & Oberes Baksantal (Prielbrusje)
 local_name: Эльбрус / Приэльбрусье (Elbrus / Prielbrusye)
-description: 'Gebietsprofil Elbrus & Prielbrusje (Nordkaukasus, Russland): 5.642 m hoher Vulkan, Seitentäler Adyl-Su/Adyr-Su, Grenzgenehmigungen und Höhenrisiken.'
+description: 'Skitouren & Skibergsteigen am Elbrus/Prielbrusje (Nordkaukasus): 5.642 m Vulkan, Seitentäler Adyl-Su/Adyr-Su, Genehmigungen und Höhe.'
 summary: Zentrales Nordkaukasus-Massiv rund um den 5.642 m hohen Elbrus sowie vergletscherte Skitouren-Seitentäler (Adyl-Su, Adyr-Su) und Tscheget.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-gulmarg-apharwat-ridge
-title: Mount Apharwat Grat & Kongdoori Backcountry (Referenz)
-description: 'Routenprofil Mount Apharwat (4.210 m, Gulmarg, Indien): ungesicherte Himalaya-Kare, Wechtengrat, DGRE-Lawinenwarnungen und 1.500 Hm Abfahrt.'
+title: Skitour Mount Apharwat & Kongdoori (Gulmarg)
+description: 'Skitour Mount Apharwat (4.210 m, Gulmarg): ungesicherte Himalaya-Kare, Wechtengrat, DGRE-Lawinenwarnungen und ~1.500 Hm Abfahrt.'
 summary: Klassischer Westhimalaya-Skigipfel über Gulmarg (4.210 m) mit großen, ungesicherten alpinen Karen und strengen Anforderungen an die Lawinenbeurteilung.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-gulmarg-pir-panjal

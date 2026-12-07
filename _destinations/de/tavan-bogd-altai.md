@@ -6,10 +6,10 @@ status: published
 translation_id: dest-tavan-bogd-altai
 title: Tawan Bogd (Mongolischer Altai, Chüiten-Gipfel)
 local_name: Таван Богд / Хүйтэн оргил (Tavan Bogd / Khüiten)
-description: 'Expeditionsprofil Tawan Bogd (Mongolischer Altai): Chüiten (4.356–4.374 m), Potanin-Gletscher, Grenzgenehmigungen und Frühjahrs-Skiexpeditionen.'
+description: 'Skitouren-Expedition Tawan Bogd (Mongolischer Altai): Chüiten (4.356–4.374 m), Potanin-Gletscher, Grenzgenehmigungen und Frühjahrs-Skiexpeditionen.'
 summary: Vergletschertes Dreiländereck-Massiv der Westmongolei rund um den Chüiten-Gipfel (4.356–4.374 m) und den 14 km langen Potanin-Gletscher.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

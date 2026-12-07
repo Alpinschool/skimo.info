@@ -5,7 +5,7 @@ content_id: equip-fr-ice-axes-crampons-protection
 content_type: equipment
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 category: alpine-hardware
@@ -13,16 +13,16 @@ equipment_category: Matériel technique transdisciplinaire
 interdisciplinary: true
 order: 7
 disciplines:
-  - ski-mountaineering
-  - alpine-mountaineering
-  - mixed-climbing
-  - ice-climbing
-  - glacier-travel
-  - advanced-equipment-techniques
+- ski-mountaineering
+- alpine-mountaineering
+- mixed-climbing
+- ice-climbing
+- glacier-travel
+- advanced-equipment-techniques
 translation_id: equip-ice-axes-crampons-protection
-title: 'Piolets, crampons, chaussures et protections techniques : SkiMo vs Alpinisme'
+title: 'Piolets, crampons & protections : ski de randonnée vs alpinisme'
 summary: Où piolets, crampons, chaussures, cordes et broches se recoupent entre ski-alpinisme et alpinisme/mixte — et où ils ne sont strictement PAS interchangeables.
-description: "Où piolets, crampons, chaussures, cordes et broches se recoupent entre ski-alpinisme et alpinisme/mixte — et leurs limites strictes."
+description: Où piolets, crampons et cordes se recoupent entre ski de randonnée / ski-alpinisme et alpinisme mixte — et leurs limites.
 direct_answer: Le matériel ultra-léger de ski-alpinisme (crampons aluminium, piolet Type 1, cordelette statique 6 mm) optimise la progression sur neige mais ne remplace jamais des crampons acier, des piolets Type 2 ou une corde dynamique EN 892 en glace, rocher ou mixte.
 specs:
 - label: Normes piolets

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-tavan-bogd-altai
 title: Tavan Bogd (Altaï mongol, Pic Khüiten)
 local_name: Таван Богд / Хүйтэн оргил (Tavan Bogd / Khüiten)
-description: 'Profil expédition ski-alpinisme Tavan Bogd (Altaï mongol) : pic Khüiten (4 356–4 374 m), glacier Potanin, permis frontaliers et fenêtres printanières.'
+description: 'Expédition de ski de randonnée à Tavan Bogd (Altaï mongol) : pic Khüiten (4 356–4 374 m), glacier Potanin et permis frontaliers.'
 summary: Massif glaciaire aux confins Mongolie–Chine–Russie dominé par le pic Khüiten (4 356–4 374 m) et le glacier Potanin (14 km), grand classique d'expédition à ski.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

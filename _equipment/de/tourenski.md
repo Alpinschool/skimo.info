@@ -4,12 +4,12 @@ lang: de
 content_type: equipment
 status: published
 translation_id: equip-touring-skis
-title: Tourenski wählen — Mittelbreite, Länge, Gewicht & Pflege
-description: 'Sachlicher Leitfaden zum Tourenski wählen: Mittelbreite, Skilänge, Kernaufbau, Tourenski auf der Piste und regelmäßige Belagpflege.'
+title: Tourenski für Skitouren wählen — Mittelbreite, Länge, Gewicht & Pflege
+description: 'Skitouren-Leitfaden: Tourenski wählen nach Mittelbreite, Länge und Gewicht — inkl. Pflege und Einsatz auf der Piste.'
 summary: Konstruktionsprinzipien für Tourenski und Skibergsteiger-Ski — von Mittelbreite, Länge und Rocker-Profil bis zur Abgrenzung vom Pistenski und der Pflege.
 direct_answer: Für die meisten Allround-Skitouren liegt eine ausgewogene Mittelbreite zwischen 85 und 98 mm bei einer Skilänge nahe der Körpergröße (für Einsteiger und steile Spitzkehren eher 5–10 cm kürzer). Schmalere Ski (78–88 mm) sparen Kraft auf langen Hochtouren und greifen im Firn, während breitere Ski (100+ mm) Auftrieb im Tiefschnee gegen höheres Gewicht tauschen.
 date: 2026-03-20
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 category: fortbewegung
 category_label: Fortbewegung
@@ -19,25 +19,25 @@ typical_weight_class: Leicht bis Mittelgewicht
 compatibility: Pin- oder Hybridbindungen, zugeschnittene Steigfelle, passende Harscheisen
 maintenance: Regelmäßig heiß wachsen; Stahlkanten und Belag nach felsigen Frühjahrspassagen prüfen
 specs:
-  - label: Einsatzbereich
-    value: Eigenständiger Aufstieg & Abfahrt in wechselndem Schnee
-  - label: Typische Mittelbreiten
-    value: 64–68 mm (Race) · 78–88 mm (Alpin) · 88–98 mm (Allround) · 100+ mm (Freetour)
-  - label: Kompatibilität
-    value: Passende Stopper-/Harscheisenbreite & Felle 2 mm innerhalb der Kante
-  - label: Wartung
-    value: Heißwachsen, Kanten entgraten & tiefe Kratzer rasch verschließen
+- label: Einsatzbereich
+  value: Eigenständiger Aufstieg & Abfahrt in wechselndem Schnee
+- label: Typische Mittelbreiten
+  value: 64–68 mm (Race) · 78–88 mm (Alpin) · 88–98 mm (Allround) · 100+ mm (Freetour)
+- label: Kompatibilität
+  value: Passende Stopper-/Harscheisenbreite & Felle 2 mm innerhalb der Kante
+- label: Wartung
+  value: Heißwachsen, Kanten entgraten & tiefe Kratzer rasch verschließen
 tags:
-  - equipment
-  - fortbewegung
-  - tourenski
+- equipment
+- fortbewegung
+- tourenski
 related_ids:
-  - equipment-de-pin-bindungen
-  - equipment-de-tourenskischuhe
-  - guide-de-tourenski-set-zusammenstellen-kompatibilitaet
+- equipment-de-pin-bindungen
+- equipment-de-tourenskischuhe
+- guide-de-tourenski-set-zusammenstellen-kompatibilitaet
 disciplines:
-  - ski-mountaineering
-  - ski-touring
+- ski-mountaineering
+- ski-touring
 hero_image_id: touring-skis-pack
 ---
 

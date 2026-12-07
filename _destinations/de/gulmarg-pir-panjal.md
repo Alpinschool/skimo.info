@@ -6,10 +6,10 @@ status: published
 translation_id: dest-gulmarg-pir-panjal
 title: Gulmarg & Pir-Panjal-Kette (Westhimalaya, Kaschmir)
 local_name: गुलमर्ग / گُلمَرگ (Gulmarg / Pir Panjal)
-description: 'Gebietsprofil Gulmarg & Pir Panjal (Indien): Mount Apharwat (4.210 m), ergiebige Winterstürme, DGRE-Lawinenwarnungen und ungesichertes Backcountry.'
+description: 'Skitouren in Gulmarg & Pir Panjal (Indien): Mount Apharwat (4.210 m), ergiebige Winterstürme und DGRE-Lawinenwarnungen.'
 summary: Schneereiches Westhimalaya-Gebiet im Pir Panjal mit hochreichender Gondel am Mount Apharwat und anspruchsvollem, ungesichertem Himalaya-Skitourengelände.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

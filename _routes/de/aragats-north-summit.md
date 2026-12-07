@@ -4,11 +4,11 @@ lang: de
 content_type: route
 status: published
 translation_id: route-aragats-north-summit
-title: Aragaz — Nordgipfel über Geghadsor
-description: 'Referenz-Routenprofil Aragaz-Nordgipfel (4.090 m, Armenien) über Geghadsor: ~1.500–1.890 Hm, Frühjahrsfenster, Windharsch und Logistik.'
+title: Skitour Aragaz-Nordgipfel über Geghadsor
+description: 'Skitour Aragaz-Nordgipfel (4.090 m, Armenien) über Geghadsor: ~1.500–1.890 Hm, Frühjahrsfenster, Windharsch und Logistik.'
 summary: Dokumentierter Winter- und Frühjahrsski-Anstieg auf Armeniens höchsten Gipfel (4.090 m) ab Geghadsor durch offene nördliche Vulkantäler zum Nordgrat.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

@@ -4,11 +4,11 @@ lang: fr
 content_type: route
 status: published
 translation_id: route-gulmarg-apharwat-ridge
-title: Crête du mont Apharwat & Kongdoori Backcountry (Référence)
-description: 'Fiche itinéraire mont Apharwat (4 210 m, Gulmarg, Inde) : combes himalayennes non sécurisées, crête cornichée, alertes DGRE et 1 500 m de descente.'
+title: Itinéraire ski de randonnée Apharwat & Kongdoori
+description: 'Itinéraire de ski de randonnée au mont Apharwat (4 210 m, Gulmarg) : combes non sécurisées, corniches, alertes DGRE.'
 summary: Crête de référence de l'Himalaya occidental dominant Gulmarg à 4 210 m, ouvrant de grandes combes alpines non sécurisées exigeant une discipline avalanche stricte.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 destination: dest-gulmarg-pir-panjal

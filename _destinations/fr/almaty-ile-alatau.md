@@ -6,10 +6,10 @@ status: published
 translation_id: dest-almaty-ile-alatau
 title: Ile-Alatau & Tuyuk-Su (Almaty, Tian Shan septentrional)
 local_name: Іле Алатауы / Шымбұлақ (Ile-Alatau / Shymbulak)
-description: 'Profil ski-alpinisme Ile-Alatau / Almaty (Kazakhstan) : Shymbulak, glacier de Tuyuk-Su, pic Tourist (3 954 m) et courses glaciaires de 4 000 m.'
+description: 'Ski de randonnée & ski-alpinisme — Ile-Alatau / Almaty (Kazakhstan) : Shymbulak, glacier de Tuyuk-Su, pic Tourist (3 954 m) et courses glaciaires de 4 000 m.'
 summary: Chaîne glaciaire du Tian Shan septentrional dominant directement Almaty, mêlant sorties hivernales à Shymbulak et ascensions printanières sur les glaciers de Tuyuk-Su.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

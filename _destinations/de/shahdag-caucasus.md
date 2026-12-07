@@ -6,10 +6,10 @@ status: published
 translation_id: dest-shahdag-caucasus
 title: Schahdag & Östlicher Großer Kaukasus (Qusar)
 local_name: Şahdağ (Shahdagh)
-description: 'Gebietsprofil Schahdag (Aserbaidschan): ISMF-Weltcup- & WM-2027-Austragungsort unter dem 4.243 m hohen Schahdag sowie Aufstiegs- und Genehmigungsregeln.'
+description: 'Skitouren & Skibergsteigen am Schahdag (Aserbaidschan): ISMF-Weltcup- und WM-2027-Austragungsort unter dem 4.243-m-Gipfel.'
 summary: 'Östliches Großkaukasus-Zentrum in Aserbaidschan: Austragungsort von ISMF-Weltcups, EM 2026 und SkiMo-WM 2027 unterhalb des 4.243 m hohen Schahdag.'
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-manali-lahaul-himalaya
 title: Manali, Lahaul & Zanskar-Grenze (Himachal-Himalaya)
 local_name: मनाली / लाहौल (Manali & Lahaul Valley)
-description: 'Gebietsprofil Manali & Lahaul (Himachal Pradesh, Indien): Winterzugang Atal-Tunnel, Sethan & Sissu, 5.000er-Gipfel, ABVIMAS und DGRE-Warnungen.'
+description: 'Skitouren & Skibergsteigen in Manali & Lahaul (Himachal Pradesh, Indien): Winterzugang Atal-Tunnel, Sethan & Sissu, 5.000er-Gipfel, ABVIMAS und DGRE-Warnungen.'
 summary: Ganzjährig erreichbarer Westhimalaya-Korridor über den Atal-Tunnel zwischen schneereichen Wäldern bei Manali/Sethan und trockenen 4.000–5.500 m-Gipfeln in Lahaul.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

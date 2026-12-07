@@ -6,10 +6,10 @@ status: published
 translation_id: dest-karakoram-shimshal-naltar
 title: Karakoram — Vallée de Shimshal & Naltar (Gilgit-Baltistan)
 local_name: قراقرم / شمشال (Karakoram / Shimshal & Naltar)
-description: 'Profil ski-alpinisme Karakoram (Pakistan) : Shimshal (3 100 m) et Naltar, Minglik Sar (6 050 m), fédération membre ISMF et logistique d''expédition.'
+description: 'Ski de randonnée & ski-alpinisme au Karakoram (Pakistan) : Shimshal et Naltar, Minglik Sar (6 050 m) et logistique d’expédition.'
 summary: Corridor de ski-alpinisme du Karakoram au Gilgit-Baltistan reliant les pentes subalpines de Naltar aux sommets glaciaires de 5 000–6 000 m au-dessus de Shimshal.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

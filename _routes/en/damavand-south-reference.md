@@ -4,11 +4,11 @@ lang: en
 content_type: route
 status: published
 translation_id: route-damavand-south
-title: Mount Damavand — South Flank Reference Corridor
-description: 'Historical route profile for Mount Damavand''s South Flank in Iran''s Central Alborz: altitude staging, seasonality, volcanic gas hazards, and conditions caveats.'
+title: Mount Damavand South Flank — Ski Mountaineering Reference
+description: 'Ski mountaineering reference for Damavand South Flank (Central Alborz, Iran): altitude staging, seasonality, volcanic gas hazards, caveats.'
 summary: Historical geographic reference for the classic south-flank spring ski mountaineering ascent of Mount Damavand via Bargah-e Sevom.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 country: Iran

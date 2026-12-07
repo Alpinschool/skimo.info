@@ -6,10 +6,10 @@ status: published
 translation_id: dest-pamir-tajikistan
 title: Pamir Mountains — Eastern Pamir (Murghob) & Vanj Range
 local_name: Помир / Мурғоб (Pamir / Murghob)
-description: 'Tajik Pamir (Murghob & Vanj / Akademii Nauk) ski expedition profile: 4,000–6,000 m glaciated terrain, GBAO permits, hypoxia, and self-reliance.'
+description: 'Ski mountaineering expedition profile — Pamir (Tajikistan): East Pamir around Murghob (3,618 m) and Vanj, 4,000–6,000 m glaciers, GBAO permit.'
 summary: Vast high-altitude expedition wilderness in Tajikistan's Gorno-Badakhshan (GBAO), from 3,618 m Murghob and 4,200 m passes to heavily glaciated 5,000–6,000+ m Pamir peaks.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

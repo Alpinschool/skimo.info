@@ -1275,11 +1275,17 @@ Status Vocabulary:
            Skitouren / Skitourengehen in DE and ski de randonnée / ski de rando
            in FR; secondary Skibergsteigen / ski-alpinisme retained and kept
            primary on competition, glacier/rope/mixed, and discipline-explainer
-           pages) without changing URLs or permalinks. English hubs and key
+           pages) without changing URLs or permalinks.            English hubs and key
            fundamentals articles now dual-target "ski mountaineering" and
            "skimo" naturally in titles/descriptions/intros with internal links
            to /en/blog/what-is-ski-mountaineering/ and
            /en/glossary/ski-mountaineering/ (owner-approved 2026-12-06).
+           2026-12-07 full keyword map + on-page rewrite extended primary-term
+           coverage to DE/FR destination, route, and equipment title/description
+           surfaces (Skitouren / ski de randonnée leads; Skibergsteigen /
+           ski-alpinisme retained as secondary or as primary on competition,
+           Cosmiques mixed, and discipline pages), plus EN safety/map/travel
+           dual ski-touring wording and DE/FR discover answer-box anchors.
            Companion Persian (fa) article translations on
            https://www.kavehrs.com/notes/ with reciprocal fa hreflang and
            six-pass review (Section 6.5) remain to be implemented.
@@ -1614,8 +1620,10 @@ Status Vocabulary:
             landing/home and DE/FR collection titles (via seo_title support,
             duplicate-tagline guard, and localized DE/FR Skitouren / ski de
             randonnée primary metadata with secondary Skibergsteigen /
-            ski-alpinisme discipline mentions), untruncated <=160-char meta
-            descriptions across pages (including glossary definitions),
+            ski-alpinisme discipline mentions — verified across hubs and
+            extended 2026-12-07 to destination/route/equipment collections via
+            the trilingual keyword map / on-page rewrite), untruncated <=160-char
+            meta descriptions across pages (including glossary definitions),
             truthful <lastmod> on sitemap.xml (computed per child sitemap max
             date) and all 6 segmented sitemaps (global type: pages
             last_modified_at default removed from _config.yml; drafts and

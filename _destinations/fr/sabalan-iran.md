@@ -6,10 +6,10 @@ status: published
 translation_id: dest-sabalan-iran
 title: Mont Sabalan (Savalan, Nord-Ouest de l'Iran)
 local_name: سبلان / ساوالان (Sabalan / Savalan)
-description: 'Profil ski-alpinisme mont Sabalan (Ardabil, Iran) : stratovolcan de 4 811 m, lac de cratère, refuge Nord-Est au-dessus de Shabil et fenêtre printanière.'
+description: 'Ski de randonnée & ski-alpinisme au mont Sabalan (Ardabil, Iran) : stratovolcan 4 811 m, lac de cratère, refuge NE et fenêtre printanière.'
 summary: Troisième sommet d'Iran — stratovolcan de 4 811 m en province d'Ardabil couronné d'un lac de cratère gelé, offrant de longues descentes de printemps.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

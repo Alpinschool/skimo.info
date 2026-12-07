@@ -6,10 +6,10 @@ status: published
 translation_id: dest-bakhmaro-meskheti
 title: Bachmaro & Meschetisches Gebirge (Kleiner Kaukasus)
 local_name: ბახმარო (Bakhmaro)
-description: 'Gebietsprofil Bachmaro (Kleiner Kaukasus, Georgien): Eingeschneites Bergdorf auf 2.050 m, Schwarzmeer-Schnee, Fichtenwälder und Winterlogistik.'
+description: 'Skitouren & Skibergsteigen in Bachmaro (Kleiner Kaukasus, Georgien): Eingeschneites Bergdorf auf 2.050 m, Schwarzmeer-Schnee, Fichtenwälder und Winterlogistik.'
 summary: Eingeschneites Sommerdorf auf 2.050 m im georgischen Kleinen Kaukasus mit mächtigem Schwarzmeer-Schnee, lichten Fichtenwäldern und Gipfeln bis 2.755 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

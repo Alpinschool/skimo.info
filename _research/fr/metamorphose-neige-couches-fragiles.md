@@ -4,11 +4,11 @@ lang: fr
 content_type: research
 status: published
 translation_id: research-snow-metamorphism
-title: Métamorphose du manteau neigeux & couches fragiles persistantes
-description: Synthèse scientifique sur la métamorphose de la neige, les faces planes, les gobelets, le givre de surface et la propagation de rupture.
+title: Métamorphose de la neige & couches fragiles (ski de randonnée)
+description: 'Synthèse scientifique : métamorphose et couches fragiles — pour lire le risque avalanche en ski de randonnée.'
 summary: Comment le gradient thermique interne gouverne l'arrondissement ou le facettage des cristaux et conditionne la stabilité des plaques à vent.
 date: 2026-03-01
-last_modified_at: 2026-03-22
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 topic: nivologie

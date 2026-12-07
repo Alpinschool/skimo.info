@@ -6,10 +6,10 @@ status: published
 translation_id: dest-alborz-dizin-shemshak
 title: Corridor de l'Elbourz central (Dizin, Shemshak & Koloon Bastak)
 local_name: دیزین / شمشک / کلون‌بستک (Dizin – Shemshak)
-description: 'Profil ski-alpinisme Elbourz central (Dizin, Shemshak, Iran) : sommets jusqu''à 4 156 m (Koloon Bastak), centre d''entraînement IMSF et neige hivernale.'
+description: 'Ski de randonnée & ski-alpinisme dans l’Elbourz central (Dizin, Shemshak, Iran) : sommets jusqu’à 4 156 m et centre d’entraînement IMSF.'
 summary: Corridor d'altitude à 70 km au nord de Téhéran — cœur du ski de randonnée hivernal et de l'entraînement IMSF/ISMF jusqu'au Koloon Bastak (4 156 m).
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

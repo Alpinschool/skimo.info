@@ -6,10 +6,10 @@ status: published
 translation_id: dest-shahdag-caucasus
 title: Shahdag & Grand Caucase oriental (Qusar)
 local_name: Şahdağ (Shahdagh)
-description: 'Profil ski-alpinisme Shahdag (Azerbaïdjan) : site Coupe du monde ISMF et Mondiaux 2027 sous le mont Shahdagh (4 243 m), règles d''accès et permis.'
+description: 'Ski de randonnée & ski-alpinisme — Shahdag (Azerbaïdjan) : site Coupe du monde ISMF et Mondiaux 2027 sous le mont Shahdagh (4 243 m), règles d''accès et permis.'
 summary: Pôle du Grand Caucase oriental en Azerbaïdjan accueillant Coupes du monde ISMF, Championnats d'Europe 2026 et Championnats du monde 2027 sous le mont Shahdagh (4 243 m).
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

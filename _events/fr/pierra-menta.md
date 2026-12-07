@@ -4,11 +4,11 @@ lang: fr
 content_type: event
 status: published
 translation_id: event-pierra-menta
-title: Pierra Menta (Grande course alpine par étapes)
-description: Fiche de référence de la Pierra Menta à Arêches-Beaufort, France.
+title: Pierra Menta — Course mythique de ski-alpinisme
+description: 'Fiche de référence Pierra Menta : course mythique de ski-alpinisme (SkiMo) par équipes à Arêches-Beaufort.'
 summary: Créée en 1986 dans le Beaufortain, la Pierra Menta est l'une des courses par équipes les plus emblématiques du ski-alpinisme, cumulant environ 10 000 m de dénivelé en quatre étapes.
 date: 2026-03-20
-last_modified_at: 2026-03-28
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 format: Course par équipes de 2 sur 4 jours
 event_period: Chaque année en mars (vérifier l'édition en cours auprès des organisateurs)

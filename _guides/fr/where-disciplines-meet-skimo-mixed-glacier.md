@@ -5,7 +5,7 @@ content_id: guide-fr-where-disciplines-meet
 content_type: guide
 status: published
 date: '2026-04-07'
-last_modified_at: '2026-04-07'
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: learn
@@ -18,7 +18,7 @@ disciplines:
 - technical-ridge-climbing
 - alpine-rock-climbing
 translation_id: guide-where-disciplines-meet
-title: 'Là où les disciplines se rencontrent : ski-alpinisme, glacier et escalade mixte'
+title: 'À la croisée des disciplines : ski de randonnée, glacier, mixte'
 eyebrow: Le monde alpin élargi · Pratique interdisciplinaire
 lede: Comment les grandes courses hivernales et printanières enchaînent approche à ski, progression glaciaire encordée, escalade sur neige ou mixte et descente technique — sans jamais confondre les disciplines.
 summary: Guide par étapes des courses alpines combinant ski-alpinisme, progression glaciaire, escalade technique sur neige, escalade mixte et approches à ski.
@@ -31,6 +31,7 @@ references:
 - title: UIAA Mountaineering & Safety Commission Resources
   url: https://www.theuiaa.org/safety/
 hero_image_id: cosmiques-arete
+description: Là où ski de randonnée et ski-alpinisme rencontrent glacier et escalade mixte — limites d’interchangeabilité du matériel.
 ---
 
 ## Pourquoi distinguer les disciplines sur une course combinée

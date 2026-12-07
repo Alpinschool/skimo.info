@@ -4,12 +4,12 @@ lang: de
 content_type: guide
 status: published
 translation_id: guide-resort-uphill
-title: 'Pistentouren: Regeln, Sicherheit & sinnvolle Ausrüstung'
-description: 'Sicher auf Pistentour im Skigebiet: Die DAV-Pistentouren-Regeln, Lebensgefahr durch Pistenraupen-Seilwinden, Verhalten am Pistenrand und passende Ausrüstung.'
+title: 'Pistentouren für Skitouren-Einsteiger: Regeln & Ausrüstung'
+description: 'Pistentouren/Pistengehen als Einstieg ins Skitourengehen: Regeln, Fairness, Sicherheit und sinnvolle Skitouren-Ausrüstung.'
 summary: Sachlicher Leitfaden für Pistentouren in Deutschland, Österreich und der Schweiz — mit Fokus auf lokale Zugangsregeln, Sperrzeiten, Seilwindengefahr und kompakter Ausrüstung.
 direct_answer: Pistentouren sind nur dort zulässig, wo das jeweilige Skigebiet den Aufstieg erlaubt. Beachte die örtlichen Beschilderungen und die 10 DAV-Regeln für Skitouren auf Pisten, betritt niemals gesperrte Pisten während der Präparierung (Lebensgefahr durch Seilwinden), steige nur einzeln am Pistenrand auf und fahre ausschließlich über geöffnete Pisten ab.
 date: 2026-12-04
-last_modified_at: 2026-12-04
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: learn
@@ -17,27 +17,27 @@ order: 2
 level: Einsteiger
 safety_notice: true
 tags:
-  - pistentour
-  - pistentouren
-  - regeln
-  - anfaenger
+- pistentour
+- pistentouren
+- regeln
+- anfaenger
 related_ids:
-  - guide-de-skitouren-fuer-anfaenger
-  - guide-de-aufstiegstechnik-spitzkehren-wechsel
-  - guide-de-skitouren-ausruestung-checkliste
+- guide-de-skitouren-fuer-anfaenger
+- guide-de-aufstiegstechnik-spitzkehren-wechsel
+- guide-de-skitouren-ausruestung-checkliste
 disciplines:
-  - ski-touring
-  - ski-mountaineering
+- ski-touring
+- ski-mountaineering
 references:
-  - title: Deutscher Alpenverein (DAV) — 10 Regeln für Skitouren auf Pisten
-    url: https://www.alpenverein.de/
-    note: Anerkannter Verhaltenskodex für sichere Pistentouren im Alpenraum.
-  - title: 'Österreichischer Alpenverein (ÖAV) — Sicher am Berg: Pistentouren'
-    url: https://www.alpenverein.at/
-    note: Empfehlungen zu Rücksichtnahme, Sperrzeiten und Rechtslage in Österreich.
-  - title: Schweizer Alpen-Club (SAC) — Skitouren im Skigebiet
-    url: https://www.sac-cas.ch/
-    note: Hinweise zu markierten Aufstiegsspuren und Pistenpräparierung.
+- title: Deutscher Alpenverein (DAV) — 10 Regeln für Skitouren auf Pisten
+  url: https://www.alpenverein.de/
+  note: Anerkannter Verhaltenskodex für sichere Pistentouren im Alpenraum.
+- title: 'Österreichischer Alpenverein (ÖAV) — Sicher am Berg: Pistentouren'
+  url: https://www.alpenverein.at/
+  note: Empfehlungen zu Rücksichtnahme, Sperrzeiten und Rechtslage in Österreich.
+- title: Schweizer Alpen-Club (SAC) — Skitouren im Skigebiet
+  url: https://www.sac-cas.ch/
+  note: Hinweise zu markierten Aufstiegsspuren und Pistenpräparierung.
 ---
 
 ## Warum Pistentouren ein guter Einstieg (und gutes Training) sind

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-aladaglar-taurus
 title: Aladağlar (Taurus central)
 local_name: Aladağlar (Toros Dağları)
-description: 'Profil ski-alpinisme Aladağlar (Taurus, Turquie) : Kızılkaya 3 771 m, Demirkazık 3 756 m, Emler 3 723 m, vallées de Karayalak et Emli, neige de printemps.'
+description: 'Ski de randonnée & ski-alpinisme dans les Aladağlar (Taurus, Turquie) : Kızılkaya 3 771 m, Demirkazık 3 756 m et neige de printemps.'
 summary: Sommets calcaires acérés du Taurus central dépassant 3 750 m, offrant couloirs raides, plateaux karstiques et grandes courses printanières.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

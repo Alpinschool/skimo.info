@@ -6,10 +6,10 @@ status: published
 translation_id: dest-pamir-tajikistan
 title: Monts Pamir — Pamir oriental (Murghob) & Vallée du Vanj
 local_name: Помир / Мурғоб (Pamir / Murghob)
-description: 'Profil expédition ski-alpinisme Pamir (Tadjikistan) : Murghob (3 618 m) et vallée du Vanj, glaciers de 4 000–6 000 m, permis GBAO et autonomie totale.'
+description: 'Expédition de ski de randonnée au Pamir (Tadjikistan) : Murghob (3 618 m), vallée du Vanj, glaciers 4 000–6 000 m et permis GBAO.'
 summary: Vaste massif d'expédition de haute altitude au Haut-Badakhchan (GBAO), du plateau de Murghob (3 618 m) aux sommets glaciaires de 5 000 à 6 000 m.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

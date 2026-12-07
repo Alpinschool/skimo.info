@@ -6,10 +6,10 @@ status: published
 translation_id: dest-erciyes-anatolia
 title: Mont Erciyes (Anatolie centrale, Kayseri)
 local_name: Erciyes Dağı
-description: 'Profil ski-alpinisme mont Erciyes (Kayseri, Turquie) : stratovolcan de 3 917 m, site de compétitions TDF/ISMF, couloirs sommitaux et randonnée.'
+description: 'Ski de randonnée & ski-alpinisme — mont Erciyes (Kayseri, Turquie) : stratovolcan de 3 917 m, site de compétitions TDF/ISMF, couloirs sommitaux et randonnée.'
 summary: Plus haut volcan d'Anatolie centrale (3 917 m) — site accrédité ISMF des championnats turcs de ski-alpinisme, combinant couloirs raides et versants nord.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

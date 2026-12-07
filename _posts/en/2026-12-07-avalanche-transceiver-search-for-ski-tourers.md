@@ -4,11 +4,11 @@ lang: en
 content_type: article
 status: published
 translation_id: article-avalanche-transceiver-search
-title: Avalanche Transceiver Search for Ski Tourers
+title: Avalanche Transceiver Search for Ski Tourers (Skimo Safety)
 subtitle: Signal search, coarse search, fine search, and probing—the companion-rescue sequence every ski-touring party must rehearse.
-description: How ski tourers run an avalanche transceiver (beacon) search—signal, coarse, fine, and probing—plus interference rules, multiple burials, and practice habits.
+description: 'Avalanche transceiver (beacon) search for ski touring: signal, coarse, fine, probing, interference rules, multiple burials, practice habits.'
 date: 2026-12-07
-last_modified_at: 2026-12-07
+last_modified_at: '2026-12-07'
 author: skimo-editorial
 reviewer: safety-review-desk
 expert_review_status: pending_external_review

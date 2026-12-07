@@ -5,10 +5,10 @@ content_type: trip_report
 status: published
 translation_id: tripreport-standard
 title: Feldbericht-Standard — Verhältnisse datiert und ehrlich dokumentieren
-description: Redaktioneller Standard für geprüfte Touren- und Expeditionsberichte auf SKIMO.
+description: 'Skitouren-Tourenbericht: Redaktioneller Standard für geprüfte Touren- und Expeditionsberichte auf SKIMO.'
 summary: Wie SKIMO geprüfte Touren- und Expeditionsberichte strukturiert, damit datierte Schneebeobachtungen niemals mit dauerhaften Verhältnissen verwechselt werden.
 date: 2026-03-10
-last_modified_at: 2026-03-20
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 region: Internationaler Standard

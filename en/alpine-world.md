@@ -11,7 +11,7 @@ lede: >-
   travel, mixed and ice climbing, winter mountaineering, rope systems, and
   where disciplines meet on real high-mountain objectives.
 permalink: /en/alpine-world/
-description: "How ski mountaineering connects to alpinism, glacier travel, mixed and ice climbing, winter mountaineering, equipment boundaries, and shared safety."
+description: How ski mountaineering (skimo) connects to alpinism, glacier travel, mixed/ice climbing, winter mountaineering, and equipment boundaries.
 hero_image_id: cosmiques-arete
 ---
 

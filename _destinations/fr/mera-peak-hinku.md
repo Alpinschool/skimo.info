@@ -6,10 +6,10 @@ status: published
 translation_id: dest-mera-peak-hinku
 title: Mera Peak & Vallée de l'Hinku (Khumbu / Mahalangur Himalaya)
 local_name: मेरा पिक / हिङ्कु उपत्यका (Mera Peak / Hinku Valley)
-description: 'Profil ski-alpinisme Mera Peak & Hinku (Népal) : sommet glaciaire de 6 476 m, permis NMA, guides NNMGA/UIAGM et fenêtres pré-/post-mousson.'
+description: 'Ski de randonnée & ski-alpinisme — Mera Peak & Hinku (Népal) : sommet glaciaire de 6 476 m, permis NMA, guides NNMGA/UIAGM et fenêtres pré-/post-mousson.'
 summary: Sommet glaciaire de référence à 6 476 m dans la vallée de l'Hinku au Népal, offrant de longues pentes glaciaires skiables avec permis NMA et guides UIAGM népalais.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: central-south-asia

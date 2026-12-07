@@ -6,10 +6,10 @@ status: published
 translation_id: dest-aragats-armenia
 title: Mont Aragats (Hauts plateaux arméniens)
 local_name: Արագած (Aragats)
-description: 'Profil ski-alpinisme mont Aragats (Arménie) : volcan à quatre sommets de 4 090 m, accès Geghadzor et lac Kari, neige de printemps et vent.'
+description: 'Ski de randonnée & ski-alpinisme — mont Aragats (Arménie) : volcan à quatre sommets de 4 090 m, accès Geghadzor et lac Kari, neige de printemps et vent.'
 summary: Point culminant de l'Arménie — stratovolcan isolé à quatre sommets culminant à 4 090 m, offrant de longues courses de printemps près d'Erevan.
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia

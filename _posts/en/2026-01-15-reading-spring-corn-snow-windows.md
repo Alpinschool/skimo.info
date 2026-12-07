@@ -3,11 +3,11 @@ content_id: article-en-reading-spring-corn-snow-windows
 lang: en
 content_type: article
 status: published
-title: 'Reading Spring Corn Snow Windows: Freeze-Thaw Timing in Alpine Terrain'
+title: Reading Spring Corn Snow Windows for Ski Touring
 subtitle: How nocturnal radiative cooling, aspect progression, and turnaround times shape safe spring ski mountaineering.
-description: Independent English-only technical article explaining spring freeze-thaw cycles, corn snow formation, wet-snow avalanche timing, and early alpine starts.
+description: 'How ski tourers and ski mountaineers time spring corn (firn): freeze-thaw cycles, wet-snow avalanche windows, and early alpine starts.'
 date: 2026-01-15
-last_modified_at: 2026-02-28
+last_modified_at: '2026-12-07'
 author: science-desk
 reviewer: safety-review-desk
 category: training-science

@@ -6,10 +6,10 @@ status: published
 translation_id: dest-ararat-suphan-anatolia
 title: Mont Ararat & Volcans du lac de Van (Süphan – Artos)
 local_name: Ağrı Dağı & Süphan Dağı
-description: 'Profil ski-alpinisme Anatolie orientale (Turquie) : mont Ararat 5 137 m, Süphan 4 058 m et Artos 3 537 m — permis, acclimatation et ski de printemps.'
+description: 'Ski de randonnée & ski-alpinisme en Anatolie orientale : Ararat 5 137 m, Süphan 4 058 m, Artos 3 537 m — permis et fenêtre printanière.'
 summary: Grand corridor volcanique d'Anatolie orientale associant le mont Ararat glaciaire (5 137 m) aux volcans du lac de Van, Süphan (4 058 m) et Artos (3 537 m).
 date: '2026-12-04'
-last_modified_at: '2026-12-04'
+last_modified_at: '2026-12-07'
 author: alpine-geography-desk
 reviewer: safety-review-desk
 continent: caucasus-west-asia
