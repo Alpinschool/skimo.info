@@ -9,8 +9,19 @@ lede: Strukturierte Gebietsprofile für Skitouren und Skibergsteigen auf sechs K
 permalink: /de/destinations/
 is_collection_page: true
 show_safety_notice: true
-description: "Skitourengebiete weltweit für Skitouren und Skibergsteigen in Europa, Amerika, Asien, Kaukasus, Afrika und Ozeanien — von Alpenzentren bis zu fernen Gebirgen."
+description: "Geprüfte Skitourengebiete weltweit — von Alpenklassikern bis Kaukasus und West-, Zentral- und Südasien, ohne Live-Schneebedingungen."
 hero_image_id: tre-cime-winter
+last_modified_at: 2026-12-07
+
 ---
+
+<div class="callout callout--answer">
+  <p class="callout__title">Jenseits der bekannten Alpengipfel</p>
+  <p>Die Profile reichen über sechs Kontinente: vertraute Alpenräume neben Kaukasus sowie West-, Zentral- und Südasien. Überall gelten verifizierte Koordinaten und seriöse Quellen — aktuelle Schnee- oder Lawinenlagen veröffentlichen wir nicht.</p>
+</div>
+
+## Kann man im Iran Skitouren gehen?
+
+Ja. Im Elburs — etwa [Damavand]({{ '/de/destinations/damavand/' | relative_url }}) und [Alam-Kuh]({{ '/de/destinations/alam-kuh/' | relative_url }}) — und im Zagros gibt es etablierte Frühjahrskorridore. Zuerst den Überblick [Skibergsteigen im Iran]({{ '/de/blog/skibergsteigen-im-iran-geografie/' | relative_url }}), danach die Gebietsprofile unten.
 
 {% include views/destinations-directory.html %}

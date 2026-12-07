@@ -7,9 +7,9 @@ title: Skitouren-Ausrüstung & Materialkunde
 eyebrow: Bereich C · Systeme, Kompatibilität & Pflege
 lede: Objektive Fachreferenz für Tourenski, Pin-, Hybrid- und Rahmenbindungen, Tourenskischuhe, Steigfelle, LVS-Notfallset, Hochtouren-Hardware und Checklisten — ohne erfundene Preise oder Bewertungen.
 permalink: /de/equipment/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 is_collection_page: true
-description: "Skitouren-Ausrüstung & Materialkunde: Tourenski wählen, Bindungstypen, Tourenskischuhe, Steigfelle pflegen, LVS-Auswahl, Kompatibilität und Checkliste."
+description: "Tourenski, Bindungen, Schuhe, Felle und LVS für Skitouren und Skibergsteigen — Materialkunde ohne erfundene Preise oder Bewertungen."
 hero_image_id: pin-binding-closeup
 ---
 
@@ -78,6 +78,19 @@ hero_image_id: pin-binding-closeup
 - **Fortbewegung**: [Tourenski]({{ '/de/equipment/tourenski/' | relative_url }}), [Pin-, Hybrid- und Rahmenbindungen]({{ '/de/equipment/pin-bindungen/' | relative_url }}), [Tourenskischuhe]({{ '/de/equipment/tourenskischuhe/' | relative_url }}) sowie [Steigfelle, Harscheisen &amp; Stöcke]({{ '/de/equipment/steigfelle-harscheisen-stoecke/' | relative_url }}).
 - **Lawinen-Notfallausrüstung (Pflicht im freien Gelände)**: [3-Antennen-LVS (457 kHz), Metallschaufel &amp; Sonde]({{ '/de/equipment/lvs-schaufel-sonde/' | relative_url }}) sowie sachliche Einordnung von Lawinenairbags.
 - **Hochtouren-Hardware &amp; Bekleidung**: [Helm, Pickel, Steigeisen, Rucksack &amp; Zwiebelprinzip]({{ '/de/equipment/pickel-steigeisen-helm-bekleidung/' | relative_url }}) sowie [Grenzen der Austauschbarkeit zwischen SkiMo und Alpinismus]({{ '/de/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
+
+
+## Welche Tourenski-Breite passt zu mir?
+
+Für die meisten Allround-Touren liegen etwa 85–98&nbsp;mm Mittelbreite im guten Kompromiss; schmaler (78–88&nbsp;mm) für lange Hochtouren, breiter (100&nbsp;mm+) wenn die Abfahrt im Tiefschnee zählt. Mehr dazu unter [Tourenski wählen]({{ '/de/equipment/tourenski/' | relative_url }}).
+
+## Welche Tourenbindungen gibt es?
+
+Pin-, Hybrid- und Rahmenbindungen unterscheiden sich in Gewicht, Auslösung und Schuhkompatibilität. Überblick: [Tourenbindungen]({{ '/de/equipment/pin-bindungen/' | relative_url }}) und [Tourenskischuhe]({{ '/de/equipment/tourenskischuhe/' | relative_url }}).
+
+## Was gehört in den Rucksack zur Skitour?
+
+Ski, Bindung, Schuhe und Felle; LVS, Schaufel und Sonde; Bekleidung; Navigation; etwas Reparaturmaterial — siehe die [Ausrüstungs-Checkliste]({{ '/de/guides/skitouren-ausruestung-checkliste/' | relative_url }}).
 
 ## Ausrüstungsprofile durchsuchen
 

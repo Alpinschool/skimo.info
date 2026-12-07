@@ -7,7 +7,7 @@ title: Discover Ski Touring & Ski Mountaineering
 eyebrow: Section A · Foundations, Terminology & Entry Pathways
 lede: What ski touring, backcountry skiing, and ski mountaineering (skimo) are, how they differ from freeride and Nordic skiing, and how to begin responsibly.
 permalink: /en/discover/
-last_modified_at: 2026-12-06
+last_modified_at: 2026-12-07
 description: "Discover ski touring, backcountry skiing, and ski mountaineering (skimo): definitions, comparisons, beginner pathways, alpine history, and mountain ethics."
 hero_image_id: kackar-winter
 ---
@@ -19,7 +19,7 @@ hero_image_id: kackar-winter
 
 ## Start Here: Beginner Pathway
 
-New to skinning uphill and skiing unpatrolled winter terrain? Follow a structured progression before stepping onto steep or glaciated peaks:
+New to skinning uphill and skiing unpatrolled winter terrain? Begin with solid piste control in variable snow, then follow a structured progression before steep or glaciated peaks. Skill baselines and course advice live in the [Learning Center]({{ '/en/learn/' | relative_url }}):
 
 <div class="grid grid--3">
   <article class="card">

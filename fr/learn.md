@@ -7,9 +7,9 @@ title: Centre de formation ski de randonnée & ski-alpinisme
 eyebrow: Section B · Technique, Débuter & Progression
 lede: "Guides pédagogiques structurés pour apprendre le ski de randonnée et progresser vers le ski-alpinisme : débuter, ski sur piste balisée, conversions, transitions et stages."
 permalink: /fr/learn/
-last_modified_at: 2026-12-04
+last_modified_at: 2026-12-07
 show_safety_notice: true
-description: "Centre de formation ski de randonnée et ski-alpinisme : guides débutants, rando sur piste balisée, montée, conversions, transitions et choix de stages."
+description: "Guides pour apprendre le ski de randonnée : débuter, s’entraîner sur piste balisée, technique de montée et choix d’un stage."
 hero_image_id: snowbird-glacier-skinning
 ---
 
@@ -51,6 +51,15 @@ hero_image_id: snowbird-glacier-skinning
 
 - **Premiers pas &amp; formation :** [Débuter le ski de randonnée]({{ '/fr/guides/debuter-le-ski-de-randonnee/' | relative_url }}) · [Se former au ski de randonnée]({{ '/fr/guides/se-former-au-ski-de-randonnee/' | relative_url }}) · [Ski de rando sur piste balisée]({{ '/fr/guides/ski-de-rando-sur-piste/' | relative_url }})
 - **Guides matériel :** [Liste complète de matériel]({{ '/fr/guides/liste-materiel-ski-de-randonnee/' | relative_url }}) · [Composer son équipement &amp; compatibilité]({{ '/fr/guides/composer-equipement-ski-de-randonnee/' | relative_url }}) · [Louer, acheter ou occasion ?]({{ '/fr/guides/louer-ou-acheter-materiel-ski-de-randonnee/' | relative_url }})
+
+
+## Quel niveau de ski faut-il pour débuter&nbsp;?
+
+En pratique, une aisance sur pistes bleues et rouges faciles, en neige variable, suffit pour démarrer — pas un niveau freeride de compétition. Ensuite&nbsp;: le guide [Débuter]({{ '/fr/guides/debuter-le-ski-de-randonnee/' | relative_url }}) et [comment se former]({{ '/fr/guides/se-former-au-ski-de-randonnee/' | relative_url }}).
+
+## Peut-on s'entraîner sur les pistes&nbsp;?
+
+Oui, sur des [itinéraires balisés en station]({{ '/fr/guides/ski-de-rando-sur-piste/' | relative_url }}), pour répéter peaux, conversions et transitions — en respectant le règlement. Cela n'enseigne pas le risque avalanche hors-piste.
 
 ## Guides pédagogiques
 

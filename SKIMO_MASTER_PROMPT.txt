@@ -1281,6 +1281,9 @@ Status Vocabulary:
            to /en/blog/what-is-ski-mountaineering/ and
            /en/glossary/ski-mountaineering/ (owner-approved 2026-12-06).
            2026-12-07 full keyword map + on-page rewrite extended primary-term
+           Long-tail/question FAQ expansion (67 keywords/lang) applied on
+           cluster hubs the same day; owner eloquence rule applied before
+           merge—long-tails only where they fit naturally; map-only otherwise.
            coverage to DE/FR destination, route, and equipment title/description
            surfaces (Skitouren / ski de randonnée leads; Skibergsteigen /
            ski-alpinisme retained as secondary or as primary on competition,
@@ -1622,7 +1625,9 @@ Status Vocabulary:
             randonnée primary metadata with secondary Skibergsteigen /
             ski-alpinisme discipline mentions — verified across hubs and
             extended 2026-12-07 to destination/route/equipment collections via
-            the trilingual keyword map / on-page rewrite), untruncated <=160-char
+            the trilingual keyword map / on-page rewrite, then expanded with
+            long-tail/question FAQ H2s on cluster pillars and fluency-edited
+            under the owner eloquence rule before merge), untruncated <=160-char
             meta descriptions across pages (including glossary definitions),
             truthful <lastmod> on sitemap.xml (computed per child sitemap max
             date) and all 6 segmented sitemaps (global type: pages

@@ -8,10 +8,13 @@ eyebrow: Section L · EN · DE · FR Terminology
 lede: Independently maintained technical definitions of core ski mountaineering (skimo), snow science, avalanche, and alpine hardware terms across English, German, and French.
 permalink: /en/glossary/
 is_collection_page: true
-last_modified_at: 2026-12-06
-description: "Trilingual ski mountaineering (skimo) glossary: snow science, avalanche safety, uphill technique, and touring hardware in English, German, and French."
+last_modified_at: 2026-12-07
+description: "Trilingual glossary of ski mountaineering and ski touring terms—snow science, avalanche safety, uphill technique, and gear—in English, German, and French."
 ---
 
-<p>Start with the discipline head term <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a> (ski mountaineering), or the longer primer <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">What Is Ski Mountaineering?</a></p>
+<div class="callout callout--answer">
+  <p class="callout__title">What is a kick turn?</p>
+  <p>A kick turn changes uphill direction by swinging one ski at a time—useful on steep skin tracks. See <a href="{{ '/en/glossary/kick-turn/' | relative_url }}">kick turn</a> and the <a href="{{ '/en/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}">uphill technique guide</a>. Avalanche terms such as wind slab have their own entries below. Start with the head term <a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a>, or the primer <a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">What Is Ski Mountaineering?</a></p>
+</div>
 
 {% include views/glossary-directory.html %}

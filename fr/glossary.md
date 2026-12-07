@@ -9,6 +9,15 @@ lede: Définitions techniques maintenues de façon indépendante pour les termes
 permalink: /fr/glossary/
 is_collection_page: true
 description: "Glossaire trilingue du ski de randonnée et du ski-alpinisme (français, anglais, allemand) : nivologie, avalanches, conversions, techniques et matériel."
+last_modified_at: 2026-12-07
+
 ---
+
+<div class="callout callout--answer">
+  <p class="callout__title">Comment faire une conversion&nbsp;?</p>
+  <p>La conversion change de direction en montée en pivotant un ski après l'autre — utile en pente raide. Voir <a href="{{ '/fr/glossary/conversion/' | relative_url }}">conversion</a> et le guide de <a href="{{ '/fr/guides/technique-montee-conversions-transitions/' | relative_url }}">technique de montée</a>. Plaque à vent et autres termes ont leurs entrées ci-dessous.</p>
+</div>
+
+
 
 {% include views/glossary-directory.html %}
