@@ -1322,12 +1322,14 @@ Status Vocabulary:
            _includes/author-card.html, _includes/reading-time.html,
            _includes/table-of-contents.html, _includes/related-content.html,
            _includes/pagination.html, _includes/atom-feed.xml
-   Notes:  Contains 10 EN posts, 10 DE posts, 9 FR posts, plus category, tag,
+   Notes:  Contains 11 EN posts, 11 DE posts, 10 FR posts, plus category, tag,
            author, archive, page/2 pagination, and Atom feeds. Full editorial
            metadata (content_id, status, reviewer, alpine_activities) validated
            with 0 errors; broken blog hero_image_id references repaired and
-           verified in _site/. Includes the 2026-12-07 trilingual avalanche
-           transceiver-search article (EN/DE/FR) with shared translation_id.
+           verified in _site/. Includes the 2026-12-08 trilingual how-to-read-
+           an-avalanche-bulletin article (EN/DE/FR) with shared translation_id,
+           following the 2026-12-07 transceiver-search and 2026-12-06 EAWS
+           avalanche-problems deep dives.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
@@ -1459,14 +1461,15 @@ Status Vocabulary:
             glossary terms per language and is now also rendered in
             `_layouts/article.html` (header badge + sidebar note) for safety
             articles that set the flag—including the 2026-12-06 trilingual
-            EAWS avalanche-problems deep dive and the 2026-12-07 trilingual
-            avalanche transceiver-search (LVS/DVA) companion-rescue article.
-            Safety guides and articles without a verified credentialed human
-            reviewer still require this explicit flag. Needs deeper coverage of
-            companion-rescue shoveling/patient care, decision frameworks
-            (Reduktionsmethode, Stop or Go, 3×3), weather, navigation,
-            emergency planning, ice/mixed hazards, rope systems, and cold
-            exposure/hypothermia.
+            EAWS avalanche-problems deep dive, the 2026-12-07 trilingual
+            avalanche transceiver-search (LVS/DVA) companion-rescue article,
+            and the 2026-12-08 trilingual how-to-read-an-avalanche-bulletin
+            (Lawinenlagebericht / BERA) article. Safety guides and articles
+            without a verified credentialed human reviewer still require this
+            explicit flag. Needs deeper coverage of companion-rescue
+            shoveling/patient care, decision frameworks (Reduktionsmethode,
+            Stop or Go, 3×3), weather, navigation, emergency planning,
+            ice/mixed hazards, rope systems, and cold exposure/hypothermia.
 
 14. Training & Performance
     Status: Partially implemented
@@ -1544,7 +1547,7 @@ Status Vocabulary:
             destinations × 3 langs and 7 routes × 3 langs retain heroes; the
             newly added 24 destinations × 3 and 6 routes × 3 use clean
             topo-card fallback pending geographically accurate open-license
-            or owner-supplied photography). Full hero coverage remains for 29
+            or owner-supplied photography). Full hero coverage remains for 32
             blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
             trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
             beginner/equipment-cluster guides received verified heroes; 3
