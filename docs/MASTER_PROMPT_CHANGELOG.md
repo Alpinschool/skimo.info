@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-08 — Avalanche bulletin reading article (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 5 Independent Language Blogs; Subsystem 13 Mountain Safety; Subsystem 19 Media counts)
+- **Summary:** Published a trilingual in-depth article on how to read an avalanche bulletin for ski tourers (`Skitouren` / `ski de randonnée` primary terms)—EAWS danger levels, problems, aspect/elevation rose, trend, likelihood/size, trip-planning role (never go/no-go alone), regional hosts (SLF, Lawinenwarndienste, BERA, Avalanche Canada, avalanche.org), and bulletin limits—with `callout--answer` via `direct_answer`, cited official sources, `expert_review_status: pending_external_review`, and reused verified open-license hero `snow-pit-profile` (CC BY-SA 3.0). Blog post counts updated to 11 EN / 11 DE / 10 FR; blog hero-coverage count updated 29 → 32.
+- **Reason for change:** Peak-season safety-cluster publishing cadence (next unpublished P0 roadmap topic after the transceiver-search article).
+- **Related implementation paths / commits:** `_posts/en/2026-12-08-how-to-read-an-avalanche-bulletin.md`, `_posts/de/2026-12-08-lawinenlagebericht-richtig-lesen.md`, `_posts/fr/2026-12-08-comment-lire-le-bera.md`
+
 ## 2026-12-07 — Long-tail / question keyword expansion on cluster hubs
 
 - **Change type:** Implementation status update
