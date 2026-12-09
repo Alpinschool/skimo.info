@@ -27,6 +27,8 @@ direct_answer: Die LVS-Suche auf Skitouren folgt vier Phasen—Signalsuche bis z
 related_ids:
 - article-de-grundlagen-der-lawinenkunde
 - article-de-eaws-lawinenprobleme
+- article-de-kameradenrettung-lawine
+- article-de-lawinenlagebericht-lesen
 - equipment-de-lvs-schaufel-sonde
 - guide-de-skitourenkurs-und-lawinenkurs-waehlen
 - glossary-de-lvs-geraet
@@ -114,7 +116,7 @@ Nach dem markierten Minimum folgt das **Pinpointing** in enger Spirale bzw. rech
 3. Bei Treffer die **Sonde stecken lassen** als Schaufelleitlinie.
 4. Ohne Treffer sieht die SLF-Lehre u. a. vor, etwa **1 m oberhalb** des Minimums zu sondieren, bergwärts zu schaufeln und die Feinsuche im Loch zu wiederholen—danach erneut spiralig sondieren.
 
-Beim Schaufeln: von unterhalb der Sondenspitze arbeiten, Schnee eher paddeln als heben, wenn mehrere Retter da sind, und Schauflerinnen und Schaufler rotieren. Die Versorgung (Atemwege, Atmung, Unterkühlungsschutz) beginnt, sobald Kopf und Brust frei sind. Diese Schritte gehören zur breiteren [Kameradenrettung]({{ '/de/glossary/kameradenrettung/' | relative_url }}) und brauchen eigene Übungseinheiten.
+Beim Schaufeln: von unterhalb der Sondenspitze arbeiten, Schnee eher paddeln als heben, wenn mehrere Retter da sind, und Schauflerinnen und Schaufler rotieren. Die Versorgung (Atemwege, Atmung, Unterkühlungsschutz) beginnt, sobald Kopf und Brust frei sind. Die volle [Kameradenrettung nach einer Lawinenverschüttung]({{ '/de/blog/kameradenrettung-nach-lawinenverschuettung/' | relative_url }})—V-förmiges Ausschaufeln, Atemwege und Alarmierung—braucht eigene Übungseinheiten jenseits der reinen LVS-Suche.
 
 ## Mehrfachverschüttung und Mikrosuchstreifen
 

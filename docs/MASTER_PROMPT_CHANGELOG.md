@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-09 — Avalanche companion-rescue article (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 5 Independent Language Blogs; Subsystem 13 Mountain Safety; Subsystem 19 Media counts)
+- **Summary:** Published a trilingual in-depth article on avalanche companion rescue for ski tourers (`Skitouren` / `ski de randonnée` primary terms)—first minutes and burial-survival window (cited SLF/Procter/Brugger), scene safety, transceiver search link-through, probing, V-shaped snow conveyor, airway care, help call, and practice—with `callout--answer` via `direct_answer`, cited reputable sources, `expert_review_status: pending_external_review`, and reused verified open-license hero `avalanche-probe-training` (USMC public domain). Blog post counts updated to 12 EN / 12 DE / 11 FR; blog hero-coverage count updated 32 → 35; FR `blog/page/3` added; series backlinks from EAWS/transceiver/bulletin articles, safety hubs, and companion-rescue glossary entries.
+- **Reason for change:** Peak-season safety-cluster publishing cadence (next unpublished P0 roadmap topic after the bulletin-reading article).
+- **Related implementation paths / commits:** `_posts/en/2026-12-09-avalanche-companion-rescue-for-ski-tourers.md`, `_posts/de/2026-12-09-kameradenrettung-nach-lawinenverschuettung.md`, `_posts/fr/2026-12-09-secours-entre-pratiquants-apres-ensevelissement.md`, `fr/blog/page/3/index.md`
+
 ## 2026-12-08 — Avalanche bulletin reading article (EN/DE/FR)
 
 - **Change type:** Implementation status update

@@ -27,6 +27,7 @@ direct_answer: Savoir comment lire le BERA (bulletin d'avalanche) consiste à pa
 related_ids:
 - article-fr-problemes-avalancheux-eaws
 - article-fr-recherche-dva-ski-de-randonnee
+- article-fr-secours-entre-pratiquants-avalanche
 - article-fr-bases-de-la-securite-avalanche
 - glossary-fr-bulletin-avalanche-bera
 - glossary-fr-niveau-de-risque-avalanche
@@ -149,6 +150,6 @@ Quand le bulletin, le ciel et la neige divergent, retenez la combinaison la plus
 - Laisser la rose d'exposition/altitude écarter des pentes avant de discuter des lignes désirées.
 - Intégrer le bulletin à la préparation, puis décider avec météo, groupe et observations—jamais sur la seule prévision.
 - Consulter uniquement les hôtes officiels (Météo-France BERA, SLF, Lawinenwarndienste, Avalanche Canada, centres avalanche.org) pour les cotations du jour.
-- Continuer à s'entraîner au secours entre pratiquants, et lire cet article comme contexte éducatif en attente de relecture externe.
+- Continuer à s'entraîner au [secours entre pratiquants après ensevelissement]({{ '/fr/blog/secours-entre-pratiquants-apres-ensevelissement/' | relative_url }}), et lire cet article comme contexte éducatif en attente de relecture externe.
 
 Quand les partenaires de ski de randonnée peuvent expliquer en une minute claire les problèmes et la rose du jour avant de quitter le parking, le bulletin a fait son travail—et le vrai travail d'un déplacement prudent peut commencer.

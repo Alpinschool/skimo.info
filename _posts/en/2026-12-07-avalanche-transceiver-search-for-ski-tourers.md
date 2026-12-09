@@ -27,6 +27,8 @@ direct_answer: An avalanche transceiver (beacon) search for ski tourers follows 
 related_ids:
 - article-en-introduction-to-avalanche-safety
 - article-en-eaws-avalanche-problems
+- article-en-avalanche-companion-rescue
+- article-en-avalanche-bulletin-reading
 - equipment-en-avalanche-rescue-trio
 - guide-en-choosing-ski-touring-avalanche-courses
 - glossary-en-avalanche-transceiver
@@ -114,7 +116,7 @@ Transceiver search ends at the marked minimum. **Pinpointing** uses a probe in a
 3. On a hit, **leave the probe in place** as a digging guide.
 4. If you cannot get a hit, SLF guidance includes inserting a probe about **1 m uphill** of the minimum and digging while repeating fine search as the hole deepens—then resume spiral probing.
 
-Digging follows: work from downhill of the probe tip, paddle snow away in segments rather than lifting full shovelfuls when several rescuers are present, and rotate shovelers. Patient care (airway, breathing, hypothermia protection) begins as soon as the head and chest are free. Those steps belong to the broader [companion rescue]({{ '/en/glossary/companion-rescue/' | relative_url }}) sequence and deserve their own dedicated practice sessions.
+Digging follows: work from downhill of the probe tip, paddle snow away in segments rather than lifting full shovelfuls when several rescuers are present, and rotate shovelers. Patient care (airway, breathing, hypothermia protection) begins as soon as the head and chest are free. The full [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) sequence—V-shaped excavation, airway care, and the help call—deserves its own dedicated practice sessions beyond transceiver search alone.
 
 ## Multiple Burials and Micro-Search Strips
 

@@ -27,6 +27,7 @@ direct_answer: Wer den Lawinenlagebericht richtig lesen will, arbeitet die EAWS-
 related_ids:
 - article-de-eaws-lawinenprobleme
 - article-de-lvs-suche-skitouren
+- article-de-kameradenrettung-lawine
 - article-de-grundlagen-der-lawinenkunde
 - glossary-de-lawinenlagebericht
 - glossary-de-lawinenwarnstufe
@@ -149,6 +150,6 @@ Widersprechen sich Bericht, Himmel und Schnee, gilt die konservativere Kombinati
 - Die Expositions-/Höhenrose Hänge aussortieren lassen, bevor Wunschlinien diskutiert werden.
 - Den Bericht in die Planung einspeisen, dann mit Wetter, Gruppe und Beobachtung entscheiden—nie aus dem Forecast allein.
 - Live-Stufen nur auf offiziellen Hosts lesen (SLF, regionale Lawinenwarndienste, Météo-France BERA, Avalanche Canada, avalanche.org-Center).
-- Kameradenrettung weiter üben und diesen Artikel als Bildungstext mit ausstehender Fachprüfung lesen.
+- [Kameradenrettung nach einer Lawinenverschüttung]({{ '/de/blog/kameradenrettung-nach-lawinenverschuettung/' | relative_url }}) weiter üben und diesen Artikel als Bildungstext mit ausstehender Fachprüfung lesen.
 
 Wenn Skitourenpartnerinnen und -partner die Probleme und die Rose des Tages in einer klaren Minute erklären können, bevor sie den Parkplatz verlassen, hat der Lagebericht seine Arbeit getan—und die eigentliche, konservative Reise kann beginnen.

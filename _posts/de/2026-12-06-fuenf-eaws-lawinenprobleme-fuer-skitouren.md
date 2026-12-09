@@ -176,7 +176,7 @@ Checkliste vor der Skitour:
 1. Gefahrenstufe notieren und jedes genannte Problem in Alltagssprache aufschreiben.
 2. Pro Problem kritische Expositionen, Höhen und erwartete Lawinengröße markieren.
 3. Eine Tour wählen, deren Neigungen und Ausläufe auch dann noch passen, wenn das hartnäckigste Problem (oft Altschnee oder Gleitschnee) zutrifft.
-4. Geübte [Kameradenrettung]({{ '/de/glossary/kameradenrettung/' | relative_url }}) und das Trio LVS–Schaufel–Sonde unabhängig vom Tagesproblem mitführen.
+4. Geübte [Kameradenrettung nach einer Lawinenverschüttung]({{ '/de/blog/kameradenrettung-nach-lawinenverschuettung/' | relative_url }}) und das Trio LVS–Schaufel–Sonde unabhängig vom Tagesproblem mitführen.
 5. An jeder großen Geländeentscheidung neu prüfen: Haben Wärme, Wind oder Neuschnee das aktive Problem seit dem Start verändert?
 
 ## Ausbildung bleibt wichtiger als Lesen allein

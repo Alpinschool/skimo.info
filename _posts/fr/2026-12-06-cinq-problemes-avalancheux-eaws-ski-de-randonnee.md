@@ -176,7 +176,7 @@ Liste de contrôle avant une sortie de ski de randonnée :
 1. Noter le niveau de risque, puis reformuler chaque problème en langage simple.
 2. Pour chaque problème, marquer orientations, altitudes critiques et taille d'avalanche attendue.
 3. Choisir un itinéraire dont les pentes et zones d'arrêt restent acceptables si le problème le plus tenace (souvent couches persistantes ou neige de glissement) est exact.
-4. Emporter des compétences de [secours entre pratiquants]({{ '/fr/glossary/secours-entre-pratiquants/' | relative_url }}) entraînées et le triptyque DVA–pelle–sonde, quel que soit le problème du jour.
+4. Emporter des compétences de [secours entre pratiquants après ensevelissement]({{ '/fr/blog/secours-entre-pratiquants-apres-ensevelissement/' | relative_url }}) entraînées et le triptyque DVA–pelle–sonde, quel que soit le problème du jour.
 5. Réévaluer à chaque choix de terrain majeur : chaleur, vent ou neige nouvelle ont-ils modifié le problème actif depuis le départ ?
 
 ## La formation reste supérieure à la seule lecture

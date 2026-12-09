@@ -27,6 +27,7 @@ direct_answer: Learning how to read an avalanche bulletin means working top-down
 related_ids:
 - article-en-eaws-avalanche-problems
 - article-en-avalanche-transceiver-search
+- article-en-avalanche-companion-rescue
 - article-en-introduction-to-avalanche-safety
 - glossary-en-avalanche-bulletin
 - glossary-en-avalanche-danger-level
@@ -149,6 +150,6 @@ When the bulletin, the sky, and the snow disagree, believe the more conservative
 - Use the aspect/elevation rose to veto slopes before you debate desire lines.
 - Feed the bulletin into planning, then decide with weather, group, and field observations—never from the forecast alone.
 - Open only official hosts (SLF, regional Lawinenwarndienste, Météo-France BERA, Avalanche Canada, avalanche.org centers) for live ratings.
-- Keep practicing companion rescue, and treat this article as educational context pending external specialist review.
+- Keep practicing [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}), and treat this article as educational context pending external specialist review.
 
 When ski-touring partners can explain the day’s problems and rose in one clear minute before they leave the car, the bulletin has done its job—and the real work of conservative travel can begin.

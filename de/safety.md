@@ -62,7 +62,7 @@ Die fünf typischen Situationen — Neuschnee, Triebschnee, Altschnee, Nassschne
 
 ## Wie läuft die LVS-Suche ab?
 
-Kameradenrettung folgt Signal-, Grob- und Feinsuche, dann Sondieren und strategisches Ausschaufeln. Übt unter Zeitdruck; siehe [LVS-Suche bei Skitouren]({{ '/de/blog/lvs-suche-bei-skitouren/' | relative_url }}) und [Grobsuche &amp; Feinsuche]({{ '/de/glossary/grobsuche-feinsuche/' | relative_url }}).
+Kameradenrettung folgt Signal-, Grob- und Feinsuche, dann Sondieren, strategisches Ausschaufeln und Freimachen der Atemwege. Übt unter Zeitdruck; siehe [Kameradenrettung nach einer Lawinenverschüttung]({{ '/de/blog/kameradenrettung-nach-lawinenverschuettung/' | relative_url }}), die [LVS-Suche bei Skitouren]({{ '/de/blog/lvs-suche-bei-skitouren/' | relative_url }}) und [Grobsuche &amp; Feinsuche]({{ '/de/glossary/grobsuche-feinsuche/' | relative_url }}).
 
 ## Ist allein unterwegs riskanter?
 
