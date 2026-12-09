@@ -33,6 +33,8 @@ related_terms:
 - avalanche-shovel
 related_ids:
 - equipment-en-avalanche-rescue-trio
+- article-en-avalanche-companion-rescue
+- article-en-avalanche-transceiver-search
 - article-en-introduction-to-avalanche-safety
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF
@@ -51,4 +53,4 @@ hero_image_id: avalanche-rescue-training
 
 Standard companion rescue follows a disciplined sequence: assess secondary avalanche danger, assign roles (alerting mountain rescue while others search), switch transceivers to search mode, execute signal, coarse, and fine search, pinpoint with the probe, excavate strategically to clear the airway first, and provide basic life support and hypothermia protection.
 
-Reading about the workflow is never sufficient on its own; hands-on courses and seasonal partner drills are essential to perform reliably under acute stress.
+Reading about the workflow is never sufficient on its own; hands-on courses and seasonal partner drills are essential to perform reliably under acute stress. For the full educational sequence—first minutes, V-shaped excavation, airway care, and practice—see [avalanche companion rescue for ski tourers]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).

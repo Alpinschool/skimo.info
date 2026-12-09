@@ -32,6 +32,8 @@ related_terms:
 - lawinenschaufel
 related_ids:
 - equipment-de-lvs-schaufel-sonde
+- article-de-kameradenrettung-lawine
+- article-de-lvs-suche-skitouren
 - article-de-grundlagen-der-lawinenkunde
 references:
 - title: WSL-Institut für Schnee- und Lawinenforschung SLF
@@ -50,4 +52,4 @@ hero_image_id: avalanche-rescue-training
 
 Der strukturierte Ablauf umfasst: Überblick verschaffen und Nachlawinengefahr prüfen, Notruf absetzen (bei mehreren Rettern parallel), LVS-Geräte auf Suchen umschalten, Signal-, Grob- und Feinsuche durchführen, punktgenau sondieren, im Schaufel-Förderband ausgraben (Atemwege zuerst freilegen) und Erste Hilfe sowie Wärmeerhalt leisten.
 
-Theoretisches Wissen ersetzt keine Übung – regelmäßige Praxiskurse und Partnerübungen zu Saisonbeginn sind unverzichtbar.
+Theoretisches Wissen ersetzt keine Übung – regelmäßige Praxiskurse und Partnerübungen zu Saisonbeginn sind unverzichtbar. Die ausführliche Bildungssequenz—erste Minuten, V-förmiges Ausschaufeln, Atemwege und Übung—steht unter [Kameradenrettung nach einer Lawinenverschüttung]({{ '/de/blog/kameradenrettung-nach-lawinenverschuettung/' | relative_url }}).

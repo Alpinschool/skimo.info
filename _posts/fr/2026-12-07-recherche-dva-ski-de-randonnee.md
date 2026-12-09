@@ -27,6 +27,8 @@ direct_answer: La recherche DVA en ski de randonnée suit quatre phases—recher
 related_ids:
 - article-fr-bases-de-la-securite-avalanche
 - article-fr-problemes-avalancheux-eaws
+- article-fr-secours-entre-pratiquants-avalanche
+- article-fr-comment-lire-bera
 - equipment-fr-dva-pelle-sonde
 - guide-fr-se-former-au-ski-de-randonnee
 - glossary-fr-dva
@@ -114,7 +116,7 @@ La recherche DVA se termine au minimum marqué. Le **pinpointing** utilise une s
 3. En cas de contact, **laisser la sonde en place** comme guide de pelletage.
 4. Sans contact, l'enseignement SLF prévoit notamment d'enfoncer une sonde environ **1 m en amont** du minimum, de creuser en répétant la recherche fine dans le trou, puis de reprendre la spirale.
 
-Pour pelleter : travailler depuis l'aval de la pointe de sonde, plutôt « pagayer » la neige que la soulever quand plusieurs sauveteurs sont présents, et faire tourner les pelleteurs. Les soins (voies aériennes, respiration, protection contre l'hypothermie) commencent dès que la tête et le thorax sont libres. Ces gestes appartiennent à la séquence plus large du [secours entre pratiquants]({{ '/fr/glossary/secours-entre-pratiquants/' | relative_url }}) et méritent des séances dédiées.
+Pour pelleter : travailler depuis l'aval de la pointe de sonde, plutôt « pagayer » la neige que la soulever quand plusieurs sauveteurs sont présents, et faire tourner les pelleteurs. Les soins (voies aériennes, respiration, protection contre l'hypothermie) commencent dès que la tête et le thorax sont libres. La séquence complète du [secours entre pratiquants après ensevelissement]({{ '/fr/blog/secours-entre-pratiquants-apres-ensevelissement/' | relative_url }})—pelletage en V, voies aériennes et alerte—mérite des séances dédiées au-delà de la seule recherche DVA.
 
 ## Ensevelissements multiples et micro-bandes
 

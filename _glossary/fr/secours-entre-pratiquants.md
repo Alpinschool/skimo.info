@@ -35,6 +35,8 @@ related_terms:
 - pelle-a-neige
 related_ids:
 - equipment-fr-dva-pelle-sonde
+- article-fr-secours-entre-pratiquants-avalanche
+- article-fr-recherche-dva-ski-de-randonnee
 - article-fr-bases-de-la-securite-avalanche
 references:
 - title: Institut WSL pour l'étude de la neige et des avalanches SLF
@@ -53,4 +55,4 @@ hero_image_id: avalanche-rescue-training
 
 La conduite à tenir suit un ordre rigoureux : sécuriser la zone face à une sur-avalanche, répartir les rôles et alerter les secours organisés, passer les DVA en réception, enchaîner recherche primaire, approchée et fine, sonder, pelleter méthodiquement en dégageant les voies aériennes en priorité, puis protéger la victime du froid.
 
-Ces gestes ne s'improvisent pas : des formations pratiques encadrées et des exercices répétés chaque hiver sont indispensables.
+Ces gestes ne s'improvisent pas : des formations pratiques encadrées et des exercices répétés chaque hiver sont indispensables. Pour la séquence éducative complète—premières minutes, pelletage en V, voies aériennes et entraînement—voir [secours entre pratiquants après ensevelissement]({{ '/fr/blog/secours-entre-pratiquants-apres-ensevelissement/' | relative_url }}).

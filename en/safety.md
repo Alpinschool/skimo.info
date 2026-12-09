@@ -44,7 +44,7 @@ The five standardized problems—new snow, wind slab, persistent weak layers, we
 
 ## How does a transceiver search work?
 
-Companion rescue follows signal → coarse → fine → probing, then strategic shoveling. Practice with your partners under time pressure; see the [transceiver search article]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) and [coarse &amp; fine search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}). Online steps never replace a certified course.
+Companion rescue follows signal → coarse → fine → probing, then strategic shoveling and airway care. Practice with your partners under time pressure; see the [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) article, the [transceiver search]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) deep dive, and [coarse &amp; fine search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}). Online steps never replace a certified course.
 
 ## Is touring alone more dangerous?
 

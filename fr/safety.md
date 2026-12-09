@@ -62,7 +62,7 @@ Neige fraîche, neige ventée (plaque à vent), couches fragiles persistantes, n
 
 ## Comment se déroule une recherche DVA&nbsp;?
 
-Le secours entre pratiquants enchaîne signal, recherche grossière, recherche fine, puis sondage et pelletage stratégique. Entraînez-vous chronométrés&nbsp;; voir la [recherche DVA]({{ '/fr/blog/recherche-dva-ski-de-randonnee/' | relative_url }}) et [recherche grossière &amp; fine]({{ '/fr/glossary/recherche-grossiere-fine/' | relative_url }}).
+Le secours entre pratiquants enchaîne signal, recherche grossière, recherche fine, puis sondage, pelletage stratégique et libération des voies aériennes. Entraînez-vous chronométrés&nbsp;; voir le [secours entre pratiquants après ensevelissement]({{ '/fr/blog/secours-entre-pratiquants-apres-ensevelissement/' | relative_url }}), la [recherche DVA]({{ '/fr/blog/recherche-dva-ski-de-randonnee/' | relative_url }}) et [recherche grossière &amp; fine]({{ '/fr/glossary/recherche-grossiere-fine/' | relative_url }}).
 
 ## Partir seul est-il plus risqué&nbsp;?
 

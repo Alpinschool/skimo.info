@@ -176,7 +176,7 @@ A useful pre-tour checklist:
 1. Note the danger level, then write down each listed problem in plain language.
 2. For each problem, mark the critical aspects, elevations, and expected avalanche size.
 3. Choose a tour whose slope angles and runouts still work if the most stubborn problem (often persistent weak layers or gliding snow) is correct.
-4. Pack practiced [companion rescue]({{ '/en/glossary/companion-rescue/' | relative_url }}) skills and the transceiver–shovel–probe trio regardless of the problem of the day.
+4. Pack practiced [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) skills and the transceiver–shovel–probe trio regardless of the problem of the day.
 5. Reassess at every major terrain decision: has warming, wind, or new loading changed the active problem since you left the trailhead?
 
 ## Education Still Beats Reading Alone
