@@ -52,6 +52,8 @@ disciplines:
 - ski-touring
 - snowfield-travel
 hero_image_id: mont-buet-winter
+redirect_from:
+  - /en/routes/mont-buet-berard/
 ---
 
 ## Historical Route Character

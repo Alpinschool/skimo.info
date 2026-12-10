@@ -22,6 +22,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: storebjorn-transition
+redirect_from:
+  - /en/glossary/transition/
 ---
 
 A disciplined transition routine prevents lost skins in summit winds and avoids chilling from damp uphill base layers.

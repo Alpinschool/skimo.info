@@ -39,10 +39,10 @@ references:
   url: https://www.avalanches.org/standards/avalanche-danger-scale/
   note: Official five-level European scale definitions, typical danger signs, seasonal frequency, and approximate fatality shares by level.
 - title: WSL Institute for Snow and Avalanche Research SLF — Danger levels
-  url: https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/
+  url: https://www.slf.ch/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/
   note: Swiss interpretation of the EAWS scale, continuous nature of danger within each level, and travel advice for recreationists.
 - title: SLF — Long-term avalanche accident statistics
-  url: https://www.slf.ch/en/avalanches/avalanches-and-avalanche-accidents/long-term-statistics/
+  url: https://www.slf.ch/avalanches/avalanches-and-avalanche-accidents/long-term-statistics/
   note: Swiss accident series showing most backcountry/off-piste accidents at danger level 3, with a caution that absolute counts are not individual risk.
 - title: Techel & Zweifel (ISSW 2013) — Recreational avalanche accidents in Switzerland
   url: https://www.slf.ch/fileadmin/user_upload/SLF/Lawinen/Unfaelle_Schadenlawinen/Unfallberichte_Publikationen/Englisch/Techel_Zweifel_Unfaelle_ISSW_2013_Poster.pdf
@@ -54,11 +54,13 @@ references:
   url: https://avalanche.org/
   note: U.S. forecast-center directory and North American danger-scale framing complementary to EAWS for travelers outside Europe.
 hero_image_id: pralognan-avalanche-level3
+redirect_from:
+  - /en/blog/avalanche-danger-levels-explained/
 ---
 
-**Avalanche danger levels explained** for ski tourers starts with one idea: the five-level [European Avalanche Danger Scale]({{ '/en/glossary/avalanche-danger-level/' | relative_url }}) (EAWS) is a **regional forecast**, not a verdict on the slope under your skis. Warning services combine snowpack stability, how widely unstable spots are distributed, and expected avalanche size into a single integer from 1 (Low) to 5 (Very High). That integer sits at the top of the information pyramid in every modern [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }})—and it only becomes useful when you read it with the day’s problems, elevations, aspects, and your own terrain choices.
+**Avalanche danger levels explained** for ski tourers starts with one idea: the five-level [European Avalanche Danger Scale]({{ '/glossary/avalanche-danger-level/' | relative_url }}) (EAWS) is a **regional forecast**, not a verdict on the slope under your skis. Warning services combine snowpack stability, how widely unstable spots are distributed, and expected avalanche size into a single integer from 1 (Low) to 5 (Very High). That integer sits at the top of the information pyramid in every modern [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }})—and it only becomes useful when you read it with the day’s problems, elevations, aspects, and your own terrain choices.
 
-This deep dive expands the brief scale notes on our [mountain safety]({{ '/en/safety/' | relative_url }}) hub and the overview in [how to read an avalanche bulletin]({{ '/en/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}). It continues the series after the [five EAWS avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), [transceiver search]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), bulletin reading, and [companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}). It is **education**, not a live forecast, not a slope evaluation, and not a substitute for a certified [avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}). Content remains flagged pending external specialist review.
+This deep dive expands the brief scale notes on our [mountain safety]({{ '/safety/' | relative_url }}) hub and the overview in [how to read an avalanche bulletin]({{ '/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}). It continues the series after the [five EAWS avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), [transceiver search]({{ '/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), bulletin reading, and [companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}). It is **education**, not a live forecast, not a slope evaluation, and not a substitute for a certified [avalanche course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}). Content remains flagged pending external specialist review.
 
 ## What Do the Five EAWS Levels Mean?
 
@@ -93,9 +95,9 @@ For ski tourers the practical lesson is blunt: **level 3 is a decision day**, no
 
 1. **“2 means safe.”** Moderate still kills. EAWS associates roughly 30% of fatalities with level 2. Danger signs are often absent; persistent weak layers can remain reactive without obvious feedback.
 2. **“The number rates my slope.”** A danger level applies to a **forecast region** (or elevation band within it). It cannot encode every lee pocket, unsupported convexity, or local wind slab. Treat it as a filter, then refine with problems, the aspect/elevation rose, and field observations.
-3. **“3 is always the same day.”** A Considerable driven by wet snow on sunny afternoon slopes is a different tour from a Considerable driven by a persistent weak layer on shady mid-elevations. Always pair the integer with the [avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}).
+3. **“3 is always the same day.”** A Considerable driven by wet snow on sunny afternoon slopes is a different tour from a Considerable driven by a persistent weak layer on shady mid-elevations. Always pair the integer with the [avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}).
 4. **“Higher levels are rare, so I can ignore the lower ones.”** Most people ski-tour at 1–3. That is exactly where most recreational involvements occur.
-5. **“If I carry a transceiver, the level matters less.”** Rescue gear manages residual burial risk; it does not change snowpack stability. Prevention still comes from bulletin reading, terrain choice, and group habits—backed by practiced [companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).
+5. **“If I carry a transceiver, the level matters less.”** Rescue gear manages residual burial risk; it does not change snowpack stability. Prevention still comes from bulletin reading, terrain choice, and group habits—backed by practiced [companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).
 
 SLF also stresses that danger rises **continuously** inside each level. Intermediate wording (“3=, 3, 3+” style communication where services use it) tracks movement within the band; the integer alone is still only the top of the pyramid.
 
@@ -120,7 +122,7 @@ Use the number as a **trip filter** before you debate a specific couloir:
 - **4 (High):** Recreational parties usually need low-angle objectives with minimal overhead hazard—or a different day.
 - **5 (Very High):** Extraordinary natural-avalanche conditions; stay out of avalanche terrain.
 
-Whatever the integer, finish the plan with practiced [transceiver search]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) habits and a clear group decision process. Reading levels without terrain discipline is trivia; terrain without the day’s level is gambling.
+Whatever the integer, finish the plan with practiced [transceiver search]({{ '/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) habits and a clear group decision process. Reading levels without terrain discipline is trivia; terrain without the day’s level is gambling.
 
 ## Key Takeaways for Ski Tourers
 
@@ -130,4 +132,4 @@ Whatever the integer, finish the plan with practiced [transceiver search]({{ '/e
 - Always pair the number with avalanche problems, aspect/elevation, and field observations.
 - Confirm every plan against today’s official bulletin and trained instruction; treat this article as educational context pending external specialist review.
 
-When ski tourers can explain **why** today’s integer is a 2 or a 3—and which slopes that integer does *not* clear—the [danger level]({{ '/en/glossary/avalanche-danger-level/' | relative_url }}) stops being a color on a phone screen and becomes a real filter for the day’s terrain.
+When ski tourers can explain **why** today’s integer is a 2 or a 3—and which slopes that integer does *not* clear—the [danger level]({{ '/glossary/avalanche-danger-level/' | relative_url }}) stops being a color on a phone screen and becomes a real filter for the day’s terrain.

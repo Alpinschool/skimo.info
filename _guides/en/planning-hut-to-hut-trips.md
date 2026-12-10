@@ -19,7 +19,7 @@ direct_answer: Successful multi-day hut traverses require matching daily vertica
 hero_image_id: haute-route-vignettes
 references:
 - title: Swiss Alpine Club (SAC) — Hut reservations & winter rooms
-  url: https://www.sac-cas.ch/en/
+  url: https://www.sac-cas.ch/
   note: Official guidance on staffed hut seasons, half-board norms, and winter-room access in Switzerland.
 - title: German Alpine Club (DAV) — Hütten & Tourenplanung
   url: https://www.alpenverein.de/
@@ -31,6 +31,8 @@ related_ids:
 - guide-en-ski-touring-equipment-checklist
 - guide-en-glacier-travel-crevasse-fundamentals
 - article-en-reading-spring-corn-snow-windows
+redirect_from:
+  - /en/guides/planning-hut-to-hut-trips/
 ---
 
 ## Why hut-to-hut ski touring needs a different plan
@@ -42,7 +44,7 @@ Classic corridors such as the Chamonix–Zermatt Haute Route illustrate the patt
 ## Match daily vertical gain to the slowest partner
 
 1. **Honest fitness audit**: Confirm every member can repeat roughly 1,000–1,400 m of ascent with a multi-day pack on consecutive days—not only on a single fresh weekend.
-2. **Shared avalanche-rescue standard**: Agree that everyone carries a working [transceiver]({{ '/en/glossary/avalanche-transceiver/' | relative_url }}), shovel, and probe, and has practiced companion rescue together recently.
+2. **Shared avalanche-rescue standard**: Agree that everyone carries a working [transceiver]({{ '/glossary/avalanche-transceiver/' | relative_url }}), shovel, and probe, and has practiced companion rescue together recently.
 3. **Pace the itinerary**: Build stages around the slowest sustainable pace. “Hero days” that look impressive on paper create late arrivals on exposed glaciers and force parties into soft afternoon snow bridges.
 4. **Buffer days**: Insert at least one flexible weather or rest day on traverses longer than three nights, especially in spring when freeze–thaw windows matter.
 
@@ -59,7 +61,7 @@ Staffed alpine huts and winter rooms are not interchangeable:
 
 Shared group gear (first-aid kit, repair kit, glacier rope, spare skins glue or straps, lightweight stove where required) should be split deliberately. Individual safety kit is never shared away: transceiver, shovel, probe, spare gloves, insulating layer, map/compass or offline map device, headlamp, and emergency shelter.
 
-A useful rule of thumb for temperate alpine hut-to-hut tours is to keep personal packs lean enough that transitions stay fast—yet leave margin for a forced bivouac if a col becomes impassable. See the [ski touring equipment checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}) for day-tour versus multi-day differences.
+A useful rule of thumb for temperate alpine hut-to-hut tours is to keep personal packs lean enough that transitions stay fast—yet leave margin for a forced bivouac if a col becomes impassable. See the [ski touring equipment checklist]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }}) for day-tour versus multi-day differences.
 
 ## Escape routes, weather, and avalanche bulletins
 
@@ -69,7 +71,7 @@ For every stage, identify:
 - Terrain that avoids the day’s published avalanche problems (aspect, elevation, slope angle).
 - A turn-around time that keeps the party on cold snow bridges when glaciers are involved.
 
-Read the regional avalanche bulletin and alpine forecast on the morning of each stage. Online articles never replace live forecasts or certified instruction. On glaciated traverses, pair this plan with [glacier travel fundamentals]({{ '/en/guides/glacier-travel-crevasse-fundamentals/' | relative_url }}).
+Read the regional avalanche bulletin and alpine forecast on the morning of each stage. Online articles never replace live forecasts or certified instruction. On glaciated traverses, pair this plan with [glacier travel fundamentals]({{ '/guides/glacier-travel-crevasse-fundamentals/' | relative_url }}).
 
 ## Group communication norms
 
@@ -77,6 +79,6 @@ Agree before departure how decisions are made (consensus vs. designated decision
 
 ## Related reading
 
-- [Planning equipment for multi-day tours]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }})
-- [Reading spring corn-snow windows]({{ '/en/blog/reading-spring-corn-snow-windows/' | relative_url }})
-- [Haute Route corridor overview]({{ '/en/routes/chamonix-zermatt-haute-route/' | relative_url }})
+- [Planning equipment for multi-day tours]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }})
+- [Reading spring corn-snow windows]({{ '/blog/reading-spring-corn-snow-windows/' | relative_url }})
+- [Haute Route corridor overview]({{ '/routes/chamonix-zermatt-haute-route/' | relative_url }})

@@ -44,7 +44,7 @@ sources:
 - title: Swisstopo Ski Touring Maps & SAC Route Portal
   url: https://www.sac-cas.ch/
 - title: Météo-France & WSL SLF Avalanche Bulletins
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
 continent: europe
 discovery_categories:
 - global-continents
@@ -54,6 +54,8 @@ disciplines:
 - glacier-travel
 - alpine-mountaineering
 hero_image_id: haute-route-vignettes
+redirect_from:
+  - /en/routes/chamonix-zermatt-haute-route/
 ---
 
 ## Historical Corridor Overview

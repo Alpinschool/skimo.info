@@ -21,6 +21,8 @@ related_terms:
 tags:
 - glossary
 - terminology
+redirect_from:
+  - /en/glossary/kick-turn/
 ---
 
-Practicing clean kick turns on moderate slopes prevents exhaustion and loss of balance on exposed alpine traverses. Learn the mechanics in [Uphill Skinning, Kick Turns & Transitions]({{ '/en/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}).
+Practicing clean kick turns on moderate slopes prevents exhaustion and loss of balance on exposed alpine traverses. Learn the mechanics in [Uphill Skinning, Kick Turns & Transitions]({{ '/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}).

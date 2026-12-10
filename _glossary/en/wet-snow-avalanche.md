@@ -43,7 +43,7 @@ references:
   url: https://www.avalanches.org/
   note: Standard European definition of the wet snow avalanche problem.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Reference on snowpack wetting, spring cycles, and rain-on-snow events.
 tags:
 - glossary
@@ -51,8 +51,10 @@ tags:
 - avalanche-safety
 - eaws
 hero_image_id: wet-snow-avalanche
+redirect_from:
+  - /en/glossary/wet-snow-avalanche/
 ---
 
 Wet snow avalanches follow strong diurnal and seasonal patterns—peaking on sun-exposed aspects during spring warming or during rain-on-snow events at any point in winter. Early starts and conservative turnaround times while the snowpack remains refrozen are standard risk-management habits on spring tours.
 
-Notice that unlike [glide snow]({{ '/en/glossary/glide-snow/' | relative_url }}), wet snow avalanches are driven by water percolating downward from the surface rather than lubrication at the ground interface alone.
+Notice that unlike [glide snow]({{ '/glossary/glide-snow/' | relative_url }}), wet snow avalanches are driven by water percolating downward from the surface rather than lubrication at the ground interface alone.

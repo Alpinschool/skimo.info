@@ -1,7 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign aw = site.data.disciplines.alpine_world %}
 {% assign disc_list = include.disciplines %}
-{% assign aw_url = "/en/alpine-world/" %}
+{% assign aw_url = "/alpine-world/" %}
 {% if current_lang == "de" %}{% assign aw_url = "/de/alpine-welt/" %}{% elsif current_lang == "fr" %}{% assign aw_url = "/fr/monde-alpin/" %}{% endif %}
 {% if disc_list and disc_list.size > 0 %}
 <div class="discipline-pills" aria-label="{{ include.label | default: 'Connected Disciplines' }}">

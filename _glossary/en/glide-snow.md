@@ -45,7 +45,7 @@ references:
   url: https://www.avalanches.org/
   note: Standard European definition of the gliding snow avalanche problem.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Research overview on basal snow glide and full-depth glide avalanches.
 tags:
 - glossary
@@ -53,8 +53,10 @@ tags:
 - avalanche-safety
 - eaws
 hero_image_id: glide-snow-avalanche
+redirect_from:
+  - /en/glossary/glide-snow/
 ---
 
 Because glide-snow avalanches involve the full depth of the snowpack sliding on a wet ground interface (warm unfrozen soil or basal meltwater), they are rarely triggered by a single skier's weight—yet they are among the hardest hazards to time.
 
-Standard EAWS safety guidance is straightforward: minimize time beneath open glide cracks and avoid lingering in runout zones below steep, smooth grassy or rocky slopes where gliding snow is reported in the [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}).
+Standard EAWS safety guidance is straightforward: minimize time beneath open glide cracks and avoid lingering in runout zones below steep, smooth grassy or rocky slopes where gliding snow is reported in the [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}).

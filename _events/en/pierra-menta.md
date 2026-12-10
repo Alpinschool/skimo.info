@@ -22,6 +22,8 @@ related_ids:
 - event-en-milano-cortina-2026-skimo-debut
 - research-en-skimo-energy-cost-physiology
 hero_image_id: pierra-menta-winter
+redirect_from:
+  - /en/events/pierra-menta/
 ---
 
 ## Race Character

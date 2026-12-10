@@ -46,6 +46,8 @@ tags:
 - glacier-safety
 - mountaineering
 hero_image_id: glacier-crevasse-alpinists
+redirect_from:
+  - /en/glossary/rope-team/
 ---
 
 On glaciated ski tours, a rope team of three or four skiers generally provides stronger fall-arrest capacity than a two-person team, where holding a sudden crevasse fall on skis demands impeccable rope tension, knot placement (when used), and immediate self-arrest readiness.

@@ -1,6 +1,6 @@
 ---
 layout: null
 sitemap: false
-permalink: /en/map-data.json
+permalink: /map-data.json
 ---
 {% include map-data.json lang="en" %}

@@ -37,6 +37,8 @@ references:
     url: https://www.theuiaa.org/
     note: Inspection standards for load-bearing textiles, helmets, and alpine hardware.
 hero_image_id: touring-boot-inserts
+redirect_from:
+  - /en/guides/renting-vs-buying-ski-touring-gear/
 ---
 
 ## Renting vs. Buying vs. Second-Hand: Decision Principles
@@ -86,9 +88,9 @@ A complete ski touring kit represents a meaningful upfront investment, and begin
 
 You do not need to buy everything in a single weekend. Spread purchases in the order that delivers the highest comfort and safety return:
 
-1. **First purchase — Properly fitted touring boots:** Boots govern both blister-free uphill comfort and downhill ski control. Buy from a specialist bootfitter (see [Touring Boots]({{ '/en/equipment/touring-boots/' | relative_url }})) and rent skis to match them if needed.
+1. **First purchase — Properly fitted touring boots:** Boots govern both blister-free uphill comfort and downhill ski control. Buy from a specialist bootfitter (see [Touring Boots]({{ '/equipment/touring-boots/' | relative_url }})) and rent skis to match them if needed.
 2. **Second purchase — Avalanche rescue trio (when touring off-piste regularly):** Owning your own modern 3-antenna 457 kHz transceiver, metal shovel, and rigid probe means you train with the exact switches, lockouts, and display you will rely on in an emergency.
-3. **Third purchase — Skis, bindings, skins &amp; ski crampons:** Once you know your preferred waist width and tour style, assemble a balanced, norm-verified setup (see [Ski Touring Setup &amp; System Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }})).
+3. **Third purchase — Skis, bindings, skins &amp; ski crampons:** Once you know your preferred waist width and tour style, assemble a balanced, norm-verified setup (see [Ski Touring Setup &amp; System Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }})).
 4. **Fourth purchase — Technical alpine hardware (only when needed):** Add boot crampons, ice axe, and glacier-rope hardware only when you take courses and move into spring firn or glaciated terrain.
 
 ## Second-Hand Gear: What Is Safe to Buy Used vs. What to Avoid

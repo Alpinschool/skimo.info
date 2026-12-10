@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: Classic Caucasian 4,000 m volcano ski touring often paired with Gegham Range volcanoes (Azhdahak 3,597 m) and Mount Hatis.
+redirect_from:
+  - /en/destinations/aragats-armenia/
 ---
 
 ## Geographic Character & Ski Mountaineering

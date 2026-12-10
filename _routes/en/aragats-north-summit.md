@@ -47,6 +47,8 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - snowfield-travel
+redirect_from:
+  - /en/routes/aragats-north-summit/
 ---
 
 ## Historical Route Overview

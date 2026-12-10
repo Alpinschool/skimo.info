@@ -56,7 +56,7 @@ related_destinations:
 - dest-southern-alps-aoraki
 references:
 - title: Varsom — Norwegian Avalanche Warning Service (Lyngen)
-  url: https://www.varsom.no/en/avalanche-bulletins/forecast/Lyngen/
+  url: https://www.varsom.no/avalanche-bulletins/forecast/Lyngen/
 - title: MET Norway — Yr.no
   url: https://www.yr.no/
 alpine_activities:
@@ -67,6 +67,8 @@ alpine_activities:
 - glacier-travel
 wider_alpine_notes: Arctic sea-to-summit alpine ridges (Jiehkkevárri, Store Lenangstind), maritime frozen waterfalls, and technical winter couloirs requiring ice-climbing and glacier skills.
 hero_image_id: lyngen-alps-fjord
+redirect_from:
+  - /en/destinations/lyngen-alps/
 ---
 
 ## Geographic Character

@@ -76,6 +76,8 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: Granite spire climbing around Refugio Frey (classic multi-pitch and winter rock/mixed climbs) alongside Mount Tronador glacier mountaineering.
 hero_image_id: bariloche-cerro-catedral
+redirect_from:
+  - /en/destinations/patagonian-andes-bariloche/
 ---
 
 ## Southern Hemisphere Granite & Lenga Forest Touring

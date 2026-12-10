@@ -61,6 +61,8 @@ secondary_activities:
 related_ids:
 - destination-en-mera-peak-hinku
 - route-en-gulmarg-apharwat-ridge
+redirect_from:
+  - /en/routes/mera-peak-north-glacier/
 ---
 
 ## Route Overview

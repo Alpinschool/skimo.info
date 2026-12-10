@@ -70,6 +70,8 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: 'Contrasts sharply with the glaciated Greater Caucasus: pure maritime powder touring and winter snowpack study without glacier hazards.'
+redirect_from:
+  - /en/destinations/bakhmaro-meskheti/
 ---
 
 ## Geographic Character & Ski Touring Potential

@@ -74,6 +74,8 @@ alpine_activities:
 - high-altitude-mountaineering
 - glacier-travel
 wider_alpine_notes: Home to India's national mountaineering institute (ABVIMAS); the Atal Tunnel transformed Lahaul into one of the Himalaya's most accessible winter-to-spring ski-mountaineering corridors.
+redirect_from:
+  - /en/destinations/manali-lahaul-himalaya/
 ---
 
 ## Geographic Character & the Atal Tunnel Corridor

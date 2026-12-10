@@ -49,6 +49,8 @@ tags:
 - rescue
 - equipment
 hero_image_id: avalanche-probe-training
+redirect_from:
+  - /en/glossary/avalanche-probe/
 ---
 
 A probe with clear centimeter markings allows rescuers to immediately determine burial depth, which governs where to start the downhill digging trench during strategic shoveling.

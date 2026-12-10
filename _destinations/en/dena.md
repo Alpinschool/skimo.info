@@ -61,13 +61,15 @@ related_destinations:
 - dest-kackar-mountains
 references:
 - title: UNESCO — Dena Biosphere Reserve
-  url: https://www.unesco.org/en/mab/dena
+  url: https://www.unesco.org/mab/dena
 alpine_activities:
 - ski-mountaineering
 - winter-mountaineering
 - technical-ridge-climbing
 - snowfield-travel
 wider_alpine_notes: Extended 4,000 m limestone ridge traverses across over 40 peaks, steep winter snow couloirs, and multi-day winter mountaineering in the High Zagros.
+redirect_from:
+  - /en/destinations/dena/
 ---
 
 ## Geographic Overview

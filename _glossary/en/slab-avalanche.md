@@ -22,6 +22,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: south-tyrol-avalanche
+redirect_from:
+  - /en/glossary/slab-avalanche/
 ---
 
-Read our [Introduction to Avalanche Safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}) and [Snowpack Metamorphism]({{ '/en/research/snowpack-metamorphism-weak-layers/' | relative_url }}) for deeper physical context.
+Read our [Introduction to Avalanche Safety]({{ '/blog/introduction-to-avalanche-safety/' | relative_url }}) and [Snowpack Metamorphism]({{ '/research/snowpack-metamorphism-weak-layers/' | relative_url }}) for deeper physical context.

@@ -25,7 +25,7 @@ description: "Technical overview of rope categories, alpine belay and rappel pri
 direct_answer: 'Rope selection depends strictly on fall potential: EN 892 dynamic ropes are required whenever a lead climb or high-factor fall is possible, whereas ultralight static cords are restricted to controlled rappels and specific glacier-travel systems.'
 safety_notice: true
 expert_review_status: pending_external_review
-permalink: /en/guides/rope-systems-alpine-travel-rescue-awareness/
+permalink: /guides/rope-systems-alpine-travel-rescue-awareness/
 references:
 - title: UIAA Safety Standards — Ropes (UIAA 101 / EN 892)
   url: https://www.theuiaa.org/safety/safety-standards/
@@ -37,6 +37,8 @@ hero_image_id: crevasse-rescue-pulley
 related_ids:
 - guide-en-glacier-travel-crevasse-fundamentals
 - guide-en-winter-ice-mixed-hazards
+redirect_from:
+  - /en/guides/rope-systems-alpine-travel-rescue-awareness/
 ---
 
 ## Matching rope standards to alpine terrain
@@ -54,7 +56,7 @@ Combined winter objectives often require building anchors as the medium changes:
 
 1. **Snow anchors:** T-slots / deadman anchors using skis, snow pickets, or a buried ice axe rely entirely on snow density and depth. Faceted or sugary snow can hold almost nothing.
 2. **Ice anchors:** Certified ice screws in solid ice and V-thread (Abalakov) anchors for rappels. Avoid sun-rotted, delaminated, or hollow chandelier ice.
-3. **Rock anchors:** Natural horns, threads, cams, and nuts equalized with minimal extension—common on dry alpine ridges above a [ski depot]({{ '/en/glossary/ski-depot/' | relative_url }}).
+3. **Rock anchors:** Natural horns, threads, cams, and nuts equalized with minimal extension—common on dry alpine ridges above a [ski depot]({{ '/glossary/ski-depot/' | relative_url }}).
 
 Equalize thoughtfully and extend anchors so a single piece failure does not shock-load the remaining system. Diagram-level knowledge is not a substitute for supervised practice.
 
@@ -68,7 +70,7 @@ On technical ski descents and mixed ridges:
 
 ## Crevasse and companion-rescue awareness
 
-Conceptual familiarity with companion avalanche rescue and with 3:1 or 6:1 crevasse haul systems is only a starting point. Under wind, cold, and stress, only rehearsed motor skills from certified mountain-guide or alpine-club courses remain reliable. Pair this page with [glacier travel fundamentals]({{ '/en/guides/glacier-travel-crevasse-fundamentals/' | relative_url }}) and [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).
+Conceptual familiarity with companion avalanche rescue and with 3:1 or 6:1 crevasse haul systems is only a starting point. Under wind, cold, and stress, only rehearsed motor skills from certified mountain-guide or alpine-club courses remain reliable. Pair this page with [glacier travel fundamentals]({{ '/guides/glacier-travel-crevasse-fundamentals/' | relative_url }}) and [avalanche companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).
 
 ## What this page is not
 
@@ -76,6 +78,6 @@ SKIMO publishes educational orientation for **ski touring** and ski mountaineeri
 
 ## Related reading
 
-- [Glacier travel & crevasse fundamentals]({{ '/en/guides/glacier-travel-crevasse-fundamentals/' | relative_url }})
-- [Winter mountaineering hazards]({{ '/en/guides/winter-mountaineering-ice-mixed-hazards/' | relative_url }})
-- [Mountain safety hub]({{ '/en/safety/' | relative_url }})
+- [Glacier travel & crevasse fundamentals]({{ '/guides/glacier-travel-crevasse-fundamentals/' | relative_url }})
+- [Winter mountaineering hazards]({{ '/guides/winter-mountaineering-ice-mixed-hazards/' | relative_url }})
+- [Mountain safety hub]({{ '/safety/' | relative_url }})

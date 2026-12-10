@@ -1,10 +1,13 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign cfg = site.data.site.config %}
 {% assign op = cfg.operator %}
 {% assign wd = site.data.entities.wikidata %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
-{% assign home_url = "/" | append: current_lang | append: "/" | absolute_url %}
+{% assign home_url = lang_prefix | append: "/" | absolute_url %}
 {% assign logo_url = site.logo | absolute_url %}
 {% assign page_title = page.title | default: site.title %}
 {% assign page_desc = page.description | default: page.summary | default: page.definition | default: site.description | strip_html | strip_newlines | split: " " | join: " " | strip %}
@@ -49,7 +52,7 @@
 {% assign alt_de = nil %}
 {% assign alt_fr = nil %}
 {% if page.layout == "landing" or page.translation_id == "home" %}
-  {% assign alt_en = '/en/' | absolute_url %}
+  {% assign alt_en = '/' | absolute_url %}
   {% assign alt_de = '/de/' | absolute_url %}
   {% assign alt_fr = '/fr/' | absolute_url %}
 {% elsif page.translation_id %}
@@ -491,7 +494,7 @@
         {
           "@type": "DataDownload",
           "encodingFormat": "application/json",
-          "contentUrl": "{{ site.url }}/{{ current_lang }}/map-data.json"
+          "contentUrl": "{{ lang_obj.map_data_url | absolute_url }}"
         }
       ]
     }

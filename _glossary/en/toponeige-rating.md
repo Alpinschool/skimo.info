@@ -39,6 +39,8 @@ tags:
 - terminology
 - difficulty-scales
 - planning
+redirect_from:
+  - /en/glossary/toponeige-rating/
 ---
 
 In Toponeige notation, level 1 covers gentle initiation terrain (<30°), level 2 covers standard moderate touring, level 3 introduces sustained 35°+ slopes or technical passages, level 4 denotes steep skiing (~40°–45°), and level 5 represents sustained extreme skiing (45°–55°+ with technical complexity).

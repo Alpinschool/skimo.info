@@ -38,7 +38,7 @@ related_ids:
 - article-en-introduction-to-avalanche-safety
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Research and safety guidance on avalanche airbag effectiveness and limitations.
 - title: European Avalanche Warning Services (EAWS)
   url: https://www.avalanches.org/
@@ -49,6 +49,8 @@ tags:
 - avalanche-safety
 - rescue
 - equipment
+redirect_from:
+  - /en/glossary/avalanche-airbag/
 ---
 
 When deployed during a moving avalanche, an airbag increases the wearer's effective volume so granular flow dynamics (inverse segregation) tend to push larger objects closer to the surface of the moving debris. Systems use either compressed-gas cartridges or battery-powered electric fans (supercapacitor/lithium).

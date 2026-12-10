@@ -49,7 +49,7 @@ references:
 - title: Wikipedia — Krasnaya Polyana Geographic Reference
   url: https://en.wikipedia.org/wiki/Krasnaya_Polyana,_Sochi,_Krasnodar_Krai
 - title: Skipedia — Krasnaya Polyana & Aibga Ridge
-  url: https://skipedia.org/en/krasnaya-polyana
+  url: https://skipedia.org/krasnaya-polyana
 tags:
 - destinations
 - mountain-ranges
@@ -68,6 +68,8 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: Maritime counterpart to Prielbrusye, offering deep snowpacks at modest elevations without extreme altitude hypoxia.
+redirect_from:
+  - /en/destinations/krasnaya-polyana-aibga/
 ---
 
 ## Geographic Character & Ski Touring

@@ -39,6 +39,8 @@ tags:
 - terminology
 - fundamentals
 hero_image_id: alpine-skimo-hero
+redirect_from:
+  - /en/glossary/ski-mountaineering/
 ---
 
-For a fuller introduction, read [What Is Ski Mountaineering?]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}). Compare recreational touring language in [Ski Mountaineering vs Ski Touring]({{ '/en/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
+For a fuller introduction, read [What Is Ski Mountaineering?]({{ '/blog/what-is-ski-mountaineering/' | relative_url }}). Compare recreational touring language in [Ski Mountaineering vs Ski Touring]({{ '/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).

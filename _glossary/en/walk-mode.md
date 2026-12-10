@@ -39,6 +39,8 @@ tags:
 - equipment
 - boots
 hero_image_id: touring-boot-inserts
+redirect_from:
+  - /en/glossary/walk-mode/
 ---
 
 A friction-free walk mode with generous rearward cuff travel allows a longer, flatter stride on the skin track, reducing quadriceps fatigue and blister-inducing heel rub over long ascents.

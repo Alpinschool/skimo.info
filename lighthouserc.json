@@ -4,10 +4,10 @@
       "staticDistDir": "./_site",
       "url": [
         "http://localhost/",
-        "http://localhost/en/",
-        "http://localhost/en/destinations/chamonix-mont-blanc/",
-        "http://localhost/en/routes/chamonix-zermatt-haute-route/",
-        "http://localhost/en/guides/glacier-travel-crevasse-fundamentals/"
+        "http://localhost/de/",
+        "http://localhost/destinations/chamonix-mont-blanc/",
+        "http://localhost/routes/chamonix-zermatt-haute-route/",
+        "http://localhost/guides/glacier-travel-crevasse-fundamentals/"
       ],
       "numberOfRuns": 2,
       "settings": {

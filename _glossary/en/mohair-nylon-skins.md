@@ -40,8 +40,10 @@ tags:
 - terminology
 - equipment
 - skins
+redirect_from:
+  - /en/glossary/mohair-nylon-skins/
 ---
 
-When choosing [climbing skins]({{ '/en/glossary/climbing-skins/' | relative_url }}), fiber composition directly shapes uphill energy expenditure: better forward glide lets you slide rather than lift each ski on low- and moderate-angle tracks, saving measurable effort over thousand-meter climbs.
+When choosing [climbing skins]({{ '/glossary/climbing-skins/' | relative_url }}), fiber composition directly shapes uphill energy expenditure: better forward glide lets you slide rather than lift each ski on low- and moderate-angle tracks, saving measurable effort over thousand-meter climbs.
 
 Regardless of plush type, periodic waterproofing wax/impregnation helps prevent snow from glopping onto wet spring skins during rapid temperature shifts.

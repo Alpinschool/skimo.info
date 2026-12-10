@@ -34,6 +34,8 @@ references:
 - title: Leave No Trace — Winter recreation principles
   url: https://lnt.org/
   note: Waste, camping, and wildlife disturbance principles adapted to snow travel.
+redirect_from:
+  - /en/guides/mountain-ethics-wildlife-stewardship/
 ---
 
 ## Why winter ethics matter on ski tours
@@ -69,7 +71,7 @@ Human waste near water sources, hut approaches, and popular cols is a growing pr
 
 ## Climate and stewardship context
 
-Shrinking seasonal snow and rising pressure on famous corridors concentrate traffic on remaining reliable ranges. Choosing less famous, verified destinations—central to SKIMO’s “beyond the famous peaks” framing—spreads impact only when parties still obey wildlife rules and leave no waste. See [alpine cryosphere trends]({{ '/en/research/alpine-cryosphere-snowline-trends/' | relative_url }}) for the scientific backdrop, not as permission to ignore local protections.
+Shrinking seasonal snow and rising pressure on famous corridors concentrate traffic on remaining reliable ranges. Choosing less famous, verified destinations—central to SKIMO’s “beyond the famous peaks” framing—spreads impact only when parties still obey wildlife rules and leave no waste. See [alpine cryosphere trends]({{ '/research/alpine-cryosphere-snowline-trends/' | relative_url }}) for the scientific backdrop, not as permission to ignore local protections.
 
 ## Pre-tour checklist
 
@@ -80,6 +82,6 @@ Shrinking seasonal snow and rising pressure on famous corridors concentrate traf
 
 ## Related reading
 
-- [Discover ski touring]({{ '/en/discover/' | relative_url }})
-- [Beyond the famous peaks]({{ '/en/beyond-the-peaks/' | relative_url }})
-- [Hut-to-hut planning]({{ '/en/guides/planning-hut-to-hut-trips/' | relative_url }})
+- [Discover ski touring]({{ '/discover/' | relative_url }})
+- [Beyond the famous peaks]({{ '/beyond-the-peaks/' | relative_url }})
+- [Hut-to-hut planning]({{ '/guides/planning-hut-to-hut-trips/' | relative_url }})

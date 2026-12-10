@@ -21,6 +21,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: colchuck-spring-tour
+redirect_from:
+  - /en/glossary/corn-snow/
 ---
 
-See [Reading Spring Corn Snow Windows]({{ '/en/blog/reading-spring-corn-snow-windows/' | relative_url }}) for timing principles.
+See [Reading Spring Corn Snow Windows]({{ '/blog/reading-spring-corn-snow-windows/' | relative_url }}) for timing principles.

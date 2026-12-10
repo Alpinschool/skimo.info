@@ -2,7 +2,7 @@
 
 SKIMO is architected so future capabilities can be activated incrementally as static Jekyll collections or cleanly decoupled external services—without introducing fake accounts, mock booking engines, fabricated profiles, or insecure client-side backends.
 
-All 9 expansion modules are registered in `_data/expansion/registry.yml` and surfaced transparently at `/en/community/`, `/de/community/`, and `/fr/community/`.
+All 9 expansion modules are registered in `_data/expansion/registry.yml` and surfaced transparently at `/community/`, `/de/community/`, and `/fr/community/`.
 
 ## Module Blueprints
 
@@ -30,4 +30,4 @@ All 9 expansion modules are registered in `_data/expansion/registry.yml` and sur
 
 - **No Fake Accounts or Payments**: User authentication, paid course checkout, or guide booking systems must never be simulated in static JavaScript. If needed in a future phase, delegate them to dedicated, audited external services linked cleanly from verified static profiles.
 - **Verification First**: Verified guide profiles require verifiable certification numbers (e.g., IFMGA/IVBV/UIAGM or national alpine association credentials) and explicit consent from the professional before publication.
-- **Multilingual Parity**: Every new directory or collection should maintain clean `/en/`, `/de/`, and `/fr/` URL namespaces and localized navigation labels in `_data/translations/` and `_data/navigation/`.
+- **Multilingual Parity**: Every new directory or collection should maintain clean `/`, `/de/`, and `/fr/` URL namespaces and localized navigation labels in `_data/translations/` and `_data/navigation/`.

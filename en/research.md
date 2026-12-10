@@ -6,11 +6,13 @@ translation_id: research
 title: Ski Mountaineering Science & Research
 eyebrow: Section H · Snow Science, Meteorology & Physiology
 lede: Evidence-based research summaries for ski mountaineering (skimo) across snowpack physics, avalanche dynamics, mountain meteorology, sports physiology, biomechanics, and alpine climate trends.
-permalink: /en/research/
+permalink: /research/
 is_collection_page: true
 last_modified_at: 2026-12-06
 description: "Ski mountaineering (skimo) science: snow science, avalanche research, mountain meteorology, endurance physiology, biomechanics, and climate."
 hero_image_id: aletsch-glacier-cryosphere
+redirect_from:
+  - /en/research/
 ---
 
 <div class="callout callout--answer">

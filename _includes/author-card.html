@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign author_id = include.author_id | default: page.author | default: "skimo-editorial" %}
 {% assign author = site.data.authors.authors | where: "id", author_id | first %}
@@ -7,7 +10,7 @@
   <div class="author-card__monogram" aria-hidden="true">{{ author.name | slice: 0, 2 | upcase }}</div>
   <div>
     <h2 class="author-card__name">
-      <a href="{{ '/' | append: current_lang | append: '/blog/author/#' | append: author.id | relative_url }}">{{ author.name }}</a>
+      <a href="{{ lang_prefix | append: '/blog/author/#' | append: author.id | relative_url }}">{{ author.name }}</a>
     </h2>
     <p class="author-card__role">{{ author.role[current_lang] | default: author.role.en }}{% if author.type == "person" and author.credentials and author.credentials != "" %} &middot; {{ author.credentials }}{% endif %}</p>
     <p class="author-card__bio">{{ author.bio[current_lang] | default: author.bio.en }}{% if author.type == "person" and author.url and author.url != "" %} <a href="{{ author.url }}" rel="me noopener">{{ author.url | remove: "https://" | remove: "http://" | split: "/" | first }}</a>{% endif %}</p>

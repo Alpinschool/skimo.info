@@ -82,7 +82,7 @@ defaults:
       section: blog
       content_type: article
       status: published
-      permalink: /en/blog/:title/
+      permalink: /blog/:title/
   - scope:
       path: "_posts/de"
       type: posts
@@ -114,7 +114,7 @@ defaults:
       section: learn
       content_type: guide
       status: published
-      permalink: /en/guides/:name/
+      permalink: /guides/:name/
   - scope:
       path: "_guides/de"
       type: guides
@@ -147,7 +147,7 @@ defaults:
       content_type: destination
       status: published
       needs_map_js: lazy
-      permalink: /en/destinations/:name/
+      permalink: /destinations/:name/
   - scope:
       path: "_destinations/de"
       type: destinations
@@ -182,7 +182,7 @@ defaults:
       content_type: route
       status: published
       needs_map_js: lazy
-      permalink: /en/routes/:name/
+      permalink: /routes/:name/
   - scope:
       path: "_routes/de"
       type: routes
@@ -216,7 +216,7 @@ defaults:
       section: equipment
       content_type: equipment
       status: published
-      permalink: /en/equipment/:name/
+      permalink: /equipment/:name/
   - scope:
       path: "_equipment/de"
       type: equipment
@@ -248,7 +248,7 @@ defaults:
       section: research
       content_type: research
       status: published
-      permalink: /en/research/:name/
+      permalink: /research/:name/
   - scope:
       path: "_research/de"
       type: research
@@ -280,7 +280,7 @@ defaults:
       section: travel
       content_type: trip_report
       status: published
-      permalink: /en/trip-reports/:name/
+      permalink: /trip-reports/:name/
   - scope:
       path: "_trip_reports/de"
       type: trip_reports
@@ -312,7 +312,7 @@ defaults:
       section: competitions
       content_type: event
       status: published
-      permalink: /en/events/:name/
+      permalink: /events/:name/
   - scope:
       path: "_events/de"
       type: events
@@ -344,7 +344,7 @@ defaults:
       section: glossary
       content_type: glossary
       status: published
-      permalink: /en/glossary/:name/
+      permalink: /glossary/:name/
   - scope:
       path: "_glossary/de"
       type: glossary

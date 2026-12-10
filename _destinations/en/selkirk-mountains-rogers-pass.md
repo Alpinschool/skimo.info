@@ -76,6 +76,8 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: Historic North American alpine climbing center (Mount Sir Donald, Uto Peak, Illecillewaet Névé) combining glacier mountaineering, summer quartzite ridges, and winter ice/mixed pitches.
 hero_image_id: rogers-pass-selkirks
+redirect_from:
+  - /en/destinations/selkirk-mountains-rogers-pass/
 ---
 
 ## North American Ski Mountaineering Benchmark

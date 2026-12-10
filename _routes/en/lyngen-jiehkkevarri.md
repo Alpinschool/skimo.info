@@ -55,6 +55,8 @@ sources:
   url: https://peakbagger.com/peak.aspx?pid=8840
 - title: "Varsom Lyngen"
   url: https://www.varsom.no/en/avalanche-bulletins/forecast/Lyngen/
+redirect_from:
+  - /en/routes/lyngen-jiehkkevarri/
 ---
 
 ## Historical Corridor Overview

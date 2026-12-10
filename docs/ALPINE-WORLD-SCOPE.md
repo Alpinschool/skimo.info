@@ -18,7 +18,7 @@ SKIMO keeps **Ski Mountaineering** as its primary identity, central subject, and
 
 ## Multilingual Hubs & Navigation
 
-- English: `/en/alpine-world/`
+- English: `/alpine-world/`
 - German: `/de/alpine-welt/`
 - French: `/fr/monde-alpin/`
 
@@ -31,6 +31,6 @@ Each hub presents:
 
 ## Content & Metadata Integration
 
-- **Routes (`_routes/`):** Require `primary_activity` (validated by `scripts/validate-editorial.py`) and optional `disciplines` list; filterable by activity on `/en/routes/`, `/de/routes/`, `/fr/routes/`, and labeled in interactive map popups and sidebar cards.
+- **Routes (`_routes/`):** Require `primary_activity` (validated by `scripts/validate-editorial.py`) and optional `disciplines` list; filterable by activity on `/routes/`, `/de/routes/`, `/fr/routes/`, and labeled in interactive map popups and sidebar cards.
 - **Destinations (`_destinations/`):** Support `alpine_activities` (validated discipline IDs) and localized `wider_alpine_notes` rendered in a dedicated *Mountain Activities Beyond Ski Mountaineering* section.
 - **Guides, Equipment & Articles:** Support `disciplines` tags and `interdisciplinary: true`, rendered via `_includes/discipline-pills.html` and indexed in `search.json`.

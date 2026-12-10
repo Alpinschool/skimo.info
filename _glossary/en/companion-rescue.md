@@ -38,7 +38,7 @@ related_ids:
 - article-en-introduction-to-avalanche-safety
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Companion rescue workflow and avalanche burial survival research.
 - title: European Avalanche Warning Services (EAWS)
   url: https://www.avalanches.org/
@@ -49,8 +49,10 @@ tags:
 - avalanche-safety
 - rescue
 hero_image_id: avalanche-rescue-training
+redirect_from:
+  - /en/glossary/companion-rescue/
 ---
 
 Standard companion rescue follows a disciplined sequence: assess secondary avalanche danger, assign roles (alerting mountain rescue while others search), switch transceivers to search mode, execute signal, coarse, and fine search, pinpoint with the probe, excavate strategically to clear the airway first, and provide basic life support and hypothermia protection.
 
-Reading about the workflow is never sufficient on its own; hands-on courses and seasonal partner drills are essential to perform reliably under acute stress. For the full educational sequence—first minutes, V-shaped excavation, airway care, and practice—see [avalanche companion rescue for ski tourers]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).
+Reading about the workflow is never sufficient on its own; hands-on courses and seasonal partner drills are essential to perform reliably under acute stress. For the full educational sequence—first minutes, V-shaped excavation, airway care, and practice—see [avalanche companion rescue for ski tourers]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}).

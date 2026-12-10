@@ -20,6 +20,8 @@ related_terms:
 tags:
 - glossary
 - terminology
+redirect_from:
+  - /en/glossary/surface-hoar/
 ---
 
 Once buried intact, surface hoar can remain a reactive fracture plane for days or weeks.

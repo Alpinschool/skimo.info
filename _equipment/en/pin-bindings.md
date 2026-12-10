@@ -40,6 +40,8 @@ disciplines:
   - ski-mountaineering
   - ski-touring
 hero_image_id: pin-binding-closeup
+redirect_from:
+  - /en/equipment/pin-bindings/
 ---
 
 ## Pin vs. Hybrid vs. Frame Touring Bindings
@@ -92,9 +94,9 @@ Every ski touring binding solves the same mechanical problem: allowing your heel
 
 ## Choosing Between Pin, Hybrid &amp; Frame
 
-- **If you plan to tour regularly:** Start with an **all-round touring pin binding** offering adjustable lateral and vertical release values, at least two climbing-riser heights, an integrated [ski crampon]({{ '/en/glossary/ski-crampons/' | relative_url }}) slot, and ski brakes sized to your ski waist.
+- **If you plan to tour regularly:** Start with an **all-round touring pin binding** offering adjustable lateral and vertical release values, at least two climbing-riser heights, an integrated [ski crampon]({{ '/glossary/ski-crampons/' | relative_url }}) slot, and ski brakes sized to your ski waist.
 - **If one setup must handle heavy resort days plus shorter tours:** A **hybrid binding** offers alpine-like downhill elasticity while keeping a pin-toe pivot uphill, though it adds noticeable weight per foot on long climbs.
-- **Can you use alpine boots on a touring setup?** Only with a **frame binding** (which lifts a heavy rail on every step and leaves your alpine boot with zero walk-mode cuff articulation). For multi-hour climbs, dedicated [touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}) paired with pin bindings dramatically reduce fatigue and blister risk. See [Ski Touring Setup &amp; Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}) for the full sole-binding matrix.
+- **Can you use alpine boots on a touring setup?** Only with a **frame binding** (which lifts a heavy rail on every step and leaves your alpine boot with zero walk-mode cuff articulation). For multi-hour climbs, dedicated [touring boots]({{ '/equipment/touring-boots/' | relative_url }}) paired with pin bindings dramatically reduce fatigue and blister risk. See [Ski Touring Setup &amp; Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}) for the full sole-binding matrix.
 
 ## Release Mechanics, Toe Lockout &amp; Safety Principles
 

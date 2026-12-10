@@ -71,6 +71,8 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: Historic center of Russian alpinism and ski mountaineering, encompassing technical granite/ice faces in Adyl-Su/Ushba north approaches alongside Elbrus.
+redirect_from:
+  - /en/destinations/elbrus-baksan/
 ---
 
 ## Geographic Character & Ski Mountaineering

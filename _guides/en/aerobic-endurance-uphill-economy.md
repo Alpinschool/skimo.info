@@ -25,11 +25,13 @@ disciplines:
 hero_image_id: skimo-world-cup-race
 references:
 - title: Energy cost and physiology of ski mountaineering (SKIMO research summary)
-  url: https://skimo.info/en/research/skimo-energy-cost-physiology/
+  url: https://skimo.info/research/skimo-energy-cost-physiology/
   note: Peer-context summary of foot mass, aerobic demand, and uphill economy relevant to SkiMo training.
 - title: UIAA Medical Commission — Nutrition & hydration in the mountains
   url: https://www.theuiaa.org/mountain-medicine/medical-advice/
   note: Mountain-medicine framing for cold, altitude, and fluid/energy management.
+redirect_from:
+  - /en/guides/aerobic-endurance-uphill-economy/
 ---
 
 ## What “uphill economy” means for ski touring
@@ -44,7 +46,7 @@ Aim for roughly **75–85% of weekly endurance time** at conversational effort (
 
 - **Aerobic base**: Long trail hikes with poles, uphill treadmill walking, easy trail running, or cycling. Build mitochondrial density and capillary networks that later support long skin tracks.
 - **Muscular endurance**: Introduce sustained uphill efforts with a touring-weight pack (or equivalent). Hip flexors, glutes, and calves need time under tension similar to skinning.
-- **Technique transfer**: Practice [skinning, kick turns, and transitions]({{ '/en/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}) so fitness is not wasted on inefficient movement.
+- **Technique transfer**: Practice [skinning, kick turns, and transitions]({{ '/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}) so fitness is not wasted on inefficient movement.
 - **Hard sessions (sparingly)**: Short hill repeats or tempo climbs once or twice weekly for experienced athletes—never as a substitute for base volume.
 
 ## Eccentric strength for the descent
@@ -55,7 +57,7 @@ Keep strength sessions short and recoverable. Two focused lower-body sessions pe
 
 ## Vertical pacing without inventing targets
 
-Published “good” vertical rates vary by fitness, snow, pack weight, altitude, and trail quality. Use personal baselines: note comfortable meters per hour on known day tours, then plan hut stages and spring corridors against that baseline rather than social-media benchmarks. Glossary entry: [vertical gain per hour]({{ '/en/glossary/vertical-per-hour/' | relative_url }}).
+Published “good” vertical rates vary by fitness, snow, pack weight, altitude, and trail quality. Use personal baselines: note comfortable meters per hour on known day tours, then plan hut stages and spring corridors against that baseline rather than social-media benchmarks. Glossary entry: [vertical gain per hour]({{ '/glossary/vertical-per-hour/' | relative_url }}).
 
 ## Cold-weather fueling and cognitive clarity
 
@@ -66,7 +68,7 @@ Practical habits:
 - Start drinking early; do not wait for thirst on cold days.
 - Eat small amounts hourly on long climbs (bars, sandwiches, gels—whatever you actually tolerate while moving).
 - Carry spare gloves and an insulating layer so you can stop briefly to eat without chilling.
-- On multi-day hut trips, treat dinner and breakfast as recovery sessions for the next stage ([hut-to-hut planning]({{ '/en/guides/planning-hut-to-hut-trips/' | relative_url }})).
+- On multi-day hut trips, treat dinner and breakfast as recovery sessions for the next stage ([hut-to-hut planning]({{ '/guides/planning-hut-to-hut-trips/' | relative_url }})).
 
 ## Seasonal outline (northern-hemisphere sketch)
 
@@ -81,6 +83,6 @@ This outline is educational, not a personalized coaching plan. Athletes with med
 
 ## Related reading
 
-- [Ski mountaineering energy-cost research summary]({{ '/en/research/skimo-energy-cost-physiology/' | relative_url }})
-- [Training hub]({{ '/en/training/' | relative_url }})
-- [Beginner ski touring progression]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }})
+- [Ski mountaineering energy-cost research summary]({{ '/research/skimo-energy-cost-physiology/' | relative_url }})
+- [Training hub]({{ '/training/' | relative_url }})
+- [Beginner ski touring progression]({{ '/guides/ski-touring-for-beginners/' | relative_url }})

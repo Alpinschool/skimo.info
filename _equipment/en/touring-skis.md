@@ -39,11 +39,13 @@ disciplines:
   - ski-mountaineering
   - ski-touring
 hero_image_id: touring-skis-pack
+redirect_from:
+  - /en/equipment/touring-skis/
 ---
 
 ## How to Choose Touring Ski Waist Width
 
-Waist width (measured underfoot in millimeters) is the primary lever controlling how a touring ski climbs, traverses firm tracks, and floats in deep winter snow. Narrower skis reduce both ski mass and [climbing skin]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}) drag, while wider skis increase surface area in soft snow at the cost of higher swing weight and greater ankle torque on hard side-hills.
+Waist width (measured underfoot in millimeters) is the primary lever controlling how a touring ski climbs, traverses firm tracks, and floats in deep winter snow. Narrower skis reduce both ski mass and [climbing skin]({{ '/equipment/skins-crampons-poles/' | relative_url }}) drag, while wider skis increase surface area in soft snow at the cost of higher swing weight and greater ankle torque on hard side-hills.
 
 <div class="table-wrap">
   <table>
@@ -96,7 +98,7 @@ Waist width (measured underfoot in millimeters) is the primary lever controlling
 
 ## How to Size Ski Touring Length
 
-Unlike groomed-run alpine skis, touring ski length affects [kick turns]({{ '/en/glossary/kick-turn/' | relative_url }}) on steep slopes, weight on the feet, and maneuverability in tight trees or couloirs. Use height together with body mass, ski ability, and typical terrain rather than height alone:
+Unlike groomed-run alpine skis, touring ski length affects [kick turns]({{ '/glossary/kick-turn/' | relative_url }}) on steep slopes, weight on the feet, and maneuverability in tight trees or couloirs. Use height together with body mass, ski ability, and typical terrain rather than height alone:
 
 <div class="table-wrap">
   <table>
@@ -167,7 +169,7 @@ Can you use touring skis for downhill skiing on groomed pistes—or mount tourin
   </table>
 </div>
 
-Using touring skis occasionally on groomed pistes is fine if paired with an appropriately adjusted binding and realistic speed expectations; avoid treating ultralight carbon skis as daily resort carving skis. For full component pairing, see [Ski Touring Setup &amp; Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}), [Pin, Hybrid &amp; Frame Bindings]({{ '/en/equipment/pin-bindings/' | relative_url }}), and [Touring Boots]({{ '/en/equipment/touring-boots/' | relative_url }}).
+Using touring skis occasionally on groomed pistes is fine if paired with an appropriately adjusted binding and realistic speed expectations; avoid treating ultralight carbon skis as daily resort carving skis. For full component pairing, see [Ski Touring Setup &amp; Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}), [Pin, Hybrid &amp; Frame Bindings]({{ '/equipment/pin-bindings/' | relative_url }}), and [Touring Boots]({{ '/equipment/touring-boots/' | relative_url }}).
 
 ## Maintenance Essentials
 

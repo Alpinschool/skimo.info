@@ -72,6 +72,8 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: 'Major Greater Caucasus mountaineering hub: glaciated alpine peaks (Tetnuldi, Layla), technical granite/mixed icons (Ushba, Shkhara), and winter expedition logistics.'
 hero_image_id: svaneti-mount-ushba
+redirect_from:
+  - /en/destinations/svaneti-caucasus/
 ---
 
 ## Geographic & Ski Mountaineering Character

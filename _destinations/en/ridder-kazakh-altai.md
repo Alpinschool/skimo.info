@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: Early-season Central Asian forest-and-ridge touring benchmark contrasting sharply with the high glaciated Tian Shan.
+redirect_from:
+  - /en/destinations/ridder-kazakh-altai/
 ---
 
 ## Geographic Character & Early-Season Snowpack

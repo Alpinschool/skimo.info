@@ -47,6 +47,8 @@ disciplines:
 - ski-mountaineering
 - glacier-travel
 - high-altitude-mountaineering
+redirect_from:
+  - /en/routes/kazbek-gergeti-glacier/
 ---
 
 ## Historical Route Overview

@@ -78,6 +78,8 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: First documented ski ascent/descent in the 1992 American Alpine Journal and highlighted in peer-reviewed Nepali IFMGA research as Nepal's primary 6,000 m ski-mountaineering objective.
+redirect_from:
+  - /en/destinations/mera-peak-hinku/
 ---
 
 ## Geographic Character & 6,000 m Ski Mountaineering

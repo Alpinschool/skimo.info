@@ -39,7 +39,7 @@ related_ids:
 - article-en-introduction-to-avalanche-safety
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Standardized transceiver search phases in companion rescue.
 - title: European Avalanche Warning Services (EAWS)
   url: https://www.avalanches.org/
@@ -49,8 +49,10 @@ tags:
 - terminology
 - avalanche-safety
 - rescue
+redirect_from:
+  - /en/glossary/coarse-fine-search/
 ---
 
-During the coarse search, speed matters most while staying aligned with the curved electromagnetic flux line. Once the display drops below roughly 3 meters (about 10 feet), rescuers deliberately slow down, lower the transceiver right onto the snow surface, hold its orientation steady, and bracket along perpendicular axes to identify the smallest distance reading before immediately switching to the [avalanche probe]({{ '/en/glossary/avalanche-probe/' | relative_url }}).
+During the coarse search, speed matters most while staying aligned with the curved electromagnetic flux line. Once the display drops below roughly 3 meters (about 10 feet), rescuers deliberately slow down, lower the transceiver right onto the snow surface, hold its orientation steady, and bracket along perpendicular axes to identify the smallest distance reading before immediately switching to the [avalanche probe]({{ '/glossary/avalanche-probe/' | relative_url }}).
 
 Regular hands-on field drills—including multiple-burial scenarios—are essential because electronics and stress behave differently under real rescue pressure.

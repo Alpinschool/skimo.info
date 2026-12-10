@@ -72,6 +72,8 @@ alpine_activities:
 - alpine-rock-climbing
 - snowfield-travel
 wider_alpine_notes: Turkey's premier alpine climbing range, famous for multi-pitch limestone walls, winter mixed routes, and high karst plateaus.
+redirect_from:
+  - /en/destinations/aladaglar-taurus/
 ---
 
 ## Geographic Character & Ski Mountaineering

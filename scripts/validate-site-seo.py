@@ -210,6 +210,7 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
         "en/search.json",
         "de/search.json",
         "fr/search.json",
+        "map-data.json",
         "en/map-data.json",
         "de/map-data.json",
         "fr/map-data.json",
@@ -229,6 +230,7 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
     xml_checked = 0
     xml_files = sorted(
         list(site_dir.glob("sitemap*.xml"))
+        + [site_dir / "blog" / "feed.xml"]
         + [site_dir / lang / "blog" / "feed.xml" for lang in ("en", "de", "fr")]
     )
     ns = {

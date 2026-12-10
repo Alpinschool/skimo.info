@@ -34,8 +34,10 @@ tags:
 - terminology
 - technique
 - mountaineering
+redirect_from:
+  - /en/glossary/ski-depot/
 ---
 
-Establishing a ski depot is common on classic alpine ski-mountaineering peaks whose final ridge or summit block is rock, wind-scoured ice, or too narrow to ski safely. Choosing a sheltered, flat bench clear of overhead seracs, rockfall, and [cornices]({{ '/en/glossary/cornice/' | relative_url }}) makes both the gear transition and the return safer.
+Establishing a ski depot is common on classic alpine ski-mountaineering peaks whose final ridge or summit block is rock, wind-scoured ice, or too narrow to ski safely. Choosing a sheltered, flat bench clear of overhead seracs, rockfall, and [cornices]({{ '/glossary/cornice/' | relative_url }}) makes both the gear transition and the return safer.
 
 In whiteout or blowing snow, marking the depot mentally against terrain features—or with a GPS waypoint—prevents losing equipment during a storm descent.

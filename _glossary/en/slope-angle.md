@@ -40,13 +40,15 @@ references:
   url: https://www.avalanches.org/
   note: Role of terrain steepness in European avalanche risk-reduction frameworks.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Slope-angle classes and measurement in ski-touring terrain.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - terrain
+redirect_from:
+  - /en/glossary/slope-angle/
 ---
 
 Ski mountaineers check slope angle both on topographic slope-shading maps during trip planning and directly in the field using an inclinometer, ski-pole technique, or dedicated compass clinometer.

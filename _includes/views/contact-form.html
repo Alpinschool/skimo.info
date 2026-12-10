@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] %}
 {% assign cfg = site.data.site.config %}
 {% assign contact_configured = false %}
@@ -33,7 +36,7 @@
       </div>
       <label class="form-checkbox">
         <input type="checkbox" name="privacy_consent" required>
-        <span>{{ t.form_privacy_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
+        <span>{{ t.form_privacy_consent }} (<a href="{{ lang_prefix | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
       </label>
       <p class="form-status" data-form-status hidden aria-live="polite"></p>
       <div><button type="submit" class="btn btn--primary">{{ t.form_send }}</button></div>

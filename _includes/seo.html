@@ -50,7 +50,7 @@
 {% assign alt_de = nil %}
 {% assign alt_fr = nil %}
 {% if page.layout == "landing" or page.translation_id == "home" %}
-  {% assign alt_en = '/en/' | absolute_url %}
+  {% assign alt_en = '/' | absolute_url %}
   {% assign alt_de = '/de/' | absolute_url %}
   {% assign alt_fr = '/fr/' | absolute_url %}
   <link rel="alternate" hreflang="en" href="{{ alt_en }}">

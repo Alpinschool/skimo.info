@@ -1,15 +1,15 @@
 # Multilingual Newsletter & Audience Engagement Integration
 
-The public federation headline hub lives at `/feed/`. Legacy newsletter URLs (`/newsletter/`, `/en/newsletter/`, `/de/newsletter/`, `/fr/newsletter/`) permanently redirect there.
+The public federation headline hub lives at `/feed/`. Legacy newsletter URLs (`/newsletter/`, `/newsletter/`, `/de/newsletter/`, `/fr/newsletter/`) permanently redirect there.
 
-EN / DE / FR newsletter subscription forms are currently **unpublished drafts** in `_drafts/en/newsletter-subscription.md` and must stay disabled until an external mailing provider endpoint is configured. Do not re-publish subscription UI on contact pages or the public feed hub while the draft remains inactive.
+EN / DE / FR newsletter subscription forms are currently **unpublished drafts** in `_drafts/newsletter-subscription.md` and must stay disabled until an external mailing provider endpoint is configured. Do not re-publish subscription UI on contact pages or the public feed hub while the draft remains inactive.
 
 ## Privacy & Security Guarantee
 
 - **No static subscriber storage**: Subscriber emails, names, consent logs, and topic preferences are **never** stored in Jekyll files, Git commits, or `localStorage`/`sessionStorage`.
 - **No client-side secrets**: API keys, SMTP credentials, or webhook secrets must **never** be placed in `_config.yml` or browser JavaScript. Only public form submission endpoints or serverless proxy URLs belong in `_config.yml`.
 - **Double opt-in (DOI) required**: Subscriptions must remain unconfirmed until the subscriber clicks a time-limited verification link sent by the email service provider.
-- **GDPR-conscious consent**: Every form requires explicit unchecked opt-in consent linking to the localized Privacy Policy (`/en/privacy/`, `/de/privacy/`, `/fr/privacy/`).
+- **GDPR-conscious consent**: Every form requires explicit unchecked opt-in consent linking to the localized Privacy Policy (`/privacy/`, `/de/privacy/`, `/fr/privacy/`).
 
 ## Configuration Architecture (`_config.yml`)
 
@@ -73,7 +73,7 @@ The public `/feed/` hub displays a curated **Federation News Feed** for alpine s
 Architecture:
 
 1. Shared public page: `feed.md` → `/feed/` (with `redirect_from` for former newsletter URLs).
-2. Draft subscription forms: `_drafts/en/newsletter-subscription.md` (not published in production builds).
+2. Draft subscription forms: `_drafts/newsletter-subscription.md` (not published in production builds).
 3. Source catalog: `_data/federation_feeds.yml` (official websites + public RSS/Atom URLs when available).
 4. Build-time fetcher: `scripts/fetch-federation-feeds.py` writes `_data/generated/federation_news.yml` with title/link/date only (never full article HTML or subscriber data).
 5. Presentation: `_includes/federation-news.html` renders a merged chronological list plus per-source cards.

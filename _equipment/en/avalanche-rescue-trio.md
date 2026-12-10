@@ -43,6 +43,8 @@ disciplines:
 - winter-mountaineering
 - technical-rescue-safety
 hero_image_id: avalanche-transceiver
+redirect_from:
+  - /en/equipment/avalanche-rescue-trio/
 ---
 
 <div class="callout callout--safety">
@@ -52,7 +54,7 @@ hero_image_id: avalanche-transceiver
 
 ## Avalanche Transceiver vs. Beacon: What to Look For
 
-In English, **avalanche transceiver** and **avalanche beacon** refer to the exact same 457 kHz radio device (known as *LVS-Gerät* in German and *DVA* or *ARVA* in French; see [glossary]({{ '/en/glossary/avalanche-transceiver/' | relative_url }})). Modern equipment recommendations from SLF, EAWS, DAV, and Avalanche Canada agree on core hardware baselines rather than brand hype:
+In English, **avalanche transceiver** and **avalanche beacon** refer to the exact same 457 kHz radio device (known as *LVS-Gerät* in German and *DVA* or *ARVA* in French; see [glossary]({{ '/glossary/avalanche-transceiver/' | relative_url }})). Modern equipment recommendations from SLF, EAWS, DAV, and Avalanche Canada agree on core hardware baselines rather than brand hype:
 
 - **Digital 3-antenna architecture (457 kHz, EN 300 718):** Three antennas eliminate the severe flux-line distortions and pinpoint ambiguities of legacy single- or two-antenna units. Retire outdated analog or 1-/2-antenna devices.
 - **Multi-burial marking (flagging):** Allows a rescuer to suppress a located signal and move on to search for additional buried skiers.
@@ -131,7 +133,7 @@ An avalanche airbag backpack inflates one or more large buoyancy chambers when t
 
 ## References &amp; Sources
 
-1. [WSL Institute for Snow and Avalanche Research SLF — Emergency Equipment &amp; Interference Guidance](https://www.slf.ch/en/) — Evidence-based standards for transceivers, shovels, probes, and avalanche airbags.
+1. [WSL Institute for Snow and Avalanche Research SLF — Emergency Equipment &amp; Interference Guidance](https://www.slf.ch/) — Evidence-based standards for transceivers, shovels, probes, and avalanche airbags.
 2. [UIAA — Safety Standard 156 (Avalanche Rescue Shovels)](https://www.theuiaa.org/) — Mechanical testing standard for metal avalanche shovels.
 3. [European Avalanche Warning Services (EAWS)](https://www.avalanches.org/) — Harmonized European avalanche information framework.
 4. [German Alpine Club (DAV) — Safety Research &amp; LVS Standards](https://www.alpenverein.de/) — Recommendations on 3-antenna transceivers, interference margins, and rescue gear.

@@ -40,6 +40,8 @@ disciplines:
   - ski-touring
   - technical-snow-climbing
 hero_image_id: touring-boot-inserts
+redirect_from:
+  - /en/equipment/touring-boots/
 ---
 
 ## Touring Boots vs. Alpine Resort Boots
@@ -91,7 +93,7 @@ Can you ski tour in normal alpine boots—or ski groomed resort runs in touring 
 </div>
 
 - **Touring in alpine boots:** Standard alpine boots lack metal tech inserts (so they cannot clip into pin bindings) and lack a true walk mode, causing short, exhausting strides and severe heel friction on multi-hour climbs.
-- **Resort skiing in touring boots:** Modern all-round and freeride touring boots can handle occasional groomed runs—**only** if the binding explicitly certifies compatibility with the boot's sole standard (ISO 9523 Touring soles do **not** release safely in standard ISO 5355-only alpine bindings!). Always verify sole-binding matching in [Ski Touring Setup &amp; Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
+- **Resort skiing in touring boots:** Modern all-round and freeride touring boots can handle occasional groomed runs—**only** if the binding explicitly certifies compatibility with the boot's sole standard (ISO 9523 Touring soles do **not** release safely in standard ISO 5355-only alpine bindings!). Always verify sole-binding matching in [Ski Touring Setup &amp; Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
 
 ## Fit Principles: Last Width, Instep &amp; Blister Prevention
 
@@ -106,7 +108,7 @@ No specification matters more than anatomical fit. A slightly heavier boot that 
 
 - **Shell materials:** Ultralight carbon and Grilamid shells maintain stiffness at low mass and resist stiffening excessively in deep cold; Pebax and polyurethane shells add weight but often feel smoother and more progressive in refrozen or rough snow.
 - **Closure systems:** Two-buckle or cable-closure touring boots transition rapidly and articulate smoothly; four-buckle boots distribute pressure more evenly on aggressive descents.
-- **Boot crampon fit:** Lugged rubber touring soles are often shorter and more rockered than traditional mountaineering boots. Always test your exact [boot crampons]({{ '/en/equipment/ice-axes-crampons-technical-protection/' | relative_url }}) on your boots at home—checking heel lever engagement, front toe-bail curvature, and center-bar flex—before heading onto firm snow or glaciers.
+- **Boot crampon fit:** Lugged rubber touring soles are often shorter and more rockered than traditional mountaineering boots. Always test your exact [boot crampons]({{ '/equipment/ice-axes-crampons-technical-protection/' | relative_url }}) on your boots at home—checking heel lever engagement, front toe-bail curvature, and center-bar flex—before heading onto firm snow or glaciers.
 
 ## Liner &amp; Hardware Maintenance
 

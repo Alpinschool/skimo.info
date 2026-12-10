@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: Complements eastern Kyrgyzstan's Terskey Ala-Too (Jyrgalan/Karakol) with faster access from Bishkek and broad, treeless high-plateau terrain.
+redirect_from:
+  - /en/destinations/suusamyr-valley/
 ---
 
 ## Geographic Character & Ski Touring Potential

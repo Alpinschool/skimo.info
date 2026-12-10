@@ -71,6 +71,8 @@ alpine_activities:
 - winter-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: Primary winter training and acclimatization corridor for Iranian ski mountaineers preparing for Damavand, Alam-Kuh, and ISMF competition.
+redirect_from:
+  - /en/destinations/alborz-dizin-shemshak/
 ---
 
 ## Geographic Character & Ski Mountaineering

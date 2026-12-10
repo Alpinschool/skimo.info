@@ -39,15 +39,17 @@ references:
   url: https://www.avalanches.org/
   note: Standard European definition of the new snow avalanche problem.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Background on snowfall loading and short-term snowpack stabilization.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - eaws
+redirect_from:
+  - /en/glossary/new-snow-problem/
 ---
 
 Critical factors in a new snow problem include snowfall intensity, total accumulation, temperature trends during the storm (such as warming from cold to denser snow, creating an inverted slab), and the condition of the old snow surface underneath.
 
-Instability typically peaks during and immediately after a storm and often eases within a few days as fresh snow settles—unless deeper [persistent weak layers]({{ '/en/glossary/persistent-weak-layer/' | relative_url }}) or [wind slabs]({{ '/en/glossary/wind-slab/' | relative_url }}) prolong the hazard.
+Instability typically peaks during and immediately after a storm and often eases within a few days as fresh snow settles—unless deeper [persistent weak layers]({{ '/glossary/persistent-weak-layer/' | relative_url }}) or [wind slabs]({{ '/glossary/wind-slab/' | relative_url }}) prolong the hazard.

@@ -39,6 +39,8 @@ tags:
 - terminology
 - difficulty-scales
 - planning
+redirect_from:
+  - /en/glossary/sac-ski-touring-scale/
 ---
 
 In German-speaking Switzerland, Austria, and Germany, the seven grades are abbreviated **L** (Leicht), **WS** (Wenig schwierig), **ZS** (Ziemlich schwierig), **S** (Schwierig), **SS** (Sehr schwierig), **AS** (Außerordentlich schwierig), and **EX** (Extrem schwierig). In French-speaking Alpine literature, the corresponding abbreviations are **F, PD, AD, D, TD, ED, EX**.

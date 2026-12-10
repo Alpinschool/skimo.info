@@ -72,6 +72,8 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: 'Historic center of Central Asian mountaineering: granite walls, mixed routes, ice climbing, and glacier mountaineering around Tuyuk-Su.'
+redirect_from:
+  - /en/destinations/almaty-ile-alatau/
 ---
 
 ## Geographic Character & Ski Mountaineering

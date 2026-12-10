@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: Unique eastern Mediterranean coastal ski touring overlooking the sea; Lebanon became a Full ISMF Member in 2025.
+redirect_from:
+  - /en/destinations/mount-lebanon-cedars/
 ---
 
 ## Geographic Character & Ski Mountaineering

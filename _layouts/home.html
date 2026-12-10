@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
@@ -16,8 +19,8 @@ layout: default
 {% assign classifications = site.data.discovery.classifications %}
 {% assign continents = site.data.discovery.continents %}
 {% assign rotation = site.data.discovery.featured_rotation %}
-{% assign discovery_url = "/en/beyond-the-peaks/" %}
-{% assign alpine_world_url = "/en/alpine-world/" %}
+{% assign discovery_url = "/beyond-the-peaks/" %}
+{% assign alpine_world_url = "/alpine-world/" %}
 {% if current_lang == "de" %}
   {% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}
   {% assign alpine_world_url = "/de/alpine-welt/" %}
@@ -39,9 +42,9 @@ layout: default
     <p class="lede">{{ page.hero_lede }}</p>
     <div class="home-hero__actions">
       <a class="btn btn--accent" href="{{ page.cta_primary_url | default: discovery_url | relative_url }}">{{ page.cta_primary | default: t.discovery_nav_title }} &rarr;</a>
-      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
-      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
-      <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
+      <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+      <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+      <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
     </div>
     <p class="hero-credit">
       {% if current_lang == "de" %}{{ hero_img.caption_de }}{% elsif current_lang == "fr" %}{{ hero_img.caption_fr }}{% else %}{{ hero_img.caption_en }}{% endif %}
@@ -56,9 +59,9 @@ layout: default
       <p class="lede">{{ page.hero_lede }}</p>
       <div class="home-hero__actions">
         <a class="btn btn--accent" href="{{ page.cta_primary_url | default: discovery_url | relative_url }}">{{ page.cta_primary | default: t.discovery_nav_title }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
-        <a class="btn btn--ghost-light" href="{{ '/' | append: current_lang | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
+        <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+        <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+        <a class="btn btn--ghost-light" href="{{ lang_prefix | append: '/safety/' | relative_url }}">{{ page.cta_secondary | default: t.section_safety }}</a>
       </div>
     </div>
     {% include hero-global-visual.html %}
@@ -81,7 +84,7 @@ layout: default
       </div>
       <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
         <a class="btn btn--primary" href="{{ discovery_url | relative_url }}">{{ t.discovery_home_cta }} &rarr;</a>
-        <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.map_view_on_map }}</a>
+        <a class="btn btn--outline" href="{{ lang_prefix | append: '/map/' | relative_url }}">{{ t.map_view_on_map }}</a>
       </div>
     </div>
 
@@ -113,7 +116,7 @@ layout: default
               <div class="card__footer">
                 <a href="{{ dest.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
                 {% if dest.latitude and dest.longitude %}
-                  <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: dest.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+                  <a href="{{ lang_prefix | append: '/map/?focus=' | append: dest.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
                 {% endif %}
               </div>
             </div>
@@ -123,8 +126,8 @@ layout: default
     </div>
 
     <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
-      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} ({{ lang_dests.size }}) &rarr;</a>
-      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a>
+      <a class="btn btn--outline" href="{{ lang_prefix | append: '/destinations/' | relative_url }}">{{ t.section_destinations }} ({{ lang_dests.size }}) &rarr;</a>
+      <a class="btn btn--outline" href="{{ lang_prefix | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a>
     </p>
   </div>
 </section>
@@ -139,8 +142,8 @@ layout: default
       {% endfor %}
     </div>
     <p style="margin-top: 1.5rem; display:flex; flex-wrap:wrap; gap:0.75rem;">
-      <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/blog/' | relative_url }}">{{ t.all_articles }} &rarr;</a>
-      <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/search/' | relative_url }}">{{ t.search }} &rarr;</a>
+      <a class="btn btn--primary" href="{{ lang_prefix | append: '/blog/' | relative_url }}">{{ t.all_articles }} &rarr;</a>
+      <a class="btn btn--outline" href="{{ lang_prefix | append: '/search/' | relative_url }}">{{ t.search }} &rarr;</a>
     </p>
   </div>
 </section>
@@ -221,7 +224,7 @@ layout: default
       <div class="callout callout--safety" style="margin: 0;">
         <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
         <p>{{ t.safety_disclaimer_body }}</p>
-        <p style="margin-top: 0.9rem;"><a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/community/' | relative_url }}">{{ t.section_community }} &rarr;</a></p>
+        <p style="margin-top: 0.9rem;"><a class="btn btn--outline btn--sm" href="{{ lang_prefix | append: '/community/' | relative_url }}">{{ t.section_community }} &rarr;</a></p>
       </div>
       <div class="card">
         <div class="card__body">

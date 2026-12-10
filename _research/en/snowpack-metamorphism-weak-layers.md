@@ -19,10 +19,12 @@ tags:
 direct_answer: When vertical temperature gradients across a snowpack remain weak (roughly below 10 °C/m), water vapor rounds and sinters snow grains into stronger bonded layers; when gradients are strong (roughly above 10 °C/m), rapid kinetic vapor transport grows fragile, angular faceted crystals and depth hoar that form persistent weak layers.
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF — Snow Physics & Avalanches
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
 - title: EAWS — European Avalanche Warning Services Technical Standards
   url: https://www.avalanches.org/
 hero_image_id: snow-pit-profile
+redirect_from:
+  - /en/research/snowpack-metamorphism-weak-layers/
 ---
 
 ## Key Physical Mechanisms

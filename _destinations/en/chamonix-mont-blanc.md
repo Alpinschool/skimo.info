@@ -71,6 +71,8 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: 'World-renowned alpine climbing center: classic glacier routes (Mont Blanc, Vallée Blanche), mixed ridges (Arête des Cosmiques), granite big walls (Grand Capucin, Dru), and Argentière waterfall ice—all distinct from ski mountaineering descents.'
 hero_image_id: chamonix-mont-blanc-winter
+redirect_from:
+  - /en/destinations/chamonix-mont-blanc/
 ---
 
 ## Geographic Character

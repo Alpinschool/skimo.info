@@ -8,7 +8,7 @@ SKIMO supports **fully independent publishing** in English (`en`), German (`de`)
 
 Create a Markdown file inside the target language folder under `_posts/`:
 
-- **English:** `_posts/en/YYYY-MM-DD-your-slug.md` → publishes to `/en/blog/your-slug/`
+- **English:** `_posts/YYYY-MM-DD-your-slug.md` → publishes to `/blog/your-slug/`
 - **German:** `_posts/de/YYYY-MM-DD-ihr-slug.md` → publishes to `/de/blog/ihr-slug/`
 - **French:** `_posts/fr/YYYY-MM-DD-votre-slug.md` → publishes to `/fr/blog/votre-slug/`
 

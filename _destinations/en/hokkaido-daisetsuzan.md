@@ -73,6 +73,8 @@ alpine_activities:
   - winter-mountaineering
   - snowfield-travel
 wider_alpine_notes: "Subarctic winter mountaineering conditions above treeline on Asahidake, Kurodake, and Tokachidake demand full cold-weather layering, wind-slab evaluation, and whiteout navigation."
+redirect_from:
+  - /en/destinations/hokkaido-daisetsuzan/
 ---
 
 ## Geographic Character

@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - alpine-mountaineering
 wider_alpine_notes: Uzbekistan achieved Full ISMF Membership in 2025; Chimgan/Beldersay pairs accessible day touring with steep couloirs on Great Chimgan.
+redirect_from:
+  - /en/destinations/chimgan-beldersay/
 ---
 
 ## Geographic Character & Ski Mountaineering

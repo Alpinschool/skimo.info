@@ -26,7 +26,7 @@ except ImportError as exc:  # pragma: no cover
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG_PATH = ROOT / "_data" / "federation_feeds.yml"
 OUTPUT_PATH = ROOT / "_data" / "generated" / "federation_news.yml"
-USER_AGENT = "SKIMOBot/1.0 (+https://skimo.info; federation-news aggregator; contact via /en/contact/)"
+USER_AGENT = "SKIMOBot/1.0 (+https://skimo.info; federation-news aggregator; contact via /contact/)"
 TIMEOUT_SEC = 20
 MERGED_LIMIT = 16
 

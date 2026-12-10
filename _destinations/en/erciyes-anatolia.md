@@ -71,6 +71,8 @@ alpine_activities:
 - winter-mountaineering
 - technical-snow-climbing
 wider_alpine_notes: ISMF-accredited competition venue hosting Turkish National Ski Mountaineering Championships alongside classic winter alpine climbs.
+redirect_from:
+  - /en/destinations/erciyes-anatolia/
 ---
 
 ## Geographic Character & Ski Mountaineering

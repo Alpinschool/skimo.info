@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign aw = site.data.disciplines.alpine_world %}
 {% assign lang_guides = site.guides | where: "lang", current_lang %}
@@ -59,7 +62,7 @@
             <h3 class="card__title">{{ disc.name[current_lang] | default: disc.name.en }}</h3>
             <p class="card__excerpt">{{ disc.summary[current_lang] | default: disc.summary.en }}</p>
             <div class="card__footer">
-              <a href="{{ '/' | append: current_lang | append: '/search/?q=' | append: disc.name[current_lang] | uri_escape | relative_url }}">{{ t.search }} &rarr;</a>
+              <a href="{{ lang_prefix | append: '/search/?q=' | append: disc.name[current_lang] | uri_escape | relative_url }}">{{ t.search }} &rarr;</a>
             </div>
           </div>
         </article>
@@ -108,10 +111,10 @@
     {% assign p_path = pillar.link_paths[current_lang] | default: pillar.link_path %}
     <article class="card">
       <div class="card__body">
-        <h3 class="card__title"><a href="{{ '/' | append: current_lang | append: p_path | relative_url }}">{{ pillar.title[current_lang] | default: pillar.title.en }}</a></h3>
+        <h3 class="card__title"><a href="{{ lang_prefix | append: p_path | relative_url }}">{{ pillar.title[current_lang] | default: pillar.title.en }}</a></h3>
         <p class="card__excerpt">{{ pillar.summary[current_lang] | default: pillar.summary.en }}</p>
         <div class="card__footer">
-          <a href="{{ '/' | append: current_lang | append: p_path | relative_url }}">{{ t.view_profile }} &rarr;</a>
+          <a href="{{ lang_prefix | append: p_path | relative_url }}">{{ t.view_profile }} &rarr;</a>
         </div>
       </div>
     </article>

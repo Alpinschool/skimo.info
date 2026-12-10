@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign hero_id = page.hero_image_id | default: page.hero_image %}
 {% assign hero_img = nil %}
@@ -13,7 +16,7 @@ layout: default
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
 {% assign cls_obj = site.data.discovery.classifications | where: "id", page.classification | first %}
 {% assign cont_obj = site.data.discovery.continents | where: "id", page.continent | first %}
-{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% assign discovery_url = "/beyond-the-peaks/" %}
 {% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
 
 <article>
@@ -71,7 +74,7 @@ layout: default
       <section class="minimap-section" aria-labelledby="dest-map-heading">
         <div class="minimap-header">
           <h2 id="dest-map-heading">{{ t.map_minimap_heading }}</h2>
-          <a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+          <a class="btn btn--outline btn--sm" href="{{ lang_prefix | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
         </div>
         <div class="minimap-canvas"
           data-skimo-minimap
@@ -246,10 +249,10 @@ layout: default
       {% include table-of-contents.html %}
       <div class="callout">
         <p class="callout__title">{{ t.section_destinations }}</p>
-        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">&larr; {{ t.section_destinations }}</a></p>
+        <p style="font-size:0.88rem;"><a href="{{ lang_prefix | append: '/destinations/' | relative_url }}">&larr; {{ t.section_destinations }}</a></p>
         <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ discovery_url | relative_url }}">{{ t.discovery_nav_title }} &rarr;</a></p>
-        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a></p>
-        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ lang_prefix | append: '/routes/' | relative_url }}">{{ t.section_routes }} &rarr;</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ lang_prefix | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
       </div>
     </aside>
   </div>

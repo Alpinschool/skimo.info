@@ -30,6 +30,8 @@ references:
   url: https://www.theuiaa.org/
   note: International mountaineering safety and training references.
 hero_image_id: alpine-skimo-hero
+redirect_from:
+  - /en/blog/what-is-ski-mountaineering/
 ---
 
 Ski mountaineering sits at the intersection of backcountry skiing and alpine climbing. Unlike alpine resort skiing, where lifts handle vertical gain and ski patrol manages avalanche hazard and groomed runs, ski mountaineers supply their own locomotion uphill, manage snowpack and weather risk independently, and navigate complex winter mountain terrain.
@@ -45,7 +47,7 @@ A typical ski mountaineering ascent combines four technical phases:
 
 ## Why Is It Called "SkiMo" or "skimo"?
 
-"SkiMo" and lowercase "skimo" are the widely used international abbreviations for *ski mountaineering* (see also the glossary entry for [skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})). In everyday usage the term spans two complementary worlds:
+"SkiMo" and lowercase "skimo" are the widely used international abbreviations for *ski mountaineering* (see also the glossary entry for [skimo]({{ '/glossary/ski-mountaineering/' | relative_url }})). In everyday usage the term spans two complementary worlds:
 
 - **Alpine Ski Mountaineering**: Multi-hour or multi-day ascents of peaks, passes, glaciers, and couloirs where route-finding, snow science, and mountaineering judgment are central.
 - **Competitive SkiMo**: Timed races governed by standardized rules (Sprint, Individual, Vertical, Relay, and Mixed Relay) that emphasize aerobic capacity and rapid equipment transitions, culminating in the sport's Olympic debut at Milano Cortina 2026.

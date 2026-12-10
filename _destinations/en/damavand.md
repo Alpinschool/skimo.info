@@ -72,6 +72,8 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: High-altitude stratovolcano mountaineering up to 5,609 m requiring winter acclimatization, wind-chill management, and crampon/ice-axe ascents on frozen volcanic snowfields.
+redirect_from:
+  - /en/destinations/damavand/
 ---
 
 ## Geographic Overview &amp; Elevation Note

@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign map_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
 {% assign map_routes = site.routes | where: "lang", current_lang | sort: "order" %}
@@ -12,7 +15,7 @@
 
 <section class="map-app"
   data-skimo-map
-  data-map-url="{{ '/' | append: current_lang | append: '/map-data.json' | relative_url }}"
+  data-map-url="{{ lang_obj.map_data_url | relative_url }}"
   data-osm-url="{{ site.map.osm_tile_url }}"
   data-topo-url="{{ site.map.topo_tile_url }}"
   data-label-destination="{{ t.map_legend_destination | escape }}"

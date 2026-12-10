@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-10 — English unprefixed root URL architecture (option A)
+
+- **Change type:** Both
+- **Sections affected:** Part A Section 6.1 (First-Class Trilingual Architecture) and related language/homepage/journal references; Part B Section 28.1 Subsystems 3 (Language Editions) and 23 (International SEO)
+- **Summary:** Approved strategic change: English canonical URLs move to the unprefixed root (`/`, `/blog/`, `/guides/`, …) while German and French keep `/de/` and `/fr/`. The site root `/` is the English homepage; `hreflang` `en` and `x-default` target unprefixed English URLs. Legacy `/en/...` URLs remain as redirect stubs; EN feed dual-publishes at `/blog/feed.xml` and `/en/blog/feed.xml`.
+- **Reason for change:** Owner chose option A for English-as-default URL architecture (English is not “the /en/ section”; English lives at the root).
+- **Related implementation paths / commits:** `_config.yml`, `_data/site/languages.yml`, `_data/navigation/en.yml`, `index.md`, `en/**` redirect stubs, `blog/feed.xml`, `_includes/{seo,sitemap-url,atom-feed,language-switcher,structured-data}.html`, layouts/views lang_prefix helpers, `llms.txt`, `scripts/{validate-site-seo,search_pings,test_search_pings,validate-llms-txt}.py`, `lighthouserc.json`
+
 ## 2026-12-10 — Destinations/routes expansion batch 1 (hubs + 8 routes)
 
 - **Change type:** Implementation status update

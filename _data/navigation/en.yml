@@ -1,59 +1,59 @@
 primary:
   - title: Discover
-    url: /en/discover/
+    url: /discover/
     section: discover
   - title: Learn
-    url: /en/learn/
+    url: /learn/
     section: learn
   - title: Safety
-    url: /en/safety/
+    url: /safety/
     section: safety
   - title: Equipment
-    url: /en/equipment/
+    url: /equipment/
     section: equipment
   - title: Destinations
-    url: /en/destinations/
+    url: /destinations/
     section: destinations
   - title: Beyond the Peaks
-    url: /en/beyond-the-peaks/
+    url: /beyond-the-peaks/
     section: discovery-engine
   - title: Routes
-    url: /en/routes/
+    url: /routes/
     section: routes
   - title: Blog
-    url: /en/blog/
+    url: /blog/
     section: blog
 
 secondary:
   - title: The Wider Alpine World
-    url: /en/alpine-world/
+    url: /alpine-world/
     section: alpine-world
   - title: Where Disciplines Meet
-    url: /en/where-disciplines-meet/
+    url: /where-disciplines-meet/
     section: where-disciplines-meet
   - title: Interactive Map
-    url: /en/map/
+    url: /map/
     section: map
   - title: Training
-    url: /en/training/
+    url: /training/
     section: training
   - title: Science & Research
-    url: /en/research/
+    url: /research/
     section: research
   - title: Competitions
-    url: /en/competitions/
+    url: /competitions/
     section: competitions
   - title: Travel & Expeditions
-    url: /en/travel/
+    url: /travel/
     section: travel
   - title: Media
-    url: /en/media/
+    url: /media/
     section: media
   - title: Glossary
-    url: /en/glossary/
+    url: /glossary/
     section: glossary
   - title: Community
-    url: /en/community/
+    url: /community/
     section: community
   - title: Federation Feed
     url: /feed/
@@ -64,73 +64,73 @@ footer:
     heading: Knowledge
     links:
       - title: Discover SkiMo
-        url: /en/discover/
+        url: /discover/
       - title: Learning Center
-        url: /en/learn/
+        url: /learn/
       - title: Mountain Safety
-        url: /en/safety/
+        url: /safety/
       - title: Equipment Reference
-        url: /en/equipment/
+        url: /equipment/
       - title: Training & Performance
-        url: /en/training/
+        url: /training/
       - title: Science & Research
-        url: /en/research/
+        url: /research/
       - title: The Wider Alpine World
-        url: /en/alpine-world/
+        url: /alpine-world/
       - title: Where Disciplines Meet
-        url: /en/where-disciplines-meet/
+        url: /where-disciplines-meet/
   explore:
     heading: Explore
     links:
       - title: Discover Beyond the Famous Peaks
-        url: /en/beyond-the-peaks/
+        url: /beyond-the-peaks/
       - title: Interactive Map
-        url: /en/map/
+        url: /map/
       - title: Destinations
-        url: /en/destinations/
+        url: /destinations/
       - title: Route Database
-        url: /en/routes/
+        url: /routes/
       - title: Competitions
-        url: /en/competitions/
+        url: /competitions/
       - title: Travel & Expeditions
-        url: /en/travel/
+        url: /travel/
       - title: Media & Galleries
-        url: /en/media/
+        url: /media/
       - title: Technical Glossary
-        url: /en/glossary/
+        url: /glossary/
       - title: Community & Resources
-        url: /en/community/
+        url: /community/
   editorial:
     heading: Journal & Search
     links:
       - title: English Blog
-        url: /en/blog/
+        url: /blog/
       - title: Categories
-        url: /en/blog/category/
+        url: /blog/category/
       - title: Tags
-        url: /en/blog/tag/
+        url: /blog/tag/
       - title: Authors
-        url: /en/blog/author/
+        url: /blog/author/
       - title: Archives
-        url: /en/blog/archive/
+        url: /blog/archive/
       - title: Search SKIMO
-        url: /en/search/
+        url: /search/
       - title: Federation Feed
         url: /feed/
       - title: Atom Feed (EN)
-        url: /en/blog/feed.xml
+        url: /blog/feed.xml
   governance:
     heading: Governance
     links:
       - title: About SKIMO
-        url: /en/about/
+        url: /about/
       - title: Editorial & Review Policy
-        url: /en/editorial-policy/
+        url: /editorial-policy/
       - title: Photo Credits & Licenses
-        url: /en/photo-credits/
+        url: /photo-credits/
       - title: Privacy & Cookie Policy
-        url: /en/privacy/
+        url: /privacy/
       - title: Terms of Use
-        url: /en/terms/
+        url: /terms/
       - title: Contact
-        url: /en/contact/
+        url: /contact/

@@ -21,6 +21,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: snow-cornice-ridge
+redirect_from:
+  - /en/glossary/cornice/
 ---
 
 Give corniced ridgelines a generous margin on the windward side, especially during warm afternoons or poor visibility.

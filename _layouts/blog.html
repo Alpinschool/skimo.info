@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign categories = site.data.categories[current_lang] %}
@@ -13,7 +16,7 @@ layout: default
 {% assign offset_val = cur_page | minus: 1 | times: per_page %}
 {% assign featured_post = lang_posts | where: "featured", true | first | default: lang_posts.first %}
 {% assign editor_picks = lang_posts | where: "editor_pick", true %}
-{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+{% assign base_blog = lang_prefix | append: "/blog/" %}
 
 <header class="page-header">
   <div class="wrap">
