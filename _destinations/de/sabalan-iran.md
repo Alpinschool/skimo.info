@@ -41,7 +41,8 @@ safety_considerations: Große Höhe nahe 5.000 m, heftige Höhenwinde, harter Mo
 weather_avalanche_resources: IRIMO (Iran Meteorological Organization), synoptische Gebirgsmodelle (ECMWF/GFS)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-sabalan-northeast-shabil
 related_destinations:
 - dest-damavand
 - dest-alborz-dizin-shemshak

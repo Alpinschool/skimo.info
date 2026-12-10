@@ -49,7 +49,8 @@ safety_considerations: Tempêtes arctiques rapides, grosses corniches, couches f
 weather_avalanche_resources: Varsom.no (NVE Lyngen Avalanche Forecast), Yr.no (MET Norway)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-lyngen-jiehkkevarri
 related_destinations:
 - dest-selkirk-rogers-pass
 - dest-patagonian-andes-bariloche

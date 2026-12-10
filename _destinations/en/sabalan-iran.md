@@ -41,7 +41,8 @@ safety_considerations: High altitude near 5,000 m, severe NW Caspian/Caucasian s
 weather_avalanche_resources: IRIMO (Iran Meteorological Organization), mountain synoptic models (ECMWF/GFS)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-sabalan-northeast-shabil
 related_destinations:
 - dest-damavand
 - dest-alborz-dizin-shemshak

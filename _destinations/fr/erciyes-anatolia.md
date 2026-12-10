@@ -40,7 +40,8 @@ safety_considerations: Chutes de pierres volcaniques dans les couloirs sommitaux
 weather_avalanche_resources: Service météorologique turc (MGM), stations météo locales d'Erciyes
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-erciyes-east-tekir
 related_destinations:
 - dest-aladaglar-taurus
 - dest-palandoken-erzurum

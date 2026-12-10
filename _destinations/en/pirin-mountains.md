@@ -40,7 +40,8 @@ safety_considerations: Steep marble and granite cirques above Banderitsa and Tod
 weather_avalanche_resources: PSS Bulgaria (pss-bg.bg), BEFSA avalanche observations, NIMH Bulgaria weather
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-pirin-vihren-kabata
 related_destinations:
 - dest-julian-alps
 - dest-kackar-mountains

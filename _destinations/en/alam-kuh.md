@@ -53,7 +53,8 @@ safety_considerations: Serious alpine commitment, deep spring wet-snow avalanche
 weather_avalanche_resources: IRIMO synoptic forecasts, local IMSF Kelardasht center reports (no daily EAWS-style avalanche bulletin)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-alam-kuh-hesarchal
 related_destinations:
 - dest-damavand
 - dest-kackar-mountains

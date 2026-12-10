@@ -41,7 +41,8 @@ safety_considerations: Contraste marqué entre l'enneigement maritime lourd au n
 weather_avalanche_resources: Service météorologique turc (MGM), modèles synoptiques alpins (pas de bulletin avalanche quotidien)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-kackar-ayder-kavron
 related_destinations:
 - dest-svaneti-caucasus
 - dest-alam-kuh

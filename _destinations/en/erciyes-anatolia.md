@@ -40,7 +40,8 @@ safety_considerations: Loose volcanic rockfall in steep summit gullies (especial
 weather_avalanche_resources: Turkish State Meteorological Service (MGM), Erciyes mountain weather stations
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-erciyes-east-tekir
 related_destinations:
 - dest-aladaglar-taurus
 - dest-palandoken-erzurum

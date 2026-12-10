@@ -40,7 +40,8 @@ safety_considerations: Steinschlaggefahr durch brüchiges Vulkangestein in steil
 weather_avalanche_resources: Türkischer Wetterdienst (MGM), lokale Wetterstationen am Erciyes
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-erciyes-east-tekir
 related_destinations:
 - dest-aladaglar-taurus
 - dest-palandoken-erzurum

@@ -41,7 +41,8 @@ safety_considerations: Les cirques de marbre et de granite au-dessus de Banderit
 weather_avalanche_resources: PSS Bulgarie (pss-bg.bg), observations avalanche BEFSA, météo NIMH Bulgarie
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-pirin-vihren-kabata
 related_destinations:
 - dest-julian-alps
 - dest-kackar-mountains

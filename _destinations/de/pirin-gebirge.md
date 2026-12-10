@@ -41,7 +41,8 @@ safety_considerations: Steile Marmor- und Granitkare oberhalb von Banderiza und 
 weather_avalanche_resources: PSS Bulgarien (pss-bg.bg), BEFSA-Lawinenbeobachtungen, NIMH Bulgarien
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-pirin-vihren-kabata
 related_destinations:
 - dest-julian-alps
 - dest-kackar-mountains

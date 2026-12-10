@@ -41,7 +41,8 @@ safety_considerations: Extreme subarktische Windkälte, plötzliche Whiteouts au
 weather_avalanche_resources: Japan Meteorological Agency (JMA) Wetter- und Vulkanwarnungen, Japan Avalanche Network (JAN) Regionalhinweise
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-hokkaido-asahidake
 related_destinations:
   - dest-selkirk-rogers-pass
   - dest-lyngen-alps

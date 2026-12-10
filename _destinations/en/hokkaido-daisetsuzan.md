@@ -40,7 +40,8 @@ safety_considerations: Severe subarctic wind chill, sudden whiteouts over featur
 weather_avalanche_resources: Japan Meteorological Agency (JMA) volcanic & weather advisories, Japan Avalanche Network (JAN) regional information
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-hokkaido-asahidake
 related_destinations:
   - dest-selkirk-rogers-pass
   - dest-lyngen-alps
