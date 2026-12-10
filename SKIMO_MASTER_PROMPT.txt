@@ -1666,8 +1666,13 @@ Status Vocabulary:
             Claude-User, PerplexityBot, Perplexity-User, Applebot,
             Applebot-Extended, CCBot, Amazonbot, Meta-ExternalAgent,
             cohere-ai, Bytespider, DuckAssistBot, MistralAI-User, etc.,
-            resolving Discrepancy 6), aligned llms.txt, and multilingual 404
-            are implemented and verified via production build and automated CI
+            resolving Discrepancy 6), aligned llms.txt (2026-12-10 upgrade adds
+            operator entity facts for Kaveh Rezaei Shiraz from verified config
+            fields only, one-line hub summaries, selected high-intent article
+            URLs, and DE Impressum / FR Mentions légales links; validated by
+            scripts/validate-llms-txt.py wired into validate_project.py; no
+            per-language llms.txt variants), and multilingual 404 are
+            implemented and verified via production build and automated CI
             quality gates (scripts/validate-site-seo.py verifies JSON-LD
             blocks, canonicals, strict HTML+XML hreflang reciprocity, and
             non-timestamp ?v= cache-busters; html-proofer verifies internal

@@ -62,6 +62,7 @@ REQUIRED_FILES = (
     "search.json",
     "scripts/validate-editorial.py",
     "scripts/validate-site-seo.py",
+    "scripts/validate-llms-txt.py",
 )
 
 REQUIRED_DIRS = (
@@ -365,6 +366,55 @@ def check_editorial(report: Report, env_info: dict[str, Any]) -> None:
                 essential=True,
                 detail=f"validate-editorial.py exited with code {proc.returncode}",
                 messages=errors[:40] or lines[-20:],
+            )
+        )
+    print_result(report.results[-1])
+
+
+# ---------------------------------------------------------------------------
+# B2. llms.txt validation (supplementary AI discovery aid)
+# ---------------------------------------------------------------------------
+
+
+def check_llms_txt(report: Report) -> None:
+    print_stage(
+        "B2. llms.txt validation",
+        "Reuses scripts/validate-llms-txt.py (entity facts vs config, hub URLs, no invented legal fields).",
+    )
+    script = ROOT / "scripts" / "validate-llms-txt.py"
+    if not script.is_file():
+        report.add(
+            CheckResult(
+                name="llms.txt validation",
+                status="failed",
+                essential=True,
+                detail="scripts/validate-llms-txt.py is missing",
+            )
+        )
+        print_result(report.results[-1])
+        return
+
+    proc = run_cmd([sys.executable, str(script)], cwd=ROOT, timeout=60)
+    combined = ((proc.stdout or "") + (proc.stderr or "")).strip()
+    lines = [ln for ln in combined.splitlines() if ln.strip()]
+    if proc.returncode == 0:
+        report.add(
+            CheckResult(
+                name="llms.txt validation",
+                status="passed",
+                essential=True,
+                detail=lines[-1] if lines else "llms.txt validation passed",
+                messages=lines[:8],
+            )
+        )
+    else:
+        report.add(
+            CheckResult(
+                name="llms.txt validation",
+                status="failed",
+                essential=True,
+                detail=f"validate-llms-txt.py exited with code {proc.returncode}",
+                messages=lines[:40],
             )
         )
     print_result(report.results[-1])
@@ -1444,6 +1494,7 @@ def main(argv: Optional[list[str]] = None) -> int:
     report = Report()
     env_info = check_environment(report)
     check_editorial(report, env_info)
+    check_llms_txt(report)
 
     site_dir = resolve_site_dir(Path(args.destination) if args.destination else None)
     built = False

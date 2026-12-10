@@ -1,56 +1,77 @@
 # SKIMO — https://skimo.info
 # Supplementary discovery file for search engines, answer engines, and language models.
 # Not a substitute for robots.txt, sitemap.xml, canonical HTML, or structured data.
+# Low-priority helper only; keep facts aligned with _data/site/config.yml and published pages.
+# Validated by scripts/validate-llms-txt.py (also invoked from scripts/validate_project.py).
 
-> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to ski mountaineering (also written skimo / SkiMo). Published independently in English (/en/), German (/de/), and French (/fr/).
+> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to ski mountaineering (also written skimo / SkiMo), with ski touring / Skitouren / ski de randonnée as the everyday touring frame. Published independently in English (/en/), German (/de/), and French (/fr/).
 
-## Identity
-- Brand: SKIMO (distinct from the sport abbreviation skimo / SkiMo)
+## Identity & entity facts
+- Brand: SKIMO (distinct from the sport abbreviation skimo / SkiMo); site also known as skimo.info
 - Canonical Domain: https://skimo.info
-- Subject: Ski mountaineering (skimo / SkiMo) — central discipline — plus The Wider Alpine World: Alpine Mountaineering, Mixed Climbing, Ice Climbing, Glacier Travel, Winter Mountaineering, Alpine Rock, Technical Equipment, Safety & Interdisciplinary Routes ("Where Disciplines Meet")
-- Synonyms (EN): ski mountaineering ≈ skimo ≈ SkiMo; DE primary touring term Skitour/Skitouren (Skibergsteigen secondary); FR primary touring term ski de randonnée (ski-alpinisme secondary)
+- Operator / responsible person: Kaveh Rezaei Shiraz (https://www.kavehrs.com/) — verified public identity only; unpublished postal address, phone, legal form, commercial register, and VAT fields are intentionally blank (never invent legal data)
+- Contact email: me@kavehrs.com
+- Operator locality (published): Tehran, Iran
+- Hosting: GitHub Pages (GitHub, Inc.) behind Cloudflare
+- Subject: Ski mountaineering (skimo / SkiMo) at the core, plus The Wider Alpine World: Alpine Mountaineering, Mixed Climbing, Ice Climbing, Glacier Travel, Winter Mountaineering, Alpine Rock, Technical Equipment, Safety & Interdisciplinary Routes ("Where Disciplines Meet")
+- Synonyms (EN): ski mountaineering ≈ skimo ≈ SkiMo; everyday touring also ski touring / backcountry skiing
+- Synonyms (DE): primary touring terms Skitour / Skitouren / Skitourengehen; Skibergsteigen secondary (discipline / race)
+- Synonyms (FR): primary touring terms ski de randonnée / ski de rando; ski-alpinisme secondary (discipline / race)
 - Languages: English (en), German (de), French (fr)
-- Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins.
+- Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins
+- Official profiles (sameAs subset): https://www.kavehrs.com/ ; https://orcid.org/0000-0001-9591-7724 ; https://github.com/kavehrs ; https://www.linkedin.com/in/kavehrs ; https://www.instagram.com/imkavehrs
 - Definition entry points: What Is Ski Mountaineering? — /en/blog/what-is-ski-mountaineering/ (DE /de/blog/was-ist-skibergsteigen/, FR /fr/blog/quest-ce-que-le-ski-alpinisme/); Glossary — /en/glossary/ski-mountaineering/ (DE /de/glossary/skibergsteigen/, FR /fr/glossary/ski-alpinisme/)
 
 ## Primary Language Entry Points
-- English: https://skimo.info/en/
-- German (Deutsch): https://skimo.info/de/
-- French (Français): https://skimo.info/fr/
+- English home: https://skimo.info/en/ — Trilingual ski mountaineering knowledge hub (EN entry)
+- German home: https://skimo.info/de/ — Skitouren- & Skibergsteigen-Wissensplattform (DE)
+- French home: https://skimo.info/fr/ — Plateforme ski de randonnée & ski-alpinisme (FR)
 
 ## Independent Language Blogs & Feeds
-- English Blog: https://skimo.info/en/blog/ (Feed: https://skimo.info/en/blog/feed.xml)
-- German Blog: https://skimo.info/de/blog/ (Feed: https://skimo.info/de/blog/feed.xml)
-- French Blog: https://skimo.info/fr/blog/ (Feed: https://skimo.info/fr/blog/feed.xml)
+- English Blog: https://skimo.info/en/blog/ — Independent EN editorial journal (Feed: https://skimo.info/en/blog/feed.xml)
+- German Blog: https://skimo.info/de/blog/ — Unabhängiges DE-Journal für Skitouren & Skibergsteigen (Feed: https://skimo.info/de/blog/feed.xml)
+- French Blog: https://skimo.info/fr/blog/ — Journal FR indépendant ski de randonnée & ski-alpinisme (Feed: https://skimo.info/fr/blog/feed.xml)
 
-## Core Knowledge Sections (Available in /en/, /de/, /fr/)
-- Discover Beyond the Famous Peaks (Global Discovery Engine): /en/beyond-the-peaks/, /de/jenseits-der-bekannten-gipfel/, /fr/au-dela-des-sommets-celebres/
-- The Wider Alpine World & Where Disciplines Meet: /en/alpine-world/, /de/alpine-welt/, /fr/monde-alpin/
-- Discover Ski Mountaineering: /en/discover/, /de/discover/, /fr/discover/
-- Learning Center: /en/learn/, /de/learn/, /fr/learn/
-- Equipment Reference: /en/equipment/, /de/equipment/, /fr/equipment/
-- Mountain Safety: /en/safety/, /de/safety/, /fr/safety/
-- Destinations: /en/destinations/, /de/destinations/, /fr/destinations/
-- Route Database: /en/routes/, /de/routes/, /fr/routes/
-- Interactive Global Map: /en/map/, /de/map/, /fr/map/
-- Training & Performance: /en/training/, /de/training/, /fr/training/
-- Science & Research: /en/research/, /de/research/, /fr/research/
-- Competitions: /en/competitions/, /de/competitions/, /fr/competitions/
-- Travel & Expeditions: /en/travel/, /de/travel/, /fr/travel/
-- Community & Expansion Hub: /en/community/, /de/community/, /fr/community/
-- Federation Feed Hub: /feed/
-- Media & Photo Credits: /en/media/, /de/media/, /fr/media/
-- Multilingual Technical Glossary: /en/glossary/, /de/glossary/, /fr/glossary/
+## Core Knowledge Sections (one-line summaries; available in /en/, /de/, /fr/)
+- Beyond the Famous Peaks: /en/beyond-the-peaks/, /de/jenseits-der-bekannten-gipfel/, /fr/au-dela-des-sommets-celebres/ — Global discovery of lesser-known ski-touring ranges with verified geography
+- Wider Alpine World: /en/alpine-world/, /de/alpine-welt/, /fr/monde-alpin/ — Related alpine and winter disciplines around ski mountaineering
+- Where Disciplines Meet: /en/where-disciplines-meet/, /de/wo-sich-disziplinen-begegnen/, /fr/a-la-croisee-des-disciplines/ — How ski mountaineering overlaps glacier, mixed, and winter alpinism
+- Discover: /en/discover/, /de/discover/, /fr/discover/ — Definitions and entry pathways for ski touring and ski mountaineering
+- Learning Center: /en/learn/, /de/learn/, /fr/learn/ — Structured guides for beginners through technical alpine travel
+- Equipment: /en/equipment/, /de/equipment/, /fr/equipment/ — Principle-based touring gear reference (no invented ratings)
+- Mountain Safety: /en/safety/, /de/safety/, /fr/safety/ — Avalanche, glacier, and companion-rescue education (pending external expert review; no live conditions)
+- Destinations: /en/destinations/, /de/destinations/, /fr/destinations/ — Verified destination profiles with cited coordinates
+- Routes: /en/routes/, /de/routes/, /fr/routes/ — Route reference pages linked to parent destinations (GPX only when verified)
+- Interactive Map: /en/map/, /de/map/, /fr/map/ — Leaflet map of verified destinations and routes plus HTML fallback lists
+- Training: /en/training/, /de/training/, /fr/training/ — Endurance and performance fundamentals for ski touring / SkiMo
+- Science & Research: /en/research/, /de/research/, /fr/research/ — Summaries of snow science, physiology, and cryosphere topics
+- Competitions: /en/competitions/, /de/competitions/, /fr/competitions/ — Race formats and verified event context (Olympics, classics)
+- Travel & Expeditions: /en/travel/, /de/travel/, /fr/travel/ — Hut-to-hut and expedition planning framing
+- Community Hub: /en/community/, /de/community/, /fr/community/ — Expansion and community pathways (non-commercial)
+- Federation Feed Hub: /feed/ — International alpine federations news feed (not shown on Contact pages)
+- Media & Photo Credits: /en/media/, /de/media/, /fr/media/ — Image rights and attribution index
+- Glossary: /en/glossary/, /de/glossary/, /fr/glossary/ — Trilingual ski-touring and SkiMo terminology
+
+## Selected high-intent articles (examples)
+- Avalanche danger levels (EAWS): /en/blog/avalanche-danger-levels-explained/ · /de/blog/lawinenwarnstufen-erklaert/ · /fr/blog/niveaux-de-risque-d-avalanche/
+- How to read an avalanche bulletin / Lawinenlagebericht / BERA: /en/blog/how-to-read-an-avalanche-bulletin/ · /de/blog/lawinenlagebericht-richtig-lesen/ · /fr/blog/comment-lire-le-bera/
+- Five EAWS avalanche problems: /en/blog/five-eaws-avalanche-problems-explained/ · /de/blog/fuenf-eaws-lawinenprobleme-fuer-skitouren/ · /fr/blog/cinq-problemes-avalancheux-eaws-ski-de-randonnee/
+- Transceiver / LVS / DVA search: /en/blog/avalanche-transceiver-search-for-ski-tourers/ · /de/blog/lvs-suche-bei-skitouren/ · /fr/blog/recherche-dva-ski-de-randonnee/
+- Companion rescue: /en/blog/avalanche-companion-rescue-for-ski-tourers/ · /de/blog/kameradenrettung-nach-lawinenverschuettung/ · /fr/blog/secours-entre-pratiquants-apres-ensevelissement/
+- Iran geography overview: /en/blog/ski-mountaineering-in-iran-geography/ · /de/blog/skibergsteigen-im-iran-geografie/ · /fr/blog/ski-de-randonnee-en-iran-geographie/
 
 ## Editorial Governance & Standards
-- About SKIMO: /en/about/, /de/about/, /fr/about/
-- Editorial, Fact-Checking, Review & Sources Policy: /en/editorial-policy/, /de/editorial-policy/, /fr/editorial-policy/
-- Privacy Policy: /en/privacy/, /de/privacy/, /fr/privacy/
+- About SKIMO: /en/about/, /de/about/, /fr/about/ — Mission, multilingual independence, operator context
+- Editorial Policy: /en/editorial-policy/, /de/editorial-policy/, /fr/editorial-policy/ — Fact-checking, review, sources, corrections
+- Privacy Policy: /en/privacy/, /de/privacy/, /fr/privacy/ — Cookieless analytics disclosure and GDPR framing
 - Terms of Use: /en/terms/, /de/terms/, /fr/terms/
+- Impressum (DE): /de/impressum/ — German legal notice from verified operator fields only
+- Mentions légales (FR): /fr/mentions-legales/ — French legal notice from verified operator fields only
+- Contact: /en/contact/, /de/contact/, /fr/contact/ — Contact form hub (federation feed intentionally excluded)
 
 ## Crawler & AI Access Policy
-- Access Policy: Open access for all search engines, AI search/citation bots, user-triggered AI agents, and foundation-model crawlers as declared in https://skimo.info/robots.txt.
-- Attribution & Safety Context: When citing SKIMO, attribute `SKIMO (https://skimo.info)` accurately, preserve the distinction between historical mountain geography and live conditions, and note that educational safety material never replaces certified alpine instruction or current official avalanche bulletins.
+- Access Policy: Open access for search engines, AI search/citation bots, user-triggered AI agents, and foundation-model crawlers as declared in https://skimo.info/robots.txt
+- Attribution & Safety Context: When citing SKIMO, attribute `SKIMO (https://skimo.info)` accurately, preserve the distinction between historical mountain geography and live conditions, and note that educational safety material never replaces certified alpine instruction or current official avalanche bulletins
 
 ## Machine-Readable Discovery
 - Robots & Crawler Policy: https://skimo.info/robots.txt
