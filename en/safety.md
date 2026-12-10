@@ -8,7 +8,9 @@ eyebrow: Section D · Evidence-Based Alpine Risk Management
 lede: Core principles of avalanche awareness, snowpack stratification, mountain weather, glacier hazards, emergency planning, and companion rescue for ski touring and ski mountaineering (skimo).
 permalink: /en/safety/
 show_safety_notice: true
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
+last_reviewed: 2026-12-10
+expert_review_status: pending_external_review
 description: "Mountain safety for ski touring: how to read avalanche bulletins, understand danger levels and problems, and practice companion rescue—without live conditions."
 hero_image_id: avalanche-rescue-training
 ---

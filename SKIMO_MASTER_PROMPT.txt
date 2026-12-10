@@ -1322,15 +1322,17 @@ Status Vocabulary:
            _includes/author-card.html, _includes/reading-time.html,
            _includes/table-of-contents.html, _includes/related-content.html,
            _includes/pagination.html, _includes/atom-feed.xml
-   Notes:  Contains 13 EN posts, 13 DE posts, 12 FR posts, plus category, tag,
+   Notes:  Contains 13 EN posts, 13 DE posts, 13 FR posts, plus category, tag,
            author, archive, page/2–page/3 pagination, and Atom feeds. Full
            editorial metadata (content_id, status, reviewer, alpine_activities)
            validated with 0 errors; broken blog hero_image_id references
-           repaired and verified in _site/. Includes the 2026-12-10 trilingual
-           avalanche danger-levels deep dive (EN/DE/FR) with shared
-           translation_id, following the 2026-12-09 companion-rescue,
-           2026-12-08 bulletin-reading, 2026-12-07 transceiver-search, and
-           2026-12-06 EAWS avalanche-problems articles.
+           repaired and verified in _site/. FR parity restored 2026-12-10 with
+           the Iran geography companion (`ski de randonnée en Iran`) sharing
+           translation_id `article-iran-skimo-geography` with EN/DE. Includes
+           the 2026-12-10 trilingual avalanche danger-levels deep dive
+           (EN/DE/FR) with shared translation_id, following the 2026-12-09
+           companion-rescue, 2026-12-08 bulletin-reading, 2026-12-07
+           transceiver-search, and 2026-12-06 EAWS avalanche-problems articles.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
@@ -1439,7 +1441,17 @@ Status Vocabulary:
             ice/mixed hazards, where disciplines meet) plus 6 beginner and
             equipment SEO/GEO cluster guides from PR #19 (ski touring for
             beginners, equipment checklist, rent vs buy, choosing courses,
-            setup/compatibility, and uphill skiing at resorts).
+            setup/compatibility, and uphill skiing at resorts). 2026-12-10
+            content-audit-refresh deepened the previously thin original-8
+            cluster (hut planning, aerobic endurance, glacier travel,
+            mountain ethics, rope systems, winter ice/mixed hazards) in
+            EN/DE/FR with cited references, internal links, and
+            `expert_review_status: pending_external_review` on safety-
+            sensitive glacier/rope/winter guides; body depth now clears the
+            ~400-word thin-content threshold on the refreshed EN editions
+            (DE compound-word counts remain lower by language structure).
+            Remaining depth work: choosing-courses / where-disciplines-meet
+            borderline pages and further DE/FR eloquence passes.
 
 12. Equipment Database
     Status: Partially implemented
@@ -1470,12 +1482,16 @@ Status Vocabulary:
             and the 2026-12-10 trilingual avalanche danger-levels deep dive
             (Lawinenwarnstufen / niveaux de risque) covering EAWS levels 1–5,
             stability/distribution/size, level-3 accident statistics, common
-            misreadings, and pairing with problems and terrain. Safety guides
-            and articles without a verified credentialed human reviewer still
-            require this explicit flag. Needs deeper coverage of decision
-            frameworks (Reduktionsmethode, Stop or Go, 3×3), weather,
-            navigation, emergency planning, ice/mixed hazards, rope systems,
-            and cold exposure/hypothermia.
+            misreadings, and pairing with problems and terrain. Safety hubs
+            `/{en,de,fr}/safety/` were re-checked 2026-12-10 with
+            `last_reviewed: 2026-12-10` and the same pending-external-review
+            flag (no invented reviewers). Glacier, rope-systems, and winter
+            ice/mixed safety guides were depth-refreshed the same day and
+            carry the pending flag. Safety guides and articles without a
+            verified credentialed human reviewer still require this explicit
+            flag. Needs deeper coverage of decision frameworks
+            (Reduktionsmethode, Stop or Go, 3×3), weather, navigation, and
+            emergency planning.
 
 14. Training & Performance
     Status: Partially implemented
@@ -1553,7 +1569,7 @@ Status Vocabulary:
             destinations × 3 langs and 7 routes × 3 langs retain heroes; the
             newly added 24 destinations × 3 and 6 routes × 3 use clean
             topo-card fallback pending geographically accurate open-license
-            or owner-supplied photography).             Full hero coverage remains for 38
+            or owner-supplied photography).             Full hero coverage remains for 39
             blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
             trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
             beginner/equipment-cluster guides received verified heroes; 3
