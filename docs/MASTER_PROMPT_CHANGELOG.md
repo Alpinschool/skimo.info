@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-10 — llms.txt upgrade (entity facts + hub summaries + validator)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 23 (International SEO, Sitemaps, JSON-LD & AI Discoverability)
+- **Summary:** Upgraded root `llms.txt` with verified operator entity facts (Kaveh Rezaei Shiraz / kavehrs.com; no invented legal fields), one-line summaries for core hubs, selected high-intent safety/destination article URLs, and Impressum / Mentions légales links. Added `scripts/validate-llms-txt.py` and wired it into `scripts/validate_project.py`. No per-language llms.txt variants (none existed).
+- **Reason for change:** Yearly SEO/GEO plan to-do `llms-txt-upgrade` (low-priority supplementary AI discovery aid).
+- **Related implementation paths / commits:** `llms.txt`, `scripts/validate-llms-txt.py`, `scripts/validate_project.py`
+
 ## 2026-12-10 — Content audit refresh (thin guides, FR blog parity, safety lastReviewed)
 
 - **Change type:** Implementation status update
