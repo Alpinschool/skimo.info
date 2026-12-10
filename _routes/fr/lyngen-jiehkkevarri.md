@@ -52,7 +52,7 @@ sources:
 - title: "Wikipedia — Jiehkkevárri"
   url: https://en.wikipedia.org/wiki/Jiehkkev%C3%A1rri
 - title: "Peakbagger — Jiehkkevárri"
-  url: http://peakbagger.com/peak.aspx?pid=8840
+  url: https://peakbagger.com/peak.aspx?pid=8840
 - title: "Varsom Lyngen"
   url: https://www.varsom.no/en/avalanche-bulletins/forecast/Lyngen/
 ---
