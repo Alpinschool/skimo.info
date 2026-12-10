@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-10 — Content audit refresh (thin guides, FR blog parity, safety lastReviewed)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 5 Independent Language Blogs; Subsystem 11 Learning Center; Subsystem 13 Mountain Safety)
+- **Summary:** Strengthened previously thin hut-planning, aerobic-endurance, glacier-travel, mountain-ethics, rope-systems, and winter ice/mixed guides in EN/DE/FR with cited references and internal links; restored FR blog parity with an Iran geography companion post (`ski de randonnée` primary); re-checked safety hubs and set `last_reviewed: 2026-12-10` while keeping `expert_review_status: pending_external_review` (no invented reviewers).
+- **Reason for change:** Yearly SEO/GEO plan to-do `content-audit-refresh` (thin guides ~212–400 words, FR one post behind, seasonal safety freshness signals).
+- **Related implementation paths / commits:** `_guides/{en,de,fr}/` (six refreshed guide triplets), `_posts/fr/2026-01-24-ski-de-randonnee-en-iran-geographie.md`, `{en,de,fr}/safety.md`
+
 ## 2026-12-10 — Avalanche danger-levels article (EN/DE/FR)
 
 - **Change type:** Implementation status update

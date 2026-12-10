@@ -10,7 +10,9 @@ permalink: /fr/safety/
 show_safety_notice: true
 description: "Sécurité en montagne pour le ski de randonnée : lire le bulletin, comprendre les niveaux de risque et le secours DVA — sans conditions en direct."
 hero_image_id: avalanche-rescue-training
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
+last_reviewed: 2026-12-10
+expert_review_status: pending_external_review
 
 ---
 

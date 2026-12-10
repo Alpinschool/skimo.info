@@ -10,7 +10,9 @@ permalink: /de/safety/
 show_safety_notice: true
 description: "Lawinenkunde und Bergsicherheit für Skitouren: Bulletin lesen, Warnstufen, typische Probleme und Kameradenrettung — ohne Live-Bedingungen."
 hero_image_id: avalanche-rescue-training
-last_modified_at: 2026-12-07
+last_modified_at: 2026-12-10
+last_reviewed: 2026-12-10
+expert_review_status: pending_external_review
 
 ---
 
