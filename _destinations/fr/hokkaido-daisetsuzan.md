@@ -41,7 +41,8 @@ safety_considerations: Refroidissement éolien subarctique sévère, jours blanc
 weather_avalanche_resources: Japan Meteorological Agency (JMA) bulletins météo et volcaniques, Japan Avalanche Network (JAN) informations régionales
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-hokkaido-asahidake
 related_destinations:
   - dest-selkirk-rogers-pass
   - dest-lyngen-alps

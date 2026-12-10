@@ -40,7 +40,8 @@ safety_considerations: Stark contrast between heavy maritime Black Sea storm sla
 weather_avalanche_resources: Turkish State Meteorological Service (MGM), synoptic alpine weather models (no daily EAWS-style avalanche bulletin)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-kackar-ayder-kavron
 related_destinations:
 - dest-svaneti-caucasus
 - dest-alam-kuh

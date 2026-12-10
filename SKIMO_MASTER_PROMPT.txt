@@ -1338,10 +1338,14 @@ Status Vocabulary:
    Status: Implemented and verified
    Paths:  _destinations/{en,de,fr}/, _layouts/destination.html,
            _includes/views/destinations-directory.html,
+           _includes/views/geo-hub-directory.html,
            _data/discovery/{continents,classifications,categories,backlog,
-           featured_rotation}.yml, {en,de,fr}/destinations.md
+           featured_rotation}.yml, {en,de,fr}/destinations.md,
+           {en,de,fr}/destinations/{iran,georgia,norway,japan,morocco,alps}.md
    Notes:  Expanded to 41 verified destination profiles per language (123 files
-           across EN, DE, FR) spanning all 6 continents and 8 macro-regions:
+           across EN, DE, FR) spanning all 6 continents and 8 macro-regions;
+           indexable country/range hubs live for Iran, Georgia, Norway, Japan,
+           Morocco, and the European Alps (EN/DE/FR) via geo-hub-directory:
            Europe (5: Chamonix–Mont Blanc, Ötztal & Stubai Alps, Lyngen Alps,
            Julian Alps, Pirin Mountains), Caucasus & West Asia (20 across 8
            countries: Georgia [Svaneti, Kazbegi/Kazbek, Bakhmaro], Russia
@@ -1398,16 +1402,19 @@ Status Vocabulary:
    Status: Partially implemented
    Paths:  _routes/{en,de,fr}/, _layouts/route.html,
            _includes/views/routes-directory.html, {en,de,fr}/routes.md
-   Notes:  Expanded to 13 verified routes per language (39 files: Chamonix–
-           Zermatt Haute Route, Mont Buet via Bérard, Wildspitze via
+   Notes:  Expanded to 21 verified routes per language (63 files). Prior 13
+           (Chamonix–Zermatt Haute Route, Mont Buet via Bérard, Wildspitze via
            Mitterkarjoch, Damavand South Reference, Chamonix Cosmiques Arête
            Alpine/Mixed, High Atlas Toubkal Ikhibi, Selkirk Asulkan Valley,
-           plus 6 Caucasus/West/South Asia routes: Kazbek Gergeti Glacier,
-           Elbrus South Reference, Aragats North Summit, Mount Süphan East
-           Flank, Mount Apharwat Ridge/Gulmarg, and Mera Peak North Glacier),
-           with verified WGS84 coordinates, Leaflet minimaps, content_ids,
-           destination cross-links, alpine_activities, verification dates, and
-           filters. Expandable to additional global routes and verified GPX.
+           Kazbek Gergeti Glacier, Elbrus South Reference, Aragats North
+           Summit, Mount Süphan East Flank, Mount Apharwat Ridge/Gulmarg, and
+           Mera Peak North Glacier) plus 8 sourced 2026-12-10 reference
+           corridors (Sabalan NE/Shabil, Alam-Kuh/Hesarchal, Erciyes
+           East/Tekir, Kaçkar Ayder–Kavrun, Jiehkkevárri/Holmbukttinden,
+           Vihren/Kabata, Dena Qash-Mastan, Asahidake/Daisetsuzan). All carry
+           verified WGS84 coordinates, content_ids, destination cross-links,
+           and empty unverified GPX fields. Target remains 35 per language;
+           additional routes and permitted GPX still required.
 
 10. Interactive Global Map (Leaflet / OpenStreetMap)
     Status: Implemented and verified
@@ -1422,14 +1429,13 @@ Status Vocabulary:
             Leaflet eagerly; destination and route pages use needs_map_js: lazy
             (collection defaults in _config.yml) to defer Leaflet CSS/JS and
             map.js via IntersectionObserver (assets/js/map-lazy.js) with a
-            fixed-height localized placeholder to prevent CLS. Verified 54
-            coordinate-checked map entries (41 destinations + 13 routes) per
-            language in /{en,de,fr}/map-data.json (25 in Caucasus & West Asia,
-            13 in Central & South Asia). Hardened country/difficulty filter
-            matching in assets/js/map.js and assets/js/main.js to
-            exact/slash-token semantics, added draft guards in
-            _includes/views/global-map.html, and updated global map
-            ledes/subtitles across EN/DE/FR.
+            fixed-height localized placeholder to prevent CLS. Verified 62
+            coordinate-checked map entries (41 destinations + 21 routes) per
+            language in /{en,de,fr}/map-data.json after the 2026-12-10 route
+            expansion batch. Hardened country/difficulty filter matching in
+            assets/js/map.js and assets/js/main.js to exact/slash-token
+            semantics, added draft guards in _includes/views/global-map.html,
+            and updated global map ledes/subtitles across EN/DE/FR.
 
 11. Learning Center
     Status: Partially implemented

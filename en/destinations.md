@@ -25,4 +25,15 @@ hero_image_id: tre-cime-winter
 
 Yes. Ranges such as the Alborz—[Damavand]({{ '/en/destinations/damavand/' | relative_url }}), [Alam-Kuh]({{ '/en/destinations/alam-kuh/' | relative_url }})—and the Zagros have established spring corridors. Start with the geographic overview in [Ski Mountaineering in Iran]({{ '/en/blog/ski-mountaineering-in-iran-geography/' | relative_url }}), then open the matching profiles below.
 
+## Country & mountain-range hubs
+
+Start with indexable geographic hubs before browsing the full directory:
+
+- [Ski touring in Iran]({{ '/en/destinations/iran/' | relative_url }})
+- [Ski touring in Georgia]({{ '/en/destinations/georgia/' | relative_url }})
+- [Ski touring in Norway (Lyngen)]({{ '/en/destinations/norway/' | relative_url }})
+- [Ski touring in Japan (Hokkaido)]({{ '/en/destinations/japan/' | relative_url }})
+- [Ski touring in Morocco (High Atlas)]({{ '/en/destinations/morocco/' | relative_url }})
+- [Ski touring in the Alps]({{ '/en/destinations/alps/' | relative_url }})
+
 {% include views/destinations-directory.html %}

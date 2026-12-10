@@ -24,4 +24,15 @@ last_modified_at: 2026-12-07
 
 Ja. Im Elburs — etwa [Damavand]({{ '/de/destinations/damavand/' | relative_url }}) und [Alam-Kuh]({{ '/de/destinations/alam-kuh/' | relative_url }}) — und im Zagros gibt es etablierte Frühjahrskorridore. Zuerst den Überblick [Skibergsteigen im Iran]({{ '/de/blog/skibergsteigen-im-iran-geografie/' | relative_url }}), danach die Gebietsprofile unten.
 
+## Länder- & Gebirgs-Hubs
+
+Indexierbare geografische Einstiege vor dem vollständigen Verzeichnis:
+
+- [Skitouren im Iran]({{ '/de/destinations/iran/' | relative_url }})
+- [Skitouren in Georgien]({{ '/de/destinations/georgia/' | relative_url }})
+- [Skitouren in Norwegen (Lyngen)]({{ '/de/destinations/norway/' | relative_url }})
+- [Skitouren in Japan (Hokkaido)]({{ '/de/destinations/japan/' | relative_url }})
+- [Skitouren in Marokko (Hoher Atlas)]({{ '/de/destinations/morocco/' | relative_url }})
+- [Skitouren in den Alpen]({{ '/de/destinations/alps/' | relative_url }})
+
 {% include views/destinations-directory.html %}

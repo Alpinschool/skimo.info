@@ -54,7 +54,8 @@ safety_considerations: Engagement alpin élevé, avalanches de neige humide au p
 weather_avalanche_resources: IRIMO synoptic forecasts, local IMSF Kelardasht center reports (no daily EAWS-style avalanche bulletin)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-alam-kuh-hesarchal
 related_destinations:
 - dest-damavand
 - dest-kackar-mountains

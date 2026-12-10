@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-10 — Destinations/routes expansion batch 1 (hubs + 8 routes)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystems 6 (Destination Database), 9 (Route Database), 10 (Interactive Global Map)
+- **Summary:** Added indexable EN/DE/FR country and Alps range hubs (`/{lang}/destinations/{iran,georgia,norway,japan,morocco,alps}/`) with `_includes/views/geo-hub-directory.html`. Grew verified routes from 13 to 21 per language (8 sourced reference corridors: Sabalan NE, Alam-Kuh/Hesarchal, Erciyes East/Tekir, Kaçkar Ayder–Kavrun, Jiehkkevárri, Vihren/Kabata, Dena Qash-Mastan, Asahidake) with destination `known_routes` links. No GPX published (none verified/permitted yet). Destinations remain at 41 (already above the 40 target). Map marker count rises to 62 per language (41 + 21).
+- **Reason for change:** Yearly SEO/GEO plan to-do `destinations-routes-expansion` (batch 1 of multi-PR delivery toward 35 routes).
+- **Related implementation paths / commits:** `_includes/views/geo-hub-directory.html`, `{en,de,fr}/destinations/{iran,georgia,norway,japan,morocco,alps}.md`, `_routes/{en,de,fr}/*` (8 new), destination `known_routes` updates, `{en,de,fr}/destinations.md` hub links
+
 ## 2026-12-10 — llms.txt upgrade (entity facts + hub summaries + validator)
 
 - **Change type:** Implementation status update

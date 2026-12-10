@@ -54,7 +54,8 @@ safety_considerations: Lange Zustiege, steile Karstrinnen mit Nassschneelawineng
 weather_avalanche_resources: IRIMO forecasts, synoptic alpine weather models (no dedicated public avalanche bulletin)
 verification_status: verified
 last_verified: '2026-12-04'
-known_routes: []
+known_routes:
+- route-dena-qash-mastan
 related_destinations:
 - dest-zard-kuh
 - dest-high-atlas-toubkal

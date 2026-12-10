@@ -1,0 +1,98 @@
+{% assign current_lang = page.lang | default: "en" %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign classifications = site.data.discovery.classifications %}
+{% assign continents = site.data.discovery.continents %}
+{% assign dest_items = site.destinations | where: "lang", current_lang | sort: "order" %}
+{% assign route_items = site.routes | where: "lang", current_lang | sort: "order" %}
+{% assign hub_tids = page.hub_destination_tids %}
+{% if hub_tids == nil %}{% assign hub_tids = "" | split: "," %}{% endif %}
+{% assign map_url = "/" | append: current_lang | append: "/map/?type=destination" %}
+
+<div class="callout callout--answer" style="margin-top:0;">
+  <p class="callout__title">{{ page.hub_answer_title | default: page.title }}</p>
+  <p>{{ page.hub_answer_body }}</p>
+</div>
+
+<p style="margin:1rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:0.5rem;">
+  <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+  <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }}</a>
+  <a class="btn btn--primary" href="{{ map_url | relative_url }}">{{ t.map_view_on_map }}</a>
+</p>
+
+<h2>{{ page.hub_destinations_heading | default: t.section_destinations }}</h2>
+<div class="grid grid--3">
+{% for d in dest_items %}
+  {% assign include_dest = false %}
+  {% if hub_tids.size > 0 %}
+    {% if hub_tids contains d.translation_id %}{% assign include_dest = true %}{% endif %}
+  {% elsif page.hub_country_match %}
+    {% assign country_lc = d.country | downcase %}
+    {% assign match_lc = page.hub_country_match | downcase %}
+    {% if country_lc contains match_lc %}{% assign include_dest = true %}{% endif %}
+  {% endif %}
+  {% if include_dest and d.status != "draft" %}
+    {% assign img_id = d.card_image | default: d.hero_image_id %}
+    {% assign cls_obj = classifications | where: "id", d.classification | first %}
+    {% assign cont_obj = continents | where: "id", d.continent | first %}
+    <article class="card">
+      {% if img_id %}
+        <a class="card__media" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          {% include picture.html id=img_id sizes="(min-width: 960px) 33vw, 100vw" %}
+        </a>
+      {% else %}
+        <a class="card__media card__media--topo" href="{{ d.url | relative_url }}" tabindex="-1" aria-hidden="true">
+          <span class="card__media-tag">{{ cont_obj.label[current_lang] | default: d.continent }} &middot; {{ d.country }}</span>
+          <span class="card__media-title">{{ d.title }}</span>
+        </a>
+      {% endif %}
+      <div class="card__body">
+        <div class="card__meta">
+          {% if cls_obj %}<span class="badge {{ cls_obj.badge_style }}">{{ cls_obj.label[current_lang] | default: cls_obj.label.en }}</span>{% endif %}
+          <span>{{ d.country }}</span>
+        </div>
+        <h3 class="card__title"><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
+        <p class="card__excerpt">{{ d.summary }}</p>
+        <div class="card__footer">
+          <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+  {% endif %}
+{% endfor %}
+</div>
+
+{% if page.hub_show_routes != false %}
+<h2>{{ page.hub_routes_heading | default: t.section_routes }}</h2>
+<div class="grid grid--3">
+{% for r in route_items %}
+  {% assign include_route = false %}
+  {% if page.hub_route_tids and page.hub_route_tids.size > 0 %}
+    {% if page.hub_route_tids contains r.translation_id %}{% assign include_route = true %}{% endif %}
+  {% elsif page.hub_country_match %}
+    {% assign country_lc = r.country | downcase %}
+    {% assign match_lc = page.hub_country_match | downcase %}
+    {% if country_lc contains match_lc %}{% assign include_route = true %}{% endif %}
+  {% elsif hub_tids.size > 0 %}
+    {% for rid in r.related_ids %}
+      {% assign parent = site.destinations | where: "content_id", rid | first %}
+      {% if parent and hub_tids contains parent.translation_id %}{% assign include_route = true %}{% endif %}
+    {% endfor %}
+  {% endif %}
+  {% if include_route and r.status != "draft" %}
+    <article class="card">
+      <a class="card__media card__media--topo" href="{{ r.url | relative_url }}" tabindex="-1" aria-hidden="true">
+        <span class="card__media-tag">{{ r.country }} &middot; {{ r.range }}</span>
+        <span class="card__media-title">{{ r.title | truncate: 54 }}</span>
+      </a>
+      <div class="card__body">
+        <h3 class="card__title"><a href="{{ r.url | relative_url }}">{{ r.title }}</a></h3>
+        <p class="card__excerpt">{{ r.summary | default: r.description }}</p>
+        <div class="card__footer">
+          <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
+        </div>
+      </div>
+    </article>
+  {% endif %}
+{% endfor %}
+</div>
+{% endif %}
