@@ -13,7 +13,6 @@ last_modified_at: 2026-12-07
 description: "Verified mountain ranges for ski touring worldwide—from Alps classics to the Caucasus and West, Central, and South Asia—without live snow conditions."
 hero_image_id: tre-cime-winter
 redirect_from:
-  - /destinations/
   - /en/destinations/
 ---
 
