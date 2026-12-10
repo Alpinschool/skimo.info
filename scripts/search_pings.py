@@ -77,7 +77,7 @@ POST_DATE_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
 BLOG_SLUG_DATE_RE = re.compile(r"/blog/(\d{4}-\d{2}-\d{2})-")
 
 FEED_PATHS = (
-    "/en/blog/feed.xml",
+    "/blog/feed.xml",
     "/de/blog/feed.xml",
     "/fr/blog/feed.xml",
 )

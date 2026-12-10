@@ -37,8 +37,10 @@ related_ids:
 - equipment-en-alpine-hardware-and-layering
 - guide-en-ski-touring-equipment-checklist
 - guide-en-ski-touring-setup-and-compatibility
-permalink: /en/equipment/ice-axes-crampons-technical-protection/
+permalink: /equipment/ice-axes-crampons-technical-protection/
 hero_image_id: crampons-glacier
+redirect_from:
+  - /en/equipment/ice-axes-crampons-technical-protection/
 ---
 
 ## Discipline-Specific Hardware vs. Shared Alpine Kit
@@ -86,12 +88,12 @@ Selecting hardware for combined winter and spring routes requires understanding 
 
 ## Ice Axes vs. Technical Ice Tools
 
-- **Ski Mountaineering (EN 13089 Type 1 / B):** Short (45–55 cm), straight or gently curved aluminum shafts designed for [bootpacks]({{ '/en/glossary/bootpack/' | relative_url }}), self-arrest on snow, and T-slot snow anchors. Choose a **steel pick** whenever hard refrozen firn or occasional ice is expected—all-aluminum picks rebound poorly on hard ice.
+- **Ski Mountaineering (EN 13089 Type 1 / B):** Short (45–55 cm), straight or gently curved aluminum shafts designed for [bootpacks]({{ '/glossary/bootpack/' | relative_url }}), self-arrest on snow, and T-slot snow anchors. Choose a **steel pick** whenever hard refrozen firn or occasional ice is expected—all-aluminum picks rebound poorly on hard ice.
 - **Ice &amp; Mixed Climbing (EN 13089 Type 2 / T):** Higher shaft strength ratings and replaceable forged steel picks built to handle torquing in rock cracks and repeated swings into brittle water ice.
 
 ## Crampons: Aluminum, Hybrid, or Full Steel
 
-- **Full aluminum (10-point):** Strictly for consolidated snow and spring [corn snow]({{ '/en/glossary/corn-snow/' | relative_url }}) approaches. Even a short rocky ridge quickly rounds or bends aluminum points, leaving zero purchase on hard snow afterward.
+- **Full aluminum (10-point):** Strictly for consolidated snow and spring [corn snow]({{ '/glossary/corn-snow/' | relative_url }}) approaches. Even a short rocky ridge quickly rounds or bends aluminum points, leaving zero purchase on hard snow afterward.
 - **Hybrid (steel front, aluminum heel):** A proven compromise for steep couloirs with short hard-snow or glacier-ice steps, combining front-point bite with lower pack weight.
 - **Full chromoly steel (12-point or vertical front-point):** Mandatory for waterfall ice, mixed climbing, and sustained rocky alpine ridges.
 - **Touring-boot fit check:** Many modern ski-touring boots have shortened, rockered soles (ISO 9523 or non-norm SkiMo). Always test toe-bail shape, center-bar flex, and heel-lever lock on your actual boots indoors—and verify anti-balling (antibott) plates are intact so wet snow does not clump underfoot.

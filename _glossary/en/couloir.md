@@ -22,6 +22,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: couloir-casserousse-winter
+redirect_from:
+  - /en/glossary/couloir/
 ---
 
 Evaluating both snow stability inside the chute and overhead hazards (cornices, solar warming on flanking rock walls) is essential before entering a couloir.

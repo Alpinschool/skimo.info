@@ -10,9 +10,11 @@ lede: >-
   interdisciplinary mountain world around it—alpine mountaineering, glacier
   travel, mixed and ice climbing, winter mountaineering, rope systems, and
   where disciplines meet on real high-mountain objectives.
-permalink: /en/alpine-world/
+permalink: /alpine-world/
 description: How ski mountaineering (skimo) connects to alpinism, glacier travel, mixed/ice climbing, winter mountaineering, and equipment boundaries.
 hero_image_id: cosmiques-arete
+redirect_from:
+  - /en/alpine-world/
 ---
 
 {% include views/alpine-world.html %}

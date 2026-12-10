@@ -1,7 +1,10 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
-{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+{% assign base_blog = lang_prefix | append: "/blog/" %}
 
 <nav class="blog-subnav" style="margin-bottom: 2rem;" aria-label="{{ t.blog_title }}">
   <a href="{{ base_blog | relative_url }}">{{ t.all_articles }}</a>

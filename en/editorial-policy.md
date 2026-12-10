@@ -6,8 +6,10 @@ translation_id: editorial-policy
 title: Editorial Governance & Policies
 eyebrow: E-E-A-T · Transparency & Accountability
 lede: Our standards for editorial independence, fact-checking, corrections, source citation, author guidelines, and technical review across all SKIMO publications.
-permalink: /en/editorial-policy/
+permalink: /editorial-policy/
 description: SKIMO editorial policy covering fact-checking, corrections, sources and references, author guidelines, technical review, and content labeling.
+redirect_from:
+  - /en/editorial-policy/
 ---
 
 ## Editorial Policy &amp; Content Types
@@ -29,7 +31,7 @@ SKIMO is not affiliated with the ISMF, any national alpine federation, or any eq
 
 ## Corrections Policy
 
-Errors in geography, terminology, translations, or technical explanations are corrected promptly once verified. Substantive corrections update the article's `last_modified_at` date and note material changes transparently. Readers can report errors via our [Contact page]({{ '/en/contact/' | relative_url }}).
+Errors in geography, terminology, translations, or technical explanations are corrected promptly once verified. Substantive corrections update the article's `last_modified_at` date and note material changes transparently. Readers can report errors via our [Contact page]({{ '/contact/' | relative_url }}).
 
 ## Sources &amp; References Policy
 

@@ -70,6 +70,8 @@ alpine_activities:
 - glacier-travel
 - multi-pitch-alpine
 wider_alpine_notes: 'Iran''s premier alpine climbing massif: the 4,850 m granite North Wall (classic multi-pitch alpine rock and mixed routes) and glaciated Takht-e Soleyman basin, clearly distinct from ski routes.'
+redirect_from:
+  - /en/destinations/alam-kuh/
 ---
 
 ## Geographic Overview

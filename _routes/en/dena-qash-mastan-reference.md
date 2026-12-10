@@ -51,9 +51,11 @@ disciplines:
 - snowfield-travel
 sources:
 - title: "SKIMO Dena destination"
-  url: https://skimo.info/en/destinations/dena/
+  url: https://skimo.info/destinations/dena/
 - title: "IMSF"
   url: https://msfi.ir/
+redirect_from:
+  - /en/routes/dena-qash-mastan-reference/
 ---
 
 ## Historical Corridor Overview

@@ -45,6 +45,8 @@ disciplines:
 - winter-mountaineering
 - snowfield-travel
 hero_image_id: high-atlas-toubkal
+redirect_from:
+  - /en/routes/high-atlas-toubkal-ikhibi/
 ---
 
 ## Historical Route Overview

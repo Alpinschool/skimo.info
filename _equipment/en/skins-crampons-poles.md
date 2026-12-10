@@ -41,11 +41,13 @@ disciplines:
   - ski-touring
   - snowfield-travel
 hero_image_id: ski-crampons-harscheisen
+redirect_from:
+  - /en/equipment/skins-crampons-poles/
 ---
 
 ## Mohair vs. Mix vs. Nylon Climbing Skins
 
-[Climbing skins]({{ '/en/glossary/climbing-skins/' | relative_url }}) convert forward gliding motion into uphill grip through directional fibers. Fiber composition dictates how effortlessly your skis slide forward, how securely they hold on steep tracks, and how fast they wear on abrasive spring crust.
+[Climbing skins]({{ '/glossary/climbing-skins/' | relative_url }}) convert forward gliding motion into uphill grip through directional fibers. Fiber composition dictates how effortlessly your skis slide forward, how securely they hold on steep tracks, and how fast they wear on abrasive spring crust.
 
 <div class="table-wrap">
   <table>
@@ -103,7 +105,7 @@ hero_image_id: ski-crampons-harscheisen
 
 ## Ski Crampons (Harscheisen)
 
-[Ski crampons]({{ '/en/glossary/ski-crampons/' | relative_url }}) are lightweight aluminum teeth that slide into a slot under the binding toe piece and bite into frozen morning snow or wind-scoured crusts where skins alone slip.
+[Ski crampons]({{ '/glossary/ski-crampons/' | relative_url }}) are lightweight aluminum teeth that slide into a slot under the binding toe piece and bite into frozen morning snow or wind-scoured crusts where skins alone slip.
 
 - **Sizing &amp; compatibility:** Choose a crampon width roughly **4–8 mm wider than your ski's waist** (too narrow will not clear the ski edges; too wide wobbles and stresses the mount). Confirm the crampon slides cleanly into your exact binding slot before your trip.
 - **Put them on early:** Mount ski crampons **on flat or moderate terrain** before stepping onto steep, frozen traverses where removing a ski or slipping would be hazardous.

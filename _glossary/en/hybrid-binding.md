@@ -36,8 +36,10 @@ tags:
 - terminology
 - equipment
 - bindings
+redirect_from:
+  - /en/glossary/hybrid-binding/
 ---
 
-In uphill mode, the boot pivots on metal tech pins just like a standard [pin binding]({{ '/en/glossary/pin-binding/' | relative_url }}), avoiding the heavy lifting motion of a [frame binding]({{ '/en/glossary/frame-binding/' | relative_url }}). Before descending, the skier locks down the heel (and, on convertible-toe models, switches the toe piece into alpine clamp mode) to gain greater elastic travel and standardized alpine release characteristics.
+In uphill mode, the boot pivots on metal tech pins just like a standard [pin binding]({{ '/glossary/pin-binding/' | relative_url }}), avoiding the heavy lifting motion of a [frame binding]({{ '/glossary/frame-binding/' | relative_url }}). Before descending, the skier locks down the heel (and, on convertible-toe models, switches the toe piece into alpine clamp mode) to gain greater elastic travel and standardized alpine release characteristics.
 
 Because hybrid models vary in boot-sole compatibility (ISO 9523 touring soles, GripWalk, or alpine soles with tech inserts), skiers should always verify boot-binding compatibility and have release settings professionally tested.

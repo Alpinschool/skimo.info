@@ -6,10 +6,10 @@ translation_id: about
 title: About SKIMO
 eyebrow: Trust, Authority & Governance
 lede: An independent international platform with Ski Mountaineering at its core, embracing the wider world of alpine and winter mountain disciplines across English, German, and French.
-permalink: /en/about/
-redirect_from:
-  - /about/
+permalink: /about/
 description: "About SKIMO (skimo.info): mission, vision, wider alpine winter discipline scope, global mountain discovery, and multilingual editorial independence."
+redirect_from:
+  - /en/about/
 ---
 
 ## Mission
@@ -22,12 +22,12 @@ Winter alpine environments are technically demanding and increasingly affected b
 
 ## Multilingual Independence
 
-English (`/en/`), German (`/de/`), and French (`/fr/`) operate as three independent publishing environments with their own blogs, taxonomies, and editorial calendars. Articles may be linked across languages via a `translation_id` when genuine native translations exist, but no language depends on another to publish, and we never publish machine-translated stubs as finished editorial content.
+English (`/`), German (`/de/`), and French (`/fr/`) operate as three independent publishing environments with their own blogs, taxonomies, and editorial calendars. Articles may be linked across languages via a `translation_id` when genuine native translations exist, but no language depends on another to publish, and we never publish machine-translated stubs as finished editorial content.
 
 ## Governance &amp; Policies
 
-- [Editorial, Fact-Checking, Review &amp; Sources Policy]({{ '/en/editorial-policy/' | relative_url }})
-- [Privacy &amp; Cookie Policy]({{ '/en/privacy/' | relative_url }})
-- [Terms of Use &amp; Legal Notice]({{ '/en/terms/' | relative_url }})
-- [Photo Credits &amp; Licensing]({{ '/en/photo-credits/' | relative_url }})
-- [Contact SKIMO]({{ '/en/contact/' | relative_url }})
+- [Editorial, Fact-Checking, Review &amp; Sources Policy]({{ '/editorial-policy/' | relative_url }})
+- [Privacy &amp; Cookie Policy]({{ '/privacy/' | relative_url }})
+- [Terms of Use &amp; Legal Notice]({{ '/terms/' | relative_url }})
+- [Photo Credits &amp; Licensing]({{ '/photo-credits/' | relative_url }})
+- [Contact SKIMO]({{ '/contact/' | relative_url }})

@@ -42,8 +42,10 @@ tags:
 - terminology
 - training
 - resort
+redirect_from:
+  - /en/glossary/uphill-skiing-piste/
 ---
 
-Piste touring offers controlled snow surfaces and immediate bail-out options, making it an ideal environment to test new bindings and boots, rehearse fast [transitions]({{ '/en/glossary/transition/' | relative_url }}), or accumulate aerobic vertical gain when natural snow cover is thin or backcountry avalanche hazard is elevated.
+Piste touring offers controlled snow surfaces and immediate bail-out options, making it an ideal environment to test new bindings and boots, rehearse fast [transitions]({{ '/glossary/transition/' | relative_url }}), or accumulate aerobic vertical gain when natural snow cover is thin or backcountry avalanche hazard is elevated.
 
 Many European and North American resorts now maintain dedicated marked uphill tracks (often with a modest access pass or designated evening hours) to separate ascending tourers from descending alpine skiers and grooming machinery.

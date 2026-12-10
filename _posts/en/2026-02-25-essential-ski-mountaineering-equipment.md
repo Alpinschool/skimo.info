@@ -24,12 +24,14 @@ related_ids:
 - equipment-en-pin-bindings
 references:
 - title: WSL SLF — Avalanche Rescue Equipment Recommendations
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Swiss Federal Institute for Snow and Avalanche Research safety standards.
 hero_image_id: touring-skis-pack
+redirect_from:
+  - /en/blog/essential-ski-mountaineering-equipment/
 ---
 
-Choosing [ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}) ([skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})) gear is an exercise in **system balance**. Every gram on your feet costs disproportionately more metabolic energy uphill than weight in a backpack, yet overly fragile or under-built gear compromises safety in wind-scoured snow or emergencies.
+Choosing [ski mountaineering]({{ '/blog/what-is-ski-mountaineering/' | relative_url }}) ([skimo]({{ '/glossary/ski-mountaineering/' | relative_url }})) gear is an exercise in **system balance**. Every gram on your feet costs disproportionately more metabolic energy uphill than weight in a backpack, yet overly fragile or under-built gear compromises safety in wind-scoured snow or emergencies.
 
 ## 1. Locomotion System
 

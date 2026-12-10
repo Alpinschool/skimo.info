@@ -93,7 +93,7 @@
 
     <label class="form-checkbox">
       <input type="checkbox" name="gdpr_consent" value="accepted" required>
-      <span>{{ t.newsletter_gdpr_consent }} (<a href="{{ '/' | append: current_lang | append: '/privacy/' | relative_url }}">{{ t.newsletter_privacy_link }}</a>)</span>
+      <span>{{ t.newsletter_gdpr_consent }} (<a href="{{ lang_prefix | append: '/privacy/' | relative_url }}">{{ t.newsletter_privacy_link }}</a>)</span>
     </label>
 
     <p class="form-status" data-form-status hidden role="status" aria-live="polite"></p>

@@ -68,6 +68,8 @@ alpine_activities:
 - snowfield-travel
 - mountain-navigation
 wider_alpine_notes: Remote winter mountaineering and multi-day snowfield crossings across Zagros valleys with sparse infrastructure and heavy winter storm cycles.
+redirect_from:
+  - /en/destinations/zard-kuh/
 ---
 
 ## Geographic Overview

@@ -24,6 +24,8 @@ related_ids:
 - event-en-pierra-menta
 - event-en-patrouille-des-glaciers
 hero_image_id: ortler-group-winter
+redirect_from:
+  - /en/events/milano-cortina-2026-skimo-debut/
 ---
 
 ## Historical Significance

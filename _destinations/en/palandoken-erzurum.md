@@ -69,6 +69,8 @@ alpine_activities:
 - winter-mountaineering
 - ice-climbing
 wider_alpine_notes: Key Eastern Anatolian winter hub combining TDF SkiMo education, Ejder SkiMo races, and nearby Uzundere winter ice climbing.
+redirect_from:
+  - /en/destinations/palandoken-erzurum/
 ---
 
 ## Geographic Character & Ski Mountaineering

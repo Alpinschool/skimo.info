@@ -21,6 +21,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: avalanche-transceiver
+redirect_from:
+  - /en/glossary/avalanche-transceiver/
 ---
 
-Review mandatory hardware and interference precautions in [Avalanche Transceiver, Shovel & Probe]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}).
+Review mandatory hardware and interference precautions in [Avalanche Transceiver, Shovel & Probe]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}).

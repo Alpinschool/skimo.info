@@ -40,17 +40,19 @@ references:
   url: https://www.avalanches.org/wp-content/uploads/2022/09/EN_EAWS_avalanche_problems.pdf
   note: Concise reference sheet summarizing the five problems and optional cornice / no-distinct-problem cases.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Peer-reviewed snowpack physics, avalanche forecasting practice, and public education used across the Alps.
 - title: Avalanche Canada — Avalanche Problems
   url: https://avalanche.ca/
   note: Complementary North American problem framing useful when comparing storm slab / persistent slab language with EAWS wording.
 hero_image_id: south-tyrol-avalanche
+redirect_from:
+  - /en/blog/five-eaws-avalanche-problems-explained/
 ---
 
-Modern avalanche bulletins do more than publish a single number from 1 to 5. Beneath that [avalanche danger level]({{ '/en/glossary/avalanche-danger-level/' | relative_url }}) sits a structured information pyramid: danger rating, critical elevations and aspects, and—crucially—one or more **avalanche problems**. The [European Avalanche Warning Services (EAWS)](https://www.avalanches.org/standards/avalanche-problems/) standardize five core problems so that a ski tourer reading a Swiss SLF bulletin, a Tyrolean Lawinenwarndienst update, a French BERA, or a Scottish SAIS forecast is working from the same causal language.
+Modern avalanche bulletins do more than publish a single number from 1 to 5. Beneath that [avalanche danger level]({{ '/glossary/avalanche-danger-level/' | relative_url }}) sits a structured information pyramid: danger rating, critical elevations and aspects, and—crucially—one or more **avalanche problems**. The [European Avalanche Warning Services (EAWS)](https://www.avalanches.org/standards/avalanche-problems/) standardize five core problems so that a ski tourer reading a Swiss SLF bulletin, a Tyrolean Lawinenwarndienst update, a French BERA, or a Scottish SAIS forecast is working from the same causal language.
 
-This article expands the brief overview in our [introduction to avalanche safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}) into a practical field guide: what each problem means, how it shows up on a ski tour, and which terrain choices typically reduce exposure. It does **not** replace a certified avalanche course, a live local [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}), or independent expert review of a specific day’s plan.
+This article expands the brief overview in our [introduction to avalanche safety]({{ '/blog/introduction-to-avalanche-safety/' | relative_url }}) into a practical field guide: what each problem means, how it shows up on a ski tour, and which terrain choices typically reduce exposure. It does **not** replace a certified avalanche course, a live local [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}), or independent expert review of a specific day’s plan.
 
 ## Why Avalanche Problems Matter More Than the Number Alone
 
@@ -69,11 +71,11 @@ Ski touring decisions improve when the problem, not only the number, drives the 
 
 ### What it is
 
-The **new snow** problem is tied to current or very recent snowfall. Fresh snow adds load to the existing snowpack. How critical that load is depends on accumulation rate, air temperature during the storm, wind, and the condition of the old snow surface underneath. Under EAWS, the problem covers both dry-snow [slab avalanches]({{ '/en/glossary/slab-avalanche/' | relative_url }}) and dry loose-snow avalanches.
+The **new snow** problem is tied to current or very recent snowfall. Fresh snow adds load to the existing snowpack. How critical that load is depends on accumulation rate, air temperature during the storm, wind, and the condition of the old snow surface underneath. Under EAWS, the problem covers both dry-snow [slab avalanches]({{ '/glossary/slab-avalanche/' | relative_url }}) and dry loose-snow avalanches.
 
 ### Where the weak layer sits
 
-For dry slabs, failure often occurs between new snow and old snow, or within layered new snow itself (for example when denser snow falls onto colder, weaker storm snow). Occasionally the weak interface sits slightly below the previous surface—in that case a [persistent weak layer]({{ '/en/glossary/persistent-weak-layer/' | relative_url }}) problem may also be listed. Loose-snow avalanches start at the surface when cohesion between new crystals is poor, then may erode deeper as they run.
+For dry slabs, failure often occurs between new snow and old snow, or within layered new snow itself (for example when denser snow falls onto colder, weaker storm snow). Occasionally the weak interface sits slightly below the previous surface—in that case a [persistent weak layer]({{ '/glossary/persistent-weak-layer/' | relative_url }}) problem may also be listed. Loose-snow avalanches start at the surface when cohesion between new crystals is poor, then may erode deeper as they run.
 
 ### Field clues on a ski tour
 
@@ -96,7 +98,7 @@ EAWS travel advice for dry slabs is blunt: wait until the snowpack has stabilize
 
 ### What it is
 
-[Wind slabs]({{ '/en/glossary/wind-slab/' | relative_url }}) form when wind transports loose near-surface snow—new or old—and deposits it as a cohesive slab. The German bulletin term is typically **Triebschnee**; French forecasts speak of **neige ventée**. Wind can create a problem even without new snowfall whenever cold, transportable snow is available.
+[Wind slabs]({{ '/glossary/wind-slab/' | relative_url }}) form when wind transports loose near-surface snow—new or old—and deposits it as a cohesive slab. The German bulletin term is typically **Triebschnee**; French forecasts speak of **neige ventée**. Wind can create a problem even without new snowfall whenever cold, transportable snow is available.
 
 ### Spatial pattern
 
@@ -108,7 +110,7 @@ With training and visibility, wind slab is often recognizable before it is burie
 
 - sculpted drifts, pillows, and cross-loading stripes,
 - hard or hollow snow underfoot next to softer snow nearby,
-- shooting cracks and occasional [whumpfs]({{ '/en/glossary/whumpf/' | relative_url }}),
+- shooting cracks and occasional [whumpfs]({{ '/glossary/whumpf/' | relative_url }}),
 - recent slab releases on leeward start zones,
 - cornice growth on the windward crest (see also the optional EAWS cornice problem).
 
@@ -126,7 +128,7 @@ EAWS advice is concise: avoid snow drifted deposits in steep terrain. For ski to
 
 ### What it is
 
-The **persistent weak layers** problem (German **Altschnee** / Altschneeproblem; French **sous-couches fragiles persistantes**) refers to faceted crystals, depth hoar, or buried [surface hoar]({{ '/en/glossary/surface-hoar/' | relative_url }}) that remain fragile in the old snowpack for weeks or months. These layers are a leading cause of recreational avalanche fatalities because they are hard to see, allow remote triggering, and can produce large slabs.
+The **persistent weak layers** problem (German **Altschnee** / Altschneeproblem; French **sous-couches fragiles persistantes**) refers to faceted crystals, depth hoar, or buried [surface hoar]({{ '/glossary/surface-hoar/' | relative_url }}) that remain fragile in the old snowpack for weeks or months. These layers are a leading cause of recreational avalanche fatalities because they are hard to see, allow remote triggering, and can produce large slabs.
 
 ### Why ski tourers get caught
 
@@ -138,7 +140,7 @@ Persistent weak layers are notoriously difficult to identify by eye. Whumpfs and
 
 Practical ski-touring rules of thumb:
 
-1. When persistent weak layers are listed, shrink slope size and [slope angle]({{ '/en/glossary/slope-angle/' | relative_url }}) more aggressively than you would for a short-lived new-snow problem at the same danger level.
+1. When persistent weak layers are listed, shrink slope size and [slope angle]({{ '/glossary/slope-angle/' | relative_url }}) more aggressively than you would for a short-lived new-snow problem at the same danger level.
 2. Favor dense trees, low-angle meadows, and terrain with short runouts.
 3. Treat “isolated” or “specific” danger locations as real exclusions, not as permission to ski every other steep line.
 
@@ -157,13 +159,13 @@ Wet-snow hazard often follows a daily rhythm. Clear, cold nights can rebuild a s
 1. Plan earlier start and earlier turnaround times on sunny spring tours; east and south aspects soften first.
 2. Exit slopes above about 30° when poles or boots sink deeply into isothermal wet snow.
 3. After overnight rain or failed refreeze, treat wet-snow runout zones seriously even if the climbing slope itself looks modest—wet debris can travel far and set up hard.
-4. Distinguish spring [corn snow]({{ '/en/blog/reading-spring-corn-snow-windows/' | relative_url }}) windows (supportive refrozen base with a thin softened surface) from true wet-snow instability.
+4. Distinguish spring [corn snow]({{ '/blog/reading-spring-corn-snow-windows/' | relative_url }}) windows (supportive refrozen base with a thin softened surface) from true wet-snow instability.
 
 ## Problem 5 — Gliding Snow
 
 ### What it is
 
-[Gliding snow]({{ '/en/glossary/glide-snow/' | relative_url }}) is a full-depth process: the entire snowpack creeps slowly over smooth ground—steep grass, rock slabs, or other low-friction surfaces—often opening tensile glide cracks (“whale mouths” / Fischmäuler). Releases can occur with cold dry snow or with a warm isothermal pack. They are almost exclusively natural; human triggering is very unlikely, and timing is notoriously hard to predict.
+[Gliding snow]({{ '/glossary/glide-snow/' | relative_url }}) is a full-depth process: the entire snowpack creeps slowly over smooth ground—steep grass, rock slabs, or other low-friction surfaces—often opening tensile glide cracks (“whale mouths” / Fischmäuler). Releases can occur with cold dry snow or with a warm isothermal pack. They are almost exclusively natural; human triggering is very unlikely, and timing is notoriously hard to predict.
 
 ### What ski tourers should do differently
 
@@ -178,12 +180,12 @@ A useful pre-tour checklist:
 1. Note the danger level, then write down each listed problem in plain language.
 2. For each problem, mark the critical aspects, elevations, and expected avalanche size.
 3. Choose a tour whose slope angles and runouts still work if the most stubborn problem (often persistent weak layers or gliding snow) is correct.
-4. Pack practiced [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) skills and the transceiver–shovel–probe trio regardless of the problem of the day.
+4. Pack practiced [avalanche companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) skills and the transceiver–shovel–probe trio regardless of the problem of the day.
 5. Reassess at every major terrain decision: has warming, wind, or new loading changed the active problem since you left the trailhead?
 
 ## Education Still Beats Reading Alone
 
-Articles and glossary entries build shared vocabulary. They cannot substitute for digging snow, practicing transceiver searches under time pressure, or receiving feedback from a qualified instructor. If you are still assembling your education pathway, start with a structured [ski touring and avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) taught under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalent national programs).
+Articles and glossary entries build shared vocabulary. They cannot substitute for digging snow, practicing transceiver searches under time pressure, or receiving feedback from a qualified instructor. If you are still assembling your education pathway, start with a structured [ski touring and avalanche course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) taught under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalent national programs).
 
 ## Key Takeaways for Ski Tourers
 

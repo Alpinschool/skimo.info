@@ -39,7 +39,7 @@ related_ids:
 - research-en-snowpack-metamorphism-weak-layers
 references:
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Alarm signs of avalanche danger, including whumpfing and shooting cracks.
 - title: European Avalanche Warning Services (EAWS)
   url: https://www.avalanches.org/
@@ -49,8 +49,10 @@ tags:
 - terminology
 - avalanche-safety
 - snowpack
+redirect_from:
+  - /en/glossary/whumpf/
 ---
 
-Alongside recent avalanche activity and shooting cracks, a whumpf is one of the clearest red-flag observations in the field. It indicates that the snowpack is primed for fracture propagation and often signals an active [persistent weak layer]({{ '/en/glossary/persistent-weak-layer/' | relative_url }}).
+Alongside recent avalanche activity and shooting cracks, a whumpf is one of the clearest red-flag observations in the field. It indicates that the snowpack is primed for fracture propagation and often signals an active [persistent weak layer]({{ '/glossary/persistent-weak-layer/' | relative_url }}).
 
 When whumpfing occurs, standard conservative practice is to stay strictly on low-angle terrain clear of overhead avalanche paths and runout zones rather than testing steeper slopes.

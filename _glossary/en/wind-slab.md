@@ -43,15 +43,17 @@ references:
   url: https://www.avalanches.org/
   note: Standard European definitions of the five typical avalanche problems.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Educational reference on wind-drifted snow and slab formation.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - eaws
+redirect_from:
+  - /en/glossary/wind-slab/
 ---
 
 Fresh wind slabs are frequently concentrated near ridgelines, in bowl-shaped depressions, and immediately below cornices on leeward aspects. Because wind breaks snow crystals into fine, tightly packed grains, wind-drifted snow often looks smooth, chalky, or pillow-like, though older deposits can be disguised by subsequent light snowfall.
 
-Always verify current wind-loading aspects and elevation bands in the official regional [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}) and review foundational principles in our [Mountain Safety hub]({{ '/en/safety/' | relative_url }}).
+Always verify current wind-loading aspects and elevation bands in the official regional [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}) and review foundational principles in our [Mountain Safety hub]({{ '/safety/' | relative_url }}).

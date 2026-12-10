@@ -37,16 +37,18 @@ references:
     url: https://avalanche.ca/
     note: Entry-level backcountry education framework and pre-trip preparation.
   - title: WSL Institute for Snow and Avalanche Research SLF
-    url: https://www.slf.ch/en/
+    url: https://www.slf.ch/
     note: Official avalanche bulletins and winter mountain hazard fundamentals.
 hero_image_id: lahngangkogel-skitour
+redirect_from:
+  - /en/guides/ski-touring-for-beginners/
 ---
 
 ## What Is Ski Touring (and How Does It Relate to Ski Mountaineering)?
 
-**Ski touring** (widely called **backcountry skiing** in North America) means ascending snow-covered mountains under your own power on skis fitted with removable [climbing skins]({{ '/en/glossary/climbing-skins/' | relative_url }}) and bindings that release your heel for walking, then removing the skins and locking your heels to ski down unpatrolled terrain.
+**Ski touring** (widely called **backcountry skiing** in North America) means ascending snow-covered mountains under your own power on skis fitted with removable [climbing skins]({{ '/glossary/climbing-skins/' | relative_url }}) and bindings that release your heel for walking, then removing the skins and locking your heels to ski down unpatrolled terrain.
 
-When routes step up into glaciers, roped travel, steep snow requiring crampons and an ice axe, or timed uphill-downhill competition, the sport crosses into **ski mountaineering (SkiMo)**. For a clear comparison of ski touring, freeride, Nordic skiing, and ski mountaineering, see [Ski Mountaineering vs. Ski Touring]({{ '/en/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
+When routes step up into glaciers, roped travel, steep snow requiring crampons and an ice axe, or timed uphill-downhill competition, the sport crosses into **ski mountaineering (SkiMo)**. For a clear comparison of ski touring, freeride, Nordic skiing, and ski mountaineering, see [Ski Mountaineering vs. Ski Touring]({{ '/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
 
 ## Honest Prerequisites: Skiing Ability &amp; Fitness
 
@@ -101,25 +103,25 @@ Jumping straight from resort lifts into remote avalanche terrain is the most com
 
 ## What Equipment Do You Need for Your First Tour?
 
-Do not buy a full touring setup before trying the sport. Renting for your first 2–5 outings lets you discover how boots fit during an ascent and what ski width matches your skiing style. Read our guide on [Renting vs. Buying Ski Touring Gear]({{ '/en/guides/renting-vs-buying-ski-touring-gear/' | relative_url }}) before spending money.
+Do not buy a full touring setup before trying the sport. Renting for your first 2–5 outings lets you discover how boots fit during an ascent and what ski width matches your skiing style. Read our guide on [Renting vs. Buying Ski Touring Gear]({{ '/guides/renting-vs-buying-ski-touring-gear/' | relative_url }}) before spending money.
 
 Every uncontrolled backcountry tour requires three functional pillars:
-1. **Locomotion system:** [Touring skis]({{ '/en/equipment/touring-skis/' | relative_url }}), [pin or hybrid bindings]({{ '/en/equipment/pin-bindings/' | relative_url }}), [touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}), [climbing skins, ski crampons, and poles]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}).
-2. **Mandatory avalanche rescue trio:** Digital 3-antenna 457 kHz [avalanche transceiver, metal shovel, and probe]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }})—carried and practiced by every single group member.
-3. **Clothing &amp; pack system:** Breathable [3-layer clothing, two pairs of gloves, and a 25–35 L touring backpack]({{ '/en/equipment/alpine-hardware-and-layering/' | relative_url }}) with a dedicated avalanche-tool compartment.
+1. **Locomotion system:** [Touring skis]({{ '/equipment/touring-skis/' | relative_url }}), [pin or hybrid bindings]({{ '/equipment/pin-bindings/' | relative_url }}), [touring boots]({{ '/equipment/touring-boots/' | relative_url }}), [climbing skins, ski crampons, and poles]({{ '/equipment/skins-crampons-poles/' | relative_url }}).
+2. **Mandatory avalanche rescue trio:** Digital 3-antenna 457 kHz [avalanche transceiver, metal shovel, and probe]({{ '/equipment/avalanche-rescue-trio/' | relative_url }})—carried and practiced by every single group member.
+3. **Clothing &amp; pack system:** Breathable [3-layer clothing, two pairs of gloves, and a 25–35 L touring backpack]({{ '/equipment/alpine-hardware-and-layering/' | relative_url }}) with a dedicated avalanche-tool compartment.
 
-Use our [Complete Ski Touring Equipment Checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}) to pack systematically before every outing.
+Use our [Complete Ski Touring Equipment Checklist]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }}) to pack systematically before every outing.
 
 ## Five Classic Beginner Mistakes to Avoid
 
 1. **Over-dressing at the trailhead:** Start slightly chilly for the first 10 minutes; if you feel warm standing still in the parking lot, you will sweat through your base layer quickly.
-2. **Stepping too steeply and overusing high heel risers:** A gentler 12°–18° skin track and flat/low risers conserve calves and grip better (see [Uphill Skinning, Kick Turns &amp; Transitions]({{ '/en/guides/uphill-skinning-kick-turns-transitions/' | relative_url }})).
+2. **Stepping too steeply and overusing high heel risers:** A gentler 12°–18° skin track and flat/low risers conserve calves and grip better (see [Uphill Skinning, Kick Turns &amp; Transitions]({{ '/guides/uphill-skinning-kick-turns-transitions/' | relative_url }})).
 3. **Following an existing track blindly:** Someone else's skin track is not a guarantee of snow stability or safe route choice. Always evaluate slope angle, wind loading, and the official avalanche bulletin independently.
 4. **Skipping food and water until the summit:** Cold suppresses thirst and appetite; sip water and eat small snacks every 45–60 minutes to avoid fading on the descent.
-5. **Treating rescue gear as a substitute for education:** Transceivers, shovels, and probes are tools for emergencies—prevention starts with formal instruction. Start with [Choosing a Ski Touring &amp; Avalanche Course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
+5. **Treating rescue gear as a substitute for education:** Transceivers, shovels, and probes are tools for emergencies—prevention starts with formal instruction. Start with [Choosing a Ski Touring &amp; Avalanche Course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
 
 ## Your Practical Next Steps
 
-- **Step 1:** Practice skinning and transitions on a legal [resort uphill route]({{ '/en/guides/uphill-skiing-at-resorts/' | relative_url }}).
+- **Step 1:** Practice skinning and transitions on a legal [resort uphill route]({{ '/guides/uphill-skiing-at-resorts/' | relative_url }}).
 - **Step 2:** Book a beginner ski touring and avalanche course through an accredited mountain guide or alpine club.
-- **Step 3:** Pack using the [Complete Ski Touring Equipment Checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}) and verify boot-binding compatibility before heading out.
+- **Step 3:** Pack using the [Complete Ski Touring Equipment Checklist]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }}) and verify boot-binding compatibility before heading out.

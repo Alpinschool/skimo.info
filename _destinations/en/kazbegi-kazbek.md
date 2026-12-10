@@ -74,6 +74,8 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: 'Major Georgian alpinism center: Mount Kazbek glacier routes, Chaukhi limestone spires, winter icefalls in Sno and Truso valleys.'
+redirect_from:
+  - /en/destinations/kazbegi-kazbek/
 ---
 
 ## Geographic Character & Ski Mountaineering

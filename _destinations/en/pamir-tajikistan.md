@@ -74,6 +74,8 @@ alpine_activities:
 - alpine-expedition-climbing
 - expedition-mountaineering
 wider_alpine_notes: Documented in Alpine Journal and Mount Everest Foundation expedition archives (e.g., Transpamirs and Vanj/Akademii Nauk ski-mountaineering expeditions).
+redirect_from:
+  - /en/destinations/pamir-tajikistan/
 ---
 
 ## Geographic Character & Expedition Reality

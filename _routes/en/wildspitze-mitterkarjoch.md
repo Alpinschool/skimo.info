@@ -51,6 +51,8 @@ disciplines:
 - glacier-travel
 - technical-snow-climbing
 hero_image_id: oetztal-wildspitze
+redirect_from:
+  - /en/routes/wildspitze-mitterkarjoch/
 ---
 
 ## Historical Route Character

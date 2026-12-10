@@ -75,6 +75,8 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: Pakistan joined the ISMF as a Full Member in 2025 (Winter Sports Federation Pakistan); Shimshal is home to Pakistan's strongest indigenous high-altitude climbing and ski-mountaineering community.
+redirect_from:
+  - /en/destinations/karakoram-shimshal-naltar/
 ---
 
 ## Geographic Character & Two-Tier Karakoram Skiing

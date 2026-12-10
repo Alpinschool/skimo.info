@@ -55,7 +55,9 @@ sources:
 - title: "PSS Bulgaria"
   url: https://www.pss-bg.bg/
 - title: "SKIMO Pirin destination"
-  url: https://skimo.info/en/destinations/pirin-mountains/
+  url: https://skimo.info/destinations/pirin-mountains/
+redirect_from:
+  - /en/routes/pirin-vihren-kabata/
 ---
 
 ## Historical Corridor Overview

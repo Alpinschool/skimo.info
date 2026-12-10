@@ -44,15 +44,17 @@ references:
   url: https://www.avalanches.org/
   note: Directory of official European warning services and the EAWS information pyramid.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Swiss avalanche bulletin publication and reading guide.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - eaws
+redirect_from:
+  - /en/glossary/avalanche-bulletin/
 ---
 
 A regional avalanche bulletin provides the essential planning baseline before leaving the trailhead, but it operates at a massif or regional scale and cannot evaluate individual slopes.
 
-On tour, ski mountaineers continuously compare bulletin expectations against local field observations—such as recent avalanche activity, wind-drifted snow, cracking, or [whumpf]({{ '/en/glossary/whumpf/' | relative_url }}) sounds—and adjust terrain choices conservatively whenever conditions appear worse than forecast.
+On tour, ski mountaineers continuously compare bulletin expectations against local field observations—such as recent avalanche activity, wind-drifted snow, cracking, or [whumpf]({{ '/glossary/whumpf/' | relative_url }}) sounds—and adjust terrain choices conservatively whenever conditions appear worse than forecast.

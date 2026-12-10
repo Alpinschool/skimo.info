@@ -47,6 +47,8 @@ disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
 - glacier-travel
+redirect_from:
+  - /en/routes/elbrus-south-reference/
 ---
 
 ## Historical Route Overview

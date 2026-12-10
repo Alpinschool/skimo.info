@@ -19,9 +19,11 @@ tags:
 direct_answer: Safe spring corn-snow skiing depends on a strong overnight refreeze driven by clear skies and low humidity, followed by timed daytime surface softening; if nocturnal refreeze fails or surface melt penetrates deeply, wet-snow avalanche hazard rises rapidly and turnaround times must move earlier.
 references:
 - title: WSL SLF — Wet-Snow Avalanche Processes
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Physical mechanisms of meltwater percolation and loss of snowpack strength.
 hero_image_id: colchuck-spring-tour
+redirect_from:
+  - /en/blog/reading-spring-corn-snow-windows/
 ---
 
 *Note: This article is published independently in the SKIMO English Journal to examine spring freeze-thaw mechanics in detail.*

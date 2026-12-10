@@ -33,6 +33,8 @@ tags:
 - multi-day
 - huts
 hero_image_id: konstanzer-winterraum
+redirect_from:
+  - /en/glossary/winter-room/
 ---
 
 Winter rooms enable quiet mid-winter and early-spring ski mountaineering well before hut guardians open for the main spring touring season (typically March–May in the high Alps).

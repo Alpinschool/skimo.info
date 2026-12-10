@@ -26,7 +26,7 @@ description: Ice, mixed, and cold-exposure hazards where ski mountaineering meet
 direct_answer: Winter mountaineering, ice climbing, and Ski Mountaineering share overlapping objective hazards—avalanche paths above climbs, rapid thermal changes, whiteouts, and severe cold exposure—requiring disciplined turn-around criteria and certified hands-on training.
 safety_notice: true
 expert_review_status: pending_external_review
-permalink: /en/guides/winter-mountaineering-ice-mixed-hazards/
+permalink: /guides/winter-mountaineering-ice-mixed-hazards/
 references:
 - title: UIAA Medical Commission — Cold Injuries & Hypothermia
   url: https://www.theuiaa.org/mountain-medicine/medical-advice/
@@ -42,6 +42,8 @@ related_ids:
 - guide-en-glacier-travel-crevasse-fundamentals
 - guide-en-rope-systems-rescue-awareness
 - article-en-introduction-to-avalanche-safety
+redirect_from:
+  - /en/guides/winter-mountaineering-ice-mixed-hazards/
 ---
 
 ## Overlapping hazards where ski mountaineering meets winter alpinism
@@ -74,12 +76,12 @@ Define objective **turn-around triggers** before leaving the trailhead: time lim
 
 ## How this connects to ski touring safety
 
-Many ski mountaineers meet these hazards on spring firn ridges, bootpack exits above a ski depot, or short mixed steps on otherwise skiable peaks. Keep avalanche literacy current via the [safety hub]({{ '/en/safety/' | relative_url }}), [EAWS problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), and [danger levels]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}). Rope selection belongs in [rope systems]({{ '/en/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }}).
+Many ski mountaineers meet these hazards on spring firn ridges, bootpack exits above a ski depot, or short mixed steps on otherwise skiable peaks. Keep avalanche literacy current via the [safety hub]({{ '/safety/' | relative_url }}), [EAWS problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), and [danger levels]({{ '/blog/avalanche-danger-levels-explained/' | relative_url }}). Rope selection belongs in [rope systems]({{ '/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }}).
 
 This page remains flagged `pending external review` and never replaces certified instruction or live bulletins.
 
 ## Related reading
 
-- [Glacier travel fundamentals]({{ '/en/guides/glacier-travel-crevasse-fundamentals/' | relative_url }})
-- [Where disciplines meet]({{ '/en/guides/where-disciplines-meet-skimo-mixed-glacier/' | relative_url }})
-- [Introduction to avalanche safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }})
+- [Glacier travel fundamentals]({{ '/guides/glacier-travel-crevasse-fundamentals/' | relative_url }})
+- [Where disciplines meet]({{ '/guides/where-disciplines-meet-skimo-mixed-glacier/' | relative_url }})
+- [Introduction to avalanche safety]({{ '/blog/introduction-to-avalanche-safety/' | relative_url }})

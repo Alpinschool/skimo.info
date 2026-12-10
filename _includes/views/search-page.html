@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_guides = site.guides | where: "lang", current_lang %}
@@ -13,7 +16,7 @@
 
 <div data-search-app
   data-current-lang="{{ current_lang }}"
-  data-index-lang="{{ '/' | append: current_lang | append: '/search.json' | relative_url }}"
+  data-index-lang="{{ lang_obj.search_index_url | relative_url }}"
   data-index-all="{{ '/search.json' | relative_url }}"
   data-no-results="{{ t.search_no_results | escape }}"
   data-count-label="{{ t.search_results_count | escape }}"

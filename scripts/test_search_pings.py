@@ -36,15 +36,15 @@ sp = _load()
 SAMPLE_ATOM = """<?xml version="1.0" encoding="UTF-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>SKIMO — Test</title>
-  <link href="https://skimo.info/en/blog/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://skimo.info/blog/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://pubsubhubbub.appspot.com/" rel="hub" />
-  <link href="https://skimo.info/en/blog/" rel="alternate" type="text/html" />
-  <id>https://skimo.info/en/blog/</id>
+  <link href="https://skimo.info/blog/" rel="alternate" type="text/html" />
+  <id>https://skimo.info/blog/</id>
   <updated>2026-03-10T00:00:00+00:00</updated>
   <entry>
     <title>Example</title>
-    <link href="https://skimo.info/en/blog/example/" rel="alternate" />
-    <id>https://skimo.info/en/blog/example/</id>
+    <link href="https://skimo.info/blog/example/" rel="alternate" />
+    <id>https://skimo.info/blog/example/</id>
     <published>2026-03-10T00:00:00+00:00</published>
     <updated>2026-03-10T00:00:00+00:00</updated>
   </entry>
@@ -58,7 +58,7 @@ class FeedUrlTests(unittest.TestCase):
         self.assertEqual(
             urls,
             [
-                "https://skimo.info/en/blog/feed.xml",
+                "https://skimo.info/blog/feed.xml",
                 "https://skimo.info/de/blog/feed.xml",
                 "https://skimo.info/fr/blog/feed.xml",
             ],
@@ -68,7 +68,7 @@ class FeedUrlTests(unittest.TestCase):
 class AtomValidationTests(unittest.TestCase):
     def test_valid_feed_with_hub(self):
         status, detail = sp.validate_atom_feed(
-            "https://skimo.info/en/blog/feed.xml",
+            "https://skimo.info/blog/feed.xml",
             body=SAMPLE_ATOM.encode("utf-8"),
             require_hub=True,
         )
@@ -80,7 +80,7 @@ class AtomValidationTests(unittest.TestCase):
             "",
         ).encode("utf-8")
         status, detail = sp.validate_atom_feed(
-            "https://skimo.info/en/blog/feed.xml",
+            "https://skimo.info/blog/feed.xml",
             body=body,
         )
         self.assertEqual(status, "warning")
@@ -92,7 +92,7 @@ class AtomValidationTests(unittest.TestCase):
             "",
         ).encode("utf-8")
         status, detail = sp.validate_atom_feed(
-            "https://skimo.info/en/blog/feed.xml",
+            "https://skimo.info/blog/feed.xml",
             body=body,
             require_hub=True,
         )
@@ -138,8 +138,8 @@ class ArticleSlotTests(unittest.TestCase):
             # list_articles_from_posts expects posts_dir to be the _posts directory
             arts = sp.list_articles_from_posts(posts_dir=base / "_posts")
             self.assertEqual(len(arts), 2)
-            self.assertTrue(arts[0].url.endswith("/en/blog/older/"))
-            self.assertTrue(arts[1].url.endswith("/en/blog/newer/"))
+            self.assertTrue(arts[0].url.endswith("/blog/older/"))
+            self.assertTrue(arts[1].url.endswith("/blog/newer/"))
             self.assertLess(arts[0].published, arts[1].published)
 
     def test_select_advances_then_stays_on_newest(self):
@@ -178,7 +178,7 @@ class ArticleSlotTests(unittest.TestCase):
 
 class PingActionTests(unittest.TestCase):
     def test_websub_dry_run(self):
-        r = sp.websub_publish("https://skimo.info/en/blog/feed.xml", dry_run=True)
+        r = sp.websub_publish("https://skimo.info/blog/feed.xml", dry_run=True)
         self.assertEqual(r.status, "dry-run")
         self.assertEqual(r.action, "websub")
 
@@ -191,12 +191,12 @@ class PingActionTests(unittest.TestCase):
             seen["method"] = method
             return 204, ""
 
-        r = sp.websub_publish("https://skimo.info/en/blog/feed.xml", http=fake_http)
+        r = sp.websub_publish("https://skimo.info/blog/feed.xml", http=fake_http)
         self.assertEqual(r.status, "ok")
         self.assertEqual(r.http_status, 204)
         self.assertEqual(seen["method"], "POST")
         self.assertIn(b"hub.mode=publish", seen["data"])
-        self.assertIn(b"hub.url=https%3A%2F%2Fskimo.info%2Fen%2Fblog%2Ffeed.xml", seen["data"])
+        self.assertIn(b"hub.url=https%3A%2F%2Fskimo.info%2Fblog%2Ffeed.xml", seen["data"])
 
     def test_indexnow_uses_committed_key_without_env(self):
         env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
@@ -204,7 +204,7 @@ class PingActionTests(unittest.TestCase):
             key = sp.get_indexnow_key()
             self.assertTrue(key, "expected committed IndexNow key file in repo root")
             results = sp.indexnow_submit(
-                ["https://skimo.info/en/blog/a/"],
+                ["https://skimo.info/blog/a/"],
                 dry_run=True,
             )
         self.assertEqual(results[0].status, "dry-run")
@@ -213,7 +213,7 @@ class PingActionTests(unittest.TestCase):
         env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
         with mock.patch.dict(os.environ, env, clear=True):
             with mock.patch.object(sp, "get_indexnow_key", return_value=""):
-                results = sp.indexnow_submit(["https://skimo.info/en/blog/a/"], dry_run=False)
+                results = sp.indexnow_submit(["https://skimo.info/blog/a/"], dry_run=False)
         self.assertEqual(len(results), 1)
         self.assertEqual(results[0].status, "skipped")
         self.assertIn("No IndexNow key", results[0].detail)
@@ -222,7 +222,7 @@ class PingActionTests(unittest.TestCase):
         with mock.patch.dict(os.environ, {"INDEXNOW_KEY": "abcd1234efgh5678"}):
             self.assertEqual(sp.get_indexnow_key(), "abcd1234efgh5678")
             results = sp.indexnow_submit(
-                ["https://skimo.info/en/blog/a/"],
+                ["https://skimo.info/blog/a/"],
                 dry_run=True,
             )
         self.assertEqual(results[0].status, "dry-run")
@@ -238,7 +238,7 @@ class PingActionTests(unittest.TestCase):
 
         with mock.patch.dict(os.environ, {"INDEXNOW_KEY": "abcd1234efgh5678"}):
             results = sp.indexnow_submit(
-                ["https://skimo.info/en/blog/a/"],
+                ["https://skimo.info/blog/a/"],
                 http=fake_http,
             )
         self.assertEqual(results[0].status, "ok")
@@ -250,13 +250,13 @@ class PingActionTests(unittest.TestCase):
 
     def test_run_feed_pings_dry_run_with_bodies(self):
         bodies = {
-            "https://skimo.info/en/blog/feed.xml": SAMPLE_ATOM.encode(),
+            "https://skimo.info/blog/feed.xml": SAMPLE_ATOM.encode(),
             "https://skimo.info/de/blog/feed.xml": SAMPLE_ATOM.replace(
-                "en/blog", "de/blog"
-            ).encode(),
+                "https://skimo.info/blog/", "https://skimo.info/de/blog/"
+            ).replace('xml:lang="en"', 'xml:lang="de"').encode(),
             "https://skimo.info/fr/blog/feed.xml": SAMPLE_ATOM.replace(
-                "en/blog", "fr/blog"
-            ).encode(),
+                "https://skimo.info/blog/", "https://skimo.info/fr/blog/"
+            ).replace('xml:lang="en"', 'xml:lang="fr"').encode(),
         }
         env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
         with mock.patch.dict(os.environ, env, clear=True):

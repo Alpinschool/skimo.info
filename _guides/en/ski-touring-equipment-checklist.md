@@ -38,9 +38,11 @@ references:
     url: https://www.sac-cas.ch/
     note: Baseline and glacier-tour packing standards.
   - title: WSL SLF — Avalanche Emergency Gear Recommendations
-    url: https://www.slf.ch/en/
+    url: https://www.slf.ch/
     note: Standards for mandatory rescue trio preparation.
 hero_image_id: touring-skis-pack
+redirect_from:
+  - /en/guides/ski-touring-equipment-checklist/
 ---
 
 ## How to Use This Modular Checklist
@@ -49,15 +51,15 @@ Pack by **modules** rather than memory: every backcountry day tour starts with M
 
 ## Module 1: Ski &amp; Locomotion System
 
-- [ ] [Touring skis]({{ '/en/equipment/touring-skis/' | relative_url }}) with matched [pin or hybrid bindings]({{ '/en/equipment/pin-bindings/' | relative_url }}) (verified compatible with your boots)
-- [ ] [Touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}) (walk/ski mechanism and buckles checked)
-- [ ] [Climbing skins]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}) trimmed cleanly to ski edges + mesh storage saver
+- [ ] [Touring skis]({{ '/equipment/touring-skis/' | relative_url }}) with matched [pin or hybrid bindings]({{ '/equipment/pin-bindings/' | relative_url }}) (verified compatible with your boots)
+- [ ] [Touring boots]({{ '/equipment/touring-boots/' | relative_url }}) (walk/ski mechanism and buckles checked)
+- [ ] [Climbing skins]({{ '/equipment/skins-crampons-poles/' | relative_url }}) trimmed cleanly to ski edges + mesh storage saver
 - [ ] Matching **ski crampons** (pack by default—even when snow looks soft at the trailhead)
 - [ ] Touring ski poles with 80–95 mm baskets (locking levers tightened)
 
 ## Module 2: Mandatory Avalanche Rescue Trio
 
-- [ ] Digital 3-antenna 457 kHz [avalanche transceiver]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}) worn on body (fresh batteries checked before departure)
+- [ ] Digital 3-antenna 457 kHz [avalanche transceiver]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}) worn on body (fresh batteries checked before departure)
 - [ ] Rigid **metal avalanche shovel** (UIAA 156 recommended) in dedicated pack compartment
 - [ ] Rigid **240–300 cm avalanche probe** in dedicated pack compartment
 - [ ] Optional: Avalanche airbag backpack (checked/charged; supplements—never replaces—the trio)
@@ -138,7 +140,7 @@ Pack by **modules** rather than memory: every backcountry day tour starts with M
 
 ## Module 6: Spring, Steep Snow &amp; Glacier Additions
 
-- [ ] Fitted boot crampons (pre-adjusted to your exact touring boots) and alpine ice axe (see [Ice Axes, Crampons &amp; Technical Protection]({{ '/en/equipment/ice-axes-crampons-technical-protection/' | relative_url }}))
+- [ ] Fitted boot crampons (pre-adjusted to your exact touring boots) and alpine ice axe (see [Ice Axes, Crampons &amp; Technical Protection]({{ '/equipment/ice-axes-crampons-technical-protection/' | relative_url }}))
 - [ ] On glaciers: lightweight alpine harness, EN 892 dynamic/twin rope (team kit), locking carabiners, ice screws, pulleys/ascenders, and prusik cords—only carried by teams trained in crevasse rescue
 
 ## Module 7: Multi-Day Hut Additions
@@ -147,4 +149,4 @@ Pack by **modules** rather than memory: every backcountry day tour starts with M
 - [ ] Minimal toiletries, earplugs, spare base-layer socks/shirt, alpine-club membership card, cash/ID
 - [ ] Compact charging cable and plug adapter if needed
 
-Before zipping your pack, run a quick compatibility check using [Ski Touring Setup &amp; System Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
+Before zipping your pack, run a quick compatibility check using [Ski Touring Setup &amp; System Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}).

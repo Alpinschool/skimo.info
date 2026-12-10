@@ -76,6 +76,8 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: 'North Africa''s highest winter mountaineering massif: crampon/ice-axe ascents of Jebel Toubkal (4,167 m) and Ouanoukrim, occasional winter mixed gullies, and alpine rock ridges.'
 hero_image_id: high-atlas-toubkal
+redirect_from:
+  - /en/destinations/high-atlas-toubkal/
 ---
 
 ## Documented African Ski Mountaineering — With Honest Snow-Year Context

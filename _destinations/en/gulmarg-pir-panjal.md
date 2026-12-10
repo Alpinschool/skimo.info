@@ -73,6 +73,8 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: South Asia's best-known deep-snow ski-mountaineering terrain; demands strict backcountry discipline despite lift proximity.
+redirect_from:
+  - /en/destinations/gulmarg-pir-panjal/
 ---
 
 ## Geographic Character & Himalayan Snowpack

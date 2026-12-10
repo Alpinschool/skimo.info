@@ -65,6 +65,8 @@ alpine_activities:
 - winter-mountaineering
 wider_alpine_notes: Extensive glaciated mountaineering (Wildspitze, Weißkugel), winter ice climbing in the Stubai and Pitztal valleys, and classic ridge traverses alongside ski mountaineering.
 hero_image_id: oetztal-wildspitze
+redirect_from:
+  - /en/destinations/oetztal-stubai-alps/
 ---
 
 ## Geographic Character

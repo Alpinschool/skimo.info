@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign mod_date = page.last_modified_at | default: page.updated %}
 {% assign reviewer_obj = nil %}
@@ -70,7 +73,7 @@ layout: default
       <h2>{{ t.glossary_related_terms }}</h2>
       <ul class="tag-list">
         {% for rel_slug in page.related_terms %}
-          {% assign target_url = "/" | append: current_lang | append: "/glossary/" | append: rel_slug | append: "/" %}
+          {% assign target_url = lang_prefix | append: "/glossary/" | append: rel_slug | append: "/" %}
           {% assign target_doc = site.glossary | where: "url", target_url | first %}
           {% if target_doc %}
             <li><a class="tag-pill" href="{{ target_doc.url | relative_url }}">{{ target_doc.title }}</a></li>
@@ -83,7 +86,7 @@ layout: default
     <aside class="article-sidebar">
       <div class="callout">
         <p class="callout__title">{{ t.section_glossary }}</p>
-        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/glossary/' | relative_url }}">&larr; {{ t.section_glossary }}</a></p>
+        <p style="font-size:0.88rem;"><a href="{{ lang_prefix | append: '/glossary/' | relative_url }}">&larr; {{ t.section_glossary }}</a></p>
       </div>
       {% if page.expert_review_status == "pending_external_review" %}
       <div class="callout">

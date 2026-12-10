@@ -25,7 +25,7 @@ references:
   url: https://www.theuiaa.org/safety/safety-standards/
   note: International reference frame for rope and alpine equipment standards.
 - title: Swiss Alpine Club (SAC) — Glacier travel education
-  url: https://www.sac-cas.ch/en/
+  url: https://www.sac-cas.ch/
   note: Alpine-club pedagogy for roped glacier travel and crevasse awareness.
 - title: EAWS — Avalanche context for high alpine travel
   url: https://www.avalanches.org/
@@ -34,6 +34,8 @@ related_ids:
 - guide-en-rope-systems-rescue-awareness
 - guide-en-winter-ice-mixed-hazards
 - article-en-introduction-to-avalanche-safety
+redirect_from:
+  - /en/guides/glacier-travel-crevasse-fundamentals/
 ---
 
 ## Why glaciers change the ski touring problem
@@ -65,7 +67,7 @@ Early alpine starts are a glacier-travel tactic as much as an avalanche tactic. 
 
 ## Crevasse rescue awareness vs field competence
 
-Knowing that a 3:1 Z-pulley or drop-loop haul exists is not the same as building a snow or ski anchor, transferring a load, and hauling a partner while cold and stressed. Train with your actual partners under certified mountain-guide or alpine-club instruction. See also [rope systems and rescue awareness]({{ '/en/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }}) and the glossary entry for [crevasse rescue]({{ '/en/glossary/crevasse-rescue/' | relative_url }}).
+Knowing that a 3:1 Z-pulley or drop-loop haul exists is not the same as building a snow or ski anchor, transferring a load, and hauling a partner while cold and stressed. Train with your actual partners under certified mountain-guide or alpine-club instruction. See also [rope systems and rescue awareness]({{ '/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }}) and the glossary entry for [crevasse rescue]({{ '/glossary/crevasse-rescue/' | relative_url }}).
 
 ## Avalanche and glacier together
 
@@ -73,6 +75,6 @@ Glaciated approaches still sit under avalanche paths and wind-loaded slopes. Rea
 
 ## Related reading
 
-- [Rope systems for alpine ski travel]({{ '/en/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }})
-- [Winter mountaineering hazards]({{ '/en/guides/winter-mountaineering-ice-mixed-hazards/' | relative_url }})
-- [Mountain safety hub]({{ '/en/safety/' | relative_url }})
+- [Rope systems for alpine ski travel]({{ '/guides/rope-systems-alpine-travel-rescue-awareness/' | relative_url }})
+- [Winter mountaineering hazards]({{ '/guides/winter-mountaineering-ice-mixed-hazards/' | relative_url }})
+- [Mountain safety hub]({{ '/safety/' | relative_url }})

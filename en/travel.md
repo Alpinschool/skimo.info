@@ -6,13 +6,14 @@ translation_id: travel
 title: Travel & Expeditions
 eyebrow: Section J · Hut-to-Hut Tours, Guided Trips & Remote Planning
 lede: Practical planning frameworks for ski mountaineering travel, mountain hut etiquette, hiring certified mountain guides, remote high-altitude expeditions, and responsible mountain tourism.
-permalink: /en/travel/
-redirect_from:
-  - /travel-guide/
-  - /expeditions/
+permalink: /travel/
 show_safety_notice: true
 description: "Ski touring and ski mountaineering travel: mountain huts, IFMGA guides, multi-day expedition logistics, and trip-report standards on SKIMO."
 hero_image_id: konstanzer-winterraum
+redirect_from:
+  - /travel-guide/
+  - /expeditions/
+  - /en/travel/
 ---
 
 <div class="callout callout--answer">

@@ -26,12 +26,14 @@ related_ids:
 - equipment-en-touring-skis
 references:
 - title: SKIMO Multilingual Technical Glossary
-  url: https://skimo.info/en/glossary/
+  url: https://skimo.info/glossary/
   note: Cross-referenced English, German, and French terminology.
 hero_image_id: pollux-glacier-skimo
+redirect_from:
+  - /en/blog/ski-mountaineering-vs-ski-touring/
 ---
 
-Across English, German, and French mountain literature, the boundary between *ski touring* and *[ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }})* (also called *[skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})*) is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.
+Across English, German, and French mountain literature, the boundary between *ski touring* and *[ski mountaineering]({{ '/blog/what-is-ski-mountaineering/' | relative_url }})* (also called *[skimo]({{ '/glossary/ski-mountaineering/' | relative_url }})*) is often blurred. In German, *Skitourengehen* and *Skibergsteigen* are frequently paired; in French, *ski de randonnée* and *ski-alpinisme* reflect a similar progression from non-technical winter travel to alpine mountaineering on skis.
 
 ## Direct Comparison
 
@@ -64,4 +66,4 @@ Calling a glaciated 4,000-meter peak a "ski tour" can lead newcomers to underest
 - Roping up efficiently on glaciers and executing a basic crevasse-rescue haul system.
 - Managing longer days with early alpine starts and disciplined turnaround times.
 
-Ready to take your first steps? Continue with our [Beginner's Guide to Ski Touring]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) and match your hardware safely in [Ski Touring Setup &amp; System Compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
+Ready to take your first steps? Continue with our [Beginner's Guide to Ski Touring]({{ '/guides/ski-touring-for-beginners/' | relative_url }}) and match your hardware safely in [Ski Touring Setup &amp; System Compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}).

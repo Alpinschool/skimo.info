@@ -54,7 +54,7 @@ references:
 - title: Wikipedia — Mount Süphan Geographic Reference
   url: https://en.wikipedia.org/wiki/Mount_S%C3%BCphan
 - title: Outdooractive / Alpenverein Braunau — Mount Ararat & Süphan Ski Routes
-  url: https://www.outdooractive.com/en/route/ski-touring/bitlis/suephan-4058m/44067868/
+  url: https://www.outdooractive.com/route/ski-touring/bitlis/suephan-4058m/44067868/
 tags:
 - destinations
 - mountain-ranges
@@ -74,6 +74,8 @@ alpine_activities:
 - glacier-travel
 - winter-mountaineering
 wider_alpine_notes: Classic Eastern Anatolian high-altitude acclimatization circuit progressing from Artos and Süphan to 5,137 m Mount Ararat.
+redirect_from:
+  - /en/destinations/ararat-suphan-anatolia/
 ---
 
 ## Geographic Character & Volcanic Circuit

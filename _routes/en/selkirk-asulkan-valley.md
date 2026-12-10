@@ -45,6 +45,8 @@ disciplines:
 - glacier-travel
 - ski-touring
 hero_image_id: asulkan-hut-selkirks
+redirect_from:
+  - /en/routes/selkirk-asulkan-valley/
 ---
 
 ## Historical Route Overview

@@ -43,6 +43,8 @@ references:
     url: https://www.avalanches.org/
     note: European framework for avalanche bulletins and risk communication.
 hero_image_id: avalanche-rescue-training
+redirect_from:
+  - /en/guides/choosing-ski-touring-avalanche-courses/
 ---
 
 ## Why Formal Instruction Beats Informal Trial-and-Error
@@ -105,4 +107,4 @@ When evaluating a provider, look for transparent, nationally or internationally 
 1. **Check the student-to-instructor ratio:** Smaller groups (commonly 4–6 participants per instructor on field days) mean far more individual coaching on kick turns, route finding, and rescue drills.
 2. **Confirm field-to-classroom balance:** Good courses spend most of their time outside on snow practicing terrain assessment and rescue mechanics rather than sitting through slides alone.
 3. **Verify gear &amp; prerequisite expectations:** Ask whether rental touring setups or rescue trios are included and whether your current downhill skiing level matches the group.
-4. **Plan for ongoing practice:** One introductory course is a starting point, not permanent certification. Repeat a hands-on companion-rescue drill at the start of every winter and revisit your [beginner progression roadmap]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) as your objectives grow.
+4. **Plan for ongoing practice:** One introductory course is a starting point, not permanent certification. Repeat a hands-on companion-rescue drill at the start of every winter and revisit your [beginner progression roadmap]({{ '/guides/ski-touring-for-beginners/' | relative_url }}) as your objectives grow.

@@ -21,6 +21,8 @@ tags:
 - glossary
 - terminology
 hero_image_id: pin-binding-closeup
+redirect_from:
+  - /en/glossary/pin-binding/
 ---
 
-Learn more about binding categories and release settings in our [Pin Bindings equipment profile]({{ '/en/equipment/pin-bindings/' | relative_url }}).
+Learn more about binding categories and release settings in our [Pin Bindings equipment profile]({{ '/equipment/pin-bindings/' | relative_url }}).

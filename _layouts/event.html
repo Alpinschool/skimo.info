@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 
 <article>
@@ -47,7 +50,7 @@ layout: default
       {% include table-of-contents.html %}
       <div class="callout">
         <p class="callout__title">{{ t.section_competitions }}</p>
-        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/competitions/' | relative_url }}">&larr; {{ t.section_competitions }}</a></p>
+        <p style="font-size:0.88rem;"><a href="{{ lang_prefix | append: '/competitions/' | relative_url }}">&larr; {{ t.section_competitions }}</a></p>
       </div>
     </aside>
   </div>

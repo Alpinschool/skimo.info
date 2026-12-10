@@ -35,6 +35,8 @@ references:
   url: https://www.sac-cas.ch/
   note: Track setting and energy-conservation guidelines.
 hero_image_id: snowbird-glacier-skinning
+redirect_from:
+  - /en/guides/uphill-skinning-kick-turns-transitions/
 ---
 
 ## 1. Uphill Gliding Stride &amp; Weight Distribution
@@ -50,11 +52,11 @@ Efficient skinning looks relaxed and rhythmic—almost like brisk cross-country 
 
 - **Aim for 12°–18° steady grade:** A consistent, moderate climbing angle preserves aerobic rhythm, requires fewer energy-draining kick turns, and lets every group member keep traction without slipping.
 - **Place switchbacks thoughtfully:** Turn on flatter benches or convex shelves where space is generous, and avoid placing turns directly below exposed cornices or steep wind-loaded pillows.
-- **Avoid "staircase" tracks:** On hard snow, edging skis slightly flat-to-snow (rather than rolling hard onto the uphill edge) keeps more skin surface engaged. Put on [ski crampons]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}) early if skins begin sliding sideways.
+- **Avoid "staircase" tracks:** On hard snow, edging skis slightly flat-to-snow (rather than rolling hard onto the uphill edge) keeps more skin surface engaged. Put on [ski crampons]({{ '/equipment/skins-crampons-poles/' | relative_url }}) early if skins begin sliding sideways.
 
 ## 3. Reliable Kick Turns on Steep Slopes
 
-When a slope becomes too steep for curved switchbacks, execute a clean [kick turn]({{ '/en/glossary/kick-turn/' | relative_url }}) in four deliberate steps:
+When a slope becomes too steep for curved switchbacks, execute a clean [kick turn]({{ '/glossary/kick-turn/' | relative_url }}) in four deliberate steps:
 
 1. **Build a level platform &amp; tripod:** Take one flat step into the slope, then plant your uphill pole above you and your downhill pole below you for solid three-point stability.
 2. **Advance and pivot the uphill ski:** Lift the uphill ski cleanly, open your hips, and place the ski flat and level pointing in the new direction.
@@ -63,7 +65,7 @@ When a slope becomes too steep for curved switchbacks, execute a clean [kick tur
 
 ## 4. Cold-Weather Transition Discipline
 
-Rushed, disorganized [transitions]({{ '/en/glossary/transition/' | relative_url }}) waste minutes, chill the entire group, and cause lost gloves or blown-away skins. Follow the same order every time:
+Rushed, disorganized [transitions]({{ '/glossary/transition/' | relative_url }}) waste minutes, chill the entire group, and cause lost gloves or blown-away skins. Follow the same order every time:
 
 <div class="table-wrap">
   <table>
@@ -99,4 +101,4 @@ Rushed, disorganized [transitions]({{ '/en/glossary/transition/' | relative_url 
   </table>
 </div>
 
-Practice these habits first on a low-stress [resort uphill route]({{ '/en/guides/uphill-skiing-at-resorts/' | relative_url }}) so every movement becomes automatic before heading into steep backcountry terrain.
+Practice these habits first on a low-stress [resort uphill route]({{ '/guides/uphill-skiing-at-resorts/' | relative_url }}) so every movement becomes automatic before heading into steep backcountry terrain.

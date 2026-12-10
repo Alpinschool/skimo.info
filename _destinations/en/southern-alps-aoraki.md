@@ -77,6 +77,8 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: 'Major Southern Hemisphere alpinism arena: heavily glaciated technical peaks (Aoraki / Mount Cook 3,724 m, Mount Tasman), ice faces, and mixed ridges governed by maritime weather.'
 hero_image_id: southern-alps-aoraki
+redirect_from:
+  - /en/destinations/southern-alps-aoraki/
 ---
 
 ## Glaciated Southern Hemisphere Mountaineering

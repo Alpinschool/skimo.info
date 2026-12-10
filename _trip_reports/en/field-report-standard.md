@@ -18,6 +18,8 @@ tags:
 - expeditions
 show_safety_notice: true
 hero_image_id: storebjorn-transition
+redirect_from:
+  - /en/trip-reports/field-report-standard/
 ---
 
 ## Why SKIMO Separates Field Reports From Route Profiles
@@ -26,4 +28,4 @@ A trip report captures a **specific moment in time**: exact observation dates, a
 
 ## Submitting Verified Field Reports
 
-Experienced ski mountaineers who wish to contribute documented, dated field reports with licensed photography may contact the editorial team via our [Contact page]({{ '/en/contact/' | relative_url }}).
+Experienced ski mountaineers who wish to contribute documented, dated field reports with licensed photography may contact the editorial team via our [Contact page]({{ '/contact/' | relative_url }}).

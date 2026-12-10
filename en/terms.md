@@ -6,10 +6,11 @@ translation_id: terms
 title: Terms of Use & Legal Notice
 eyebrow: Safety Disclaimer & Intellectual Property
 lede: Essential terms governing use of SKIMO educational materials, mountain safety disclaimers, and content licensing.
-permalink: /en/terms/
+permalink: /terms/
+description: Terms of use, mountain safety disclaimer, copyright notice, and external link policy for SKIMO (skimo.info).
 redirect_from:
   - /legal-notice/
-description: Terms of use, mountain safety disclaimer, copyright notice, and external link policy for SKIMO (skimo.info).
+  - /en/terms/
 ---
 
 ## Mountain Safety Disclaimer
@@ -26,7 +27,7 @@ While we maintain rigorous fact-checking and correction standards, mountain infr
 
 ## Intellectual Property &amp; Copyright
 
-Editorial text, design, and site architecture on `https://skimo.info` are © 2026 [KavehRS.com](https://www.kavehrs.com/). Third-party photographs remain under their respective Creative Commons or public-domain licenses as attributed on the [Photo Credits]({{ '/en/photo-credits/' | relative_url }}) page.
+Editorial text, design, and site architecture on `https://skimo.info` are © 2026 [KavehRS.com](https://www.kavehrs.com/). Third-party photographs remain under their respective Creative Commons or public-domain licenses as attributed on the [Photo Credits]({{ '/photo-credits/' | relative_url }}) page.
 
 ## External Links &amp; Non-Affiliation
 

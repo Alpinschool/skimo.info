@@ -21,6 +21,8 @@ related_terms:
 tags:
 - glossary
 - terminology
+redirect_from:
+  - /en/glossary/bootpack/
 ---
 
 Practice quick, secure diagonal ski carry on your touring pack before tackling steep spring ascents.

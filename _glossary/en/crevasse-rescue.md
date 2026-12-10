@@ -45,6 +45,8 @@ tags:
 - glacier-safety
 - rescue
 hero_image_id: crevasse-rescue-pulley
+redirect_from:
+  - /en/glossary/crevasse-rescue/
 ---
 
 Common hauling configurations include simple and compound mechanical-advantage pulley systems (such as 3:1 Z-drag, drop-loop 2:1 / loose-end haul, or 6:1 systems when snow friction at the lip is high). On ski tours, preventing the fall in the first place through sound glacier reading, proper roping intervals, and disciplined rope tension is always preferable to performing a complex haul in cold, high-altitude conditions.

@@ -42,7 +42,7 @@ related_ids:
 - destination-en-alam-kuh
 sources:
 - title: SKIMO Mount Damavand Destination Profile
-  url: https://skimo.info/en/destinations/damavand/
+  url: https://skimo.info/destinations/damavand/
 continent: caucasus-west-asia
 discovery_categories:
 - beyond-the-alps
@@ -53,6 +53,8 @@ disciplines:
 - high-altitude-mountaineering
 - winter-mountaineering
 hero_image_id: damavand-polour
+redirect_from:
+  - /en/routes/damavand-south-reference/
 ---
 
 ## Historical Corridor Overview

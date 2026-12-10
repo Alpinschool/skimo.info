@@ -41,6 +41,8 @@ disciplines:
   - ski-touring
   - winter-mountaineering
 hero_image_id: touring-boot-crampons
+redirect_from:
+  - /en/equipment/alpine-hardware-and-layering/
 ---
 
 ## How to Dress for Ski Touring: The Breathable 3-Layer System
@@ -126,13 +128,13 @@ Always keep your **shovel and probe** in the dedicated rapid-access compartment 
 ## Helmets, Ice Axes &amp; Boot Crampons (Objective-Dependent)
 
 - **Dual-Certified Helmets:** Standard resort ski helmets (EN 1077) are heavy, poorly ventilated for uphill climbs, and not tested for overhead rock/ice impact. Standard climbing helmets (EN 12492) are light and ventilated, while **dual-certified ski-mountaineering helmets** meet both EN 12492 and EN 1077 standards—making them well suited to winter ski travel. Replace any helmet after a significant impact or visible shell crack.
-- **Ice Axes &amp; Boot Crampons:** Classic non-glaciated winter ski tours on gentle snow rarely require an ice axe or boot crampons, whereas frozen spring firn, steep couloirs, and glaciers make them mandatory. For exact metallurgy limits (aluminum vs. hybrid vs. steel crampons, Type 1 vs. Type 2 ice axes, and EN 892 dynamic ropes vs. static rappel cords), read our dedicated guide on [Ice Axes, Crampons &amp; Technical Protection: SkiMo vs. Alpinism]({{ '/en/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
+- **Ice Axes &amp; Boot Crampons:** Classic non-glaciated winter ski tours on gentle snow rarely require an ice axe or boot crampons, whereas frozen spring firn, steep couloirs, and glaciers make them mandatory. For exact metallurgy limits (aluminum vs. hybrid vs. steel crampons, Type 1 vs. Type 2 ice axes, and EN 892 dynamic ropes vs. static rappel cords), read our dedicated guide on [Ice Axes, Crampons &amp; Technical Protection: SkiMo vs. Alpinism]({{ '/equipment/ice-axes-crampons-technical-protection/' | relative_url }}).
 
 ## Packing &amp; Maintenance Habits
 
 - Wash waterproof hardshell membranes periodically with technical detergent and reactivate DWR coatings so sweat vapor continues to escape.
 - Dry crampons and ice-axe picks thoroughly after spring outings to prevent rust on steel points and rivets.
-- Check backpack buckles, ski-carry loops, and helmet chinstraps before winter begins. For a complete item-by-item packing list, use the [Ski Touring Equipment Checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}).
+- Check backpack buckles, ski-carry loops, and helmet chinstraps before winter begins. For a complete item-by-item packing list, use the [Ski Touring Equipment Checklist]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }}).
 
 ## References &amp; Sources
 

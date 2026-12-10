@@ -57,6 +57,8 @@ secondary_activities:
 related_ids:
 - destination-en-gulmarg-pir-panjal
 - route-en-mera-peak-north-glacier
+redirect_from:
+  - /en/routes/gulmarg-apharwat-ridge/
 ---
 
 ## Route Overview

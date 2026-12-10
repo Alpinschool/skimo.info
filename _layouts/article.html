@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign cat_slug = page.category_slug | default: page.category %}
 {% assign cat_obj = site.data.categories[current_lang] | where: "slug", cat_slug | first %}
@@ -12,7 +15,7 @@ layout: default
 {% if page.reviewer %}
   {% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}
 {% endif %}
-{% assign base_blog = "/" | append: current_lang | append: "/blog/" %}
+{% assign base_blog = lang_prefix | append: "/blog/" %}
 {% assign img_id = page.card_image | default: page.hero_image_id %}
 {% assign img_obj = nil %}
 {% if img_id %}

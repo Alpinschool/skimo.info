@@ -6,46 +6,48 @@ translation_id: discover
 title: Discover Ski Touring & Ski Mountaineering
 eyebrow: Section A · Foundations, Terminology & Entry Pathways
 lede: What ski touring, backcountry skiing, and ski mountaineering (skimo) are, how they differ from freeride and Nordic skiing, and how to begin responsibly.
-permalink: /en/discover/
+permalink: /discover/
 last_modified_at: 2026-12-07
 description: "Discover ski touring, backcountry skiing, and ski mountaineering (skimo): definitions, comparisons, beginner pathways, alpine history, and mountain ethics."
 hero_image_id: kackar-winter
+redirect_from:
+  - /en/discover/
 ---
 
 <div class="callout callout--answer">
   <p class="callout__title">Direct Answer</p>
-  <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong><a href="{{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}">Ski mountaineering</a></strong> (also called <strong><a href="{{ '/en/glossary/ski-mountaineering/' | relative_url }}">skimo</a></strong> or SkiMo) builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
+  <p><strong>Ski touring</strong> (often called <strong>backcountry skiing</strong> or <strong>alpine touring / AT</strong> in North America) is self-propelled uphill travel on skis fitted with climbing skins followed by unassisted descents on natural snow. <strong><a href="{{ '/blog/what-is-ski-mountaineering/' | relative_url }}">Ski mountaineering</a></strong> (also called <strong><a href="{{ '/glossary/ski-mountaineering/' | relative_url }}">skimo</a></strong> or SkiMo) builds on ski touring by adding technical alpine terrain—glaciers, steep couloirs, exposed ridges, boot crampons, ice axes, and rope systems—or standardized competitive race formats.</p>
 </div>
 
 ## Start Here: Beginner Pathway
 
-New to skinning uphill and skiing unpatrolled winter terrain? Begin with solid piste control in variable snow, then follow a structured progression before steep or glaciated peaks. Skill baselines and course advice live in the [Learning Center]({{ '/en/learn/' | relative_url }}):
+New to skinning uphill and skiing unpatrolled winter terrain? Begin with solid piste control in variable snow, then follow a structured progression before steep or glaciated peaks. Skill baselines and course advice live in the [Learning Center]({{ '/learn/' | relative_url }}):
 
 <div class="grid grid--3">
   <article class="card">
     <div class="card__body">
       <p class="eyebrow">Step 1 · Orientation</p>
-      <h3 class="card__title"><a href="{{ '/en/guides/ski-touring-for-beginners/' | relative_url }}">Ski Touring for Beginners</a></h3>
+      <h3 class="card__title"><a href="{{ '/guides/ski-touring-for-beginners/' | relative_url }}">Ski Touring for Beginners</a></h3>
       <p class="card__excerpt">Required skiing control, baseline fitness, choosing your first low-angle tour under 30°, and common first-season mistakes.</p>
     </div>
   </article>
   <article class="card">
     <div class="card__body">
       <p class="eyebrow">Step 2 · Training</p>
-      <h3 class="card__title"><a href="{{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}">Choosing a Course</a></h3>
+      <h3 class="card__title"><a href="{{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}">Choosing a Course</a></h3>
       <p class="card__excerpt">How IFMGA/UIAGM guides, alpine clubs, and avalanche institutes structure introductory ski-touring and avalanche education.</p>
     </div>
   </article>
   <article class="card">
     <div class="card__body">
       <p class="eyebrow">Step 3 · Equipment</p>
-      <h3 class="card__title"><a href="{{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}">Equipment Checklist</a></h3>
+      <h3 class="card__title"><a href="{{ '/guides/ski-touring-equipment-checklist/' | relative_url }}">Equipment Checklist</a></h3>
       <p class="card__excerpt">A complete, modular packing list covering locomotion, mandatory avalanche rescue gear, layering, and repair essentials.</p>
     </div>
   </article>
 </div>
 
-You can also practice skinning, transitions, and layering in controlled environments using our guide to [uphill skiing at resorts]({{ '/en/guides/uphill-skiing-at-resorts/' | relative_url }}), or learn how components fit together in [ski touring setup and compatibility]({{ '/en/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
+You can also practice skinning, transitions, and layering in controlled environments using our guide to [uphill skiing at resorts]({{ '/guides/uphill-skiing-at-resorts/' | relative_url }}), or learn how components fit together in [ski touring setup and compatibility]({{ '/guides/ski-touring-setup-and-compatibility/' | relative_url }}).
 
 ## Ski Touring vs. Ski Mountaineering vs. Backcountry, Freeride &amp; Nordic
 
@@ -72,11 +74,11 @@ You can also practice skinning, transitions, and layering in controlled environm
       </tr>
       <tr>
         <td><strong>Typical skills</strong></td>
-        <td>Avalanche awareness, navigation, <a href="{{ '/en/glossary/kick-turn/' | relative_url }}">kick turns</a>, variable-snow skiing</td>
+        <td>Avalanche awareness, navigation, <a href="{{ '/glossary/kick-turn/' | relative_url }}">kick turns</a>, variable-snow skiing</td>
         <td>Touring skills plus crampons, ice axe, rope systems, and crevasse rescue</td>
         <td>Steep off-piste skiing, snowpack assessment, line selection</td>
         <td>Diagonal stride, skating, or telemark/free-heel turns</td>
-        <td>High aerobic output, rapid <a href="{{ '/en/glossary/transition/' | relative_url }}">transitions</a>, bootpacking</td>
+        <td>High aerobic output, rapid <a href="{{ '/glossary/transition/' | relative_url }}">transitions</a>, bootpacking</td>
       </tr>
       <tr>
         <td><strong>Equipment emphasis</strong></td>
@@ -90,17 +92,17 @@ You can also practice skinning, transitions, and layering in controlled environm
   </table>
 </div>
 
-Start with [What Is Ski Mountaineering?]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}) or the glossary entry for [skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }}). For a deeper breakdown of how terminology varies across English, German (*Skitour* vs. *Skibergsteigen*), and French (*ski de randonnée* vs. *ski-alpinisme*), read [Ski Mountaineering vs. Ski Touring]({{ '/en/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
+Start with [What Is Ski Mountaineering?]({{ '/blog/what-is-ski-mountaineering/' | relative_url }}) or the glossary entry for [skimo]({{ '/glossary/ski-mountaineering/' | relative_url }}). For a deeper breakdown of how terminology varies across English, German (*Skitour* vs. *Skibergsteigen*), and French (*ski de randonnée* vs. *ski-alpinisme*), read [Ski Mountaineering vs. Ski Touring]({{ '/blog/ski-mountaineering-vs-ski-touring/' | relative_url }}).
 
 ## History and Evolution
 
 Skiing originated as practical winter transport across northern Eurasia and Scandinavia before entering the European Alps in the late nineteenth century. Early alpine pioneers adapted wooden skis and sealskin strips to traverse high glacier passes during winter. In the 1920s and 1930s, European military patrol races—including the precursor events to the modern Patrouille des Glaciers and Trofeo Mezzalama—formalized endurance ski mountaineering across high alpine routes.
 
-The late twentieth century introduced lightweight [pin ("tech") bindings]({{ '/en/equipment/pin-bindings/' | relative_url }}), articulated carbon and Pebax [touring boots]({{ '/en/equipment/touring-boots/' | relative_url }}), synthetic mohair-nylon [climbing skins]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}), and digital [avalanche transceivers]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}). These developments broadened modern winter ski travel into recreational ski touring, technical alpine mountaineering on skis, freeride touring, and standardized international competition governed by the ISMF.
+The late twentieth century introduced lightweight [pin ("tech") bindings]({{ '/equipment/pin-bindings/' | relative_url }}), articulated carbon and Pebax [touring boots]({{ '/equipment/touring-boots/' | relative_url }}), synthetic mohair-nylon [climbing skins]({{ '/equipment/skins-crampons-poles/' | relative_url }}), and digital [avalanche transceivers]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}). These developments broadened modern winter ski travel into recreational ski touring, technical alpine mountaineering on skis, freeride touring, and standardized international competition governed by the ISMF.
 
 ## Disciplines and Styles
 
-SKIMO places Ski Mountaineering at its core while embracing the wider world of alpine and winter mountain disciplines—because real winter climbs routinely cross between ski travel, glacier work, mixed terrain, steep snow, and technical ridges. Explore real-world crossovers in [Where Disciplines Meet]({{ '/en/where-disciplines-meet/' | relative_url }}).
+SKIMO places Ski Mountaineering at its core while embracing the wider world of alpine and winter mountain disciplines—because real winter climbs routinely cross between ski travel, glacier work, mixed terrain, steep snow, and technical ridges. Explore real-world crossovers in [Where Disciplines Meet]({{ '/where-disciplines-meet/' | relative_url }}).
 
 {% include views/disciplines-grid.html %}
 

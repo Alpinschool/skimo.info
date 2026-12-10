@@ -44,15 +44,17 @@ references:
   url: https://www.avalanches.org/
   note: Official five-level European avalanche danger scale and matrix factors.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Guidance on interpreting danger levels in regional forecasts.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - eaws
+redirect_from:
+  - /en/glossary/avalanche-danger-level/
 ---
 
-A danger level is only the top layer of the EAWS information pyramid. Because the same numerical level can arise from very different snowpack mechanisms, it must always be read together with the active avalanche problems, critical aspects, elevation bands, and terrain steepness in the regional [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}).
+A danger level is only the top layer of the EAWS information pyramid. Because the same numerical level can arise from very different snowpack mechanisms, it must always be read together with the active avalanche problems, critical aspects, elevation bands, and terrain steepness in the regional [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}).
 
-Historically, a large share of recreational backcountry avalanche fatalities occur at Level 3 (Considerable) and Level 2 (Moderate), when touring activity is high and snowpack instability can be deceptive. For the full ski-touring deep dive, see [avalanche danger levels explained]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}).
+Historically, a large share of recreational backcountry avalanche fatalities occur at Level 3 (Considerable) and Level 2 (Moderate), when touring activity is high and snowpack instability can be deceptive. For the full ski-touring deep dive, see [avalanche danger levels explained]({{ '/blog/avalanche-danger-levels-explained/' | relative_url }}).

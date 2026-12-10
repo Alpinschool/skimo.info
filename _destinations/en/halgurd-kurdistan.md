@@ -73,6 +73,8 @@ alpine_activities:
 - alpine-expedition-climbing
 - mountain-navigation
 wider_alpine_notes: Site of the AAJ-documented first complete ski descent of Halgurd (2011) and annual Choman Winter Festival / Iraq Ski Rally community initiatives.
+redirect_from:
+  - /en/destinations/halgurd-kurdistan/
 ---
 
 ## Geographic Character & Documented Activity

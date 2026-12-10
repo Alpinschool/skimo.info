@@ -57,7 +57,9 @@ sources:
 - title: "Peakbagger — Sabalan"
   url: https://peakbagger.com/peak.aspx?pid=10465
 - title: "SKIMO Sabalan destination profile"
-  url: https://skimo.info/en/destinations/sabalan-iran/
+  url: https://skimo.info/destinations/sabalan-iran/
+redirect_from:
+  - /en/routes/sabalan-northeast-shabil/
 ---
 
 ## Historical Corridor Overview

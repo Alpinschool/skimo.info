@@ -52,9 +52,11 @@ disciplines:
 - winter-mountaineering
 sources:
 - title: "SKIMO Alam-Kuh destination"
-  url: https://skimo.info/en/destinations/alam-kuh/
+  url: https://skimo.info/destinations/alam-kuh/
 - title: "Iran Mountaineering Federation (IMSF)"
   url: https://msfi.ir/
+redirect_from:
+  - /en/routes/alam-kuh-hesarchal-reference/
 ---
 
 ## Historical Corridor Overview

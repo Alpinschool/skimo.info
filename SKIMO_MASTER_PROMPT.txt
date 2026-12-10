@@ -6,10 +6,10 @@ Project:           SKIMO
 Canonical Domain:  https://skimo.info
 Repository:        https://github.com/Alpinschool/skimo.info
 Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
-Languages:         English (/en/), German (/de/), French (/fr/)
+Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed:     2026-12-06
+Last Reviewed:     2026-12-10
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -335,7 +335,7 @@ SKIMO presents a refined international alpine editorial aesthetic defined by:
 - Consistent, reusable design-system components and tokens
 
 5.2 Language Homepage Architecture
-Each language homepage (/en/, /de/, /fr/) provides structured entry into the
+Each language homepage (/, /de/, /fr/) provides structured entry into the
 full platform through sixteen editorial zones:
 1.  International Ski Mountaineering introduction
 2.  Featured destinations
@@ -377,12 +377,19 @@ contexts rather than serving as the default global hero image.
 
 6.1 First-Class Trilingual Architecture
 SKIMO publishes three independent, first-class language editions:
-- English: /en/
+- English: unprefixed root URLs (/, /blog/, /guides/, /destinations/, …)
 - German:  /de/
 - French:  /fr/
 
-A clean multilingual landing page at the root (/) provides direct entry to all
-three editions without forced redirects that harm crawlability or user choice.
+English is the default edition: its canonical URLs have no /en/ prefix, and
+hreflang x-default points to the English (unprefixed) URL of each translation
+cluster when an English version exists. The site root (/) is the English
+homepage (not a separate language-gate landing). German and French keep their
+/de/ and /fr/ prefixes. Legacy /en/... URLs remain available as redirect stubs
+(jekyll-redirect-from / meta refresh + rel=canonical + noindex) so existing
+links and indexing are not broken; they are not canonical English URLs.
+Language switching never uses forced Accept-Language redirects that harm
+crawlability or user choice.
 
 6.2 Per-Edition Capabilities
 Every language edition independently supports:
@@ -424,7 +431,7 @@ Every language edition independently supports:
   hut-to-hut traverses and "DVA/ARVA" for transceivers where natural).
   "ski-alpinisme" remains a secondary term used on pages specifically about the
   alpine mountaineering / ski-mountaineering discipline itself.
-- English (/en/) preserves its established balance between "ski mountaineering
+- English (unprefixed) preserves its established balance between "ski mountaineering
   (SkiMo)" and "ski touring".
 - Terminology adjustments never alter existing URLs or permalinks; collection
   items (destinations, ski routes) may use front-matter seo_title to keep card
@@ -455,7 +462,7 @@ Every language edition independently supports:
 7. INDEPENDENT EDITORIAL BLOGS
 --------------------------------------------------------------------------------
 
-Each language operates an independent editorial journal (/en/blog/, /de/blog/,
+Each language operates an independent editorial journal (/blog/, /de/blog/,
 /fr/blog/) supporting:
 - Featured articles
 - Latest articles
@@ -1152,7 +1159,7 @@ Engineering standards:
 
 27.2 Quality Assurance Scope
 Pre-release and post-change verification covers all 18 operational areas:
-1.  All three language editions (/en/, /de/, /fr/)
+1.  All three language editions (/, /de/, /fr/)
 2.  Root multilingual landing page (/)
 3.  Primary, secondary, mobile, and footer navigation
 4.  Independent language blogs (categories, tags, authors, archives, pagination)
@@ -1261,12 +1268,21 @@ Status Vocabulary:
            footer renders exact "© 2026 KavehRS.com" linking KavehRS.com to
            https://www.kavehrs.com/ across all content layouts.
 
-3. Three Independent Language Editions (/en/, /de/, /fr/ & /)
-   Status: Partially implemented
-   Paths:  index.md, en/, de/, fr/, _data/site/languages.yml,
+3. Three Independent Language Editions (/, /de/, /fr/; legacy /en/ redirects)
+   Status: Implemented and verified
+   Paths:  index.md (EN home at /), en/ (legacy redirect stubs + dual-publish
+           JSON/XML), de/, fr/, _data/site/languages.yml,
            _data/navigation/{en,de,fr}.yml, _data/translations/{en,de,fr}.yml,
-           _includes/language-switcher.html, _includes/translation-bar.html
-   Notes:  Core EN/DE/FR independent homepages, hubs, navigation, categories,
+           _includes/language-switcher.html, _includes/translation-bar.html,
+           _config.yml EN permalinks, blog/feed.xml
+   Notes:  2026-12-10 owner-approved URL architecture: English canonical URLs
+           are unprefixed (/, /blog/, /guides/, …); DE/FR keep /de/ and /fr/.
+           languages.yml sets en.prefix "", home_url "/", feed_url
+           "/blog/feed.xml". Legacy /en/... pages are jekyll-redirect-from
+           stubs (meta refresh + canonical + noindex). EN Atom feed canonical
+           is /blog/feed.xml with dual-publish at /en/blog/feed.xml for readers.
+           EN map-data canonical is /map-data.json with legacy /en/map-data.json.
+           Core EN/DE/FR independent hubs, navigation, categories,
            search JSON, Atom feeds, and reciprocal hreflang / translation_id
            switcher logic are implemented and verified. DE and FR hubs, shared
            translation strings, key articles/guides/equipment, destinations,
@@ -1278,8 +1294,9 @@ Status Vocabulary:
            pages) without changing URLs or permalinks.            English hubs and key
            fundamentals articles now dual-target "ski mountaineering" and
            "skimo" naturally in titles/descriptions/intros with internal links
-           to /en/blog/what-is-ski-mountaineering/ and
-           /en/glossary/ski-mountaineering/ (owner-approved 2026-12-06).
+           to /blog/what-is-ski-mountaineering/ and
+           /glossary/ski-mountaineering/ (owner-approved 2026-12-06; URLs
+           unprefixed 2026-12-10).
            2026-12-07 full keyword map + on-page rewrite extended primary-term
            Long-tail/question FAQ expansion (67 keywords/lang) applied on
            cluster hubs the same day; owner eloquence rule applied before
@@ -1308,7 +1325,7 @@ Status Vocabulary:
            _data/generated/asset_version.yml with site.github.build_revision
            fallback) so hourly scheduled builds preserve CSS/JS caches. Both
            the root landing page (/) and all three
-           language homepages (/en/, /de/, /fr/) render full-bleed verified
+           language homepages (/, /de/, /fr/) render full-bleed verified
            international alpine photography (alpine-skimo-hero) with high-contrast
            editorial scrims, photo-backed 6-continent destination showcases,
            interactive map spotlight, Wider Alpine World section, latest
@@ -1648,8 +1665,10 @@ Status Vocabulary:
             scripts/submit-indexnow.py, scripts/validate-site-seo.py,
             .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
             robots.txt, llms.txt, 404.html
-    Notes:  Canonicals, strict reciprocal hreflang (including unified x-default
-            pointing to / across /, /en/, /de/, and /fr/ in both HTML and XML
+    Notes:  Canonicals, strict reciprocal hreflang (x-default prefers the
+            English unprefixed URL when present; the EN homepage cluster uses
+            / for both hreflang=en and x-default; legacy /en/ redirects are
+            noindex and excluded from hreflang clusters) in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
             landing/home and DE/FR collection titles (via seo_title support,
             duplicate-tagline guard, and localized DE/FR Skitouren / ski de

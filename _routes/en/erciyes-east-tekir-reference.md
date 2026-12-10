@@ -54,7 +54,9 @@ sources:
 - title: "Peakbagger — Erciyes"
   url: https://www.peakbagger.com/peak.aspx?pid=10442
 - title: "SKIMO Erciyes destination"
-  url: https://skimo.info/en/destinations/erciyes-anatolia/
+  url: https://skimo.info/destinations/erciyes-anatolia/
+redirect_from:
+  - /en/routes/erciyes-east-tekir-reference/
 ---
 
 ## Historical Corridor Overview

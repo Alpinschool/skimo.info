@@ -28,7 +28,7 @@
       {% endif %}
       {% if target_url == nil %}
         {% if page.section and valid_sections contains page.section %}
-          {% assign target_url = "/" | append: code | append: "/" | append: page.section | append: "/" %}
+          {% assign target_url = lang_item.prefix | append: "/" | append: page.section | append: "/" %}
         {% else %}
           {% assign target_url = lang_item.home_url %}
         {% endif %}

@@ -39,7 +39,7 @@ references:
   url: https://www.avalanches.org/
   note: Authoritative European standards for danger levels, avalanche problems, and how services structure public bulletins.
 - title: WSL Institute for Snow and Avalanche Research SLF — Avalanche Bulletin
-  url: https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/
+  url: https://www.slf.ch/avalanche-bulletin-and-snow-situation/
   note: Swiss Lawinenbulletin reading context, snowpack commentary, and links to the live regional forecast.
 - title: Météo-France — BERA (Bulletin d'Estimation du Risque d'Avalanche)
   url: https://meteofrance.com/meteo-montagne/bulletins-avalanche
@@ -51,15 +51,17 @@ references:
   url: https://avalanche.org/
   note: U.S. forecast-center directory and educational resources; always open the local center for the day of travel.
 hero_image_id: snow-pit-profile
+redirect_from:
+  - /en/blog/how-to-read-an-avalanche-bulletin/
 ---
 
-Ski tourers who want to know **how to read an avalanche bulletin** start with a simple habit: open the official regional forecast for the mountains you will travel, then read it as a structured pyramid—not as a single number that green-lights the day. The [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}) (also called an avalanche forecast) tells you what kinds of instability the warning service expects across a massif or forecast region. It does **not** evaluate the slope under your skis, publish live conditions on this site, or replace field observation and group judgment.
+Ski tourers who want to know **how to read an avalanche bulletin** start with a simple habit: open the official regional forecast for the mountains you will travel, then read it as a structured pyramid—not as a single number that green-lights the day. The [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}) (also called an avalanche forecast) tells you what kinds of instability the warning service expects across a massif or forecast region. It does **not** evaluate the slope under your skis, publish live conditions on this site, or replace field observation and group judgment.
 
-This guide expands the brief notes on our [mountain safety]({{ '/en/safety/' | relative_url }}) hub and [introduction to avalanche safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}). It does not replace a certified [avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}), a live bulletin from the local warning service, or independent expert review of a specific day’s plan. Content remains flagged pending external specialist review.
+This guide expands the brief notes on our [mountain safety]({{ '/safety/' | relative_url }}) hub and [introduction to avalanche safety]({{ '/blog/introduction-to-avalanche-safety/' | relative_url }}). It does not replace a certified [avalanche course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}), a live bulletin from the local warning service, or independent expert review of a specific day’s plan. Content remains flagged pending external specialist review.
 
 ## What Are the Five EAWS Danger Levels?
 
-European warning services use the five-level [EAWS avalanche danger scale]({{ '/en/glossary/avalanche-danger-level/' | relative_url }}). Labels and core meanings for ski tourers:
+European warning services use the five-level [EAWS avalanche danger scale]({{ '/glossary/avalanche-danger-level/' | relative_url }}). Labels and core meanings for ski tourers:
 
 | Level | Label | What it means for ski touring |
 | --- | --- | --- |
@@ -69,13 +71,13 @@ European warning services use the five-level [EAWS avalanche danger scale]({{ '/
 | **4** | High | Weakly bonded on most steep slopes; triggering likely even from low additional loads; many medium and often large natural avalanches. |
 | **5** | Very High | Largely unstable snowpack; numerous very large / extremely large natural avalanches expected. |
 
-**Level 3 (Considerable)** is the most common “serious decision day” for ski tourers in the Alps and elsewhere. It is not a permission slip. It means many steep slopes can fail under a single skier when the bulletin’s problems, elevations, and aspects align with your route. Levels 4 and 5 usually push recreational parties toward low-angle, well-defined terrain or a different objective entirely—confirm wording and travel advice on the official host for that day. For the scale itself—stability, distribution, accident statistics, and misreadings such as “2 means safe”—see [avalanche danger levels explained]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}).
+**Level 3 (Considerable)** is the most common “serious decision day” for ski tourers in the Alps and elsewhere. It is not a permission slip. It means many steep slopes can fail under a single skier when the bulletin’s problems, elevations, and aspects align with your route. Levels 4 and 5 usually push recreational parties toward low-angle, well-defined terrain or a different objective entirely—confirm wording and travel advice on the official host for that day. For the scale itself—stability, distribution, accident statistics, and misreadings such as “2 means safe”—see [avalanche danger levels explained]({{ '/blog/avalanche-danger-levels-explained/' | relative_url }}).
 
 Always read the danger level together with the locations and problems beneath it. A “3” driven by wet snow on sunny afternoon slopes is a different day from a “3” driven by a persistent weak layer on shady mid-elevations.
 
 ## What Do Avalanche Problems and the Aspect/Elevation Rose Tell You?
 
-Beneath the number sits the rest of the information pyramid. Most modern bulletins highlight one or more **avalanche problems**—the causal patterns standardized by EAWS (new snow, wind slab / wind-drifted snow, persistent weak layers, wet snow, and gliding snow). Our deep dive on the [five EAWS avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) explains how each problem changes timing and terrain choice.
+Beneath the number sits the rest of the information pyramid. Most modern bulletins highlight one or more **avalanche problems**—the causal patterns standardized by EAWS (new snow, wind slab / wind-drifted snow, persistent weak layers, wet snow, and gliding snow). Our deep dive on the [five EAWS avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) explains how each problem changes timing and terrain choice.
 
 The **aspect/elevation rose** (danger locations) answers *where* those problems matter: which compass aspects and which elevation bands are most critical. Practical reading habits:
 
@@ -84,7 +86,7 @@ The **aspect/elevation rose** (danger locations) answers *where* those problems 
 3. Remember that wind can load lee slopes far from the storm track; the rose captures that better than a single regional number.
 4. Treat “above X metres on N–E aspects” as a hard filter for route choice, then refine further with field signs.
 
-Snowpack comments and [weak-layer structure]({{ '/en/research/snowpack-metamorphism-weak-layers/' | relative_url }}) fill in *why* the problem exists. They are regional summaries, not a snow-pit log for your slope.
+Snowpack comments and [weak-layer structure]({{ '/research/snowpack-metamorphism-weak-layers/' | relative_url }}) fill in *why* the problem exists. They are regional summaries, not a snow-pit log for your slope.
 
 ## How Do Danger Trend and Time of Day Change the Plan?
 
@@ -114,7 +116,7 @@ If the bulletin’s size and likelihood wording feels ambiguous, open the servic
 A disciplined ski-touring party uses the bulletin as the **first filter**, then adds weather, group skill, rescue capacity, and continuous field observation:
 
 1. **Before leaving home:** Read danger level, rose, problems, trend, and snowpack notes for every region you might enter. Sketch which elevations and aspects are off-limits for the day.
-2. **At the trailhead:** Confirm the same bulletin (or the morning update), check that everyone carries a working [transceiver, shovel, and probe]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), and agree on turnaround criteria.
+2. **At the trailhead:** Confirm the same bulletin (or the morning update), check that everyone carries a working [transceiver, shovel, and probe]({{ '/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), and agree on turnaround criteria.
 3. **On tour:** Compare expectations to what you see and feel. If the snowpack behaves worse than forecast—or visibility and wind steal your margin—choose simpler terrain or turn around.
 4. **Never:** Treat a moderate or low rating as a guarantee on an unvisited steep slope, or treat a high rating as something “solved” by carrying rescue gear.
 
@@ -124,7 +126,7 @@ A disciplined ski-touring party uses the bulletin as the **first filter**, then 
 
 EAWS-aligned services share danger levels and problem language, but products still differ in layout, update cadence, and local naming:
 
-- **Switzerland — SLF Lawinenbulletin:** [slf.ch avalanche bulletin](https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/) with regional danger, problems, and detailed snow/weather commentary.
+- **Switzerland — SLF Lawinenbulletin:** [slf.ch avalanche bulletin](https://www.slf.ch/avalanche-bulletin-and-snow-situation/) with regional danger, problems, and detailed snow/weather commentary.
 - **Austria / Germany — Lawinenwarndienst Tirol, Bayern, and partners:** Regional Lawinenlagebericht products (for example via [lawinen.report](https://lawinen.report/) / provincial warning services) with EAWS-standard elements and strong local slope/region detail.
 - **France — Météo-France BERA:** Massif-scale [Bulletins d'Estimation du Risque d'Avalanche](https://meteofrance.com/meteo-montagne/bulletins-avalanche) used widely by ski de randonnée parties in the French Alps and Pyrenees.
 - **Canada — Avalanche Canada:** [avalanche.ca](https://avalanche.ca/) forecasts with danger ratings, problems, and travel advice across Canadian ranges.
@@ -151,6 +153,6 @@ When the bulletin, the sky, and the snow disagree, believe the more conservative
 - Use the aspect/elevation rose to veto slopes before you debate desire lines.
 - Feed the bulletin into planning, then decide with weather, group, and field observations—never from the forecast alone.
 - Open only official hosts (SLF, regional Lawinenwarndienste, Météo-France BERA, Avalanche Canada, avalanche.org centers) for live ratings.
-- Keep practicing [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}), and treat this article as educational context pending external specialist review.
+- Keep practicing [avalanche companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}), and treat this article as educational context pending external specialist review.
 
 When ski-touring partners can explain the day’s problems and rose in one clear minute before they leave the car, the bulletin has done its job—and the real work of conservative travel can begin.

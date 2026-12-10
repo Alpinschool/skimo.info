@@ -20,7 +20,7 @@
   <div class="card__body">
     <div class="card__meta">
       {% if cat_name %}
-        <a class="badge" href="{{ '/' | append: current_lang | append: '/blog/category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
+        <a class="badge" href="{{ lang_prefix | append: '/blog/category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
       {% endif %}
       {% if post.date %}{% include local-date.html date=post.date lang=current_lang %}{% endif %}
       <span>&middot;</span>

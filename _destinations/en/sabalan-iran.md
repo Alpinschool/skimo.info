@@ -53,7 +53,7 @@ references:
 - title: Wikipedia — Sabalan Geographic Reference
   url: https://en.wikipedia.org/wiki/Sabalan
 - title: SkiMountain Iran — Sabalan Ski Touring Overview
-  url: https://skimountain.ir/en/
+  url: https://skimountain.ir/
 tags:
 - destinations
 - mountain-ranges
@@ -74,6 +74,8 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: Third-highest mountain in Iran; historically hosted the Sabalan International SkiMo Festival and pairs naturally with Mount Sahand for acclimatization.
+redirect_from:
+  - /en/destinations/sabalan-iran/
 ---
 
 ## Geographic Character & Ski Mountaineering

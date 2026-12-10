@@ -1,8 +1,11 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang %}
 {% assign lang_routes = site.routes | where: "lang", current_lang %}
-{% assign discovery_url = "/en/beyond-the-peaks/" %}
+{% assign discovery_url = "/beyond-the-peaks/" %}
 {% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
 
 <div class="hero-global-card" role="region" aria-label="{{ t.discovery_home_eyebrow }}">
@@ -46,7 +49,7 @@
     <p class="hero-global-card__note">{{ t.discovery_hero_stat_neutral }}</p>
     <div class="hero-global-card__links">
       <a class="btn btn--accent btn--sm" href="{{ discovery_url | relative_url }}">{{ t.section_discovery_engine }} &rarr;</a>
-      <a class="btn btn--ghost-light btn--sm" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
+      <a class="btn btn--ghost-light btn--sm" href="{{ lang_prefix | append: '/map/' | relative_url }}">{{ t.section_map }}</a>
     </div>
   </div>
 </div>

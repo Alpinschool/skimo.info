@@ -49,11 +49,13 @@ references:
   url: https://www.anena.org/
   note: French national avalanche association guidance on DVA/ARVA training and companion rescue.
 hero_image_id: avalanche-rescue-training
+redirect_from:
+  - /en/blog/avalanche-transceiver-search-for-ski-tourers/
 ---
 
-Carrying a [457 kHz avalanche transceiver]({{ '/en/glossary/avalanche-transceiver/' | relative_url }}), metal shovel, and probe is the baseline for every ski tour in uncontrolled snow. Hardware alone does not dig anyone out. Companion rescue is a rehearsed sequence under time pressure: organize the group, search with the transceiver, [probe]({{ '/en/glossary/avalanche-probe/' | relative_url }}), shovel strategically, and treat the buried person. This article focuses on the **transceiver search phases** ski tourers must own before the shovel comes out.
+Carrying a [457 kHz avalanche transceiver]({{ '/glossary/avalanche-transceiver/' | relative_url }}), metal shovel, and probe is the baseline for every ski tour in uncontrolled snow. Hardware alone does not dig anyone out. Companion rescue is a rehearsed sequence under time pressure: organize the group, search with the transceiver, [probe]({{ '/glossary/avalanche-probe/' | relative_url }}), shovel strategically, and treat the buried person. This article focuses on the **transceiver search phases** ski tourers must own before the shovel comes out.
 
-It expands the brief rescue notes in our [introduction to avalanche safety]({{ '/en/blog/introduction-to-avalanche-safety/' | relative_url }}) and the selection criteria in the [avalanche rescue trio]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}) guide. It does **not** replace a certified avalanche course, timed field drills, or today’s regional [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}). Content remains flagged pending external specialist review.
+It expands the brief rescue notes in our [introduction to avalanche safety]({{ '/blog/introduction-to-avalanche-safety/' | relative_url }}) and the selection criteria in the [avalanche rescue trio]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}) guide. It does **not** replace a certified avalanche course, timed field drills, or today’s regional [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}). Content remains flagged pending external specialist review.
 
 ## What Happens in the First Minute
 
@@ -94,7 +96,7 @@ Core habits:
 
 Do not dig yet. Assembling the probe during fine search—rather than during signal search—keeps hands free for fast movement while the numbers are still large, which matches current SLF KAT guidance.
 
-## Phase 3 — Fine Search ([Coarse & Fine Search]({{ '/en/glossary/coarse-fine-search/' | relative_url }}))
+## Phase 3 — Fine Search ([Coarse & Fine Search]({{ '/glossary/coarse-fine-search/' | relative_url }}))
 
 The **fine search** is slow, precise work on the snow surface. Its job is to find the **lowest distance reading**—the best starting point for probing—not to dig by guesswork.
 
@@ -117,7 +119,7 @@ Transceiver search ends at the marked minimum. **Pinpointing** uses a probe in a
 3. On a hit, **leave the probe in place** as a digging guide.
 4. If you cannot get a hit, SLF guidance includes inserting a probe about **1 m uphill** of the minimum and digging while repeating fine search as the hole deepens—then resume spiral probing.
 
-Digging follows: work from downhill of the probe tip, paddle snow away in segments rather than lifting full shovelfuls when several rescuers are present, and rotate shovelers. Patient care (airway, breathing, hypothermia protection) begins as soon as the head and chest are free. The full [avalanche companion rescue]({{ '/en/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) sequence—V-shaped excavation, airway care, and the help call—deserves its own dedicated practice sessions beyond transceiver search alone.
+Digging follows: work from downhill of the probe tip, paddle snow away in segments rather than lifting full shovelfuls when several rescuers are present, and rotate shovelers. Patient care (airway, breathing, hypothermia protection) begins as soon as the head and chest are free. The full [avalanche companion rescue]({{ '/blog/avalanche-companion-rescue-for-ski-tourers/' | relative_url }}) sequence—V-shaped excavation, airway care, and the help call—deserves its own dedicated practice sessions beyond transceiver search alone.
 
 ## Multiple Burials and Micro-Search Strips
 
@@ -132,11 +134,11 @@ Electronic noise is a frequent reason otherwise-good searches fail. SLF, DAV, an
 - Check batteries before the season and before committing tours; many clubs require a group send/receive check at the trailhead.
 - Practice with the **same** partners and the **same** devices you tour with. Menu muscle memory matters under stress.
 
-Selection criteria for three-antenna digital units, metal shovels, and probes are covered in the [rescue-trio equipment page]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}); this article assumes that kit is already on your body.
+Selection criteria for three-antenna digital units, metal shovels, and probes are covered in the [rescue-trio equipment page]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}); this article assumes that kit is already on your body.
 
 ## How Search Skills Fit Terrain Decisions
 
-A fast transceiver search is a last line of defense, not a travel plan. Reading the day’s [EAWS avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), choosing slope angle and runout carefully, and spacing the party still prevent most burials. Rescue practice makes the residual risk more survivable; it does not license aggressive terrain.
+A fast transceiver search is a last line of defense, not a travel plan. Reading the day’s [EAWS avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), choosing slope angle and runout carefully, and spacing the party still prevent most burials. Rescue practice makes the residual risk more survivable; it does not license aggressive terrain.
 
 ## Practice That Actually Transfers
 
@@ -146,7 +148,7 @@ Reading phases is not competence. Useful practice for ski-touring parties:
 2. One multi-burial drill per season with marking/masking or micro-strips.
 3. Trailhead group checks every tour day.
 4. At least one session per season that continues through probing and strategic shoveling to a buried pack.
-5. A structured [ski touring / avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalents) for feedback you cannot give yourself.
+5. A structured [ski touring / avalanche course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalents) for feedback you cannot give yourself.
 
 ## Key Takeaways for Ski Tourers
 
@@ -157,4 +159,4 @@ Reading phases is not competence. Useful practice for ski-touring parties:
 - Control interference, batteries, and trailhead checks every day you tour.
 - Confirm every plan against the regional forecast, and treat this article as educational context pending external specialist review.
 
-When ski-touring partners can run this sequence without debating the next step, the [companion-rescue]({{ '/en/glossary/companion-rescue/' | relative_url }}) kit on their backs finally matches the risk they accept when they leave the trailhead.
+When ski-touring partners can run this sequence without debating the next step, the [companion-rescue]({{ '/glossary/companion-rescue/' | relative_url }}) kit on their backs finally matches the risk they accept when they leave the trailhead.

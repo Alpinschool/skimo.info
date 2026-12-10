@@ -40,6 +40,8 @@ references:
     url: https://www.iso.org/
     note: Safety and mechanical release test standard for touring bindings.
 hero_image_id: pin-binding-closeup
+redirect_from:
+  - /en/guides/ski-touring-setup-and-compatibility/
 ---
 
 ## Why System Compatibility Matters
@@ -142,4 +144,4 @@ Avoid pairing extremes—for example, mounting a featherweight race pin binding 
 
 ## Pre-Tour System Check (2-Minute Habit)
 
-Before leaving home—especially after swapping boots or renting gear—step into both bindings indoors, confirm the heel pins sit cleanly at the manufacturer's gap specification, slide your ski crampons into the toe slots, and verify that your climbing skins attach securely at both tip and tail. For packing the full kit, use the [Complete Ski Touring Equipment Checklist]({{ '/en/guides/ski-touring-equipment-checklist/' | relative_url }}).
+Before leaving home—especially after swapping boots or renting gear—step into both bindings indoors, confirm the heel pins sit cleanly at the manufacturer's gap specification, slide your ski crampons into the toe slots, and verify that your climbing skins attach securely at both tip and tail. For packing the full kit, use the [Complete Ski Touring Equipment Checklist]({{ '/guides/ski-touring-equipment-checklist/' | relative_url }}).

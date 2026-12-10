@@ -6,10 +6,12 @@ translation_id: where-disciplines-meet
 title: Where Disciplines Meet
 eyebrow: SkiMo & Wider Alpine Winter World
 lede: In real winter mountains, ski mountaineering rarely stops where climbing begins. How skis, crampons, ropes, mixed tools, and mountain safety intersect in practice.
-permalink: /en/where-disciplines-meet/
+permalink: /where-disciplines-meet/
 show_safety_notice: true
 description: "Where Ski Mountaineering meets alpine mountaineering, mixed climbing, glacier travel, winter ridges, ice climbing, and expedition logistics on SKIMO."
 hero_image_id: ice-climbing-winter
+redirect_from:
+  - /en/where-disciplines-meet/
 ---
 
 <div class="callout callout--answer">
@@ -63,6 +65,6 @@ hero_image_id: ice-climbing-winter
 
 ## Continue Exploring
 
-- [Discover Ski Mountaineering]({{ '/en/discover/' | relative_url }}) — Core SkiMo definitions, history, and competition formats
-- [Mountain Safety]({{ '/en/safety/' | relative_url }}) — Avalanche terrain, snowpack layering, and glacier safety
-- [Global Mountain Destinations]({{ '/en/destinations/' | relative_url }}) — Established, emerging, and lesser-known ranges worldwide
+- [Discover Ski Mountaineering]({{ '/discover/' | relative_url }}) — Core SkiMo definitions, history, and competition formats
+- [Mountain Safety]({{ '/safety/' | relative_url }}) — Avalanche terrain, snowpack layering, and glacier safety
+- [Global Mountain Destinations]({{ '/destinations/' | relative_url }}) — Established, emerging, and lesser-known ranges worldwide

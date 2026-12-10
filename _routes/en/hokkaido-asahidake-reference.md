@@ -50,9 +50,11 @@ disciplines:
 - snowfield-travel
 sources:
 - title: "SKIMO Daisetsuzan destination"
-  url: https://skimo.info/en/destinations/hokkaido-daisetsuzan/
+  url: https://skimo.info/destinations/hokkaido-daisetsuzan/
 - title: "Japan Meteorological Agency"
   url: https://www.jma.go.jp/jma/indexe.html
+redirect_from:
+  - /en/routes/hokkaido-asahidake-reference/
 ---
 
 ## Historical Corridor Overview

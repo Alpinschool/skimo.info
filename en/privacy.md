@@ -6,11 +6,12 @@ translation_id: privacy
 title: Privacy & Cookie Policy
 eyebrow: GDPR Readiness & Data Minimization
 lede: How SKIMO handles visitor privacy, cookieless aggregate analytics, local browser preferences, static hosting, and third-party services without intrusive tracking.
-permalink: /en/privacy/
-redirect_from:
-  - /privacy-policy/
+permalink: /privacy/
 last_modified_at: 2026-12-04
 description: "SKIMO privacy and cookie policy: zero tracking cookies, cookieless Cloudflare Web Analytics, local theme storage, GDPR rights, and hosting disclosures."
+redirect_from:
+  - /privacy-policy/
+  - /en/privacy/
 ---
 
 ## Data Minimization Principle
@@ -36,7 +37,7 @@ Because SKIMO is statically hosted without an active form-processing backend at 
 
 ## Interactive Map Tiles (OpenStreetMap &amp; OpenTopoMap)
 
-On the [Interactive Map]({{ '/en/map/' | relative_url }}) and individual Destination and Route detail pages, the locally hosted Leaflet mapping engine requests map tile images from OpenStreetMap (`tile.openstreetmap.org`) or OpenTopoMap (`opentopomap.org`). As with any external image request, your browser transmits standard technical request headers (including IP address and User-Agent) to the tile server under OpenStreetMap Foundation and OpenTopoMap privacy policies. No map library scripts are loaded from third-party CDNs, and no tracking cookies are set by SKIMO.
+On the [Interactive Map]({{ '/map/' | relative_url }}) and individual Destination and Route detail pages, the locally hosted Leaflet mapping engine requests map tile images from OpenStreetMap (`tile.openstreetmap.org`) or OpenTopoMap (`opentopomap.org`). As with any external image request, your browser transmits standard technical request headers (including IP address and User-Agent) to the tile server under OpenStreetMap Foundation and OpenTopoMap privacy policies. No map library scripts are loaded from third-party CDNs, and no tracking cookies are set by SKIMO.
 
 ## Static Hosting, CDN &amp; Server Logs
 
@@ -48,8 +49,8 @@ We avoid loading third-party iframes or embeds by default so external providers 
 
 ## Image Licensing &amp; Attribution
 
-All published photographs are openly licensed with full attribution documented on our [Photo Credits]({{ '/en/photo-credits/' | relative_url }}) page.
+All published photographs are openly licensed with full attribution documented on our [Photo Credits]({{ '/photo-credits/' | relative_url }}) page.
 
 ## Your Rights (GDPR)
 
-Where personal data is voluntarily shared with us (for example, via email), you have the right to request access, rectification, or erasure under applicable data protection laws by contacting us via our [Contact page]({{ '/en/contact/' | relative_url }}).
+Where personal data is voluntarily shared with us (for example, via email), you have the right to request access, rectification, or erasure under applicable data protection laws by contacting us via our [Contact page]({{ '/contact/' | relative_url }}).

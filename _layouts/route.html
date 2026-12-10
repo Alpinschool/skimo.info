@@ -2,6 +2,9 @@
 layout: default
 ---
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign r_range = page.range | default: page.mountain_range %}
 {% assign r_season = page.season | default: page.recommended_season %}
@@ -76,7 +79,7 @@ layout: default
       <section class="minimap-section" aria-labelledby="route-map-heading">
         <div class="minimap-header">
           <h2 id="route-map-heading">{{ t.map_minimap_heading }}</h2>
-          <a class="btn btn--outline btn--sm" href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
+          <a class="btn btn--outline btn--sm" href="{{ lang_prefix | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.map_view_on_map }} &rarr;</a>
         </div>
         <div class="minimap-canvas"
           data-skimo-minimap
@@ -138,8 +141,8 @@ layout: default
       {% include table-of-contents.html %}
       <div class="callout">
         <p class="callout__title">{{ t.section_routes }}</p>
-        <p style="font-size:0.88rem;"><a href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">&larr; {{ t.section_routes }}</a></p>
-        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
+        <p style="font-size:0.88rem;"><a href="{{ lang_prefix | append: '/routes/' | relative_url }}">&larr; {{ t.section_routes }}</a></p>
+        <p style="font-size:0.88rem;margin-top:0.4rem;"><a href="{{ lang_prefix | append: '/map/?focus=' | append: page.content_id | relative_url }}">{{ t.section_map }} &rarr;</a></p>
       </div>
     </aside>
   </div>

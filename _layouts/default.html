@@ -1,5 +1,8 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign asset_ver = site.data.generated.asset_version.sha | default: site.github.build_revision | default: site.asset_version | default: "dev" | slice: 0, 12 %}
 <!doctype html>
 <html lang="{{ current_lang }}" dir="ltr">

@@ -38,11 +38,13 @@ references:
 - title: German Alpine Club (DAV) — 10 Rules for Resort Ski Touring
   url: https://www.alpenverein.de/
   note: Widely adopted European model for safe inbound uphill travel.
+redirect_from:
+  - /en/guides/uphill-skiing-at-resorts/
 ---
 
 ## Why Resort Uphill Travel Is an Ideal Starting Point
 
-Skinning up designated inbound resort routes is one of the best ways for beginners to learn ski-touring mechanics—and for experienced ski mountaineers to train aerobic fitness—without exposing themselves to unpatrolled backcountry avalanche hazards. You can test boot comfort, practice [transitions]({{ '/en/glossary/transition/' | relative_url }}), refine your layering, and dial in your pacing close to help.
+Skinning up designated inbound resort routes is one of the best ways for beginners to learn ski-touring mechanics—and for experienced ski mountaineers to train aerobic fitness—without exposing themselves to unpatrolled backcountry avalanche hazards. You can test boot comfort, practice [transitions]({{ '/glossary/transition/' | relative_url }}), refine your layering, and dial in your pacing close to help.
 
 However, ski resorts are **active industrial workspaces** with fast downhill traffic, snowmaking hoses, and heavy grooming machinery. Respecting local rules protects both your safety and continued uphill access for the wider community.
 
@@ -95,10 +97,10 @@ However, ski resorts are **active industrial workspaces** with fast downhill tra
 
 ## Gear Tips for Firm Groomed Snow
 
-- **Ski crampons can help on refrozen artificial snow:** Morning resort runs can be rock-hard; carrying matching [ski crampons]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}) prevents frustrating backward slipping if the designated skin track is icy.
+- **Ski crampons can help on refrozen artificial snow:** Morning resort runs can be rock-hard; carrying matching [ski crampons]({{ '/equipment/skins-crampons-poles/' | relative_url }}) prevents frustrating backward slipping if the designated skin track is icy.
 - **Keep skins clean and well-glued:** Hard snow puts higher shear stress on tail clips; verify tip and tail hardware fits snugly before starting.
 - **Dress light for the climb, warm for the descent:** Because inbound climbs are often brisk and continuous, a breathable base layer + light wind vest uphill with a warm shell and dry gloves stowed for the descent keeps you comfortable without overheating.
 
 ## Building Good Habits for the Backcountry
 
-Use your resort uphill sessions purposefully: practice smooth gliding strides without lifting skis, rehearse quick cold-weather transitions off to the side of the summit area, and verify that your boots do not create hot spots before committing to a full-day mountain tour. When ready to progress beyond the resort boundary, continue with [Beginner's Guide to Ski Touring]({{ '/en/guides/ski-touring-for-beginners/' | relative_url }}) and [Choosing a Ski Touring &amp; Avalanche Course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
+Use your resort uphill sessions purposefully: practice smooth gliding strides without lifting skis, rehearse quick cold-weather transitions off to the side of the summit area, and verify that your boots do not create hot spots before committing to a full-day mountain tour. When ready to progress beyond the resort boundary, continue with [Beginner's Guide to Ski Touring]({{ '/guides/ski-touring-for-beginners/' | relative_url }}) and [Choosing a Ski Touring &amp; Avalanche Course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).

@@ -6,10 +6,12 @@ translation_id: training
 title: Ski Mountaineering Training & Performance
 eyebrow: Section G · Endurance, Strength & Alpine Physiology
 lede: Evidence-based training principles for ski mountaineering (skimo)—aerobic base development, muscular endurance, uphill efficiency, eccentric downhill resilience, nutrition, and recovery.
-permalink: /en/training/
+permalink: /training/
 last_modified_at: 2026-12-07
 description: "Training principles for ski mountaineering: aerobic base, strength, uphill economy, downhill resilience, nutrition, and recovery."
 hero_image_id: pollux-glacier-skimo
+redirect_from:
+  - /en/training/
 ---
 
 <div class="callout callout--answer">
@@ -49,11 +51,11 @@ hero_image_id: pollux-glacier-skimo
 
 ## How do you train for the season?
 
-Build a long aerobic base with regular vertical volume, add strength and eccentric downhill work, then sharpen with uphill intervals closer to winter. See [aerobic endurance and uphill economy]({{ '/en/guides/aerobic-endurance-uphill-economy/' | relative_url }}). A detailed 12-week plan is still on the editorial roadmap; this hub covers principles only.
+Build a long aerobic base with regular vertical volume, add strength and eccentric downhill work, then sharpen with uphill intervals closer to winter. See [aerobic endurance and uphill economy]({{ '/guides/aerobic-endurance-uphill-economy/' | relative_url }}). A detailed 12-week plan is still on the editorial roadmap; this hub covers principles only.
 
 ## What vertical per hour is realistic?
 
-Sustainable rates vary with fitness, pack weight, snow, and altitude. Treat any single number as a planning aid, not a quota. See [vertical per hour]({{ '/en/glossary/vertical-per-hour/' | relative_url }}).
+Sustainable rates vary with fitness, pack weight, snow, and altitude. Treat any single number as a planning aid, not a quota. See [vertical per hour]({{ '/glossary/vertical-per-hour/' | relative_url }}).
 
 ## Training Guides
 

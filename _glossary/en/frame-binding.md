@@ -34,8 +34,10 @@ tags:
 - terminology
 - equipment
 - bindings
+redirect_from:
+  - /en/glossary/frame-binding/
 ---
 
 Historically the mainstream touring system before tech bindings matured, frame bindings are today mostly encountered on rental setups, resort-focused freeride skis, or by beginners testing short sidecountry climbs with existing alpine boots.
 
-For dedicated ski touring and ski mountaineering involving sustained vertical gain, skiers overwhelmingly choose [pin bindings]({{ '/en/glossary/pin-binding/' | relative_url }}) or [hybrid bindings]({{ '/en/glossary/hybrid-binding/' | relative_url }}) paired with tech-insert boots.
+For dedicated ski touring and ski mountaineering involving sustained vertical gain, skiers overwhelmingly choose [pin bindings]({{ '/glossary/pin-binding/' | relative_url }}) or [hybrid bindings]({{ '/glossary/hybrid-binding/' | relative_url }}) paired with tech-insert boots.

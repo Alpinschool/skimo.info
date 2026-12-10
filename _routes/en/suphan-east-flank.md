@@ -48,6 +48,8 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - snowfield-travel
+redirect_from:
+  - /en/routes/suphan-east-flank/
 ---
 
 ## Historical Route Overview

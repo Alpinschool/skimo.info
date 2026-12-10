@@ -42,13 +42,15 @@ references:
   url: https://www.avalanches.org/
   note: Standard eight-sector aspect rose used in European avalanche bulletins.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Influence of aspect and elevation on snowpack stability.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - terrain
+redirect_from:
+  - /en/glossary/aspect/
 ---
 
 Aspect is determined by standing on a slope and looking straight down the fall line toward the valley—the compass bearing you face is the slope's aspect.

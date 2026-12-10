@@ -24,9 +24,11 @@ references:
   url: https://www.avalanches.org/
   note: Standardized five-level danger scale and typical avalanche problem definitions.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Peer-reviewed snowpack physics and avalanche forecasting resources.
 hero_image_id: south-tyrol-avalanche
+redirect_from:
+  - /en/blog/introduction-to-avalanche-safety/
 ---
 
 <div class="callout">

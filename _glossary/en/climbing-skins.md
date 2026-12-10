@@ -21,6 +21,8 @@ related_terms:
 tags:
 - glossary
 - terminology
+redirect_from:
+  - /en/glossary/climbing-skins/
 ---
 
-Properly trimmed climbing skins leave approximately 2 mm of steel edge exposed along both sides of the ski for edging on hard traverses. See also our [Climbing Skins, Ski Crampons & Poles profile]({{ '/en/equipment/skins-crampons-poles/' | relative_url }}).
+Properly trimmed climbing skins leave approximately 2 mm of steel edge exposed along both sides of the ski for edging on hard traverses. See also our [Climbing Skins, Ski Crampons & Poles profile]({{ '/equipment/skins-crampons-poles/' | relative_url }}).

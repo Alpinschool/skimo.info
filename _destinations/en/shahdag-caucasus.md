@@ -52,7 +52,7 @@ references:
 - title: ISMF — 2026–27 International Calendar (2027 World Championships Shahdag)
   url: https://ismf-ski.com/ismf-releases-provisional-2026-27-international-calendar/
 - title: Shahdag Mountain Resort — SkiMo Access Rules
-  url: https://www.shahdag.az/en/skimo-shahdag
+  url: https://www.shahdag.az/skimo-shahdag
 - title: Wikipedia — Mount Shahdagh Geographic Reference
   url: https://en.wikipedia.org/wiki/Mount_Shahdagh
 tags:
@@ -74,6 +74,8 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: Rapidly growing international ISMF racing hub paired with dramatic summer/winter limestone mountaineering on Shahdagh and Bazardüzü.
+redirect_from:
+  - /en/destinations/shahdag-caucasus/
 ---
 
 ## Geographic Character & ISMF Competition Hub

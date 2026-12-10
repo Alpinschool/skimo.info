@@ -6,9 +6,11 @@ translation_id: community
 title: Community, Contributions & Platform Expansion
 eyebrow: Open Editorial Ecosystem & Educational Resources
 lede: How ski mountaineers, researchers, and mountain professionals contribute to SKIMO—plus our transparent architecture for future directories, courses, and printable field resources.
-permalink: /en/community/
+permalink: /community/
 description: "SKIMO community contribution pathways, printable pre-tour safety checklist, and roadmap for verified guides, clubs, interviews, manufacturers, and courses."
 hero_image_id: storebjorn-transition
+redirect_from:
+  - /en/community/
 ---
 
 <p>SKIMO is engineered as a durable, static, open-standards knowledge platform. Rather than deploying unverified user accounts, booking gateways, or fabricated directories, every contribution and expansion module follows documented metadata schemas, editorial peer review, and strict factual verification.</p>
@@ -46,4 +48,4 @@ hero_image_id: storebjorn-transition
 
 <h2>How to Submit Editorial Contributions</h2>
 
-<p>We welcome factual field trip reports, verified WGS84 GPX tracks with open-license provenance, multilingual glossary refinements, and openly licensed mountain photography. Submit via GitHub Pull Request following our Editorial Workflow or write via our <a href="{{ '/en/contact/' | relative_url }}">Contact page</a>.</p>
+<p>We welcome factual field trip reports, verified WGS84 GPX tracks with open-license provenance, multilingual glossary refinements, and openly licensed mountain photography. Submit via GitHub Pull Request following our Editorial Workflow or write via our <a href="{{ '/contact/' | relative_url }}">Contact page</a>.</p>

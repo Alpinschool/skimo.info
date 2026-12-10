@@ -72,6 +72,8 @@ alpine_activities:
 - expedition-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: Documented by IFMGA ski expeditions (e.g., Jagged Globe) ascending Khüiten, Nairamdal, and Malchin via the Potanin Glacier.
+redirect_from:
+  - /en/destinations/tavan-bogd-altai/
 ---
 
 ## Geographic Character & Expedition Ski Mountaineering

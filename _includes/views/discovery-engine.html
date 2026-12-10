@@ -1,4 +1,7 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
+{% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang | sort: "order" %}
 {% assign lang_routes = site.routes | where: "lang", current_lang | sort: "order" %}
@@ -13,8 +16,8 @@
     <p>{{ t.discovery_classification_note }}</p>
   </div>
   <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
-    <a class="btn btn--primary" href="{{ '/' | append: current_lang | append: '/map/' | relative_url }}">{{ t.section_map }} &rarr;</a>
-    <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+    <a class="btn btn--primary" href="{{ lang_prefix | append: '/map/' | relative_url }}">{{ t.section_map }} &rarr;</a>
+    <a class="btn btn--outline" href="{{ lang_prefix | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
   </div>
 </div>
 
@@ -75,7 +78,7 @@
             <div class="card__footer">
               <a href="{{ d.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
               {% if d.latitude and d.longitude %}
-                <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: d.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+                <a href="{{ lang_prefix | append: '/map/?focus=' | append: d.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
               {% endif %}
             </div>
           </div>
@@ -98,7 +101,7 @@
             <div class="card__footer">
               <a href="{{ r.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
               {% if r.latitude and r.longitude %}
-                <a href="{{ '/' | append: current_lang | append: '/map/?focus=' | append: r.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+                <a href="{{ lang_prefix | append: '/map/?focus=' | append: r.content_id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
               {% endif %}
             </div>
           </div>
@@ -125,8 +128,8 @@
           <h3 class="card__title">{{ cont.label[current_lang] | default: cont.label.en }}</h3>
           <p class="card__excerpt">{{ cont.ranges_summary[current_lang] | default: cont.ranges_summary.en }}</p>
           <div class="card__footer">
-            <a href="{{ '/' | append: current_lang | append: '/destinations/?continent=' | append: cont.id | relative_url }}">{{ t.section_destinations }} &rarr;</a>
-            <a href="{{ '/' | append: current_lang | append: '/map/?continent=' | append: cont.id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
+            <a href="{{ lang_prefix | append: '/destinations/?continent=' | append: cont.id | relative_url }}">{{ t.section_destinations }} &rarr;</a>
+            <a href="{{ lang_prefix | append: '/map/?continent=' | append: cont.id | relative_url }}" style="font-size:0.82rem;color:var(--muted);">{{ t.section_map }}</a>
           </div>
         </div>
       </article>

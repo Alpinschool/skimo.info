@@ -1,4 +1,6 @@
 {% assign current_lang = page.lang | default: "en" %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
+{% assign lang_prefix = lang_obj.prefix %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign classifications = site.data.discovery.classifications %}
 {% assign continents = site.data.discovery.continents %}
@@ -6,7 +8,7 @@
 {% assign route_items = site.routes | where: "lang", current_lang | sort: "order" %}
 {% assign hub_tids = page.hub_destination_tids %}
 {% if hub_tids == nil %}{% assign hub_tids = "" | split: "," %}{% endif %}
-{% assign map_url = "/" | append: current_lang | append: "/map/?type=destination" %}
+{% assign map_url = lang_prefix | append: "/map/?type=destination" %}
 
 <div class="callout callout--answer" style="margin-top:0;">
   <p class="callout__title">{{ page.hub_answer_title | default: page.title }}</p>
@@ -14,8 +16,8 @@
 </div>
 
 <p style="margin:1rem 0 1.5rem;display:flex;flex-wrap:wrap;gap:0.5rem;">
-  <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
-  <a class="btn btn--outline" href="{{ '/' | append: current_lang | append: '/routes/' | relative_url }}">{{ t.section_routes }}</a>
+  <a class="btn btn--outline" href="{{ lang_prefix | append: '/destinations/' | relative_url }}">{{ t.section_destinations }}</a>
+  <a class="btn btn--outline" href="{{ lang_prefix | append: '/routes/' | relative_url }}">{{ t.section_routes }}</a>
   <a class="btn btn--primary" href="{{ map_url | relative_url }}">{{ t.map_view_on_map }}</a>
 </p>
 

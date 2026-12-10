@@ -42,15 +42,17 @@ references:
   url: https://www.avalanches.org/
   note: Standard European framework for persistent weak layers.
 - title: WSL Institute for Snow and Avalanche Research SLF
-  url: https://www.slf.ch/en/
+  url: https://www.slf.ch/
   note: Snow metamorphism and persistent weak-layer mechanisms.
 tags:
 - glossary
 - terminology
 - avalanche-safety
 - eaws
+redirect_from:
+  - /en/glossary/persistent-weak-layer/
 ---
 
 Persistent weak layers typically develop during prolonged cold, clear periods with strong temperature gradients inside a shallow snowpack (forming facets and depth hoar) or on the snow surface (forming surface hoar) before being buried by later snowfalls.
 
-When the regional [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}) flags a persistent weak layer, conservative terrain selection and avoiding steep, seldom-skied slopes—especially on shaded aspects—are primary risk-reduction measures.
+When the regional [avalanche bulletin]({{ '/glossary/avalanche-bulletin/' | relative_url }}) flags a persistent weak layer, conservative terrain selection and avoiding steep, seldom-skied slopes—especially on shaded aspects—are primary risk-reduction measures.

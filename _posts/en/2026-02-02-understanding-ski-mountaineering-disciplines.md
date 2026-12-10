@@ -25,12 +25,14 @@ related_ids:
 - article-en-what-is-ski-mountaineering
 references:
 - title: SKIMO Competitions Reference Hub
-  url: https://skimo.info/en/competitions/
+  url: https://skimo.info/competitions/
   note: Independent overview of international race formats and Milano Cortina 2026 context.
 hero_image_id: silverton-skimo
+redirect_from:
+  - /en/blog/understanding-ski-mountaineering-disciplines/
 ---
 
-Whether someone says "[skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})" or "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of [ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}). Understanding each discipline clarifies equipment choices, training priorities, and safety demands.
+Whether someone says "[skimo]({{ '/glossary/ski-mountaineering/' | relative_url }})" or "SkiMo" at a trailhead in Chamonix, a hut in the Ötztal, or a start corral in Bormio, they may mean very different expressions of [ski mountaineering]({{ '/blog/what-is-ski-mountaineering/' | relative_url }}). Understanding each discipline clarifies equipment choices, training priorities, and safety demands.
 
 ## Competitive Race Formats
 

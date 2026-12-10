@@ -27,9 +27,11 @@ references:
   url: https://www.theuiaa.org/
   note: Standardized European progression models for winter backcountry entry.
 hero_image_id: lahngangkogel-skitour
+redirect_from:
+  - /en/blog/how-to-start-ski-mountaineering/
 ---
 
-Breaking into [ski mountaineering]({{ '/en/blog/what-is-ski-mountaineering/' | relative_url }}) (also called [skimo]({{ '/en/glossary/ski-mountaineering/' | relative_url }})) is far smoother—and safer—when approached as a multi-season skill progression rather than an equipment shopping list.
+Breaking into [ski mountaineering]({{ '/blog/what-is-ski-mountaineering/' | relative_url }}) (also called [skimo]({{ '/glossary/ski-mountaineering/' | relative_url }})) is far smoother—and safer—when approached as a multi-season skill progression rather than an equipment shopping list.
 
 ## Step 1: Build Reliable Off-Piste Downhill Control
 

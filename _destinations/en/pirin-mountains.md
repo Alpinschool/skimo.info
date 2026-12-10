@@ -52,7 +52,7 @@ references:
 - title: Bulgarian Extreme & Freeskiing Association (BEFSA) Avalanche Information
   url: https://www.befsa.com/
 - title: UNESCO — Pirin National Park
-  url: https://whc.unesco.org/en/list/225/
+  url: https://whc.unesco.org/list/225/
 tags:
 - destinations
 - mountain-ranges
@@ -75,6 +75,8 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: Classic Balkan winter ridge mountaineering (Koncheto marble knife-edge, Vihren North Face), localized winter ice/mixed lines, and summer marble rock climbing.
 hero_image_id: pirin-vihren-winter
+redirect_from:
+  - /en/destinations/pirin-mountains/
 ---
 
 ## Why Pirin Deserves International Attention

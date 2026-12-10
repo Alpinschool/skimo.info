@@ -27,6 +27,8 @@ references:
 - title: World Meteorological Organization (WMO) — Cryosphere & Mountain Weather
   url: https://wmo.int/
 hero_image_id: aletsch-glacier-cryosphere
+redirect_from:
+  - /en/research/alpine-cryosphere-snowline-trends/
 ---
 
 ## Direct Impacts on Ski Mountaineering Terrain

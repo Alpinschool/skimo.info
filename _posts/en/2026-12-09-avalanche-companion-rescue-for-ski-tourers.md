@@ -55,11 +55,13 @@ references:
   url: https://avysavvy.avalanche.ca/en-ca/signal-search
   note: Step-by-step North American teaching for search, probing, and excavation under time pressure.
 hero_image_id: avalanche-probe-training
+redirect_from:
+  - /en/blog/avalanche-companion-rescue-for-ski-tourers/
 ---
 
-**Avalanche companion rescue**—the Kameradenrettung / secours entre pratiquants sequence—is what unburied partners do in the minutes after a burial, before organized mountain rescue can arrive. Carrying a [457 kHz transceiver]({{ '/en/glossary/avalanche-transceiver/' | relative_url }}), [metal shovel]({{ '/en/glossary/avalanche-shovel/' | relative_url }}), and [probe]({{ '/en/glossary/avalanche-probe/' | relative_url }}) only helps if the party can organize, search, pinpoint, dig strategically, clear an airway, and call for help without debating the next step.
+**Avalanche companion rescue**—the Kameradenrettung / secours entre pratiquants sequence—is what unburied partners do in the minutes after a burial, before organized mountain rescue can arrive. Carrying a [457 kHz transceiver]({{ '/glossary/avalanche-transceiver/' | relative_url }}), [metal shovel]({{ '/glossary/avalanche-shovel/' | relative_url }}), and [probe]({{ '/glossary/avalanche-probe/' | relative_url }}) only helps if the party can organize, search, pinpoint, dig strategically, clear an airway, and call for help without debating the next step.
 
-This article continues our safety series after the [five EAWS avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), [transceiver search phases]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), and [how to read an avalanche bulletin]({{ '/en/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}). It expands the brief [companion rescue]({{ '/en/glossary/companion-rescue/' | relative_url }}) glossary note and the readiness points on our [mountain safety]({{ '/en/safety/' | relative_url }}) hub. It is **education**, not a substitute for a certified [avalanche course]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}), timed field drills, or today’s official forecast. Content remains flagged pending external specialist review.
+This article continues our safety series after the [five EAWS avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}), [transceiver search phases]({{ '/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}), and [how to read an avalanche bulletin]({{ '/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}). It expands the brief [companion rescue]({{ '/glossary/companion-rescue/' | relative_url }}) glossary note and the readiness points on our [mountain safety]({{ '/safety/' | relative_url }}) hub. It is **education**, not a substitute for a certified [avalanche course]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}), timed field drills, or today’s official forecast. Content remains flagged pending external specialist review.
 
 ## Why Do the First Minutes Matter?
 
@@ -74,11 +76,11 @@ Practical teaching that follows from those curves:
 5. **Look and listen while moving.** Surface clues (a glove, a ski tip, disturbed snow) can shorten transceiver work dramatically.
 6. **Call for professional help** as soon as someone can do so without abandoning the search (for example **112** in much of Europe), or after extrication if you are alone with multiple burials.
 
-Terrain decisions driven by the day’s [bulletin]({{ '/en/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}) and [avalanche problems]({{ '/en/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) still prevent most burials. Companion rescue is the last line when those decisions fail.
+Terrain decisions driven by the day’s [bulletin]({{ '/blog/how-to-read-an-avalanche-bulletin/' | relative_url }}) and [avalanche problems]({{ '/blog/five-eaws-avalanche-problems-explained/' | relative_url }}) still prevent most burials. Companion rescue is the last line when those decisions fail.
 
 ## How Does Signal Search Lead to a Probe Hit?
 
-Once the scene is organized, unburied partners run the transceiver sequence covered in depth in our [avalanche transceiver search]({{ '/en/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) article:
+Once the scene is organized, unburied partners run the transceiver sequence covered in depth in our [avalanche transceiver search]({{ '/blog/avalanche-transceiver-search-for-ski-tourers/' | relative_url }}) article:
 
 1. **Signal search** — cover the debris systematically in overlapping strips until the first reception.
 2. **Coarse search** — follow distance and direction along the flux line into the immediate vicinity.
@@ -119,7 +121,7 @@ Companion rescue and organized rescue are complementary, not sequential excuses 
 - Do not abandon a viable companion search to “wait for the helicopter.” Organized teams often arrive after the asphyxia window has closed.
 - If you are alone with more than one burial, follow the triage rules you learned on a course—extricate, mark/mask if your transceiver supports it, resume search—while calling as soon as you can.
 
-Selection criteria for the [rescue trio]({{ '/en/equipment/avalanche-rescue-trio/' | relative_url }}) matter before the season; under a debris pile, only practiced teamwork matters.
+Selection criteria for the [rescue trio]({{ '/equipment/avalanche-rescue-trio/' | relative_url }}) matter before the season; under a debris pile, only practiced teamwork matters.
 
 ## What Practice Actually Transfers?
 
@@ -129,7 +131,7 @@ Reading a sequence is not competence. Useful practice for ski-touring parties:
 2. At least one multi-burial or marking/masking session per season.
 3. Trailhead group send/receive checks every tour day.
 4. Role rehearsal out loud: who searches, who probes, who digs, who calls.
-5. A structured course under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalents) for feedback you cannot give yourself—see [choosing ski touring / avalanche courses]({{ '/en/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
+5. A structured course under a recognized curriculum (alpine clubs, AIARE, Avalanche Canada AST, ANENA, and equivalents) for feedback you cannot give yourself—see [choosing ski touring / avalanche courses]({{ '/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}).
 
 ## Key Takeaways for Ski Tourers
 
@@ -140,4 +142,4 @@ Reading a sequence is not competence. Useful practice for ski-touring parties:
 - Prevention still comes first: bulletin, problems, terrain choice, and group habits.
 - Confirm every plan against trained instruction, and treat this article as educational context pending external specialist review.
 
-When ski-touring partners can run this sequence without arguing about the next tool in their hands, the [companion-rescue]({{ '/en/glossary/companion-rescue/' | relative_url }}) kit on their backs finally matches the residual risk they accept when they leave the trailhead.
+When ski-touring partners can run this sequence without arguing about the next tool in their hands, the [companion-rescue]({{ '/glossary/companion-rescue/' | relative_url }}) kit on their backs finally matches the residual risk they accept when they leave the trailhead.

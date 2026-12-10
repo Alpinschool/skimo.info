@@ -39,6 +39,8 @@ tags:
 - terminology
 - training
 - planning
+redirect_from:
+  - /en/glossary/vertical-per-hour/
 ---
 
 In alpine tour planning, vertical gain per hour is far more useful than horizontal distance alone because steepness, snow depth, skin-track quality, and elevation govern how long an ascent actually takes.
