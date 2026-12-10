@@ -29,6 +29,7 @@ related_ids:
 - article-de-eaws-lawinenprobleme
 - article-de-kameradenrettung-lawine
 - article-de-lawinenlagebericht-lesen
+- article-de-lawinenwarnstufen-erklaert
 - equipment-de-lvs-schaufel-sonde
 - guide-de-skitourenkurs-und-lawinenkurs-waehlen
 - glossary-de-lvs-geraet

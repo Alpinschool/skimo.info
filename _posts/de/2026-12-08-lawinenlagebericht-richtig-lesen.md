@@ -25,6 +25,7 @@ featured: true
 editor_pick: true
 direct_answer: Wer den Lawinenlagebericht richtig lesen will, arbeitet die EAWS-Informationspyramide von oben nach unten ab—Warnstufe, kritische Höhen und Expositionen, Lawinenprobleme, dann Tendenz und Schneedeckeninfo—und nutzt diesen regionalen Bericht nur als einen Baustein der Tourenplanung, nie als alleiniges Go/No-Go für einen konkreten Hang.
 related_ids:
+- article-de-lawinenwarnstufen-erklaert
 - article-de-eaws-lawinenprobleme
 - article-de-lvs-suche-skitouren
 - article-de-kameradenrettung-lawine
@@ -68,7 +69,7 @@ Europäische Warndienste nutzen die fünf stufige [EAWS-Lawinenwarnskala]({{ '/d
 | **4** | Groß | An den meisten Steilhängen schwach verfestigt; Auslösung schon bei geringer Belastung wahrscheinlich; viele mittlere und oft große spontane Lawinen. |
 | **5** | Sehr groß | Weitgehend instabil; zahlreiche sehr große / extrem große spontane Lawinen zu erwarten. |
 
-**Stufe 3 (Erheblich)** ist für Skitouren der häufigste „ernste Entscheidungstag“. Sie ist keine Freigabe. Sie bedeutet: Viele Steilhänge können bei Übereinstimmung von Problem, Höhe und Exposition schon durch eine einzelne Person versagen. Stufen 4 und 5 verschieben Freizeitgruppen in der Regel zu flachem, klar definiertem Gelände oder zu einem anderen Ziel—Formulierung und Reisehinweise immer am offiziellen Host des Tages prüfen.
+**Stufe 3 (Erheblich)** ist für Skitouren der häufigste „ernste Entscheidungstag“. Sie ist keine Freigabe. Sie bedeutet: Viele Steilhänge können bei Übereinstimmung von Problem, Höhe und Exposition schon durch eine einzelne Person versagen. Stufen 4 und 5 verschieben Freizeitgruppen in der Regel zu flachem, klar definiertem Gelände oder zu einem anderen Ziel—Formulierung und Reisehinweise immer am offiziellen Host des Tages prüfen. Zur Skala selbst—Stabilität, Verteilung, Unfallstatistik und Fehldeutungen wie „2 heißt sicher“—siehe [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
 
 Die Warnstufe immer zusammen mit Gefahrenstellen und Lawinenproblemen lesen. Eine „3“ durch Nassschnee an Sonnenhängen am Nachmittag ist ein anderer Tag als eine „3“ durch eine persistente Schwachschicht an schattigen Mittelagen.
 

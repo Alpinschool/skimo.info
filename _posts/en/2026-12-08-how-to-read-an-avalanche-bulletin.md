@@ -25,6 +25,7 @@ featured: true
 editor_pick: true
 direct_answer: Learning how to read an avalanche bulletin means working top-down through the EAWS information pyramid—danger level, critical elevations and aspects, avalanche problems, then trend and snowpack detail—and treating that regional forecast as one input to trip planning, never as a standalone go/no-go for a specific slope.
 related_ids:
+- article-en-avalanche-danger-levels
 - article-en-eaws-avalanche-problems
 - article-en-avalanche-transceiver-search
 - article-en-avalanche-companion-rescue
@@ -68,7 +69,7 @@ European warning services use the five-level [EAWS avalanche danger scale]({{ '/
 | **4** | High | Weakly bonded on most steep slopes; triggering likely even from low additional loads; many medium and often large natural avalanches. |
 | **5** | Very High | Largely unstable snowpack; numerous very large / extremely large natural avalanches expected. |
 
-**Level 3 (Considerable)** is the most common “serious decision day” for ski tourers in the Alps and elsewhere. It is not a permission slip. It means many steep slopes can fail under a single skier when the bulletin’s problems, elevations, and aspects align with your route. Levels 4 and 5 usually push recreational parties toward low-angle, well-defined terrain or a different objective entirely—confirm wording and travel advice on the official host for that day.
+**Level 3 (Considerable)** is the most common “serious decision day” for ski tourers in the Alps and elsewhere. It is not a permission slip. It means many steep slopes can fail under a single skier when the bulletin’s problems, elevations, and aspects align with your route. Levels 4 and 5 usually push recreational parties toward low-angle, well-defined terrain or a different objective entirely—confirm wording and travel advice on the official host for that day. For the scale itself—stability, distribution, accident statistics, and misreadings such as “2 means safe”—see [avalanche danger levels explained]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}).
 
 Always read the danger level together with the locations and problems beneath it. A “3” driven by wet snow on sunny afternoon slopes is a different day from a “3” driven by a persistent weak layer on shady mid-elevations.
 

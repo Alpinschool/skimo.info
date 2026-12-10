@@ -27,6 +27,7 @@ direct_answer: Avalanche companion rescue is the timed sequence unburied ski-tou
 related_ids:
 - article-en-avalanche-transceiver-search
 - article-en-avalanche-bulletin-reading
+- article-en-avalanche-danger-levels
 - article-en-eaws-avalanche-problems
 - article-en-introduction-to-avalanche-safety
 - equipment-en-avalanche-rescue-trio

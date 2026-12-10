@@ -27,6 +27,7 @@ direct_answer: Le secours entre pratiquants après une avalanche est la séquenc
 related_ids:
 - article-fr-recherche-dva-ski-de-randonnee
 - article-fr-comment-lire-bera
+- article-fr-niveaux-de-risque-avalanche
 - article-fr-problemes-avalancheux-eaws
 - article-fr-bases-de-la-securite-avalanche
 - equipment-fr-dva-pelle-sonde

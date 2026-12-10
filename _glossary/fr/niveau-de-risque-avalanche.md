@@ -35,6 +35,8 @@ related_terms:
 - inclinaison-de-la-pente
 - orientation-exposition
 related_ids:
+- article-fr-niveaux-de-risque-avalanche
+- article-fr-comment-lire-bera
 - article-fr-bases-de-la-securite-avalanche
 references:
 - title: European Avalanche Warning Services (EAWS) — Échelle de danger
@@ -52,4 +54,4 @@ tags:
 
 Le chiffre de danger ne constitue que le sommet de la pyramide d'information EAWS : il doit impérativement être lu avec les problèmes avalancheux actifs, les altitudes et orientations concernées ainsi que le détail nivologique du [bulletin d'avalanche]({{ '/fr/glossary/bulletin-avalanche-bera/' | relative_url }}).
 
-Dans les Alpes, une part importante des accidents en randonnée survient par risque 3 (Marqué) ou 2 (Limité), lorsque la fréquentation est élevée et les pièges moins évidents.
+Dans les Alpes, une part importante des accidents en randonnée survient par risque 3 (Marqué) ou 2 (Limité), lorsque la fréquentation est élevée et les pièges moins évidents. Pour l'article approfondi en ski de randonnée, voir [niveaux de risque d'avalanche expliqués]({{ '/fr/blog/niveaux-de-risque-d-avalanche/' | relative_url }}).

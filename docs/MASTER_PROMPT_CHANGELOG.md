@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-10 — Avalanche danger-levels article (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (Subsystem 5 Independent Language Blogs; Subsystem 13 Mountain Safety; Subsystem 19 Media counts)
+- **Summary:** Published a trilingual in-depth article on the European Avalanche Danger Scale for ski tourers (`Skitouren` / `ski de randonnée` primary terms)—levels 1–5, snowpack stability / triggering distribution / size, why level 3 concentrates recreational accidents (cited EAWS/SLF/Techel & Zweifel), common misreadings, and pairing with avalanche problems and terrain—with `callout--answer` via `direct_answer`, cited reputable sources, `expert_review_status: pending_external_review`, and new verified open-license hero `pralognan-avalanche-level3` (CC BY-SA 4.0, Florian Pépellin). Blog post counts updated to 13 EN / 13 DE / 12 FR; blog hero-coverage count updated 35 → 38; series backlinks from bulletin/problems/transceiver/companion-rescue articles, safety hubs, and danger-level glossary entries.
+- **Reason for change:** Peak-season safety-cluster publishing cadence (next unpublished P0 roadmap topic after the companion-rescue article).
+- **Related implementation paths / commits:** `_posts/en/2026-12-10-avalanche-danger-levels-explained.md`, `_posts/de/2026-12-10-lawinenwarnstufen-erklaert.md`, `_posts/fr/2026-12-10-niveaux-de-risque-d-avalanche.md`, `_data/images.yml`, `assets/images/safety/pralognan-avalanche-level3-{1800,960}.webp`
+
 ## 2026-12-09 — Avalanche companion-rescue article (EN/DE/FR)
 
 - **Change type:** Implementation status update

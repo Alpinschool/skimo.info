@@ -1327,3 +1327,24 @@
   location_en: "Glacier terrain, Canada"
   location_de: "Gletschergelände, Kanada"
   location_fr: "Terrain glaciaire, Canada"
+
+- id: pralognan-avalanche-level3
+  src: /assets/images/safety/pralognan-avalanche-level3-1800.webp
+  src_small: /assets/images/safety/pralognan-avalanche-level3-960.webp
+  width: 1800
+  height: 1380
+  alt_en: "Winter avalanche warning board showing danger level 3 of 5 (considerable) above snowy slopes near Pralognan-la-Vanoise, Savoie, France."
+  alt_de: "Winterliche Lawinenwarntafel mit Gefahrenstufe 3 von 5 (erheblich) über verschneiten Hängen bei Pralognan-la-Vanoise, Savoie, Frankreich."
+  alt_fr: "Panneau d'avalanche en hiver indiquant le niveau de risque 3 sur 5 (marqué) au-dessus de pentes enneigées près de Pralognan-la-Vanoise, Savoie, France."
+  caption_en: "Avalanche danger level 3 (considerable) posted above Pralognan-la-Vanoise after heavy snowfall."
+  caption_de: "Lawinenwarnstufe 3 (erheblich) oberhalb von Pralognan-la-Vanoise nach starkem Schneefall."
+  caption_fr: "Niveau de risque d'avalanche 3 (marqué) au-dessus de Pralognan-la-Vanoise après de fortes chutes de neige."
+  rights_type: open_license
+  photographer: "Florian Pépellin"
+  license: "CC BY-SA 4.0"
+  license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
+  source_name: "Wikimedia Commons"
+  source_url: "https://commons.wikimedia.org/wiki/File:Risque_d%27avalanche_3_sur_5_%C3%A0_Pralognan-la-Vanoise_(f%C3%A9vrier_2026).JPG"
+  location_en: "Pralognan-la-Vanoise, Savoie, France"
+  location_de: "Pralognan-la-Vanoise, Savoie, Frankreich"
+  location_fr: "Pralognan-la-Vanoise, Savoie, France"

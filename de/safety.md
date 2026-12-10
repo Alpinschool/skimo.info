@@ -54,7 +54,7 @@ Vor jeder Tour den aktuellen regionalen Bericht und die Wetterprognose lesen: Ge
 
 ## Was bedeutet Warnstufe 3?
 
-Stufe **3 (erheblich)** bedeutet nach EAWS: An vielen Steilhängen ist die Schneedecke nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, und spontane Lawinen sind möglich. Die Stufe filtert die Geländewahl — sie ist kein Freibrief.
+Stufe **3 (erheblich)** bedeutet nach EAWS: An vielen Steilhängen ist die Schneedecke nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, und spontane Lawinen sind möglich. Die Stufe filtert die Geländewahl — sie ist kein Freibrief. Die ausführliche Vertiefung zu Stufen 1–5, Unfallstatistik und Fehldeutungen steht unter [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
 
 ## Welche Lawinenprobleme gibt es?
 

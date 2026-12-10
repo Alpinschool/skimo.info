@@ -36,6 +36,8 @@ related_terms:
 - slope-angle
 - aspect
 related_ids:
+- article-en-avalanche-danger-levels
+- article-en-avalanche-bulletin-reading
 - article-en-introduction-to-avalanche-safety
 references:
 - title: European Avalanche Warning Services (EAWS) — Avalanche Danger Scale
@@ -53,4 +55,4 @@ tags:
 
 A danger level is only the top layer of the EAWS information pyramid. Because the same numerical level can arise from very different snowpack mechanisms, it must always be read together with the active avalanche problems, critical aspects, elevation bands, and terrain steepness in the regional [avalanche bulletin]({{ '/en/glossary/avalanche-bulletin/' | relative_url }}).
 
-Historically, a large share of recreational backcountry avalanche fatalities occur at Level 3 (Considerable) and Level 2 (Moderate), when touring activity is high and snowpack instability can be deceptive.
+Historically, a large share of recreational backcountry avalanche fatalities occur at Level 3 (Considerable) and Level 2 (Moderate), when touring activity is high and snowpack instability can be deceptive. For the full ski-touring deep dive, see [avalanche danger levels explained]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}).

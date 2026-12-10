@@ -26,6 +26,8 @@ editor_pick: true
 direct_answer: Die fünf EAWS-Lawinenprobleme—Neuschnee, Triebschnee, Altschnee (persistente Schwachschichten), Nassschnee und Gleitschnee—benennen die Ursache der Instabilität, damit Skitourengeher Hangneigung, Exposition, Höhenlage und Timing an den aktuellen Lawinenlagebericht anpassen statt nur auf die Gefahrenstufe zu reagieren.
 related_ids:
 - article-de-grundlagen-der-lawinenkunde
+- article-de-lawinenwarnstufen-erklaert
+- article-de-lawinenlagebericht-lesen
 - guide-de-skitourenkurs-und-lawinenkurs-waehlen
 - research-de-schneemetamorphose-schwachschichten
 - glossary-de-neuschneeproblem

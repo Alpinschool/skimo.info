@@ -26,6 +26,8 @@ editor_pick: true
 direct_answer: The five EAWS avalanche problems—new snow, wind slab (wind-drifted snow), persistent weak layers, wet snow, and gliding snow—name the cause of instability so ski tourers can match slope angle, aspect, elevation, and timing to the day’s avalanche bulletin instead of reacting only to the danger level.
 related_ids:
 - article-en-introduction-to-avalanche-safety
+- article-en-avalanche-danger-levels
+- article-en-avalanche-bulletin-reading
 - guide-en-choosing-ski-touring-avalanche-courses
 - research-en-snowpack-metamorphism-weak-layers
 - glossary-en-new-snow-problem

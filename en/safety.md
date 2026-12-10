@@ -36,7 +36,7 @@ Read the official regional bulletin on the morning of departure. Match listed pr
 
 ## What does danger level 3 mean?
 
-On the EAWS scale, **level 3 (Considerable)** means the snowpack is only moderately to weakly bonded on many steep slopes. A single skier can be enough to trigger, and some natural avalanches are possible. Treat it as a filter for terrain choice—not permission to travel everywhere. Use the table above with your regional bulletin’s elevations and aspects.
+On the EAWS scale, **level 3 (Considerable)** means the snowpack is only moderately to weakly bonded on many steep slopes. A single skier can be enough to trigger, and some natural avalanches are possible. Treat it as a filter for terrain choice—not permission to travel everywhere. Use the table above with your regional bulletin’s elevations and aspects. For the full deep dive—levels 1–5, accident statistics, and common misreadings—see [avalanche danger levels explained]({{ '/en/blog/avalanche-danger-levels-explained/' | relative_url }}).
 
 ## What are the five EAWS avalanche problems?
 

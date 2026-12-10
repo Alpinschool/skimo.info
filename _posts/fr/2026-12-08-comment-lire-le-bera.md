@@ -25,6 +25,7 @@ featured: true
 editor_pick: true
 direct_answer: Savoir comment lire le BERA (bulletin d'avalanche) consiste à parcourir la pyramide d'information EAWS de haut en bas—niveau de risque, altitudes et expositions critiques, problèmes avalancheux, puis tendance et détail du manteau—et à traiter cette prévision régionale comme un seul ingrédient de la préparation de sortie, jamais comme un go/no-go autonome pour une pente précise.
 related_ids:
+- article-fr-niveaux-de-risque-avalanche
 - article-fr-problemes-avalancheux-eaws
 - article-fr-recherche-dva-ski-de-randonnee
 - article-fr-secours-entre-pratiquants-avalanche
@@ -68,7 +69,7 @@ Les services européens utilisent l'[échelle de danger d'avalanche EAWS]({{ '/f
 | **4** | Fort | Stabilisation faible sur la plupart des pentes raides ; déclenchement probable même sous faible surcharge ; nombreuses avalanches moyennes et souvent grandes. |
 | **5** | Très fort | Manteau largement instable ; nombreuses avalanches très grandes / extrêmement grandes attendues. |
 
-Le **niveau 3 (Marqué)** est le « jour de décision sérieuse » le plus fréquent. Ce n'est pas un feu vert. Il signifie que beaucoup de pentes raides peuvent partir sous un skieur isolé lorsque problèmes, altitudes et expositions du bulletin coïncident avec l'itinéraire. Les niveaux 4 et 5 poussent en général les groupes de loisir vers du terrain peu pentu et bien défini, ou vers un autre objectif—vérifier toujours le libellé et les conseils de déplacement sur l'hôte officiel du jour.
+Le **niveau 3 (Marqué)** est le « jour de décision sérieuse » le plus fréquent. Ce n'est pas un feu vert. Il signifie que beaucoup de pentes raides peuvent partir sous un skieur isolé lorsque problèmes, altitudes et expositions du bulletin coïncident avec l'itinéraire. Les niveaux 4 et 5 poussent en général les groupes de loisir vers du terrain peu pentu et bien défini, ou vers un autre objectif—vérifier toujours le libellé et les conseils de déplacement sur l'hôte officiel du jour. Pour l'échelle elle-même—stabilité, répartition, statistiques d'accidents et erreurs du type « 2 veut dire sûr »—voir [niveaux de risque d'avalanche expliqués]({{ '/fr/blog/niveaux-de-risque-d-avalanche/' | relative_url }}).
 
 Lisez toujours le niveau avec les localisations et les problèmes qui le précisent. Un « 3 » de neige humide sur versants ensoleillés l'après-midi n'est pas le même jour qu'un « 3 » de couche fragile persistante sur ubacs de moyenne altitude.
 

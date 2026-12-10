@@ -36,6 +36,8 @@ related_terms:
 - hangneigung
 - exposition
 related_ids:
+- article-de-lawinenwarnstufen-erklaert
+- article-de-lawinenlagebericht-lesen
 - article-de-grundlagen-der-lawinenkunde
 references:
 - title: European Avalanche Warning Services (EAWS) — Lawinengefahrenskala
@@ -53,4 +55,4 @@ tags:
 
 Die Gefahrenstufe bildet lediglich die Spitze der EAWS-Informationspyramide. Für die Tourenplanung muss sie stets zusammen mit den vorherrschenden Lawinenproblemen, den kritischen Expositionen, der Höhenlage und der [Hangneigung]({{ '/de/glossary/hangneigung/' | relative_url }}) aus dem regionalen [Lawinenlagebericht]({{ '/de/glossary/lawinenlagebericht/' | relative_url }}) bewertet werden.
 
-Besondere Vorsicht gilt bei Stufe 3 (erheblich) und Stufe 2 (mäßig), bei denen ein großer Teil der Freizeitunfälle im freien Skiraum geschieht.
+Besondere Vorsicht gilt bei Stufe 3 (erheblich) und Stufe 2 (mäßig), bei denen ein großer Teil der Freizeitunfälle im freien Skiraum geschieht. Die ausführliche Vertiefung für Skitouren steht unter [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
