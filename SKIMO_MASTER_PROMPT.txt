@@ -1322,15 +1322,15 @@ Status Vocabulary:
            _includes/author-card.html, _includes/reading-time.html,
            _includes/table-of-contents.html, _includes/related-content.html,
            _includes/pagination.html, _includes/atom-feed.xml
-   Notes:  Contains 12 EN posts, 12 DE posts, 11 FR posts, plus category, tag,
+   Notes:  Contains 13 EN posts, 13 DE posts, 12 FR posts, plus category, tag,
            author, archive, page/2–page/3 pagination, and Atom feeds. Full
            editorial metadata (content_id, status, reviewer, alpine_activities)
            validated with 0 errors; broken blog hero_image_id references
-           repaired and verified in _site/. Includes the 2026-12-09 trilingual
-           avalanche companion-rescue article (EN/DE/FR) with shared
-           translation_id, following the 2026-12-08 bulletin-reading,
-           2026-12-07 transceiver-search, and 2026-12-06 EAWS avalanche-
-           problems deep dives.
+           repaired and verified in _site/. Includes the 2026-12-10 trilingual
+           avalanche danger-levels deep dive (EN/DE/FR) with shared
+           translation_id, following the 2026-12-09 companion-rescue,
+           2026-12-08 bulletin-reading, 2026-12-07 transceiver-search, and
+           2026-12-06 EAWS avalanche-problems articles.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
@@ -1465,14 +1465,17 @@ Status Vocabulary:
             EAWS avalanche-problems deep dive, the 2026-12-07 trilingual
             avalanche transceiver-search (LVS/DVA) article, the 2026-12-08
             trilingual how-to-read-an-avalanche-bulletin (Lawinenlagebericht /
-            BERA) article, and the 2026-12-09 trilingual avalanche companion-
-            rescue deep dive (Kameradenrettung / secours entre pratiquants)
-            covering first minutes, V-shaped shoveling, airway care, help
-            call, and practice. Safety guides and articles without a verified
-            credentialed human reviewer still require this explicit flag.
-            Needs deeper coverage of decision frameworks (Reduktionsmethode,
-            Stop or Go, 3×3), weather, navigation, emergency planning,
-            ice/mixed hazards, rope systems, and cold exposure/hypothermia.
+            BERA) article, the 2026-12-09 trilingual avalanche companion-
+            rescue deep dive (Kameradenrettung / secours entre pratiquants),
+            and the 2026-12-10 trilingual avalanche danger-levels deep dive
+            (Lawinenwarnstufen / niveaux de risque) covering EAWS levels 1–5,
+            stability/distribution/size, level-3 accident statistics, common
+            misreadings, and pairing with problems and terrain. Safety guides
+            and articles without a verified credentialed human reviewer still
+            require this explicit flag. Needs deeper coverage of decision
+            frameworks (Reduktionsmethode, Stop or Go, 3×3), weather,
+            navigation, emergency planning, ice/mixed hazards, rope systems,
+            and cold exposure/hypothermia.
 
 14. Training & Performance
     Status: Partially implemented
@@ -1550,7 +1553,7 @@ Status Vocabulary:
             destinations × 3 langs and 7 routes × 3 langs retain heroes; the
             newly added 24 destinations × 3 and 6 routes × 3 use clean
             topo-card fallback pending geographically accurate open-license
-            or owner-supplied photography). Full hero coverage remains for 35
+            or owner-supplied photography).             Full hero coverage remains for 38
             blog posts, 21 equipment pages, 9 research pages, 9 event pages, 3
             trip reports, and 42 editorial hubs; 39/42 guides (15 of 18
             beginner/equipment-cluster guides received verified heroes; 3

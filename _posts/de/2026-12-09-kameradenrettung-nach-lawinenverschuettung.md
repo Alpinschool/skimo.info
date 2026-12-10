@@ -27,6 +27,7 @@ direct_answer: Kameradenrettung nach einer Lawine ist die zeitkritische Sequenz 
 related_ids:
 - article-de-lvs-suche-skitouren
 - article-de-lawinenlagebericht-lesen
+- article-de-lawinenwarnstufen-erklaert
 - article-de-eaws-lawinenprobleme
 - article-de-grundlagen-der-lawinenkunde
 - equipment-de-lvs-schaufel-sonde

@@ -29,6 +29,7 @@ related_ids:
 - article-fr-problemes-avalancheux-eaws
 - article-fr-secours-entre-pratiquants-avalanche
 - article-fr-comment-lire-bera
+- article-fr-niveaux-de-risque-avalanche
 - equipment-fr-dva-pelle-sonde
 - guide-fr-se-former-au-ski-de-randonnee
 - glossary-fr-dva

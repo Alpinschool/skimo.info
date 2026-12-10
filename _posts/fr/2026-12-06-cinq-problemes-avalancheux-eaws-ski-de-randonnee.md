@@ -26,6 +26,8 @@ editor_pick: true
 direct_answer: Les cinq problèmes avalancheux EAWS—neige fraîche, neige ventée (plaque à vent), couches fragiles persistantes, neige humide et neige de glissement—nomment la cause de l'instabilité afin que les pratiquants de ski de randonnée adaptent pente, orientation, altitude et horaire au bulletin du jour plutôt que de réagir au seul indice de risque.
 related_ids:
 - article-fr-bases-de-la-securite-avalanche
+- article-fr-niveaux-de-risque-avalanche
+- article-fr-comment-lire-bera
 - guide-fr-se-former-au-ski-de-randonnee
 - research-fr-metamorphose-neige-couches-fragiles
 - glossary-fr-neige-fraiche

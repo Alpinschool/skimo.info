@@ -54,7 +54,7 @@ Avant chaque sortie, lisez le bulletin régional (BERA ou bulletin SLF) et la m�
 
 ## Que signifie le niveau 3&nbsp;?
 
-Le **niveau 3 (marqué)** décrit un manteau seulement moyennement à faiblement stabilisé sur de nombreuses pentes raides. Un seul skieur peut suffire à déclencher, et des avalanches spontanées restent possibles. C'est un filtre de terrain, pas un feu vert.
+Le **niveau 3 (marqué)** décrit un manteau seulement moyennement à faiblement stabilisé sur de nombreuses pentes raides. Un seul skieur peut suffire à déclencher, et des avalanches spontanées restent possibles. C'est un filtre de terrain, pas un feu vert. Pour l'article approfondi sur les niveaux 1–5, les statistiques d'accidents et les erreurs de lecture, voir [niveaux de risque d'avalanche expliqués]({{ '/fr/blog/niveaux-de-risque-d-avalanche/' | relative_url }}).
 
 ## Quelles sont les cinq situations typiques&nbsp;?
 

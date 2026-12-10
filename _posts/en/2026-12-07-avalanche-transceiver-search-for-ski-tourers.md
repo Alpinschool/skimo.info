@@ -29,6 +29,7 @@ related_ids:
 - article-en-eaws-avalanche-problems
 - article-en-avalanche-companion-rescue
 - article-en-avalanche-bulletin-reading
+- article-en-avalanche-danger-levels
 - equipment-en-avalanche-rescue-trio
 - guide-en-choosing-ski-touring-avalanche-courses
 - glossary-en-avalanche-transceiver
