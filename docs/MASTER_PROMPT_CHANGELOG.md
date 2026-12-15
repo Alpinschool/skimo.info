@@ -1,13 +1,5 @@
 # SKIMO Master Specification Changelog
 
-## 2026-12-15 — January 2027 scheduled batch body expansion (branch)
-
-- **Summary:** Expanded all 93 January 2027 scheduled posts (31×EN/DE/FR) from thin stubs (~100–350 EN words) to December editorial depth; EN all ≥700 words; DE/FR comparable; `validate-editorial.py` 0 errors. Pagination stubs pages 4–12 left in place.
-- **Sections:** Part B §5 Independent Editorial Blogs (notes only; live counts unchanged until merge).
-- **Reason:** Six-month content plan January batch quality gate.
-- **Related:** `_posts/{en,de,fr}/2027-01-*.md`, `{en,de,fr}/blog/page/{4..12}/`
-- **Type:** Implementation status update (Part B)
-
 This document records significant changes to [`SKIMO_MASTER_PROMPT.txt`](../SKIMO_MASTER_PROMPT.txt), the authoritative strategic specification and implementation-status reference for SKIMO (`https://skimo.info`).
 
 ## Recording Guidelines
@@ -37,6 +29,14 @@ Each entry must include:
 ---
 
 ## Changelog Entries
+
+## 2026-12-15 — January 2027 scheduled article batch (31×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-01-01–31 trilingual blog batch (31 topics × EN/DE/FR = 93 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` boxes, EN `redirect_from: /en/blog/{slug}/`, verified open-license `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on safety-cluster articles. Blog pagination stubs pages 2–12 per language. Blog post counts updated to 60 EN / 60 DE / 60 FR. Topics span progressive season goals through midwinter skill maintenance (wind slab, rescue gear, destinations, difficulty scales).
+- **Reason for change:** Six-month scheduled content plan January batch implementation (Part B status sync).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-01-01-*` through `2027-01-31-*`, `{en,de,fr}/blog/page/{2..12}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
 
 ## 2026-12-15 — Blog pagination stubs through page 12 (EN/DE/FR)
 

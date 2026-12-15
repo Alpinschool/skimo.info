@@ -1341,30 +1341,33 @@ Status Vocabulary:
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 29 EN posts, 29 DE posts, 29 FR posts (merged main counts
-           after the 2026-12-16–31 scheduled batch), plus category, tag,
-           author, archive, pagination, and Atom feeds. Full editorial metadata
-           (content_id, status, reviewer, alpine_activities) validated with 0
-           errors; broken blog hero_image_id references repaired and verified
-           in _site/. FR parity restored 2026-12-10 with the Iran geography
-           companion (`ski de randonnée en Iran`) sharing translation_id
+   Notes:  Contains 60 EN posts, 60 DE posts, 60 FR posts after the January 2027
+           scheduled batch, plus category, tag, author, archive, pagination,
+           and Atom feeds. Full editorial metadata (content_id, status,
+           reviewer, alpine_activities) validated with 0 errors; broken blog
+           hero_image_id references repaired and verified in _site/. FR parity
+           restored 2026-12-10 with the Iran geography companion
+           (`ski de randonnée en Iran`) sharing translation_id
            `article-iran-skimo-geography` with EN/DE. Includes the 2026-12-10
            trilingual avalanche danger-levels deep dive and earlier December
            safety series (EAWS problems through companion rescue). Scheduled
            2026-12-16–31 batch adds 16 future-dated trilingual articles
-           (06:00 UTC) covering decision frameworks, solo risk, beginner
-           readiness, human factors, group communication, terrain reading,
-           day-tour planning, weather windows, navigation, cold injuries,
-           emergency bivouac awareness, pack weight, layering, ski crampons,
-           kick turns, and holiday crowding—with shared translation_ids and
-           safety posts flagged pending_external_review. Blog pagination
-           stubs now exist for pages 2–12 in each language edition
-           (`blog_posts_per_page: 5`, capacity through 60 posts/lang);
+           (06:00 UTC) covering decision frameworks through holiday crowding—
+           with shared translation_ids and safety posts flagged
+           pending_external_review. Scheduled 2027-01-01–31 batch adds 31
+           future-dated trilingual articles (06:00 UTC) spanning progressive
+           season goals, wind slab and persistent weak layers, transceiver/
+           airbag/probe-shovel/multiple-burial rescue, boots through rent-vs-
+           buy gear, avalanche courses and drills, whiteout/cornice/tree-well
+           hazards, resort uphill etiquette, hydration/pacing, destination
+           orientations (Iran, Georgia, Lyngen, Hokkaido, High Atlas, Ötztal–
+           Stubai, Julian Alps), SAC/Toponeige scales, topo reading, and
+           midwinter skill maintenance—with verified `hero_image_id`s from
+           `_data/images.yml` and safety posts flagged
+           pending_external_review. Blog pagination stubs exist for pages
+           2–12 in each language edition (`blog_posts_per_page: 5`);
            `blog_page > 1` pages remain `sitemap: false` / `noindex` per SEO
-           rules. January 2027 scheduled batch (31×EN/DE/FR, dates 2027-01-01–31) is on
-           branch `cursor/january-2027-scheduled-articles-7b11` with expanded
-           December-quality bodies (EN all ≥700 words); not yet merged to main
-           so live counts remain 29/29/29 until merge.
+           rules.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
