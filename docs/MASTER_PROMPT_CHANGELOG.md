@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-15 — December 2026 scheduled article batch (16×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystems 5 (Independent Editorial Blogs) and 13 (Mountain Safety)
+- **Summary:** Added the scheduled 2026-12-16–31 trilingual blog batch (16 topics × EN/DE/FR = 48 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` answer boxes, EN `redirect_from: /en/blog/{slug}/`, verified `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on safety-cluster articles. Blog post counts updated to 29 EN / 29 DE / 29 FR. Topics span decision frameworks (3×3 / Reduction / Stop or Go) through holiday crowding in avalanche terrain.
+- **Reason for change:** Six-month scheduled content plan December batch implementation (Part B status sync after publishing future-dated posts).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2026-12-16-*` through `2026-12-31-*`, `SKIMO_MASTER_PROMPT.txt` Part B blog/safety notes
+
 ## 2026-12-10 — English unprefixed root URL architecture (option A)
 
 - **Change type:** Both
