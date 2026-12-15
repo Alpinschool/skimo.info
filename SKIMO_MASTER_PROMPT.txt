@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-15 (January 2027 batch expansion on branch)
+Last Reviewed: 2026-12-15 (January 2027 scheduled batch + pagination stubs)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
