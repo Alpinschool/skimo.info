@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed:     2026-12-10
+Last Reviewed:     2026-12-15
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1339,17 +1339,22 @@ Status Vocabulary:
            _includes/author-card.html, _includes/reading-time.html,
            _includes/table-of-contents.html, _includes/related-content.html,
            _includes/pagination.html, _includes/atom-feed.xml
-   Notes:  Contains 13 EN posts, 13 DE posts, 13 FR posts, plus category, tag,
-           author, archive, page/2–page/3 pagination, and Atom feeds. Full
-           editorial metadata (content_id, status, reviewer, alpine_activities)
-           validated with 0 errors; broken blog hero_image_id references
-           repaired and verified in _site/. FR parity restored 2026-12-10 with
-           the Iran geography companion (`ski de randonnée en Iran`) sharing
-           translation_id `article-iran-skimo-geography` with EN/DE. Includes
-           the 2026-12-10 trilingual avalanche danger-levels deep dive
-           (EN/DE/FR) with shared translation_id, following the 2026-12-09
-           companion-rescue, 2026-12-08 bulletin-reading, 2026-12-07
-           transceiver-search, and 2026-12-06 EAWS avalanche-problems articles.
+   Notes:  Contains 29 EN posts, 29 DE posts, 29 FR posts, plus category, tag,
+           author, archive, pagination, and Atom feeds. Full editorial metadata
+           (content_id, status, reviewer, alpine_activities) validated with 0
+           errors; broken blog hero_image_id references repaired and verified
+           in _site/. FR parity restored 2026-12-10 with the Iran geography
+           companion (`ski de randonnée en Iran`) sharing translation_id
+           `article-iran-skimo-geography` with EN/DE. Includes the 2026-12-10
+           trilingual avalanche danger-levels deep dive and earlier December
+           safety series (EAWS problems through companion rescue). Scheduled
+           2026-12-16–31 batch adds 16 future-dated trilingual articles
+           (06:00 UTC) covering decision frameworks, solo risk, beginner
+           readiness, human factors, group communication, terrain reading,
+           day-tour planning, weather windows, navigation, cold injuries,
+           emergency bivouac awareness, pack weight, layering, ski crampons,
+           kick turns, and holiday crowding—with shared translation_ids and
+           safety posts flagged pending_external_review.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
@@ -1505,16 +1510,20 @@ Status Vocabulary:
             and the 2026-12-10 trilingual avalanche danger-levels deep dive
             (Lawinenwarnstufen / niveaux de risque) covering EAWS levels 1–5,
             stability/distribution/size, level-3 accident statistics, common
-            misreadings, and pairing with problems and terrain. Safety hubs
+            misreadings, and pairing with problems and terrain. The scheduled
+            2026-12-16–31 trilingual batch adds further safety articles with
+            `expert_review_status: pending_external_review` and `safety_notice`
+            where applicable—including decision frameworks (3×3 / Reduction
+            Method / Stop or Go), solo risk, human factors, group communication,
+            terrain reading, weather windows, cold injuries, emergency bivouac
+            awareness, and holiday crowding in avalanche terrain. Safety hubs
             `/{en,de,fr}/safety/` were re-checked 2026-12-10 with
             `last_reviewed: 2026-12-10` and the same pending-external-review
             flag (no invented reviewers). Glacier, rope-systems, and winter
             ice/mixed safety guides were depth-refreshed the same day and
             carry the pending flag. Safety guides and articles without a
             verified credentialed human reviewer still require this explicit
-            flag. Needs deeper coverage of decision frameworks
-            (Reduktionsmethode, Stop or Go, 3×3), weather, navigation, and
-            emergency planning.
+            flag.
 
 14. Training & Performance
     Status: Partially implemented
