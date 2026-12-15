@@ -30,6 +30,22 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-15 — January 2027 scheduled article batch (31×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-01-01–31 trilingual blog batch (31 topics × EN/DE/FR = 93 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` boxes, EN `redirect_from: /en/blog/{slug}/`, verified open-license `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on safety-cluster articles. Blog pagination stubs pages 2–12 per language. Blog post counts updated to 60 EN / 60 DE / 60 FR. Topics span progressive season goals through midwinter skill maintenance (wind slab, rescue gear, destinations, difficulty scales).
+- **Reason for change:** Six-month scheduled content plan January batch implementation (Part B status sync).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-01-01-*` through `2027-01-31-*`, `{en,de,fr}/blog/page/{2..12}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
+## 2026-12-15 — Blog pagination stubs through page 12 (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Recorded language-edition blog pagination stubs for pages 2–12 (`en/blog/page/` → `/blog/page/N/`, plus `/de/blog/page/N/` and `/fr/blog/page/N/`), matching `blog_posts_per_page: 5` capacity through 60 posts per language. Page 1 remains each edition’s blog index; pages `blog_page > 1` stay `sitemap: false` / `noindex`. Merged post counts remain 29 EN / 29 DE / 29 FR; January 2027 scheduled batch noted as in progress, not yet merged/verified.
+- **Reason for change:** Specification sync after adding pagination stubs for upcoming scheduled-article growth (language edition structure).
+- **Related implementation paths / commits:** `en/blog/page/{2..12}/`, `de/blog/page/{2..12}/`, `fr/blog/page/{2..12}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
 ## 2026-12-15 — December 2026 scheduled article batch (16×EN/DE/FR)
 
 - **Change type:** Implementation status update
