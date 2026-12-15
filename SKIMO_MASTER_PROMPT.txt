@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-15 (January 2027 scheduled batch + pagination stubs)
+Last Reviewed: 2026-12-15 (February 2027 scheduled batch + pagination stubs 13–18)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1334,14 +1334,14 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..12}/ (EN permalinks
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..18}/ (EN permalinks
            under /blog/page/N/ via en/blog/page/),
            _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
            _includes/article-card.html, _includes/author-card.html,
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 60 EN posts, 60 DE posts, 60 FR posts after the January 2027
+   Notes:  Contains 88 EN posts, 88 DE posts, 88 FR posts after the February 2027
            scheduled batch, plus category, tag, author, archive, pagination,
            and Atom feeds. Full editorial metadata (content_id, status,
            reviewer, alpine_activities) validated with 0 errors; broken blog
@@ -1364,8 +1364,19 @@ Status Vocabulary:
            Stubai, Julian Alps), SAC/Toponeige scales, topo reading, and
            midwinter skill maintenance—with verified `hero_image_id`s from
            `_data/images.yml` and safety posts flagged
+           pending_external_review. Scheduled 2027-02-01–28 batch adds 28
+           future-dated trilingual articles (06:00 UTC) spanning skimo race
+           formats and recreational transition lessons, Pierra Menta /
+           Patrouille des Glaciers endurance/team craft, aerobic base /
+           strength / recovery training, hybrid vs pin bindings through
+           second-hand gear, destination orientations (Chamonix, Rogers Pass,
+           Bariloche, Tian Shan, Caucasus, Alborz, Zagros), glide-snow /
+           serac / rope-team / crevasse-rescue awareness, booting and timed
+           transitions, mountain ethics and track-sharing culture, and a
+           February fatigue/crowd/forecast reality check—with verified
+           `hero_image_id`s from `_data/images.yml` and safety posts flagged
            pending_external_review. Blog pagination stubs exist for pages
-           2–12 in each language edition (`blog_posts_per_page: 5`);
+           2–18 in each language edition (`blog_posts_per_page: 5`);
            `blog_page > 1` pages remain `sitemap: false` / `noindex` per SEO
            rules.
 
