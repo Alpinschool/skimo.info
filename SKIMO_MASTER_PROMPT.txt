@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-15 (April 2027 scheduled batch + pagination stubs 25–30)
+Last Reviewed: 2026-12-15 (May 2027 scheduled batch + pagination stubs 31–36)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1334,14 +1334,14 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..30}/ (EN permalinks
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..36}/ (EN permalinks
            under /blog/page/N/ via en/blog/page/),
            _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
            _includes/article-card.html, _includes/author-card.html,
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 149 EN posts, 149 DE posts, 149 FR posts after the April 2027
+   Notes:  Contains 180 EN posts, 180 DE posts, 180 FR posts after the May 2027
            scheduled batch, plus category, tag, author, archive, pagination,
            and Atom feeds. Full editorial metadata (content_id, status,
            reviewer, alpine_activities) validated with 0 errors; broken blog
@@ -1375,8 +1375,8 @@ Status Vocabulary:
            transitions, mountain ethics and track-sharing culture, and a
            February fatigue/crowd/forecast reality check—with verified
            `hero_image_id`s from `_data/images.yml` and safety posts flagged
-           pending_external_review. Scheduled 2027-03-01–31 batch adds 31 future-dated trilingual articles (06:00 UTC) spanning wet-snow and corn timing, solar aspect choices, Haute Route planning, hut logistics and reservation culture, glacier crevasse patterns, mixed-tour axe/crampon choices, technical descents, Wildspitze/Mont Buet/Asulkan/Damavand/Elbrus/Kazbek route orientations, spring gear swaps, sun/eye safety, dehydration in cold dry air, party spacing on warm slopes, equinox planning, discipline definitions, near-miss learning, radios abroad, travel insurance, Caucasus border/permit awareness, snow metamorphism and cryosphere context, mixed-discipline conservatism, spring level-2 overconfidence, skills audit, and April shoulder-season preview—with verified `hero_image_id`s from `_data/images.yml` and safety posts flagged pending_external_review. Scheduled 2027-04-01–30 batch adds 30 future-dated trilingual articles (06:00 UTC) spanning shoulder-season strategy, south-face meltdown and north-aspect persistence, destination orientations (Norway beyond Lyngen, Japan Alps vs Hokkaido, Morocco Atlas closeout, Pamir/High Asia, Karakoram/Shimshal, Anatolia volcanoes, Pirin/Balkans, Kaçkar, Aoraki opposite season), ethical shortlists and GPX/open-data/photography ethics, teaching/mentorship roles, spring risk budgets and objective hazards in warm spells, soft-snow equipment failures and binding release contexts, after-action reviews and tour logging, community vs personal observation, research-summary literacy and climate/season memory, quiet May skill labs, and peak-season closeout—with verified `hero_image_id`s from `_data/images.yml` and safety posts flagged pending_external_review. Blog pagination stubs exist for pages
-           2–30 in each language edition (`blog_posts_per_page: 5`);
+           pending_external_review. Scheduled 2027-03-01–31 batch adds 31 future-dated trilingual articles (06:00 UTC) spanning wet-snow and corn timing, solar aspect choices, Haute Route planning, hut logistics and reservation culture, glacier crevasse patterns, mixed-tour axe/crampon choices, technical descents, Wildspitze/Mont Buet/Asulkan/Damavand/Elbrus/Kazbek route orientations, spring gear swaps, sun/eye safety, dehydration in cold dry air, party spacing on warm slopes, equinox planning, discipline definitions, near-miss learning, radios abroad, travel insurance, Caucasus border/permit awareness, snow metamorphism and cryosphere context, mixed-discipline conservatism, spring level-2 overconfidence, skills audit, and April shoulder-season preview—with verified `hero_image_id`s from `_data/images.yml` and safety posts flagged pending_external_review. Scheduled 2027-04-01–30 batch adds 30 future-dated trilingual articles (06:00 UTC) spanning shoulder-season strategy, south-face meltdown and north-aspect persistence, destination orientations (Norway beyond Lyngen, Japan Alps vs Hokkaido, Morocco Atlas closeout, Pamir/High Asia, Karakoram/Shimshal, Anatolia volcanoes, Pirin/Balkans, Kaçkar, Aoraki opposite season), ethical shortlists and GPX/open-data/photography ethics, teaching/mentorship roles, spring risk budgets and objective hazards in warm spells,            soft-snow equipment failures and binding release contexts, after-action reviews and tour logging, community vs personal observation, research-summary literacy and climate/season memory, quiet May skill labs, and peak-season closeout—with verified `hero_image_id`s from `_data/images.yml` and safety posts flagged pending_external_review. Scheduled 2027-05-01–31 batch adds 31 future-dated trilingual articles (06:00 UTC) spanning off-season strength and twelve-week training frameworks, zone training without gadget obsession, uphill-economy dryland drills, mobility for kick turns/bootpacks, breathing and pacing on steep skins, gear inventory/retire-repair-replace, skin glue and edge tune timing, binding maintenance, boot shell punch follow-ups, transceiver battery/firmware and airbag cartridge inspection, map skills refresh, first-aid kit refresh and weather-trap scenario planning, partner matching and club/independent balance, language barriers and money/time budgets for distant ranges, fly-in environmental footprint, local guides and safety, critical reading of avalanche-education and human-factors literature, glossary deep dives (aspect/elevation, wind slab/lee pockets, kick turn/conversion, skin track/trailbreaking), summer glacier ski hazards, opposite-hemisphere June–August planning, book/course path for next winter, and May season retrospective—with verified `hero_image_id`s from `_data/images.yml` and safety posts flagged pending_external_review. Blog pagination stubs exist for pages
+           2–36 in each language edition (`blog_posts_per_page: 5`);
            `blog_page > 1` pages remain `sitemap: false` / `noindex` per SEO
            rules.
 
