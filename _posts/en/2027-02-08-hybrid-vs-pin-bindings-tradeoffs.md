@@ -10,6 +10,7 @@ description: "Hybrid vs pure pin bindings for ski tourers: trade-offs in feel, w
 date: 2027-02-08 06:00:00 +0000
 last_modified_at: '2027-02-08'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: equipment
 tags:
 - equipment

@@ -10,6 +10,7 @@ description: "Spuren verantwortungsvoll teilen: Raum lassen, Anspruch ablegen, A
 date: 2027-02-27 06:00:00 +0000
 last_modified_at: '2027-02-27'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: grundlagen
 tags:
 - ethics

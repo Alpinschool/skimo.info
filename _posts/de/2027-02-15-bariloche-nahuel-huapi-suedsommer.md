@@ -10,6 +10,7 @@ description: "Bariloche und Nahuel Huapi: Südsommer-Kontrast, Logistik, keine b
 date: 2027-02-15 06:00:00 +0000
 last_modified_at: '2027-02-15'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ziele
 tags:
 - destinations

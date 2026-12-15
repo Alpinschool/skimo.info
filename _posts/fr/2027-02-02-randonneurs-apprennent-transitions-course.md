@@ -10,6 +10,7 @@ description: "Ce que les skieurs de randonnée apprennent des transitions de cou
 date: 2027-02-02 06:00:00 +0000
 last_modified_at: '2027-02-02'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: competitions
 tags:
 - skimo

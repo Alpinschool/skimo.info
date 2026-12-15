@@ -10,6 +10,7 @@ description: "Bariloche et Nahuel Huapi: contraste d'été austral, logistique, 
 date: 2027-02-15 06:00:00 +0000
 last_modified_at: '2027-02-15'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: destinations
 tags:
 - destinations

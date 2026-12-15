@@ -10,6 +10,7 @@ description: "Pierra-Menta-Lehren für Skitouren: Mehrtages-Tempo, Teamfähigkei
 date: 2027-02-03 06:00:00 +0000
 last_modified_at: '2027-02-03'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: wettkampf
 tags:
 - skimo

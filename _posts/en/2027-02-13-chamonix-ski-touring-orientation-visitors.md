@@ -10,6 +10,7 @@ description: "Chamonix ski touring orientation for visitors: local bulletins, ac
 date: 2027-02-13 06:00:00 +0000
 last_modified_at: '2027-02-13'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: destinations
 tags:
 - destinations

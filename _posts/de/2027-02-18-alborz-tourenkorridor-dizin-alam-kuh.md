@@ -10,6 +10,7 @@ description: "Alborz-Korridor von Dizin-Kontext Richtung Alam-Kuh: Höhe, Fenste
 date: 2027-02-18 06:00:00 +0000
 last_modified_at: '2027-02-18'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ziele
 tags:
 - destinations

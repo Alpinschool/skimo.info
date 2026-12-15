@@ -10,6 +10,7 @@ description: "What recreational ski tourers can learn from skimo race transition
 date: 2027-02-02 06:00:00 +0000
 last_modified_at: '2027-02-02'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: competitions
 tags:
 - skimo

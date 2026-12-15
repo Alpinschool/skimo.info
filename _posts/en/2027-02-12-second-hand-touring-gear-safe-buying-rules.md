@@ -10,6 +10,7 @@ description: "Second-hand touring gear: inspect bindings, boots, pins, skins and
 date: 2027-02-12 06:00:00 +0000
 last_modified_at: '2027-02-12'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: equipment
 tags:
 - equipment

@@ -10,6 +10,7 @@ description: "Patrouille des Glaciers team craft for ski tourers: pacing, roles,
 date: 2027-02-04 06:00:00 +0000
 last_modified_at: '2027-02-04'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: competitions
 tags:
 - skimo

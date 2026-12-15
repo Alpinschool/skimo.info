@@ -10,6 +10,7 @@ description: "Quand déchausser: marche, courts mouvements alpins, outil adapté
 date: 2027-02-24 06:00:00 +0000
 last_modified_at: '2027-02-24'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: fondamentaux
 tags:
 - ski-touring

@@ -10,6 +10,7 @@ description: "Musculation utile à la montée: spécificité, contrôle sous sac
 date: 2027-02-06 06:00:00 +0000
 last_modified_at: '2027-02-06'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: entrainement-science
 tags:
 - training

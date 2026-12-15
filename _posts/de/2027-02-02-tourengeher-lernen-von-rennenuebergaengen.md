@@ -10,6 +10,7 @@ description: "Was Skitourengehende von Skibergsteigen-Rennwechseln lernen: Packl
 date: 2027-02-02 06:00:00 +0000
 last_modified_at: '2027-02-02'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: wettkampf
 tags:
 - skimo

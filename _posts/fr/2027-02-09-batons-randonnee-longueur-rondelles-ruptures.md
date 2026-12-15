@@ -10,6 +10,7 @@ description: "Bâtons de randonnée: longueur pour conversions, rondelles pour c
 date: 2027-02-09 06:00:00 +0000
 last_modified_at: '2027-02-09'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: equipement
 tags:
 - equipment

@@ -10,6 +10,7 @@ description: "Tienschan-Korridore um Karakol: Orientierung für Reisende, die In
 date: 2027-02-16 06:00:00 +0000
 last_modified_at: '2027-02-16'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ziele
 tags:
 - destinations

@@ -10,6 +10,7 @@ description: "Aerobe Basis für Skitouren-Höhen: Zonen-Ehrlichkeit, Konstanz, F
 date: 2027-02-05 06:00:00 +0000
 last_modified_at: '2027-02-05'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: training-wissenschaft
 tags:
 - training

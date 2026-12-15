@@ -10,6 +10,7 @@ description: "Casque et lunettes sous luminosité alpine variable: buée, choix 
 date: 2027-02-10 06:00:00 +0000
 last_modified_at: '2027-02-10'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: equipement
 tags:
 - equipment

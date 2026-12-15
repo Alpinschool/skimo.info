@@ -10,6 +10,7 @@ description: "Reparaturset für entlegene Skitouren: Fehlermodi nennen, kalte Be
 date: 2027-02-11 06:00:00 +0000
 last_modified_at: '2027-02-11'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ausruestung
 tags:
 - equipment

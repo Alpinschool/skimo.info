@@ -10,6 +10,7 @@ description: "Rogers Pass: Tourenkultur und Zugang—Geduld, Gruppengröße und 
 date: 2027-02-14 06:00:00 +0000
 last_modified_at: '2027-02-14'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ziele
 tags:
 - destinations

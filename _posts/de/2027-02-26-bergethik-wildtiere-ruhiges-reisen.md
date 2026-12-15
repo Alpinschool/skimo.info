@@ -10,6 +10,7 @@ description: "Bergethik für Wildtiere im Winter: ruhiges Handwerk, Distanz und 
 date: 2027-02-26 06:00:00 +0000
 last_modified_at: '2027-02-26'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: grundlagen
 tags:
 - ethics

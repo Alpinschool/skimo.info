@@ -10,6 +10,7 @@ description: "Orientation Zagros pour Dena et Zard-Kuh: savoir local, contraste 
 date: 2027-02-19 06:00:00 +0000
 last_modified_at: '2027-02-19'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: destinations
 tags:
 - destinations

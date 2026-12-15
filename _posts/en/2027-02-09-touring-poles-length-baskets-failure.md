@@ -10,6 +10,7 @@ description: "Touring poles for ski tourers: length for kick turns, baskets for 
 date: 2027-02-09 06:00:00 +0000
 last_modified_at: '2027-02-09'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: equipment
 tags:
 - equipment

@@ -10,6 +10,7 @@ description: "Formats de course de ski-alpinisme pour curieux du ski de randonn√
 date: 2027-02-01 06:00:00 +0000
 last_modified_at: '2027-02-01'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: competitions
 tags:
 - skimo

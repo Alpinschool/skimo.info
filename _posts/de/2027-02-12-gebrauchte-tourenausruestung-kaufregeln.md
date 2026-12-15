@@ -10,6 +10,7 @@ description: "Gebrauchte Tourenausrüstung: Bindung, Schuhe, Pins, Felle und LVS
 date: 2027-02-12 06:00:00 +0000
 last_modified_at: '2027-02-12'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ausruestung
 tags:
 - equipment

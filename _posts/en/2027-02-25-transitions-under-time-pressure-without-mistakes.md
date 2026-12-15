@@ -10,6 +10,7 @@ description: "Transitions under time pressure without mistakes: rehearsed pack g
 date: 2027-02-25 06:00:00 +0000
 last_modified_at: '2027-02-25'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: fundamentals
 tags:
 - ski-touring

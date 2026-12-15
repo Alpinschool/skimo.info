@@ -10,6 +10,7 @@ description: "Regeneration zwischen Skitouren: Urteil mit Schlaf, Kalorien und s
 date: 2027-02-07 06:00:00 +0000
 last_modified_at: '2027-02-07'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: training-wissenschaft
 tags:
 - training

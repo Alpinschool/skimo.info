@@ -10,6 +10,7 @@ description: "Zagros ski touring orientation for Dena and Zard-Kuh: local knowle
 date: 2027-02-19 06:00:00 +0000
 last_modified_at: '2027-02-19'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: destinations
 tags:
 - destinations

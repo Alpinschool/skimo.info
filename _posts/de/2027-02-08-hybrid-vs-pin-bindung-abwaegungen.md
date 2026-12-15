@@ -10,6 +10,7 @@ description: "Hybrid- vs Pin-Bindung: Abwägungen zu Feeling, Gewicht, Stopper u
 date: 2027-02-08 06:00:00 +0000
 last_modified_at: '2027-02-08'
 author: skimo-editorial
+reviewer: skimo-editorial
 category: ausruestung
 tags:
 - equipment
