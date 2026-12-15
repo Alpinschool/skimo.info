@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed:     2026-12-15
+Last Reviewed: 2026-12-15 (January 2027 batch expansion on branch)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1334,12 +1334,15 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, _data/categories/{en,de,fr}.yml,
-           _data/authors/authors.yml, _includes/article-card.html,
-           _includes/author-card.html, _includes/reading-time.html,
-           _includes/table-of-contents.html, _includes/related-content.html,
-           _includes/pagination.html, _includes/atom-feed.xml
-   Notes:  Contains 29 EN posts, 29 DE posts, 29 FR posts, plus category, tag,
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..12}/ (EN permalinks
+           under /blog/page/N/ via en/blog/page/),
+           _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
+           _includes/article-card.html, _includes/author-card.html,
+           _includes/reading-time.html, _includes/table-of-contents.html,
+           _includes/related-content.html, _includes/pagination.html,
+           _includes/atom-feed.xml
+   Notes:  Contains 29 EN posts, 29 DE posts, 29 FR posts (merged main counts
+           after the 2026-12-16–31 scheduled batch), plus category, tag,
            author, archive, pagination, and Atom feeds. Full editorial metadata
            (content_id, status, reviewer, alpine_activities) validated with 0
            errors; broken blog hero_image_id references repaired and verified
@@ -1354,7 +1357,14 @@ Status Vocabulary:
            day-tour planning, weather windows, navigation, cold injuries,
            emergency bivouac awareness, pack weight, layering, ski crampons,
            kick turns, and holiday crowding—with shared translation_ids and
-           safety posts flagged pending_external_review.
+           safety posts flagged pending_external_review. Blog pagination
+           stubs now exist for pages 2–12 in each language edition
+           (`blog_posts_per_page: 5`, capacity through 60 posts/lang);
+           `blog_page > 1` pages remain `sitemap: false` / `noindex` per SEO
+           rules. January 2027 scheduled batch (31×EN/DE/FR, dates 2027-01-01–31) is on
+           branch `cursor/january-2027-scheduled-articles-7b11` with expanded
+           December-quality bodies (EN all ≥700 words); not yet merged to main
+           so live counts remain 29/29/29 until merge.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified

@@ -1,5 +1,13 @@
 # SKIMO Master Specification Changelog
 
+## 2026-12-15 — January 2027 scheduled batch body expansion (branch)
+
+- **Summary:** Expanded all 93 January 2027 scheduled posts (31×EN/DE/FR) from thin stubs (~100–350 EN words) to December editorial depth; EN all ≥700 words; DE/FR comparable; `validate-editorial.py` 0 errors. Pagination stubs pages 4–12 left in place.
+- **Sections:** Part B §5 Independent Editorial Blogs (notes only; live counts unchanged until merge).
+- **Reason:** Six-month content plan January batch quality gate.
+- **Related:** `_posts/{en,de,fr}/2027-01-*.md`, `{en,de,fr}/blog/page/{4..12}/`
+- **Type:** Implementation status update (Part B)
+
 This document records significant changes to [`SKIMO_MASTER_PROMPT.txt`](../SKIMO_MASTER_PROMPT.txt), the authoritative strategic specification and implementation-status reference for SKIMO (`https://skimo.info`).
 
 ## Recording Guidelines
@@ -29,6 +37,14 @@ Each entry must include:
 ---
 
 ## Changelog Entries
+
+## 2026-12-15 — Blog pagination stubs through page 12 (EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Recorded language-edition blog pagination stubs for pages 2–12 (`en/blog/page/` → `/blog/page/N/`, plus `/de/blog/page/N/` and `/fr/blog/page/N/`), matching `blog_posts_per_page: 5` capacity through 60 posts per language. Page 1 remains each edition’s blog index; pages `blog_page > 1` stay `sitemap: false` / `noindex`. Merged post counts remain 29 EN / 29 DE / 29 FR; January 2027 scheduled batch noted as in progress, not yet merged/verified.
+- **Reason for change:** Specification sync after adding pagination stubs for upcoming scheduled-article growth (language edition structure).
+- **Related implementation paths / commits:** `en/blog/page/{2..12}/`, `de/blog/page/{2..12}/`, `fr/blog/page/{2..12}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
 
 ## 2026-12-15 — December 2026 scheduled article batch (16×EN/DE/FR)
 
