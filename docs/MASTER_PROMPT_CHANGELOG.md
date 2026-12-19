@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-15 — June 2027 scheduled article batch (15×EN/DE/FR, final six-month plan)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-06-01–15 trilingual blog batch (15 topics × EN/DE/FR = 45 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` boxes, EN `redirect_from: /en/blog/{slug}/`, verified open-license `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on safety-flagged articles. Blog pagination stubs extended to pages 37–39 per language. Blog post counts updated to 195 EN / 195 DE / 195 FR. This closes the six-month scheduled content plan range through 2027-06-15.
+- **Reason for change:** Six-month scheduled content plan June batch implementation (Part B status sync; final batch).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-06-01-*` through `2027-06-15-*`, `{en,de,fr}/blog/page/{37..39}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
 ## 2026-12-15 — May 2027 scheduled article batch (31×EN/DE/FR)
 
 - **Change type:** Implementation status update
