@@ -20,7 +20,7 @@ Every published item across all 9 collections (`_posts`, `_guides`, `_equipment`
 | `tags` | Yes | Topical keywords powering faceted discovery and filtering. |
 | `related_ids` | Yes | Array of verified same-language `content_id` values for editorial cross-linking. |
 | `sources` / `references` | Recommended | Authoritative citations (avalanche bulletins, EAWS, UIAA, ISMF, peer-reviewed papers, topographic references). |
-| `translation_id` | Optional | Links genuine cross-language equivalents for `hreflang` and language switcher routing. Omitted on independent language-specific blog articles. |
+| `translation_id` | Optional | Links genuine cross-language equivalents for `hreflang` and language switcher routing. Omitted on independent language-specific blog articles. Persian companion `hreflang="fa"` is keyed by this ID in `_data/persian_companions.yml`. |
 
 Additional geographic and discovery fields:
 

@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-19 — Reciprocal Persian fa hreflang for published companion notes
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 3 (Language Editions), Subsystem 23 (International SEO)
+- **Summary:** Added `_data/persian_companions.yml` keyed by `translation_id` and wired `_includes/seo.html` plus `_includes/sitemap-url.xml` so EN/DE/FR articles emit reciprocal `hreflang="fa"` pointing at the matching published note on `https://www.kavehrs.com/blog/...`. Future-dated notes stay gated until `published_at` (`site.time`), matching `future: false`. Article body text is unchanged. SEO validation now accepts external Persian companion URLs while still requiring on-site EN/DE/FR cluster reciprocity.
+- **Reason for change:** Approved Part A requirement (Sections 6.5 and 23.1) that published Persian companions carry reciprocal `fa` hreflang with the skimo.info editions.
+- **Related implementation paths / commits:** `_data/persian_companions.yml`, `_includes/persian-companion-url.html`, `_includes/seo.html`, `_includes/sitemap-url.xml`, `scripts/validate-site-seo.py`, `scripts/validate-editorial.py`
+
 ## 2026-12-15 — June 2027 scheduled article batch (15×EN/DE/FR, final six-month plan)
 
 - **Change type:** Implementation status update

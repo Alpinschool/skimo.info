@@ -9,7 +9,7 @@ Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/)
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-15 (June 2027 scheduled batch — final six-month plan — + pagination stubs 37–39)
+Last Reviewed: 2026-12-19 (reciprocal Persian fa hreflang for published companion notes)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1274,6 +1274,7 @@ Status Vocabulary:
            JSON/XML), de/, fr/, _data/site/languages.yml,
            _data/navigation/{en,de,fr}.yml, _data/translations/{en,de,fr}.yml,
            _includes/language-switcher.html, _includes/translation-bar.html,
+           _includes/persian-companion-url.html, _data/persian_companions.yml,
            _config.yml EN permalinks, blog/feed.xml
    Notes:  2026-12-10 owner-approved URL architecture: English canonical URLs
            are unprefixed (/, /blog/, /guides/, …); DE/FR keep /de/ and /fr/.
@@ -1307,8 +1308,10 @@ Status Vocabulary:
            Cosmiques mixed, and discipline pages), plus EN safety/map/travel
            dual ski-touring wording and DE/FR discover answer-box anchors.
            Companion Persian (fa) article translations on
-           https://www.kavehrs.com/notes/ with reciprocal fa hreflang and
-           six-pass review (Section 6.5) remain to be implemented.
+           https://www.kavehrs.com/notes/ are published as notes on
+           kavehrs.com. Reciprocal hreflang=fa on the matching EN/DE/FR
+           skimo.info articles is implemented via `_data/persian_companions.yml`
+           and emitted only after each note's `published_at` (site.time gate).
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1694,14 +1697,18 @@ Status Vocabulary:
             _data/entities/wikidata.yml, _data/authors/authors.yml,
             sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
-            _includes/sitemap-url.xml, _data/site/config.yml,
+            _includes/sitemap-url.xml, _includes/persian-companion-url.html,
+            _data/persian_companions.yml, _data/site/config.yml,
             scripts/submit-indexnow.py, scripts/validate-site-seo.py,
             .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,
             robots.txt, llms.txt, 404.html
     Notes:  Canonicals, strict reciprocal hreflang (x-default prefers the
             English unprefixed URL when present; the EN homepage cluster uses
             / for both hreflang=en and x-default; legacy /en/ redirects are
-            noindex and excluded from hreflang clusters) in both HTML and XML
+            noindex and excluded from hreflang clusters; published Persian
+            companion notes add reciprocal hreflang=fa pointing to
+            https://www.kavehrs.com/blog/... and future-dated notes stay
+            gated until published_at) in both HTML and XML
             sitemaps, skipping noindex/draft alternates), distinct concise
             landing/home and DE/FR collection titles (via seo_title support,
             duplicate-tagline guard, and localized DE/FR Skitouren / ski de

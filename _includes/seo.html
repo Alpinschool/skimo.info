@@ -49,6 +49,9 @@
 {% assign alt_en = nil %}
 {% assign alt_de = nil %}
 {% assign alt_fr = nil %}
+{% assign alt_fa = nil %}
+{% include persian-companion-url.html translation_id=page.translation_id %}
+{% if persian_companion_url %}{% assign alt_fa = persian_companion_url %}{% endif %}
 {% if page.layout == "landing" or page.translation_id == "home" %}
   {% assign alt_en = '/' | absolute_url %}
   {% assign alt_de = '/de/' | absolute_url %}
@@ -77,6 +80,7 @@
   {% if alt_en %}<link rel="alternate" hreflang="en" href="{{ alt_en }}">{% endif %}
   {% if alt_de %}<link rel="alternate" hreflang="de" href="{{ alt_de }}">{% endif %}
   {% if alt_fr %}<link rel="alternate" hreflang="fr" href="{{ alt_fr }}">{% endif %}
+  {% if alt_fa %}<link rel="alternate" hreflang="fa" href="{{ alt_fa }}">{% endif %}
   {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
   {% if alt_en %}
     <link rel="alternate" hreflang="x-default" href="{{ alt_en }}">
@@ -89,6 +93,7 @@
   {% endif %}
 {% else %}
   <link rel="alternate" hreflang="{{ current_lang }}" href="{{ canonical_url }}">
+  {% if alt_fa %}<link rel="alternate" hreflang="fa" href="{{ alt_fa }}">{% endif %}
   <link rel="alternate" hreflang="x-default" href="{{ canonical_url }}">
 {% endif %}
 
@@ -117,6 +122,7 @@
 {% if alt_en and current_lang != "en" %}<meta property="og:locale:alternate" content="en_US">{% endif %}
 {% if alt_de and current_lang != "de" %}<meta property="og:locale:alternate" content="de_DE">{% endif %}
 {% if alt_fr and current_lang != "fr" %}<meta property="og:locale:alternate" content="fr_FR">{% endif %}
+{% if alt_fa %}<meta property="og:locale:alternate" content="fa_IR">{% endif %}
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ social_title | escape }}">

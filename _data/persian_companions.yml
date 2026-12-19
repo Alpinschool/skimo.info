@@ -1,0 +1,756 @@
+# Persian companion notes published (or scheduled) on https://www.kavehrs.com/notes/.
+# Keyed by skimo.info translation_id. HTML/XML hreflang=fa is emitted only when
+# published_at is on or before the Jekyll build time (site.time), matching future: false.
+# Article body text is not stored here. Update this file when a new companion note is added.
+
+article-what-is-skimo:
+  url: "https://www.kavehrs.com/blog/2026-12-04-what-is-ski-mountaineering/"
+  published_at: "2026-12-04"
+
+article-eaws-avalanche-problems:
+  url: "https://www.kavehrs.com/blog/2026-12-06-five-eaws-avalanche-problems-explained/"
+  published_at: "2026-12-06"
+
+article-avalanche-transceiver-search:
+  url: "https://www.kavehrs.com/blog/2026-12-07-avalanche-transceiver-search-for-ski-tourers/"
+  published_at: "2026-12-07"
+
+article-avalanche-bulletin-reading:
+  url: "https://www.kavehrs.com/blog/2026-12-08-how-to-read-an-avalanche-bulletin/"
+  published_at: "2026-12-08"
+
+article-avalanche-companion-rescue:
+  url: "https://www.kavehrs.com/blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/"
+  published_at: "2026-12-09"
+
+article-avalanche-danger-levels:
+  url: "https://www.kavehrs.com/blog/2026-12-10-avalanche-danger-levels-explained/"
+  published_at: "2026-12-10"
+
+article-avalanche-decision-frameworks:
+  url: "https://www.kavehrs.com/blog/2026-12-16-avalanche-decision-frameworks-3x3-reduction-stop-or-go/"
+  published_at: "2026-12-16 06:00:00 +0000"
+
+article-is-ski-touring-dangerous-alone:
+  url: "https://www.kavehrs.com/blog/2026-12-17-is-ski-touring-dangerous-alone/"
+  published_at: "2026-12-17 06:00:00 +0000"
+
+article-how-good-to-start-ski-touring:
+  url: "https://www.kavehrs.com/blog/2026-12-18-how-good-to-start-ski-touring/"
+  published_at: "2026-12-18 06:00:00 +0000"
+
+article-human-factors-avalanche-accidents:
+  url: "https://www.kavehrs.com/blog/2026-12-19-human-factors-avalanche-accidents-ski-touring/"
+  published_at: "2026-12-19 06:00:00 +0000"
+
+article-group-communication-ski-tours:
+  url: "https://www.kavehrs.com/blog/2026-12-20-group-communication-decision-making-ski-tours/"
+  published_at: "2026-12-20 06:00:00 +0000"
+
+article-reading-terrain-ski-touring:
+  url: "https://www.kavehrs.com/blog/2026-12-21-reading-terrain-slope-angle-convexities-terrain-traps/"
+  published_at: "2026-12-21 06:00:00 +0000"
+
+article-ski-tour-day-planning-checklist:
+  url: "https://www.kavehrs.com/blog/2026-12-22-ski-tour-day-trip-planning-checklist/"
+  published_at: "2026-12-22 06:00:00 +0000"
+
+article-weather-windows-ski-touring:
+  url: "https://www.kavehrs.com/blog/2026-12-23-weather-windows-mountain-forecasts-ski-touring/"
+  published_at: "2026-12-23 06:00:00 +0000"
+
+article-navigation-basics-ski-tourers:
+  url: "https://www.kavehrs.com/blog/2026-12-24-navigation-basics-ski-tourers-maps-altimeter-gps/"
+  published_at: "2026-12-24 06:00:00 +0000"
+
+article-cold-injuries-ski-tours:
+  url: "https://www.kavehrs.com/blog/2026-12-25-cold-injuries-warmth-management-ski-tours/"
+  published_at: "2026-12-25 06:00:00 +0000"
+
+article-emergency-bivouac-ski-tourers:
+  url: "https://www.kavehrs.com/blog/2026-12-26-emergency-bivouac-awareness-ski-tourers/"
+  published_at: "2026-12-26 06:00:00 +0000"
+
+article-pack-weight-day-tour:
+  url: "https://www.kavehrs.com/blog/2026-12-27-pack-weight-day-tour-essentials/"
+  published_at: "2026-12-27 06:00:00 +0000"
+
+article-layering-ski-touring:
+  url: "https://www.kavehrs.com/blog/2026-12-28-layering-systems-ski-touring-cold-storm/"
+  published_at: "2026-12-28 06:00:00 +0000"
+
+article-ski-crampons-harscheisen:
+  url: "https://www.kavehrs.com/blog/2026-12-29-ski-crampons-harscheisen-when-how/"
+  published_at: "2026-12-29 06:00:00 +0000"
+
+article-kick-turns-steep-skinning:
+  url: "https://www.kavehrs.com/blog/2026-12-30-kick-turns-steep-skinning-technique/"
+  published_at: "2026-12-30 06:00:00 +0000"
+
+article-holiday-crowding-avalanche-terrain:
+  url: "https://www.kavehrs.com/blog/2026-12-31-holiday-crowding-avalanche-terrain-ski-touring/"
+  published_at: "2026-12-31 06:00:00 +0000"
+
+article-new-year-progressive-season:
+  url: "https://www.kavehrs.com/blog/2027-01-01-new-year-progressive-ski-tour-season/"
+  published_at: "2027-01-01 06:00:00 +0000"
+
+article-wind-slab-recognition:
+  url: "https://www.kavehrs.com/blog/2027-01-02-wind-slab-recognition-ski-tourers/"
+  published_at: "2027-01-02 06:00:00 +0000"
+
+article-persistent-weak-layers:
+  url: "https://www.kavehrs.com/blog/2027-01-03-persistent-weak-layers-ski-tourers/"
+  published_at: "2027-01-03 06:00:00 +0000"
+
+article-choosing-transceiver-criteria:
+  url: "https://www.kavehrs.com/blog/2027-01-04-choosing-avalanche-transceiver-criteria/"
+  published_at: "2027-01-04 06:00:00 +0000"
+
+article-avalanche-airbags:
+  url: "https://www.kavehrs.com/blog/2027-01-05-avalanche-airbags-role-limits-training/"
+  published_at: "2027-01-05 06:00:00 +0000"
+
+article-probe-shovel-technique:
+  url: "https://www.kavehrs.com/blog/2027-01-06-probe-shovel-technique-beyond-basics/"
+  published_at: "2027-01-06 06:00:00 +0000"
+
+article-multiple-burial-rescue:
+  url: "https://www.kavehrs.com/blog/2027-01-07-multiple-burial-companion-rescue-priorities/"
+  published_at: "2027-01-07 06:00:00 +0000"
+
+article-touring-boots-fit:
+  url: "https://www.kavehrs.com/blog/2027-01-08-ski-touring-boots-fit-flex-walk-mode/"
+  published_at: "2027-01-08 06:00:00 +0000"
+
+article-pin-bindings-explained:
+  url: "https://www.kavehrs.com/blog/2027-01-09-pin-bindings-explained-new-ski-tourers/"
+  published_at: "2027-01-09 06:00:00 +0000"
+
+article-climbing-skin-care:
+  url: "https://www.kavehrs.com/blog/2027-01-10-climbing-skin-care-glue-drying-storage/"
+  published_at: "2027-01-10 06:00:00 +0000"
+
+article-touring-ski-width-length:
+  url: "https://www.kavehrs.com/blog/2027-01-11-touring-ski-width-length-choosing/"
+  published_at: "2027-01-11 06:00:00 +0000"
+
+article-setup-compatibility:
+  url: "https://www.kavehrs.com/blog/2027-01-12-ski-touring-setup-compatibility-explained/"
+  published_at: "2027-01-12 06:00:00 +0000"
+
+article-rent-vs-buy-gear:
+  url: "https://www.kavehrs.com/blog/2027-01-13-renting-vs-buying-ski-touring-gear-decision/"
+  published_at: "2027-01-13 06:00:00 +0000"
+
+article-first-avalanche-course:
+  url: "https://www.kavehrs.com/blog/2027-01-14-first-avalanche-course-what-good-instruction-covers/"
+  published_at: "2027-01-14 06:00:00 +0000"
+
+article-rescue-practice-drills:
+  url: "https://www.kavehrs.com/blog/2027-01-15-rescue-practice-drills-before-every-season/"
+  published_at: "2027-01-15 06:00:00 +0000"
+
+article-whiteout-travel:
+  url: "https://www.kavehrs.com/blog/2027-01-16-whiteout-travel-strategies-ski-tourers/"
+  published_at: "2027-01-16 06:00:00 +0000"
+
+article-cornice-hazard:
+  url: "https://www.kavehrs.com/blog/2027-01-17-cornice-hazard-awareness-ridge-travel/"
+  published_at: "2027-01-17 06:00:00 +0000"
+
+article-tree-wells-forest:
+  url: "https://www.kavehrs.com/blog/2027-01-18-tree-wells-forest-hazards-ski-tourers/"
+  published_at: "2027-01-18 06:00:00 +0000"
+
+article-uphill-etiquette:
+  url: "https://www.kavehrs.com/blog/2027-01-19-uphill-etiquette-ski-resorts-tourers/"
+  published_at: "2027-01-19 06:00:00 +0000"
+
+article-hydration-nutrition:
+  url: "https://www.kavehrs.com/blog/2027-01-20-hydration-nutrition-long-ski-tour-days/"
+  published_at: "2027-01-20 06:00:00 +0000"
+
+article-pacing-vertical-hour:
+  url: "https://www.kavehrs.com/blog/2027-01-21-pacing-vertical-per-hour-ski-touring/"
+  published_at: "2027-01-21 06:00:00 +0000"
+
+article-iran-season-timing:
+  url: "https://www.kavehrs.com/blog/2027-01-22-ski-touring-iran-season-timing-regional-contrast/"
+  published_at: "2027-01-22 06:00:00 +0000"
+
+article-georgia-svaneti-kazbegi:
+  url: "https://www.kavehrs.com/blog/2027-01-23-ski-touring-georgia-svaneti-kazbegi-orientation/"
+  published_at: "2027-01-23 06:00:00 +0000"
+
+article-lyngen-fjord-logistics:
+  url: "https://www.kavehrs.com/blog/2027-01-24-lyngen-alps-ski-touring-fjord-logistics/"
+  published_at: "2027-01-24 06:00:00 +0000"
+
+article-hokkaido-beyond-resorts:
+  url: "https://www.kavehrs.com/blog/2027-01-25-hokkaido-ski-touring-beyond-resorts/"
+  published_at: "2027-01-25 06:00:00 +0000"
+
+article-high-atlas-toubkal:
+  url: "https://www.kavehrs.com/blog/2027-01-26-high-atlas-ski-touring-toubkal-season-basics/"
+  published_at: "2027-01-26 06:00:00 +0000"
+
+article-oetztal-stubai-corridor:
+  url: "https://www.kavehrs.com/blog/2027-01-27-oetztal-stubai-ski-touring-corridor-overview/"
+  published_at: "2027-01-27 06:00:00 +0000"
+
+article-julian-alps-orientation:
+  url: "https://www.kavehrs.com/blog/2027-01-28-julian-alps-winter-touring-orientation/"
+  published_at: "2027-01-28 06:00:00 +0000"
+
+article-difficulty-scales-sac-topo:
+  url: "https://www.kavehrs.com/blog/2027-01-29-ski-touring-difficulty-scales-sac-toponeige/"
+  published_at: "2027-01-29 06:00:00 +0000"
+
+article-reading-topo-overconfidence:
+  url: "https://www.kavehrs.com/blog/2027-01-30-reading-ski-tour-topo-without-overconfidence/"
+  published_at: "2027-01-30 06:00:00 +0000"
+
+article-midwinter-motivation:
+  url: "https://www.kavehrs.com/blog/2027-01-31-midwinter-motivation-keeping-skills-sharp/"
+  published_at: "2027-01-31 06:00:00 +0000"
+
+article-skimo-racing-formats:
+  url: "https://www.kavehrs.com/blog/2027-02-01-skimo-racing-formats-explained-tourers/"
+  published_at: "2027-02-01 06:00:00 +0000"
+
+article-race-transitions-tourers:
+  url: "https://www.kavehrs.com/blog/2027-02-02-recreational-tourers-learn-from-race-transitions/"
+  published_at: "2027-02-02 06:00:00 +0000"
+
+article-pierra-menta-endurance:
+  url: "https://www.kavehrs.com/blog/2027-02-03-pierra-menta-what-classic-teaches-endurance/"
+  published_at: "2027-02-03 06:00:00 +0000"
+
+article-pdg-team-craft:
+  url: "https://www.kavehrs.com/blog/2027-02-04-patrouille-des-glaciers-team-craft-big-days/"
+  published_at: "2027-02-04 06:00:00 +0000"
+
+article-aerobic-base-ski-touring:
+  url: "https://www.kavehrs.com/blog/2027-02-05-building-aerobic-base-ski-touring/"
+  published_at: "2027-02-05 06:00:00 +0000"
+
+article-strength-uphill-skiing:
+  url: "https://www.kavehrs.com/blog/2027-02-06-strength-training-transfers-uphill-skiing/"
+  published_at: "2027-02-06 06:00:00 +0000"
+
+article-recovery-back-to-back:
+  url: "https://www.kavehrs.com/blog/2027-02-07-recovery-between-back-to-back-tour-days/"
+  published_at: "2027-02-07 06:00:00 +0000"
+
+article-hybrid-vs-pin-bindings:
+  url: "https://www.kavehrs.com/blog/2027-02-08-hybrid-vs-pin-bindings-tradeoffs/"
+  published_at: "2027-02-08 06:00:00 +0000"
+
+article-touring-poles:
+  url: "https://www.kavehrs.com/blog/2027-02-09-touring-poles-length-baskets-failure/"
+  published_at: "2027-02-09 06:00:00 +0000"
+
+article-helmets-eyewear:
+  url: "https://www.kavehrs.com/blog/2027-02-10-helmets-eyewear-variable-alpine-light/"
+  published_at: "2027-02-10 06:00:00 +0000"
+
+article-repair-kit-remote:
+  url: "https://www.kavehrs.com/blog/2027-02-11-repair-kit-essentials-remote-ski-tours/"
+  published_at: "2027-02-11 06:00:00 +0000"
+
+article-second-hand-gear:
+  url: "https://www.kavehrs.com/blog/2027-02-12-second-hand-touring-gear-safe-buying-rules/"
+  published_at: "2027-02-12 06:00:00 +0000"
+
+article-chamonix-orientation:
+  url: "https://www.kavehrs.com/blog/2027-02-13-chamonix-ski-touring-orientation-visitors/"
+  published_at: "2027-02-13 06:00:00 +0000"
+
+article-rogers-pass-culture:
+  url: "https://www.kavehrs.com/blog/2027-02-14-rogers-pass-touring-culture-access-basics/"
+  published_at: "2027-02-14 06:00:00 +0000"
+
+article-bariloche-nahuel-huapi:
+  url: "https://www.kavehrs.com/blog/2027-02-15-bariloche-nahuel-huapi-southern-summer-contrast/"
+  published_at: "2027-02-15 06:00:00 +0000"
+
+article-tian-shan-karakol:
+  url: "https://www.kavehrs.com/blog/2027-02-16-tian-shan-touring-corridors-karakol-beyond/"
+  published_at: "2027-02-16 06:00:00 +0000"
+
+article-caucasus-beyond-famous:
+  url: "https://www.kavehrs.com/blog/2027-02-17-caucasus-ski-touring-beyond-famous-peaks/"
+  published_at: "2027-02-17 06:00:00 +0000"
+
+article-alborz-dizin-alam-kuh:
+  url: "https://www.kavehrs.com/blog/2027-02-18-alborz-touring-corridor-dizin-alam-kuh/"
+  published_at: "2027-02-18 06:00:00 +0000"
+
+article-zagros-dena-zard-kuh:
+  url: "https://www.kavehrs.com/blog/2027-02-19-zagros-ski-touring-dena-zard-kuh/"
+  published_at: "2027-02-19 06:00:00 +0000"
+
+article-glide-snow-avalanches:
+  url: "https://www.kavehrs.com/blog/2027-02-20-glide-snow-avalanches-recognition-tourers/"
+  published_at: "2027-02-20 06:00:00 +0000"
+
+article-icefall-serac-awareness:
+  url: "https://www.kavehrs.com/blog/2027-02-21-icefall-serac-awareness-glacier-approaches/"
+  published_at: "2027-02-21 06:00:00 +0000"
+
+article-rope-team-glacier-ski:
+  url: "https://www.kavehrs.com/blog/2027-02-22-rope-team-basics-occasional-glacier-ski-travel/"
+  published_at: "2027-02-22 06:00:00 +0000"
+
+article-crevasse-rescue-awareness:
+  url: "https://www.kavehrs.com/blog/2027-02-23-crevasse-rescue-awareness-ski-mountaineers/"
+  published_at: "2027-02-23 06:00:00 +0000"
+
+article-when-take-skis-off:
+  url: "https://www.kavehrs.com/blog/2027-02-24-when-to-take-skis-off-booting-alpine-moves/"
+  published_at: "2027-02-24 06:00:00 +0000"
+
+article-transitions-time-pressure:
+  url: "https://www.kavehrs.com/blog/2027-02-25-transitions-under-time-pressure-without-mistakes/"
+  published_at: "2027-02-25 06:00:00 +0000"
+
+article-mountain-ethics-wildlife:
+  url: "https://www.kavehrs.com/blog/2027-02-26-mountain-ethics-wildlife-quiet-travel-winter/"
+  published_at: "2027-02-26 06:00:00 +0000"
+
+article-sharing-tracks-responsibly:
+  url: "https://www.kavehrs.com/blog/2027-02-27-sharing-tracks-responsibly-popular-ski-tours/"
+  published_at: "2027-02-27 06:00:00 +0000"
+
+article-february-reality-check:
+  url: "https://www.kavehrs.com/blog/2027-02-28-february-reality-check-fatigue-crowds-forecast/"
+  published_at: "2027-02-28 06:00:00 +0000"
+
+article-wet-snow-spring:
+  url: "https://www.kavehrs.com/blog/2027-03-01-wet-snow-avalanches-spring-ski-tours/"
+  published_at: "2027-03-01 06:00:00 +0000"
+
+article-spring-corn-timing:
+  url: "https://www.kavehrs.com/blog/2027-03-02-spring-corn-snow-timing-without-guesswork/"
+  published_at: "2027-03-02 06:00:00 +0000"
+
+article-solar-aspect-late:
+  url: "https://www.kavehrs.com/blog/2027-03-03-solar-radiation-aspect-choices-late-season/"
+  published_at: "2027-03-03 06:00:00 +0000"
+
+article-haute-route-planning:
+  url: "https://www.kavehrs.com/blog/2027-03-04-haute-route-chamonix-zermatt-planning-framework/"
+  published_at: "2027-03-04 06:00:00 +0000"
+
+article-hut-to-hut-logistics:
+  url: "https://www.kavehrs.com/blog/2027-03-05-hut-to-hut-ski-touring-logistics/"
+  published_at: "2027-03-05 06:00:00 +0000"
+
+article-hut-reservation-culture:
+  url: "https://www.kavehrs.com/blog/2027-03-06-reservation-culture-alpine-ski-touring-huts/"
+  published_at: "2027-03-06 06:00:00 +0000"
+
+article-glacier-crevasse-patterns:
+  url: "https://www.kavehrs.com/blog/2027-03-07-glacier-ski-travel-crevasse-patterns/"
+  published_at: "2027-03-07 06:00:00 +0000"
+
+article-ice-axe-crampons-mixed:
+  url: "https://www.kavehrs.com/blog/2027-03-08-ice-axe-crampon-choices-mixed-ski-tours/"
+  published_at: "2027-03-08 06:00:00 +0000"
+
+article-technical-descents-skimo:
+  url: "https://www.kavehrs.com/blog/2027-03-09-technical-descents-when-skimo-meets-alpinism/"
+  published_at: "2027-03-09 06:00:00 +0000"
+
+article-wildspitze-variants:
+  url: "https://www.kavehrs.com/blog/2027-03-10-wildspitze-ski-tour-variants-orientation/"
+  published_at: "2027-03-10 06:00:00 +0000"
+
+article-mont-buet-training:
+  url: "https://www.kavehrs.com/blog/2027-03-11-mont-buet-classic-training-peak/"
+  published_at: "2027-03-11 06:00:00 +0000"
+
+article-asulkan-remote-rhythm:
+  url: "https://www.kavehrs.com/blog/2027-03-12-asulkan-valley-style-days-remote-tour-rhythm/"
+  published_at: "2027-03-12 06:00:00 +0000"
+
+article-damavand-south-context:
+  url: "https://www.kavehrs.com/blog/2027-03-13-damavand-south-flank-ski-mountaineering-context/"
+  published_at: "2027-03-13 06:00:00 +0000"
+
+article-elbrus-south-altitude:
+  url: "https://www.kavehrs.com/blog/2027-03-14-elbrus-south-corridor-high-altitude-ski/"
+  published_at: "2027-03-14 06:00:00 +0000"
+
+article-kazbek-gergeti-rhythm:
+  url: "https://www.kavehrs.com/blog/2027-03-15-kazbek-gergeti-glacier-hut-rhythm/"
+  published_at: "2027-03-15 06:00:00 +0000"
+
+article-spring-gear-swaps:
+  url: "https://www.kavehrs.com/blog/2027-03-16-spring-gear-swaps-skins-wax-soft-snow/"
+  published_at: "2027-03-16 06:00:00 +0000"
+
+article-sun-eye-protection-spring:
+  url: "https://www.kavehrs.com/blog/2027-03-17-sun-protection-eye-safety-high-spring-tours/"
+  published_at: "2027-03-17 06:00:00 +0000"
+
+article-dehydration-cold-dry:
+  url: "https://www.kavehrs.com/blog/2027-03-18-dehydration-risk-cold-dry-air-ski-tours/"
+  published_at: "2027-03-18 06:00:00 +0000"
+
+article-party-spacing-spring:
+  url: "https://www.kavehrs.com/blog/2027-03-19-party-size-spacing-warm-spring-slopes/"
+  published_at: "2027-03-19 06:00:00 +0000"
+
+article-equinox-planning:
+  url: "https://www.kavehrs.com/blog/2027-03-20-equinox-planning-longer-days-changing-snow/"
+  published_at: "2027-03-20 06:00:00 +0000"
+
+article-skimo-freeride-touring:
+  url: "https://www.kavehrs.com/blog/2027-03-21-ski-mountaineering-vs-freeride-vs-touring-revisited/"
+  published_at: "2027-03-21 06:00:00 +0000"
+
+article-near-misses-learning:
+  url: "https://www.kavehrs.com/blog/2027-03-22-learning-from-near-misses-without-shame/"
+  published_at: "2027-03-22 06:00:00 +0000"
+
+article-radios-emergency-abroad:
+  url: "https://www.kavehrs.com/blog/2027-03-23-communication-radios-emergency-devices-abroad/"
+  published_at: "2027-03-23 06:00:00 +0000"
+
+article-travel-insurance-touring:
+  url: "https://www.kavehrs.com/blog/2027-03-24-travel-insurance-realities-ski-touring-trips/"
+  published_at: "2027-03-24 06:00:00 +0000"
+
+article-caucasus-border-permits:
+  url: "https://www.kavehrs.com/blog/2027-03-25-border-permit-awareness-caucasus-tours/"
+  published_at: "2027-03-25 06:00:00 +0000"
+
+article-snow-metamorphism-basics:
+  url: "https://www.kavehrs.com/blog/2027-03-26-snow-science-basics-metamorphism-practitioners/"
+  published_at: "2027-03-26 06:00:00 +0000"
+
+article-cryosphere-glaciers-tourers:
+  url: "https://www.kavehrs.com/blog/2027-03-27-cryosphere-context-glaciers-matter-ski-tourers/"
+  published_at: "2027-03-27 06:00:00 +0000"
+
+article-disciplines-meet-mixed:
+  url: "https://www.kavehrs.com/blog/2027-03-28-where-disciplines-meet-mixed-days-conservatively/"
+  published_at: "2027-03-28 06:00:00 +0000"
+
+article-spring-overconfidence-l2:
+  url: "https://www.kavehrs.com/blog/2027-03-29-spring-overconfidence-level-2-still-kills/"
+  published_at: "2027-03-29 06:00:00 +0000"
+
+article-skills-audit-partners:
+  url: "https://www.kavehrs.com/blog/2027-03-30-end-of-month-skills-audit-touring-partners/"
+  published_at: "2027-03-30 06:00:00 +0000"
+
+article-april-preview-shoulder:
+  url: "https://www.kavehrs.com/blog/2027-03-31-april-preview-planning-shoulder-season-objectives/"
+  published_at: "2027-03-31 06:00:00 +0000"
+
+article-shoulder-season-strategy:
+  url: "https://www.kavehrs.com/blog/2027-04-01-shoulder-season-strategy-when-to-keep-touring/"
+  published_at: "2027-04-01 06:00:00 +0000"
+
+article-south-meltdown-timing:
+  url: "https://www.kavehrs.com/blog/2027-04-02-south-facing-meltdown-timing-big-descents/"
+  published_at: "2027-04-02 06:00:00 +0000"
+
+article-north-aspect-spring:
+  url: "https://www.kavehrs.com/blog/2027-04-03-north-aspect-persistence-into-spring/"
+  published_at: "2027-04-03 06:00:00 +0000"
+
+article-norway-beyond-lyngen:
+  url: "https://www.kavehrs.com/blog/2027-04-04-ski-touring-norway-beyond-lyngen/"
+  published_at: "2027-04-04 06:00:00 +0000"
+
+article-japan-alps-vs-hokkaido:
+  url: "https://www.kavehrs.com/blog/2027-04-05-japan-alps-vs-hokkaido-touring-contrast/"
+  published_at: "2027-04-05 06:00:00 +0000"
+
+article-morocco-atlas-closeout:
+  url: "https://www.kavehrs.com/blog/2027-04-06-morocco-atlas-access-season-closeout/"
+  published_at: "2027-04-06 06:00:00 +0000"
+
+article-pamir-high-asia-framing:
+  url: "https://www.kavehrs.com/blog/2027-04-07-pamir-high-asia-realistic-ski-tour-framing/"
+  published_at: "2027-04-07 06:00:00 +0000"
+
+article-karakoram-shimshal:
+  url: "https://www.kavehrs.com/blog/2027-04-08-karakoram-ski-approaches-shimshal-context/"
+  published_at: "2027-04-08 06:00:00 +0000"
+
+article-anatolia-volcano-ski:
+  url: "https://www.kavehrs.com/blog/2027-04-09-anatolia-volcano-ski-tours-erciyes-suphan/"
+  published_at: "2027-04-09 06:00:00 +0000"
+
+article-pirin-balkan-orientation:
+  url: "https://www.kavehrs.com/blog/2027-04-10-pirin-balkan-ski-touring-orientation/"
+  published_at: "2027-04-10 06:00:00 +0000"
+
+article-kackar-pontic-notes:
+  url: "https://www.kavehrs.com/blog/2027-04-11-kackar-mountains-pontic-range-touring-notes/"
+  published_at: "2027-04-11 06:00:00 +0000"
+
+article-aoraki-opposite-season:
+  url: "https://www.kavehrs.com/blog/2027-04-12-southern-alps-aoraki-opposite-season-perspective/"
+  published_at: "2027-04-12 06:00:00 +0000"
+
+article-destination-shortlist-ethics:
+  url: "https://www.kavehrs.com/blog/2027-04-13-building-personal-destination-shortlist-ethically/"
+  published_at: "2027-04-13 06:00:00 +0000"
+
+article-gpx-ethics-tracks:
+  url: "https://www.kavehrs.com/blog/2027-04-14-gpx-ethics-when-tracks-help-and-harm/"
+  published_at: "2027-04-14 06:00:00 +0000"
+
+article-open-data-mountain-knowledge:
+  url: "https://www.kavehrs.com/blog/2027-04-15-open-data-mindset-mountain-knowledge-sharing/"
+  published_at: "2027-04-15 06:00:00 +0000"
+
+article-photography-ethics-tours:
+  url: "https://www.kavehrs.com/blog/2027-04-16-photography-ethics-ski-tours-rescues/"
+  published_at: "2027-04-16 06:00:00 +0000"
+
+article-teaching-partners-no-dependency:
+  url: "https://www.kavehrs.com/blog/2027-04-17-teaching-new-partners-without-dependency/"
+  published_at: "2027-04-17 06:00:00 +0000"
+
+article-mentorship-vs-guiding:
+  url: "https://www.kavehrs.com/blog/2027-04-18-mentorship-vs-guiding-knowing-your-role/"
+  published_at: "2027-04-18 06:00:00 +0000"
+
+article-risk-budgets-spring-trips:
+  url: "https://www.kavehrs.com/blog/2027-04-19-risk-budgets-multi-objective-spring-trips/"
+  published_at: "2027-04-19 06:00:00 +0000"
+
+article-objective-hazards-warm-spells:
+  url: "https://www.kavehrs.com/blog/2027-04-20-objective-hazards-rockfall-icefall-warm-spells/"
+  published_at: "2027-04-20 06:00:00 +0000"
+
+article-ski-cracking-soft-snow:
+  url: "https://www.kavehrs.com/blog/2027-04-21-ski-cracking-equipment-failure-soft-snow/"
+  published_at: "2027-04-21 06:00:00 +0000"
+
+article-bootfit-failures-early:
+  url: "https://www.kavehrs.com/blog/2027-04-22-bootfit-failures-that-end-seasons-early/"
+  published_at: "2027-04-22 06:00:00 +0000"
+
+article-binding-release-touring:
+  url: "https://www.kavehrs.com/blog/2027-04-23-binding-release-settings-touring-contexts/"
+  published_at: "2027-04-23 06:00:00 +0000"
+
+article-after-action-reviews-year:
+  url: "https://www.kavehrs.com/blog/2027-04-24-after-action-reviews-improve-next-year/"
+  published_at: "2027-04-24 06:00:00 +0000"
+
+article-logging-tours-learning:
+  url: "https://www.kavehrs.com/blog/2027-04-25-logging-tours-what-data-helps-learning/"
+  published_at: "2027-04-25 06:00:00 +0000"
+
+article-community-vs-observation:
+  url: "https://www.kavehrs.com/blog/2027-04-26-community-knowledge-vs-personal-observation/"
+  published_at: "2027-04-26 06:00:00 +0000"
+
+article-research-summaries-no-overclaim:
+  url: "https://www.kavehrs.com/blog/2027-04-27-reading-research-summaries-without-overclaiming/"
+  published_at: "2027-04-27 06:00:00 +0000"
+
+article-climate-trends-season-memory:
+  url: "https://www.kavehrs.com/blog/2027-04-28-climate-trends-and-local-season-memory/"
+  published_at: "2027-04-28 06:00:00 +0000"
+
+article-quiet-may-skill-labs:
+  url: "https://www.kavehrs.com/blog/2027-04-29-planning-quiet-may-local-hills-skill-labs/"
+  published_at: "2027-04-29 06:00:00 +0000"
+
+article-closing-peak-season-gratitude:
+  url: "https://www.kavehrs.com/blog/2027-04-30-closing-peak-season-gratitude-honesty/"
+  published_at: "2027-04-30 06:00:00 +0000"
+
+article-off-season-strength:
+  url: "https://www.kavehrs.com/blog/2027-05-01-off-season-strength-what-ski-tourers-keep/"
+  published_at: "2027-05-01 06:00:00 +0000"
+
+article-twelve-week-training-plan:
+  url: "https://www.kavehrs.com/blog/2027-05-02-twelve-week-ski-touring-training-plan-framework/"
+  published_at: "2027-05-02 06:00:00 +0000"
+
+article-zone-training-without-gadgets:
+  url: "https://www.kavehrs.com/blog/2027-05-03-zone-training-without-gadgets-obsession/"
+  published_at: "2027-05-03 06:00:00 +0000"
+
+article-uphill-economy-dryland:
+  url: "https://www.kavehrs.com/blog/2027-05-04-uphill-economy-drills-dryland-weeks/"
+  published_at: "2027-05-04 06:00:00 +0000"
+
+article-mobility-kick-turns-bootpack:
+  url: "https://www.kavehrs.com/blog/2027-05-05-mobility-for-kick-turns-and-bootpack-days/"
+  published_at: "2027-05-05 06:00:00 +0000"
+
+article-breathing-pacing-steep-skins:
+  url: "https://www.kavehrs.com/blog/2027-05-06-breathing-pacing-steep-skin-tracks/"
+  published_at: "2027-05-06 06:00:00 +0000"
+
+article-gear-inventory-retire-repair:
+  url: "https://www.kavehrs.com/blog/2027-05-07-gear-inventory-retire-repair-replace/"
+  published_at: "2027-05-07 06:00:00 +0000"
+
+article-skin-glue-edge-tune:
+  url: "https://www.kavehrs.com/blog/2027-05-08-skin-glue-refresh-edge-tune-timing/"
+  published_at: "2027-05-08 06:00:00 +0000"
+
+article-binding-maintenance-winter:
+  url: "https://www.kavehrs.com/blog/2027-05-09-binding-maintenance-before-next-winter/"
+  published_at: "2027-05-09 06:00:00 +0000"
+
+article-boot-shell-punch-fit:
+  url: "https://www.kavehrs.com/blog/2027-05-10-boot-shell-punch-fit-followups/"
+  published_at: "2027-05-10 06:00:00 +0000"
+
+article-transceiver-battery-firmware:
+  url: "https://www.kavehrs.com/blog/2027-05-11-transceiver-battery-firmware-discipline/"
+  published_at: "2027-05-11 06:00:00 +0000"
+
+article-airbag-cartridge-pack-inspect:
+  url: "https://www.kavehrs.com/blog/2027-05-12-airbag-cartridge-pack-inspection-routine/"
+  published_at: "2027-05-12 06:00:00 +0000"
+
+article-map-skills-refresh:
+  url: "https://www.kavehrs.com/blog/2027-05-13-map-skills-refresh-next-season-objectives/"
+  published_at: "2027-05-13 06:00:00 +0000"
+
+article-first-aid-kit-refresh:
+  url: "https://www.kavehrs.com/blog/2027-05-14-first-aid-kit-refresh-alpine-days/"
+  published_at: "2027-05-14 06:00:00 +0000"
+
+article-scenario-planning-weather-traps:
+  url: "https://www.kavehrs.com/blog/2027-05-15-scenario-planning-weather-traps/"
+  published_at: "2027-05-15 06:00:00 +0000"
+
+article-partners-matching-skills-risk:
+  url: "https://www.kavehrs.com/blog/2027-05-16-partners-matching-skills-risk-tolerance-goals/"
+  published_at: "2027-05-16 06:00:00 +0000"
+
+article-club-culture-independent-balance:
+  url: "https://www.kavehrs.com/blog/2027-05-17-club-culture-independent-touring-balance/"
+  published_at: "2027-05-17 06:00:00 +0000"
+
+article-language-barriers-ski-trips:
+  url: "https://www.kavehrs.com/blog/2027-05-18-language-barriers-international-ski-trips/"
+  published_at: "2027-05-18 06:00:00 +0000"
+
+article-money-time-budgets-distant:
+  url: "https://www.kavehrs.com/blog/2027-05-19-money-time-budgets-distant-ranges/"
+  published_at: "2027-05-19 06:00:00 +0000"
+
+article-environmental-footprint-fly-in:
+  url: "https://www.kavehrs.com/blog/2027-05-20-environmental-footprint-fly-in-ski-trips/"
+  published_at: "2027-05-20 06:00:00 +0000"
+
+article-local-guides-hiring-safety:
+  url: "https://www.kavehrs.com/blog/2027-05-21-local-guides-when-hiring-raises-safety/"
+  published_at: "2027-05-21 06:00:00 +0000"
+
+article-avalanche-education-research:
+  url: "https://www.kavehrs.com/blog/2027-05-22-reading-avalanche-education-research-critically/"
+  published_at: "2027-05-22 06:00:00 +0000"
+
+article-human-factors-literature:
+  url: "https://www.kavehrs.com/blog/2027-05-23-human-factors-literature-mountain-athletes/"
+  published_at: "2027-05-23 06:00:00 +0000"
+
+article-glossary-aspect-elevation:
+  url: "https://www.kavehrs.com/blog/2027-05-24-glossary-deep-dive-aspect-elevation-bands/"
+  published_at: "2027-05-24 06:00:00 +0000"
+
+article-glossary-wind-slab-lee:
+  url: "https://www.kavehrs.com/blog/2027-05-25-glossary-deep-dive-wind-slab-lee-pockets/"
+  published_at: "2027-05-25 06:00:00 +0000"
+
+article-glossary-kick-turn-conversion:
+  url: "https://www.kavehrs.com/blog/2027-05-26-glossary-deep-dive-kick-turn-conversion/"
+  published_at: "2027-05-26 06:00:00 +0000"
+
+article-glossary-skin-track-trailbreak:
+  url: "https://www.kavehrs.com/blog/2027-05-27-glossary-deep-dive-skin-track-trailbreaking/"
+  published_at: "2027-05-27 06:00:00 +0000"
+
+article-summer-glacier-ski-hazards:
+  url: "https://www.kavehrs.com/blog/2027-05-28-summer-glacier-ski-rare-windows-hazards/"
+  published_at: "2027-05-28 06:00:00 +0000"
+
+article-opposite-hemisphere-june-august:
+  url: "https://www.kavehrs.com/blog/2027-05-29-opposite-hemisphere-planning-june-august/"
+  published_at: "2027-05-29 06:00:00 +0000"
+
+article-book-list-course-path:
+  url: "https://www.kavehrs.com/blog/2027-05-30-book-list-course-path-next-winter/"
+  published_at: "2027-05-30 06:00:00 +0000"
+
+article-may-retrospective-season-taught:
+  url: "https://www.kavehrs.com/blog/2027-05-31-may-retrospective-what-this-season-taught/"
+  published_at: "2027-05-31 06:00:00 +0000"
+
+article-southern-hemisphere-bariloche-mindset:
+  url: "https://www.kavehrs.com/blog/2027-06-01-southern-hemisphere-kickoff-bariloche-mindset/"
+  published_at: "2027-06-01 06:00:00 +0000"
+
+article-aoraki-access-realities:
+  url: "https://www.kavehrs.com/blog/2027-06-02-aoraki-region-access-realities-ski-tourers/"
+  published_at: "2027-06-02 06:00:00 +0000"
+
+article-june-fitness-tests-autumn:
+  url: "https://www.kavehrs.com/blog/2027-06-03-june-fitness-tests-before-autumn-blocks/"
+  published_at: "2027-06-03 06:00:00 +0000"
+
+article-personal-avalanche-decision-journal:
+  url: "https://www.kavehrs.com/blog/2027-06-04-personal-avalanche-decision-journal/"
+  published_at: "2027-06-04 06:00:00 +0000"
+
+article-rehearsing-companion-rescue-partners:
+  url: "https://www.kavehrs.com/blog/2027-06-05-rehearsing-companion-rescue-new-partners/"
+  published_at: "2027-06-05 06:00:00 +0000"
+
+article-equipment-quiver-realistic-budget:
+  url: "https://www.kavehrs.com/blog/2027-06-06-equipment-quiver-planning-realistic-budget/"
+  published_at: "2027-06-06 06:00:00 +0000"
+
+article-choosing-primary-touring-range:
+  url: "https://www.kavehrs.com/blog/2027-06-07-choosing-next-season-primary-touring-range/"
+  published_at: "2027-06-07 06:00:00 +0000"
+
+article-beyond-famous-peaks-quiet-ranges:
+  url: "https://www.kavehrs.com/blog/2027-06-08-beyond-famous-peaks-research-quiet-ranges/"
+  published_at: "2027-06-08 06:00:00 +0000"
+
+article-central-asia-logistics-before-romance:
+  url: "https://www.kavehrs.com/blog/2027-06-09-central-asia-ski-dreams-logistics-before-romance/"
+  published_at: "2027-06-09 06:00:00 +0000"
+
+article-west-asia-iran-season-memory:
+  url: "https://www.kavehrs.com/blog/2027-06-10-west-asia-winter-continuity-iran-season-memory/"
+  published_at: "2027-06-10 06:00:00 +0000"
+
+article-writing-trip-reports-help-next:
+  url: "https://www.kavehrs.com/blog/2027-06-11-writing-trip-reports-that-help-next-party/"
+  published_at: "2027-06-11 06:00:00 +0000"
+
+article-citation-habits-bulletins-science:
+  url: "https://www.kavehrs.com/blog/2027-06-12-citation-habits-linking-bulletins-and-science/"
+  published_at: "2027-06-12 06:00:00 +0000"
+
+article-community-standards-avalanche-observations:
+  url: "https://www.kavehrs.com/blog/2027-06-13-community-standards-sharing-avalanche-observations/"
+  published_at: "2027-06-13 06:00:00 +0000"
+
+article-six-month-lookback-skills:
+  url: "https://www.kavehrs.com/blog/2027-06-14-six-month-lookback-skills-compounding/"
+  published_at: "2027-06-14 06:00:00 +0000"
+
+article-looking-ahead-preseason-october:
+  url: "https://www.kavehrs.com/blog/2027-06-15-looking-ahead-preseason-october-content-goals/"
+  published_at: "2027-06-15 06:00:00 +0000"
