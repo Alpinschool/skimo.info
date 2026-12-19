@@ -1,0 +1,18 @@
+{% comment %}
+  Resolve the published Persian companion URL for a translation_id.
+  Future-dated notes stay unpublished until published_at <= site.time,
+  matching Jekyll future: false gating used for scheduled posts.
+  Sets persian_companion_url (nil when no live companion exists).
+{% endcomment %}
+{% assign persian_companion_url = nil %}
+{% assign persian_tid = include.translation_id | default: page.translation_id %}
+{% if persian_tid and site.data.persian_companions %}
+  {% assign persian_entry = site.data.persian_companions[persian_tid] %}
+  {% if persian_entry.url and persian_entry.published_at %}
+    {% assign persian_pub_ts = persian_entry.published_at | date: "%s" | plus: 0 %}
+    {% assign persian_now_ts = site.time | date: "%s" | plus: 0 %}
+    {% if persian_pub_ts > 0 and persian_pub_ts <= persian_now_ts %}
+      {% assign persian_companion_url = persian_entry.url %}
+    {% endif %}
+  {% endif %}
+{% endif %}

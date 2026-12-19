@@ -91,7 +91,7 @@ Every editorial article published on `https://skimo.info` also gets a **Persian 
 Each Persian note on `https://www.kavehrs.com/notes/` must include:
 
 - A **self-referencing canonical URL** pointing to the Persian note's URL on `kavehrs.com`.
-- **Reciprocal `hreflang` annotations** (`fa` ↔ `en`/`de`/`fr`) linking the Persian note and the published `skimo.info` edition(s).
+- **Reciprocal `hreflang` annotations** (`fa` ↔ `en`/`de`/`fr`) linking the Persian note and the published `skimo.info` edition(s). On `skimo.info`, add or update the matching `translation_id` entry in `_data/persian_companions.yml` (`url` + `published_at`). The EN/DE/FR article pages emit `hreflang="fa"` only after `published_at`, so future-dated notes stay gated until their publication day. Do not put the Persian URL into article body text.
 - A **visible translation statement** stating that the note is a Persian translation.
 - **Explicit attribution** linking back to the `skimo.info` source article.
 - Proper **RTL formatting**, keeping code, filenames, commands, and URLs unchanged.

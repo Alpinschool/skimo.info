@@ -23,6 +23,8 @@ from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
 SITE_ORIGIN = "https://skimo.info"
+KAVEHRS_ORIGIN = "https://www.kavehrs.com"
+PERSIAN_NOTE_RE = re.compile(r"^https://www\.kavehrs\.com/blog/[a-z0-9][a-z0-9\-]+/$")
 UNIX_TS_ASSET_RE = re.compile(r"\?v=\d{10}(?:[\"'\s&]|$)")
 REQUIRED_FIELDS_BY_TYPE: dict[str, tuple[str, ...]] = {
     "Organization": ("name", "url"),
@@ -113,6 +115,11 @@ def file_to_expected_url(site_dir: Path, html_path: Path) -> str:
     if rel.endswith("/index.html"):
         return f"{SITE_ORIGIN}/{rel[:-len('index.html')]}"
     return f"{SITE_ORIGIN}/{rel}"
+
+
+def is_published_persian_alternate(hreflang: str, href: str) -> bool:
+    """Persian companions live on kavehrs.com and are outside this _site tree."""
+    return hreflang == "fa" and bool(PERSIAN_NOTE_RE.match(href))
 
 
 def url_to_site_file(site_dir: Path, url: str) -> Path | None:
@@ -269,6 +276,14 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
                         if hl in links:
                             errors.append(f"{rel}: duplicate xhtml:link hreflang='{hl}' on {loc}")
                         links[hl] = href
+                        if is_published_persian_alternate(hl, href):
+                            continue
+                        if hl == "fa":
+                            errors.append(
+                                f"{rel}: xhtml:link hreflang='fa' must point to a published "
+                                f"{KAVEHRS_ORIGIN}/blog/... companion note, got {href}"
+                            )
+                            continue
                         if url_to_site_file(site_dir, href) is None:
                             errors.append(f"{rel}: xhtml:link hreflang='{hl}' target missing in _site: {href}")
                 if links:
@@ -279,6 +294,8 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
         if "x-default" not in links:
             errors.append(f"sitemap XML: {loc} missing x-default xhtml:link")
         for hl, target in links.items():
+            if is_published_persian_alternate(hl, target):
+                continue
             target_links = sitemap_hreflangs.get(target)
             if target_links is None:
                 errors.append(f"sitemap XML: {loc} hreflang='{hl}' points to {target} which is not in any child sitemap")
@@ -363,6 +380,14 @@ def main() -> int:
             if hl in hreflang_map:
                 errors.append(f"{rel}: duplicate hreflang='{hl}'")
             hreflang_map[hl] = href
+            if is_published_persian_alternate(hl, href):
+                continue
+            if hl == "fa":
+                errors.append(
+                    f"{rel}: hreflang='fa' must point to a published {KAVEHRS_ORIGIN}/blog/... "
+                    f"companion note, got {href}"
+                )
+                continue
             if url_to_site_file(site_dir, href) is None:
                 errors.append(f"{rel}: hreflang='{hl}' target does not exist in _site: {href}")
 
@@ -388,6 +413,8 @@ def main() -> int:
     for url, hl_map in indexable_hreflangs.items():
         rel = indexable_files[url]
         for hl, target in hl_map.items():
+            if is_published_persian_alternate(hl, target):
+                continue
             target_map = indexable_hreflangs.get(target)
             if target_map is None:
                 errors.append(

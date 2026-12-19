@@ -246,7 +246,7 @@ Then confirm:
 - Valid JSON: `/search.json`, `/{en,de,fr}/search.json`, JSON-LD blocks
 - Consistent `robots.txt` (open search & AI crawler access + `Sitemap:` directive) and `llms.txt`
 - Canonical URLs under `https://skimo.info`
-- `hreflang` targets exist and reciprocity holds (do not assume every page has translations)
+- `hreflang` targets exist and reciprocity holds (do not assume every page has translations). `hreflang="fa"` may point to a published `https://www.kavehrs.com/blog/...` companion note and is omitted while that note is still future-dated.
 - No broken internal links or missing local images
 - Footer `© 2026 KavehRS.com` → `https://www.kavehrs.com/`
 - Manual accessibility pass (keyboard, contrast, screen reader) — automated checks are heuristics only

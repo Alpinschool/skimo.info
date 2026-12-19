@@ -12,7 +12,9 @@
     {% elsif item.translation_id %}
       {% assign m_pages = site.pages | where: "translation_id", item.translation_id %}
       {% assign m_docs = site.documents | where: "translation_id", item.translation_id %}
-      {% assign url_en = nil %}{% assign url_de = nil %}{% assign url_fr = nil %}
+      {% assign url_en = nil %}{% assign url_de = nil %}{% assign url_fr = nil %}{% assign url_fa = nil %}
+      {% include persian-companion-url.html translation_id=item.translation_id %}
+      {% if persian_companion_url %}{% assign url_fa = persian_companion_url %}{% endif %}
       {% for m in m_pages %}
         {% unless m.noindex == true or m.sitemap == false or m.status == "draft" %}
           {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
@@ -30,10 +32,13 @@
       {% if url_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ url_en }}" />{% endif %}
       {% if url_de %}<xhtml:link rel="alternate" hreflang="de" href="{{ url_de }}" />{% endif %}
       {% if url_fr %}<xhtml:link rel="alternate" hreflang="fr" href="{{ url_fr }}" />{% endif %}
+      {% if url_fa %}<xhtml:link rel="alternate" hreflang="fa" href="{{ url_fa }}" />{% endif %}
       {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
       {% if url_en %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_en }}" />{% elsif url_de %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_de }}" />{% elsif url_fr %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_fr }}" />{% else %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />{% endif %}
     {% else %}
     <xhtml:link rel="alternate" hreflang="{{ item.lang | default: 'en' }}" href="{{ loc }}" />
+    {% include persian-companion-url.html translation_id=item.translation_id %}
+    {% if persian_companion_url %}<xhtml:link rel="alternate" hreflang="fa" href="{{ persian_companion_url }}" />{% endif %}
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />
     {% endif %}
   </url>

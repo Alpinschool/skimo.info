@@ -372,6 +372,54 @@ def main() -> int:
                 if img_id and img_id not in valid_images:
                     errors.append(f"{rel}: {img_field} '{img_id}' not found in _data/images.yml")
 
+    # 3c. Validate Persian companion mapping used for reciprocal fa hreflang
+    companions_path = ROOT / "_data/persian_companions.yml"
+    if not companions_path.is_file():
+        errors.append("_data/persian_companions.yml: missing Persian companion mapping")
+    else:
+        try:
+            companions = yaml.safe_load(companions_path.read_text(encoding="utf-8"))
+        except Exception as exc:
+            companions = None
+            errors.append(f"_data/persian_companions.yml: YAML_ERROR: {exc}")
+        if companions is None:
+            companions = {}
+        if not isinstance(companions, dict):
+            errors.append("_data/persian_companions.yml: expected a mapping keyed by translation_id")
+            companions = {}
+        post_tids = {
+            fm.get("translation_id")
+            for rel, fm in records
+            if rel.startswith("_posts/") and isinstance(fm, dict) and fm.get("translation_id")
+        }
+        seen_urls: dict[str, str] = {}
+        note_url_re = re.compile(r"^https://www\.kavehrs\.com/blog/[a-z0-9][a-z0-9\-]+/$")
+        date_re = re.compile(
+            r"^\d{4}-\d{2}-\d{2}(?: \d{2}:\d{2}:\d{2} \+\d{4})?$"
+        )
+        for tid, entry in companions.items():
+            label = f"_data/persian_companions.yml[{tid}]"
+            if not isinstance(tid, str) or not tid.strip():
+                errors.append("_data/persian_companions.yml: empty translation_id key")
+                continue
+            if tid not in post_tids:
+                errors.append(f"{label}: translation_id is not used by any blog post")
+            if not isinstance(entry, dict):
+                errors.append(f"{label}: expected url and published_at")
+                continue
+            url = str(entry.get("url") or "").strip()
+            published_at = str(entry.get("published_at") or "").strip()
+            if not note_url_re.match(url):
+                errors.append(f"{label}: url must be a https://www.kavehrs.com/blog/... companion note")
+            elif url in seen_urls:
+                errors.append(f"{label}: duplicate companion url also used by {seen_urls[url]}")
+            else:
+                seen_urls[url] = tid
+            if not date_re.match(published_at):
+                errors.append(
+                    f"{label}: published_at must be YYYY-MM-DD or 'YYYY-MM-DD HH:MM:SS +0000'"
+                )
+
     # 4. Scan repository text files for forbidden domain strings
     skip_dirs = {".git", "_site", "vendor", ".bundle", "node_modules", "__pycache__"}
     skip_policy_docs = {
