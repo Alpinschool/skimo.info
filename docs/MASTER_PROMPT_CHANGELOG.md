@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-21 — 2027-09-01–30 scheduled article batch (30×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-09-01–30 trilingual blog batch (30 topics × EN/DE/FR = 90 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, EN `redirect_from`, verified `hero_image_id`s, and `pending_external_review` on safety articles. Blog pagination stubs extended through page 61. Post counts updated to 302 EN / 302 DE / 302 FR. Persian companions out of scope.
+- **Reason for change:** Yearly content calendar implementation for September 2027 (Part B status sync).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-09-01-*` through `2027-09-30-*`, `{en,de,fr}/blog/page/{56..61}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
 ## 2026-12-21 — 2027-08-01–31 scheduled article batch (31×EN/DE/FR)
 
 - **Change type:** Implementation status update
