@@ -1337,14 +1337,14 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..67}/ (EN permalinks
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..73}/ (EN permalinks
            under /blog/page/N/ via en/blog/page/),
            _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
            _includes/article-card.html, _includes/author-card.html,
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 333 EN posts, 333 DE posts, 333 FR posts after the 2027-10-01–31
+   Notes:  Contains 363 EN posts, 363 DE posts, 363 FR posts after the 2027-11-01–30
            scheduled batch, plus category, tag, author, archive, pagination,
            and Atom feeds. Full editorial metadata (content_id, status,
            reviewer, alpine_activities) validated with 0 errors; broken blog
@@ -1412,7 +1412,20 @@ Status Vocabulary:
            range briefing, and October close into November peak-season readiness—
            with verified `hero_image_id`s from `_data/images.yml` and safety posts
            flagged pending_external_review; competition pieces publish no
-           unpublished race dates. Blog pagination stubs exist for pages 2–67
+           unpublished race dates. Scheduled 2027-11-01–30 batch adds 30
+           future-dated trilingual articles (06:00 UTC) spanning peak-season
+           readiness, first-powder conservatism, daylight math, thin cover and
+           wind loading, November objectives and day-kit/layering/boot/skin
+           refresh, parking and hut/winter-room reality, travel-day rest,
+           recreational first-race framing, crowd spacing, night starts, storm
+           and post-storm bulletin patience, daily avalanche-gear checks,
+           partner pickup plans, cold-day nutrition and weekend recovery,
+           mental readiness, teaching-without-guiding, photo/rescue courtesy,
+           cross-border documents, turnaround on first serious objectives,
+           November holiday planning, year-end training load, and closing the
+           planning year as repeated conservative practice—with verified
+           `hero_image_id`s from `_data/images.yml` and safety posts flagged
+           pending_external_review. Blog pagination stubs exist for pages 2–73
            in each language edition (`blog_posts_per_page: 5`); `blog_page > 1`
            pages remain `sitemap: false` / `noindex` per SEO rules.
 
