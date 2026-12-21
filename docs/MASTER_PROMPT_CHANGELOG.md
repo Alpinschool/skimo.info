@@ -30,6 +30,22 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-21 — 2027-08-01–31 scheduled article batch (31×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-08-01–31 trilingual blog batch (31 topics × EN/DE/FR = 93 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` boxes, EN `redirect_from: /en/blog/{slug}/`, verified open-license `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on transceiver/airbag/pack-access and avalanche-course articles. Blog pagination stubs already extended through page 55 per language. Blog post counts updated to 272 EN / 272 DE / 272 FR. Persian companion notes were out of scope for this batch.
+- **Reason for change:** Yearly content calendar implementation for 2027-08-01 through 2027-08-31 (Part B status sync after post-count change).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-08-01-*` through `2027-08-31-*`, `{en,de,fr}/blog/page/{50..55}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
+## 2026-12-21 — Blog pagination stubs extended to pages 50–55 (August batch prep)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Updated blog pagination path range from `{2..49}` to `{2..55}` in each language edition after adding thin `blog_page` stubs for pages 50–55 (`en/blog/page/` → `/blog/page/N/`, plus `/de/blog/page/N/` and `/fr/blog/page/N/`). Verified trilingual post counts remain 241 EN / 241 DE / 241 FR; the 2027-08-01–31 scheduled batch is in progress and is not marked complete.
+- **Reason for change:** Part B path accuracy after pagination stubs were added to capacity for the forthcoming August 2027 post-count increase (`blog_posts_per_page: 5`), without marking incomplete August articles as implemented.
+- **Related implementation paths / commits:** `{en,de,fr}/blog/page/{50..55}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog paths/notes
+
 ## 2026-12-21 — 2027-06-16–07-31 scheduled article batch (46×EN/DE/FR)
 
 - **Change type:** Implementation status update
