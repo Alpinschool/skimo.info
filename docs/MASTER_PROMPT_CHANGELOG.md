@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-21 — 2027-06-16–07-31 scheduled article batch (46×EN/DE/FR)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 5 (Independent Editorial Blogs)
+- **Summary:** Added the scheduled 2027-06-16–07-31 trilingual blog batch (46 topics × EN/DE/FR = 138 posts) with future dates `YYYY-MM-DD 06:00:00 +0000`, shared `translation_id`s, `direct_answer` boxes, EN `redirect_from: /en/blog/{slug}/`, verified open-license `hero_image_id`s from `_data/images.yml`, and `expert_review_status: pending_external_review` plus `safety_notice` on safety-flagged articles. Blog pagination stubs extended to pages 40–49 per language. Blog post counts updated to 241 EN / 241 DE / 241 FR. Persian companion notes were out of scope for this batch.
+- **Reason for change:** Yearly content calendar implementation for 2027-06-16 through 2027-07-31 (Part B status sync after post-count change).
+- **Related implementation paths / commits:** `_posts/{en,de,fr}/2027-06-16-*` through `2027-07-31-*`, `{en,de,fr}/blog/page/{40..49}/`, `SKIMO_MASTER_PROMPT.txt` Part B blog notes
+
 ## 2026-12-19 — Reciprocal Persian fa hreflang for published companion notes
 
 - **Change type:** Implementation status update
