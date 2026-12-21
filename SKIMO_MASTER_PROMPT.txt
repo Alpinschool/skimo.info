@@ -1337,14 +1337,14 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..61}/ (EN permalinks
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..67}/ (EN permalinks
            under /blog/page/N/ via en/blog/page/),
            _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
            _includes/article-card.html, _includes/author-card.html,
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 302 EN posts, 302 DE posts, 302 FR posts after the 2027-09-01–30
+   Notes:  Contains 333 EN posts, 333 DE posts, 333 FR posts after the 2027-10-01–31
            scheduled batch, plus category, tag, author, archive, pagination,
            and Atom feeds. Full editorial metadata (content_id, status,
            reviewer, alpine_activities) validated with 0 errors; broken blog
@@ -1399,9 +1399,22 @@ Status Vocabulary:
            first-tour rescue gear, new-partner briefings, and September close
            into October’s safety review—with verified `hero_image_id`s from
            `_data/images.yml` and safety posts flagged pending_external_review.
-           Blog pagination stubs exist for pages 2–61 in each language edition
-           (`blog_posts_per_page: 5`); `blog_page > 1` pages remain
-           `sitemap: false` / `noindex` per SEO rules.
+           Scheduled 2027-10-01–31 batch adds 31 future-dated trilingual articles
+           (06:00 UTC) spanning seasonal safety-review habits, bulletin and
+           danger-level review, wind slab / persistent weak layers / wet-snow /
+           glide / cornice / tree-well / whiteout / crevasse / serac and cold-
+           injury refresh, companion-rescue and multiple-burial roles, airbag
+           and transceiver-interference limits, terrain traps and human-factor
+           heuristics, near-miss-to-rules, solo and mixed-group communication,
+           weather-source and holiday-crowding review, spring-to-early-winter
+           lessons, verified-dates-only competition calendar use for recreational
+           tourers, safety-page expectations, insurance/rescue-cover and local-
+           range briefing, and October close into November peak-season readiness—
+           with verified `hero_image_id`s from `_data/images.yml` and safety posts
+           flagged pending_external_review; competition pieces publish no
+           unpublished race dates. Blog pagination stubs exist for pages 2–67
+           in each language edition (`blog_posts_per_page: 5`); `blog_page > 1`
+           pages remain `sitemap: false` / `noindex` per SEO rules.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
