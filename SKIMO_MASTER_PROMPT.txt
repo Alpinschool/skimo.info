@@ -1337,14 +1337,14 @@ Status Vocabulary:
 5. Independent Editorial Blogs
    Status: Implemented and verified
    Paths:  _layouts/blog.html, _layouts/article.html, _posts/{en,de,fr}/,
-           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..55}/ (EN permalinks
+           {en,de,fr}/blog/, {en,de,fr}/blog/page/{2..61}/ (EN permalinks
            under /blog/page/N/ via en/blog/page/),
            _data/categories/{en,de,fr}.yml, _data/authors/authors.yml,
            _includes/article-card.html, _includes/author-card.html,
            _includes/reading-time.html, _includes/table-of-contents.html,
            _includes/related-content.html, _includes/pagination.html,
            _includes/atom-feed.xml
-   Notes:  Contains 272 EN posts, 272 DE posts, 272 FR posts after the 2027-08-01–31
+   Notes:  Contains 302 EN posts, 302 DE posts, 302 FR posts after the 2027-09-01–30
            scheduled batch, plus category, tag, author, archive, pagination,
            and Atom feeds. Full editorial metadata (content_id, status,
            reviewer, alpine_activities) validated with 0 errors; broken blog
@@ -1387,10 +1387,21 @@ Status Vocabulary:
            questions, refresher vs first course) and an August close handing off
            to September safety refresh—with verified `hero_image_id`s from
            `_data/images.yml` and safety/course posts flagged
-           pending_external_review. Blog pagination stubs exist for pages
-           2–55 in each language edition (`blog_posts_per_page: 5`);
-           `blog_page > 1` pages remain `sitemap: false` / `noindex` per SEO
-           rules.
+           pending_external_review. Scheduled 2027-09-01–30 batch adds 30 future-dated trilingual articles
+           (06:00 UTC) spanning preseason skill rehearsal, avalanche problem
+           and bulletin habits, transceiver/group-check and companion-rescue
+           practice, decision frameworks, terrain traps, human factors, group
+           contracts, solo rules, navigation and cold/bivouac refresh, early-
+           season windows, State of Ski Mountaineering 2027 and measurement
+           honesty, early glacier and thin-snow conservatism, resort-uphill
+           lab, fitness and partner audits, first-aid and comms plans, hut
+           opening checks, critical race-calendar reading, descent timing,
+           first-tour rescue gear, new-partner briefings, and September close
+           into October’s safety review—with verified `hero_image_id`s from
+           `_data/images.yml` and safety posts flagged pending_external_review.
+           Blog pagination stubs exist for pages 2–61 in each language edition
+           (`blog_posts_per_page: 5`); `blog_page > 1` pages remain
+           `sitemap: false` / `noindex` per SEO rules.
 
 6. Global Geographic Coverage & Destination Database
    Status: Implemented and verified
