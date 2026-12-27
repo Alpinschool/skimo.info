@@ -8,7 +8,7 @@ eyebrow: Section D · Evidence-Based Alpine Risk Management
 lede: Core principles of avalanche awareness, snowpack stratification, mountain weather, glacier hazards, emergency planning, and companion rescue for ski touring and ski mountaineering (skimo).
 permalink: /safety/
 show_safety_notice: true
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-27
 last_reviewed: 2026-12-10
 expert_review_status: pending_external_review
 description: "Mountain safety for ski touring: how to read avalanche bulletins, understand danger levels and problems, and practice companion rescue—without live conditions."
@@ -30,11 +30,11 @@ Read the official regional bulletin on the morning of departure. Match listed pr
 
 | Level | Label | Snowpack Stability | Triggering Likelihood |
 | --- | --- | --- | --- |
-| **1** | Low | Generally well bonded and stable | Only with high additional loads on very few extreme slopes |
-| **2** | Moderate | Only moderately well bonded on some steep slopes | Primarily with high additional loads, especially on indicated aspects/elevations |
-| **3** | Considerable | Moderately to weakly bonded on many steep slopes | Possible even from low additional loads (a single skier); some natural avalanches possible |
-| **4** | High | Weakly bonded on most steep slopes | Likely even from low additional loads; numerous medium and often large natural avalanches |
-| **5** | Very High | Weakly bonded and largely unstable | Numerous very large and often extremely large natural avalanches expected |
+| **1** | Low | Well bonded and stable in general | Generally possible only from high additional loads in isolated areas of very steep, extreme terrain; only small and medium natural avalanches are possible |
+| **2** | Moderate | Only moderately well bonded on some steep slopes; otherwise well bonded in general | Possible, primarily from high additional loads, particularly on the indicated steep slopes; very large natural avalanches are unlikely |
+| **3** | Considerable | Moderately to poorly bonded on many steep slopes | Possible even from low additional loads (a single skier), particularly on the indicated steep slopes; in certain situations some large, and in isolated cases very large, natural avalanches are possible |
+| **4** | High | Poorly bonded on most steep slopes | Likely even from low additional loads on many steep slopes; in some cases, numerous large and often very large natural avalanches can be expected |
+| **5** | Very High | Poorly bonded and largely unstable in general | Numerous very large and often extremely large natural avalanches can be expected, even in moderately steep terrain |
 
 *Always consult your official national or regional avalanche warning service (e.g., SLF, Météo-France, Lawinenwarndienst Tirol, Avalanche Canada, or USFS forecast centers) on the morning of departure.*
 

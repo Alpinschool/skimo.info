@@ -8,7 +8,7 @@ title: How to Read an Avalanche Bulletin for Ski Touring
 subtitle: Danger levels, avalanche problems, the aspect/elevation rose, and how the forecast shapes—but never alone decides—a ski-tour plan.
 description: 'How to read an avalanche bulletin for ski touring: EAWS danger levels, problems, aspect/elevation rose, trend, and planning limits.'
 date: 2026-12-08
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 expert_review_status: pending_external_review
@@ -65,11 +65,11 @@ European warning services use the five-level [EAWS avalanche danger scale]({{ '/
 
 | Level | Label | What it means for ski touring |
 | --- | --- | --- |
-| **1** | Low | Generally well-bonded snowpack; triggers mainly with high additional load on very few extreme slopes. |
-| **2** | Moderate | Bonding only moderate on some steep slopes; primarily high additional loads on indicated aspects and elevations. |
-| **3** | Considerable | Moderately to weakly bonded on many steep slopes; a single skier can be enough; some natural avalanches possible. |
-| **4** | High | Weakly bonded on most steep slopes; triggering likely even from low additional loads; many medium and often large natural avalanches. |
-| **5** | Very High | Largely unstable snowpack; numerous very large / extremely large natural avalanches expected. |
+| **1** | Low | Snowpack well bonded and stable in general; triggering generally possible only from high additional loads in isolated areas of very steep, extreme terrain; only small and medium natural avalanches possible. |
+| **2** | Moderate | Only moderately well bonded on some steep slopes, otherwise well bonded in general; triggering possible, primarily from high additional loads, particularly on the indicated steep slopes; very large natural avalanches unlikely. |
+| **3** | Considerable | Moderately to poorly bonded on many steep slopes; a single skier can be enough, particularly on the indicated steep slopes; in certain situations some large, and in isolated cases very large, natural avalanches possible. |
+| **4** | High | Poorly bonded on most steep slopes; triggering likely even from low additional loads on many steep slopes; in some cases, numerous large and often very large natural avalanches can be expected. |
+| **5** | Very High | Poorly bonded and largely unstable in general; numerous very large and often extremely large natural avalanches can be expected, even in moderately steep terrain. |
 
 **Level 3 (Considerable)** is the most common “serious decision day” for ski tourers in the Alps and elsewhere. It is not a permission slip. It means many steep slopes can fail under a single skier when the bulletin’s problems, elevations, and aspects align with your route. Levels 4 and 5 usually push recreational parties toward low-angle, well-defined terrain or a different objective entirely—confirm wording and travel advice on the official host for that day. For the scale itself—stability, distribution, accident statistics, and misreadings such as “2 means safe”—see [avalanche danger levels explained]({{ '/blog/avalanche-danger-levels-explained/' | relative_url }}).
 

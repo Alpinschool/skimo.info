@@ -8,7 +8,7 @@ title: Comment lire le BERA — bulletin d'avalanche pour le ski de randonnée
 subtitle: Niveaux de risque, problèmes avalancheux, rose d'exposition/altitude — et pourquoi le bulletin seul ne décide jamais du go/no-go.
 description: "Comment lire le BERA en ski de randonnée : niveaux EAWS, problèmes avalancheux, rose d'exposition, tendance et limites."
 date: 2026-12-08
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 expert_review_status: pending_external_review
@@ -63,11 +63,11 @@ Les services européens utilisent l'[échelle de danger d'avalanche EAWS]({{ '/f
 
 | Niveau | Libellé | Sens pour une sortie |
 | --- | --- | --- |
-| **1** | Faible | Manteau en général bien stabilisé ; déclenchements surtout sous forte surcharge sur de très rares pentes extrêmes. |
-| **2** | Limité | Stabilisation seulement moyenne sur certaines pentes raides ; surtout fortes surcharges sur les expositions/altitudes indiquées. |
-| **3** | Marqué | Stabilisation moyenne à faible sur de nombreuses pentes raides ; un seul skieur peut suffire ; quelques avalanches spontanées possibles. |
-| **4** | Fort | Stabilisation faible sur la plupart des pentes raides ; déclenchement probable même sous faible surcharge ; nombreuses avalanches moyennes et souvent grandes. |
-| **5** | Très fort | Manteau largement instable ; nombreuses avalanches très grandes / extrêmement grandes attendues. |
+| **1** | Faible | Manteau généralement bien consolidé et stable ; déclenchements possibles en général seulement par forte surcharge, dans des endroits isolés en terrain raide extrême ; seules des coulées ou des avalanches de taille moyenne peuvent se produire spontanément. |
+| **2** | Limité | Manteau modérément stabilisé dans quelques pentes raides, sinon en général bien stabilisé ; déclenchements possibles surtout par forte surcharge, dans quelques pentes raides généralement décrites dans le bulletin ; des départs spontanés de très grandes avalanches ne sont pas à attendre. |
+| **3** | Marqué | Manteau modérément à faiblement stabilisé dans de nombreuses pentes raides ; un seul skieur peut suffire, surtout dans les pentes décrites dans le bulletin ; dans certaines situations, quelques départs spontanés de grandes, et parfois très grandes avalanches sont possibles. |
+| **4** | Fort | Manteau faiblement stabilisé dans la plupart des pentes raides ; déclenchements probables même par faible surcharge dans de nombreuses pentes raides ; dans certaines situations, de nombreux départs spontanés de grandes, et parfois très grandes avalanches sont à attendre. |
+| **5** | Très fort | Manteau généralement peu consolidé et largement instable ; de nombreux départs spontanés de très grandes avalanches, parfois d'ampleur exceptionnelle, sont à attendre, y compris en terrain peu raide. |
 
 Le **niveau 3 (Marqué)** est le « jour de décision sérieuse » le plus fréquent. Ce n'est pas un feu vert. Il signifie que beaucoup de pentes raides peuvent partir sous un skieur isolé lorsque problèmes, altitudes et expositions du bulletin coïncident avec l'itinéraire. Les niveaux 4 et 5 poussent en général les groupes de loisir vers du terrain peu pentu et bien défini, ou vers un autre objectif—vérifier toujours le libellé et les conseils de déplacement sur l'hôte officiel du jour. Pour l'échelle elle-même—stabilité, répartition, statistiques d'accidents et erreurs du type « 2 veut dire sûr »—voir [niveaux de risque d'avalanche expliqués]({{ '/fr/blog/niveaux-de-risque-d-avalanche/' | relative_url }}).
 
