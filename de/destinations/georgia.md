@@ -4,7 +4,7 @@ lang: de
 section: destinations
 translation_id: hub-destinations-georgia
 title: "Skitouren in Georgien — Kaukasus-Hub"
-eyebrow: "Länder-Hub · Großer Kaukasus"
+eyebrow: "Länder-Hub · Kaukasus"
 lede: "Verifizierte Skitouren-Korridore um Swanetien, Kasbegi/Kasbek und den Kleinen Kaukasus — mit GMGA-Kontext, ohne aktuelle Bulletins."
 permalink: /de/destinations/georgia/
 is_collection_page: true

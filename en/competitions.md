@@ -27,7 +27,7 @@ Yes. It debuted at Milano Cortina 2026 with Sprint and Mixed Relay medal events.
 
 ## What are the main race formats?
 
-International racing commonly includes Sprint, Individual, Vertical, Relay, and Mixed Relay, plus multi-day alpine classics such as [Pierra Menta]({{ '/events/pierra-menta/' | relative_url }}) and the [Patrouille des Glaciers]({{ '/events/patrouille-des-glaciers/' | relative_url }}). For a fuller overview, see [Understanding Ski Mountaineering Disciplines]({{ '/blog/understanding-ski-mountaineering-disciplines/' | relative_url }}).
+International racing commonly includes Sprint, Individual, Vertical, Relay, and Mixed Relay, plus alpine classics such as the four-day [Pierra Menta]({{ '/events/pierra-menta/' | relative_url }}) and the single-stage [Patrouille des Glaciers]({{ '/events/patrouille-des-glaciers/' | relative_url }}). For a fuller overview, see [Understanding Ski Mountaineering Disciplines]({{ '/blog/understanding-ski-mountaineering-disciplines/' | relative_url }}).
 
 ## International Competition Formats
 
@@ -35,11 +35,11 @@ International racing commonly includes Sprint, Individual, Vertical, Relay, and 
 
 ## Olympic Milestone — Milano Cortina 2026
 
-Ski mountaineering made its Olympic Winter Games debut at **Milano Cortina 2026** (hosted at Bormio's Stelvio venue), featuring three medal events: Men's Sprint, Women's Sprint, and Mixed Relay. Unlike multi-hour high-alpine classics such as the Pierra Menta or Patrouille des Glaciers, the Olympic formats prioritize short, spectator-visible courses combining rapid skinning, diamond/kick-turn sections, a steep bootpack with skis attached to the pack, high-speed transitions, and gated slalom descents.
+Ski mountaineering made its Olympic Winter Games debut at **Milano Cortina 2026** (hosted at Bormio's Stelvio venue), featuring three medal events: Men's Sprint, Women's Sprint, and Mixed Relay. Unlike high-alpine classics such as the Pierra Menta or Patrouille des Glaciers, where teams race for hours, the Olympic formats prioritize short, spectator-visible courses combining rapid skinning, diamond/kick-turn sections, a steep bootpack with skis attached to the pack, high-speed transitions, and gated slalom descents.
 
 ## Competition Rules Overview
 
-Under standard international rules (ISMF), athletes must carry mandatory safety equipment calibrated to the race format (typically a helmet, survival blanket, shell layer, and—on alpine off-piste courses—a 457 kHz transceiver, shovel, and probe), respect designated transition zones, and comply with minimum ski length, width, and total equipment weight regulations.
+Under standard international rules (ISMF), athletes must carry mandatory safety equipment calibrated to the race format (typically a helmet, survival blanket, shell layer, and—on alpine off-piste courses—a 457 kHz transceiver, shovel, and probe), respect designated transition zones, and comply with minimum ski length and width and with minimum weights for skis with bindings and for boots.
 
 ## Reference Race &amp; Event Profiles
 

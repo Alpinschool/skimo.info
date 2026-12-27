@@ -7,7 +7,7 @@ translation_id: dest-high-atlas-toubkal
 title: High Atlas — Toubkal Massif
 local_name: جبل توبقال / Adrar n Tubqal
 description: "Ski mountaineering profile for Morocco's High Atlas and Jebel Toubkal (4,167 m): winter/spring ascents, snow variability, CAF refuges, and licensed guides."
-summary: North Africa's highest mountain massif (4,167 m), offering documented winter-spring ski mountaineering above CAF refuges at 3,207 m during favorable snow years.
+summary: North Africa's highest mountain massif (4,167 m), offering documented winter-spring ski mountaineering above the refuges at 3,207 m during favorable snow years.
 date: '2026-12-04'
 last_modified_at: '2026-12-04'
 author: alpine-geography-desk
@@ -30,7 +30,7 @@ elevation: 1,740 m (Imlil) – 4,167 m (Jebel Toubkal)
 difficulty: Intermediate to Advanced
 difficulty_level: intermediate
 season: February – early April (strongly snow-year dependent)
-terrain_characteristics: North Africa's highest mountain massif (4,167 m), offering documented winter-spring ski mountaineering above CAF refuges at 3,207 m during favorable snow years.
+terrain_characteristics: North Africa's highest mountain massif (4,167 m), offering documented winter-spring ski mountaineering above the refuges at 3,207 m during favorable snow years.
 huts: Refuge du Toubkal (CAF, 3,207 m), Refuge Les Mouflons (3,207 m), Refuge de Tazaghart (confirm winter staffing)
 access: Marrakech Airport (RAK) -> ~1 h 30 min road drive to Imlil (1,740 m), then foot/mule approach to 3,207 m refuges
 transportation: International flights to Marrakech (RAK); paved mountain road via Asni to Imlil.

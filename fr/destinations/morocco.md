@@ -15,7 +15,7 @@ hub_destination_tids:
   - dest-high-atlas-toubkal
 hub_country_match: "Maroc"
 hub_answer_title: "Peut-on skier le Toubkal en randonnée ?"
-hub_answer_body: "Lors des hivers favorables, le ski de randonnée / ski-alpinisme est documenté au-dessus des refuges CAF (~3 207 m) vers le Djebel Toubkal (4 167 m). Des guides marocains agréés sont requis dans le parc national ; croûte refroidie et réchauffement rapide restent des risques classiques."
+hub_answer_body: "Lors des hivers favorables, le ski de randonnée / ski-alpinisme est documenté au-dessus du Refuge du Toubkal du CAF (~3 207 m) vers le Djebel Toubkal (4 167 m). Des guides marocains agréés sont requis dans le parc national ; croûte refroidie et réchauffement rapide restent des risques classiques."
 hub_destinations_heading: "Destinations au Maroc"
 hub_routes_heading: "Itinéraires de référence au Maroc"
 ---
