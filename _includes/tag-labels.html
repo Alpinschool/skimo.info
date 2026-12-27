@@ -1,0 +1,2 @@
+{%- assign tag_names = site.data.tag_labels[include.lang] -%}
+{%- for tag_slug in include.tags -%}{{ tag_names[tag_slug] | default: tag_slug }}{%- unless forloop.last -%}{{ include.separator }}{%- endunless -%}{%- endfor -%}

@@ -13,6 +13,7 @@ last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: equipment
+category_label: تجهیزات
 order: 1
 level: همهٔ سطح‌ها
 safety_notice: true

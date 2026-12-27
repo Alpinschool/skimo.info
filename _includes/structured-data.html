@@ -312,7 +312,7 @@
       "publisher": { "@id": "{{ site.url }}/#organization" }{% if page_about_json != "" %},
       "about": {{ page_about_json }}{% endif %}{% if page_cite_json != "" %},
       "citation": {{ page_cite_json }}{% endif %}{% if page.tags and page.tags.size > 0 %},
-      "keywords": {{ page.tags | join: ", " | jsonify }}{% endif %}
+      {% capture tag_keywords %}{% include tag-labels.html tags=page.tags lang=current_lang separator=", " %}{% endcapture %}"keywords": {{ tag_keywords | jsonify }}{% endif %}
     }
     {% elsif page.layout == "destination" %}
       {% assign dest_wd = wd.by_translation_id[page.translation_id] %}

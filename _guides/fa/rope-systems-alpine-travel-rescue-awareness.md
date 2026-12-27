@@ -9,6 +9,7 @@ last_modified_at: '2026-12-27'
 author: safety-review-desk
 reviewer: skimo-editorial
 guide_section: safety
+category_label: ایمنی
 interdisciplinary: true
 disciplines:
 - glacier-travel

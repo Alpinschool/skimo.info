@@ -11,6 +11,7 @@ date: '2026-12-27'
 last_modified_at: '2026-12-27'
 author: science-desk
 guide_section: training
+category_label: تمرین
 level: همهٔ سطح‌ها
 tags:
 - guides

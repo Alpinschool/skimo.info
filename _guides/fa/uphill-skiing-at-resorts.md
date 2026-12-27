@@ -13,6 +13,7 @@ last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: learn
+category_label: آموزش
 order: 2
 level: تازه‌کار
 safety_notice: true

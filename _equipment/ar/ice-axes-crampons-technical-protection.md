@@ -10,6 +10,7 @@ author: skimo-editorial
 reviewer: safety-review-desk
 category: alpine-hardware
 equipment_category: معدات تقنية مشتركة بين التخصصات
+category_label: معدات تقنية مشتركة بين التخصصات
 interdisciplinary: true
 order: 7
 disciplines:

@@ -13,6 +13,7 @@ last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: discover
+category_label: تعرّف
 order: 2
 level: مبتدئ إلى متوسط
 safety_notice: true

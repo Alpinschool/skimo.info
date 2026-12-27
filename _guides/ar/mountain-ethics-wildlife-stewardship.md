@@ -11,6 +11,7 @@ date: '2026-12-27'
 last_modified_at: '2026-12-27'
 author: skimo-editorial
 guide_section: discover
+category_label: تعرّف
 level: جميع المستويات
 tags:
 - guides
