@@ -1369,12 +1369,14 @@ Status Vocabulary:
            travel, community, media, alpine-world, where-disciplines-meet,
            about, editorial-policy, privacy, terms, contact, photo-credits),
            with the navigation, UI strings, and shared data they use, after
-           all six reviews (Section 6.5).
+           all six reviews (Section 6.5). The alt text, captions, and
+           locations of the 63 photos beyond the home page photo passed the
+           six reviews after that release, each checked against the photo and
+           its source record.
            Drafted, not public until their six reviews are done: the database
            and search pages (destinations, routes, equipment, glossary,
            research, competitions, map, beyond-the-peaks, search), the shared
-           data only they use (map regions, federations, other photo captions
-           and alt text), and all 131 reference
+           data only they use (map regions, federations), and all 131 reference
            items per language (41 destinations, 41 glossary terms, 21 routes,
            14 guides, 7 equipment pages, 3 research summaries, 3 events,
            1 trip report).
