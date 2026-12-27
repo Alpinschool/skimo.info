@@ -1675,7 +1675,12 @@ Status Vocabulary:
             ice/mixed safety guides were depth-refreshed the same day and
             carry the pending flag. Safety guides and articles without a
             verified credentialed human reviewer still require this explicit
-            flag.
+            flag. Safety hubs and guides show the notice through
+            `_includes/expert-review-notice.html` in languages with
+            `page_review_notice: true` in `_data/site/languages.yml`: fa and
+            ar have it (both editions are not public yet). It is off in EN,
+            DE, and FR, where /safety/ and the glacier, rope-systems, and
+            winter ice/mixed guides carry the flag without showing it.
 
 14. Training & Performance
     Status: Partially implemented

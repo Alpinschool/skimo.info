@@ -30,6 +30,16 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Pending expert review notice on Persian and Arabic safety pages and guides
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (13. Mountain Safety)
+- **Summary:** Safety hubs and guides flagged `expert_review_status: pending_external_review` can now show the notice that articles and glossary entries already show. `page_review_notice: true` in `_data/site/languages.yml` switches it on per language. It is on for Persian and Arabic; English, German, and French output is unchanged. CI fails if a flagged page in a switched-on language does not show the notice.
+- **Reason for change:** The flag must be visible to readers before the Persian and Arabic safety pages go live.
+- **Related implementation paths / commits:** `_includes/expert-review-notice.html`, `_layouts/page.html`, `_layouts/guide.html`, `_data/site/languages.yml`, `_data/translations/fa.yml`, `scripts/validate-site-seo.py`, `scripts/editions.py`
+
+---
+
 ## 2026-12-27 — Persian and Arabic editions go live page by page
 
 - **Change type:** Both
