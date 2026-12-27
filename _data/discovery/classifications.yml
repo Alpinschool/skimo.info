@@ -8,14 +8,20 @@
     en: Established Destination
     de: Etabliertes Ziel
     fr: Destination établie
+    fa: "مقصد شناخته‌شده"
+    ar: "وجهة راسخة"
   full_title:
     en: Established Ski Mountaineering Destination
     de: Etabliertes Skibergsteiger-Ziel
     fr: Destination établie de ski-alpinisme
+    fa: "مقصد شناخته‌شدهٔ اسکی کوهستان"
+    ar: "وجهة راسخة لتسلق الجبال بالزلاجات"
   description:
     en: Internationally recognized ski mountaineering region with extensive route documentation, established alpine infrastructure, and reliable public avalanche services.
     de: International anerkannte Skibergsteiger-Region mit umfassender Routendokumentation, ausgebauter alpiner Infrastruktur und verlässlichen Lawinenwarndiensten.
     fr: Massif reconnu à l'international disposant d'une riche documentation d'itinéraires, d'infrastructures alpines établies et de bulletins avalanche réguliers.
+    fa: "منطقه‌ای با شهرت بین‌المللی در اسکی کوهستان، با مستندات گستردهٔ مسیرها، زیرساخت کوهستانی جاافتاده و خدمات عمومی و قابل اعتماد پیش‌بینی خطر بهمن."
+    ar: "منطقة معروفة دوليًا في تسلق الجبال بالزلاجات، ذات توثيق واسع للمسارات وبنية جبلية راسخة وخدمات عامة موثوقة للانهيارات الثلجية."
 
 - id: regional
   badge_style: "badge--neutral"
@@ -23,14 +29,20 @@
     en: Regional Destination
     de: Regionalziel
     fr: Destination régionale
+    fa: "مقصد منطقه‌ای"
+    ar: "وجهة إقليمية"
   full_title:
     en: Recognized Regional Destination
     de: Anerkanntes Regionalziel
     fr: Destination régionale reconnue
+    fa: "مقصد منطقه‌ای شناخته‌شده"
+    ar: "وجهة إقليمية معروفة"
   description:
     en: Well-known within its country or alpine region with active local ski mountaineering clubs, documented classic lines, and growing international visibility.
     de: Im eigenen Land oder Gebirgsraum gut bekannt, mit aktiven Alpenvereinen, dokumentierten Klassikern und wachsender internationaler Wahrnehmung.
     fr: Bien connue à l'échelle nationale ou régionale, avec une pratique locale active, des classiques documentées et une visibilité internationale croissante.
+    fa: "در کشور یا منطقهٔ کوهستانی خود شناخته‌شده است؛ باشگاه‌های محلی فعال و مسیرهای کلاسیک مستند دارد و در سطح بین‌المللی هم بیشتر دیده می‌شود."
+    ar: "معروفة في بلدها أو منطقتها الجبلية، ولها أندية محلية نشطة ومسارات كلاسيكية موثقة وحضور دولي متنامٍ."
 
 - id: emerging
   badge_style: "badge--orange"
@@ -38,14 +50,20 @@
     en: Emerging Destination
     de: Aufstrebendes Ziel
     fr: Destination émergente
+    fa: "مقصد نوظهور"
+    ar: "وجهة ناشئة"
   full_title:
     en: Emerging SkiMo Destination
     de: Aufstrebendes Skibergsteiger-Ziel
     fr: Destination émergente de ski-alpinisme
+    fa: "مقصد نوظهور اسکی کوهستان"
+    ar: "وجهة ناشئة لتسلق الجبال بالزلاجات"
   description:
     en: Mountain region with growing documented ski mountaineering activity, developing local guiding or touring communities, and expanding public route knowledge.
     de: Gebirgsregion mit zunehmender dokumentierter Skibergsteiger-Aktivität, wachsender lokaler Szene und sich entwickelnder Routendokumentation.
     fr: Région montagneuse où le ski-alpinisme documenté se développe rapidement avec une communauté locale active et des ressources encore en structuration.
+    fa: "منطقه‌ای کوهستانی که فعالیت مستند اسکی کوهستان، جامعهٔ محلی راهنمایان یا اهل تورینگ و دانش عمومی مسیرها در آن رو به رشد است."
+    ar: "منطقة جبلية يتزايد فيها النشاط الموثق لتسلق الجبال بالزلاجات، وتتطور فيها مجتمعات الإرشاد أو التجوال المحلية والمعرفة العامة بالمسارات."
 
 - id: lesser_known
   badge_style: "badge--teal"
@@ -53,14 +71,20 @@
     en: Lesser-Known Destination
     de: Weniger bekanntes Ziel
     fr: Destination méconnue
+    fa: "مقصد کمترشناخته‌شده"
+    ar: "وجهة أقل شهرة"
   full_title:
     en: Lesser-Known Destination
     de: Weniger bekanntes Skibergsteiger-Ziel
     fr: Destination méconnue
+    fa: "مقصد کمترشناخته‌شده"
+    ar: "وجهة أقل شهرة"
   description:
     en: Credibly documented ski mountaineering area rarely featured in mainstream international publications, often documented primarily in local-language sources.
     de: Seriös dokumentiertes Skibergsteiger-Gebiet, das international selten dargestellt wird und oft vorwiegend in lokalsprachigen Quellen beschrieben ist.
     fr: Massif disposant d'une pratique documentée mais rarement mis en avant dans les médias internationaux, souvent décrit dans des sources locales.
+    fa: "منطقهٔ اسکی کوهستان با مستندات معتبر که در نشریه‌های پرمخاطب بین‌المللی کمتر به چشم می‌خورد و بیشتر در منابع زبان محلی ثبت شده است."
+    ar: "منطقة موثقة توثيقًا موثوقًا لتسلق الجبال بالزلاجات، نادرًا ما تظهر في المنشورات الدولية الشائعة، وغالبًا ما توثقها مصادر باللغة المحلية."
 
 - id: remote_expedition
   badge_style: "badge--slate"
@@ -68,14 +92,20 @@
     en: Remote Expedition Region
     de: Abgelegene Expeditionsregion
     fr: Région d'expédition isolée
+    fa: "منطقهٔ دورافتادهٔ اکسپدیشن"
+    ar: "منطقة بعثات نائية"
   full_title:
     en: Remote Expedition Region
     de: Abgelegene Expeditionsregion
     fr: Région d'expédition isolée
+    fa: "منطقهٔ دورافتادهٔ اکسپدیشن"
+    ar: "منطقة بعثات نائية"
   description:
     en: Self-reliant high-mountain environment with limited winter infrastructure, sparse rescue capacity, and expedition-style logistical requirements.
     de: Abgelegener Hochgebirgsraum mit minimaler Winterinfrastruktur, begrenzter Bergrettung und expeditionsartiger Logistik.
     fr: Environnement de haute montagne isolé aux infrastructures hivernales limitées, nécessitant une autonomie complète de type expédition.
+    fa: "محیط کوهستان بلند که خودبسندگی می‌خواهد؛ با زیرساخت زمستانی محدود، توان امدادی اندک و نیاز به تدارکات اکسپدیشن."
+    ar: "بيئة جبال عالية تتطلب الاعتماد على الذات، ببنية شتوية محدودة وقدرات إنقاذ قليلة ومتطلبات لوجستية شبيهة بالبعثات."
 
 - id: research_area
   badge_style: "badge--muted"
@@ -83,11 +113,17 @@
     en: Research Area
     de: Forschungsgebiet
     fr: Zone de recherche
+    fa: "منطقهٔ در دست پژوهش"
+    ar: "منطقة قيد البحث"
   full_title:
     en: Research & Exploration Area
     de: Forschungs- & Erkundungsgebiet
     fr: Zone de recherche et d'exploration
+    fa: "منطقهٔ پژوهش و شناسایی"
+    ar: "منطقة بحث واستكشاف"
   description:
     en: Mountain environment with documented snow cover or isolated touring records requiring further field and local-source verification before full destination status.
     de: Gebirgsraum mit nachgewiesener Schneelage oder vereinzelten Befahrungen, der vor voller Gebietsaufnahme weitere Quellen- und Feldprüfung erfordert.
     fr: Massif présentant un potentiel nivologique ou des témoignages ponctuels nécessitant des vérifications complémentaires avant confirmation éditoriale.
+    fa: "محیطی کوهستانی با پوشش برف مستند یا گزارش‌های پراکندهٔ تورینگ که پیش از ثبت به‌عنوان مقصد کامل، به راستی‌آزمایی بیشتر میدانی و محلی نیاز دارد."
+    ar: "بيئة جبلية ذات غطاء ثلجي موثق أو سجلات متفرقة للتجوال، تحتاج إلى مزيد من التحقق الميداني والمحلي قبل اعتمادها وجهة كاملة."

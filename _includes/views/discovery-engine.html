@@ -187,12 +187,15 @@
       </thead>
       <tbody>
         {% for cand in backlog.candidates %}
+          {% assign name_key = "name_" | append: current_lang %}
+          {% assign country_key = "country_" | append: current_lang %}
+          {% assign range_key = "mountain_range_" | append: current_lang %}
           {% assign st_obj = backlog.pipeline_stages | where: "key", cand.stage | first %}
           {% assign target_cls = classifications | where: "id", cand.target_classification | first %}
           <tr>
-            <td><strong>{{ cand.name }}</strong><br><small style="color:var(--muted);">{{ cand.research_notes[current_lang] | default: cand.research_notes.en }}</small></td>
-            <td>{{ cand.country }}</td>
-            <td>{{ cand.mountain_range }}</td>
+            <td><strong>{{ cand[name_key] | default: cand.name }}</strong><br><small style="color:var(--muted);">{{ cand.research_notes[current_lang] | default: cand.research_notes.en }}</small></td>
+            <td>{{ cand[country_key] | default: cand.country }}</td>
+            <td>{{ cand[range_key] | default: cand.mountain_range }}</td>
             <td>{% if target_cls %}<span class="badge {{ target_cls.badge_style }}">{{ target_cls.label[current_lang] | default: target_cls.label.en }}</span>{% endif %}</td>
             <td><span class="badge badge--muted">{{ st_obj[current_lang] | default: cand.stage }}</span></td>
           </tr>
