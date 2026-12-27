@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic editions go live page by page
+
+- **Change type:** Both
+- **Sections affected:** Header; Part A Sections 6.1, 6.3; Part B Section 28.1 Subsystem 3b
+- **Summary:** Replaced the single first release of the Persian and Arabic editions. The home pages go live first, then every other page once its six language reviews are finished and applied. Part B records the per-page publishing gate: unreviewed pages are not built, live pages do not link to them, and the validators fail on either. Until the editions have their own legal, policy, and contact pages, the footer links to the English ones and says so.
+- **Reason for change:** Owner decision on the release order.
+- **Related implementation paths / commits:** `_data/site/languages.yml`, `_includes/live-links.html`, `_includes/live-nav.html`, `_includes/live-pages.html`, `_layouts/default.html`, `_layouts/home.html`, `scripts/editions.py`, `scripts/validate-editorial.py`, `scripts/validate-site-seo.py`
+
 ## 2026-12-27 — Persian and Arabic reference items drafted (switched off)
 
 - **Change type:** Implementation status update

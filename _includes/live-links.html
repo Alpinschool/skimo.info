@@ -34,4 +34,4 @@
   {%- assign previous_part = part -%}
 {%- endfor -%}
 {%- endcapture -%}
-{{ linked_html | replace: "<li></li>", "" | replace: '<div class="card__footer"></div>', "" }}
+{{ linked_html | replace: "<li></li>", "" | replace: '<div class="card__footer"></div>', "" | replace: '<p style="margin-top: 0.9rem;"></p>', "" }}
