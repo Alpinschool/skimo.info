@@ -1,0 +1,7 @@
+{%- comment -%}
+  One "<<translation_id>>lang|url|indexable|in_sitemap" record per translated page
+  and document. Rendered once per build through include_cached, because filtering
+  site.pages and site.documents again on every page dominates the build time.
+{%- endcomment -%}
+{%- for item in site.pages -%}{%- if item.translation_id -%}<<{{ item.translation_id }}>>{{ item.lang }}|{{ item.url | replace: "index.html", "" }}|{% if item.noindex == true or item.status == "draft" %}0|0{% else %}1|{% if item.sitemap == false %}0{% else %}1{% endif %}{% endif %}{%- endif -%}{%- endfor -%}
+{%- for item in site.documents -%}{%- if item.translation_id -%}<<{{ item.translation_id }}>>{{ item.lang }}|{{ item.url | replace: "index.html", "" }}|{% if item.noindex == true or item.status == "draft" %}0|0{% else %}1|{% if item.sitemap == false %}0{% else %}1{% endif %}{% endif %}{%- endif -%}{%- endfor -%}

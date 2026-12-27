@@ -11,6 +11,8 @@ import re
 import sys
 import yaml
 
+from editions import codes, is_companion_article, load_editions, published
+
 ROOT = Path(__file__).resolve().parent.parent
 
 COLLECTIONS = [
@@ -25,7 +27,10 @@ COLLECTIONS = [
     "_glossary",
 ]
 
-VALID_LANGS = {"en", "de", "fr"}
+EDITIONS = load_editions()
+VALID_LANGS = set(codes(EDITIONS))
+ENABLED_LANGS = codes(published(EDITIONS))
+JOURNAL_LANGS = [entry["code"] for entry in EDITIONS if entry.get("has_journal")]
 VALID_STATUSES = {"draft", "review", "scheduled", "published", "archived"}
 VALID_TYPES = {
     "article",
@@ -78,9 +83,47 @@ def parse_front_matter(path: Path):
     return data if isinstance(data, dict) else {}, text
 
 
+def is_companion_article_linked(text: str) -> bool:
+    return any(is_companion_article(url) for url in re.findall(r"https?://[^\s\"')>]+", text))
+
+
+def validate_edition_config(errors: list[str]) -> None:
+    """languages.yml, the translation files, and the two build configs must agree."""
+    base = yaml.safe_load((ROOT / "_data/translations/en.yml").read_text(encoding="utf-8"))
+    for lang in codes(EDITIONS):
+        path = ROOT / "_data" / "translations" / f"{lang}.yml"
+        if not path.exists():
+            if lang in ENABLED_LANGS:
+                errors.append(f"_data/translations/{lang}.yml: missing for an enabled edition")
+            continue
+        strings = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        for key in base:
+            if strings.get(key) in (None, "", []):
+                errors.append(f"_data/translations/{lang}.yml: missing '{key}'")
+        if len(strings.get("months") or []) != 12:
+            errors.append(f"_data/translations/{lang}.yml: 'months' must list 12 names")
+
+    config = yaml.safe_load((ROOT / "_config.yml").read_text(encoding="utf-8"))
+    preview = yaml.safe_load((ROOT / "_config_preview.yml").read_text(encoding="utf-8"))
+    excluded = list(config.get("exclude") or [])
+    edition_excludes = {lang: [f"{lang}/", f"_*/{lang}/*"] for lang in codes(EDITIONS)}
+    for lang, patterns in edition_excludes.items():
+        for pattern in patterns:
+            if lang in ENABLED_LANGS and pattern in excluded:
+                errors.append(f"_config.yml: edition '{lang}' is enabled but '{pattern}' is excluded")
+            elif lang not in ENABLED_LANGS and pattern not in excluded:
+                errors.append(f"_config.yml: edition '{lang}' is switched off, so exclude '{pattern}'")
+    all_edition_patterns = {p for patterns in edition_excludes.values() for p in patterns}
+    if (preview.get("exclude") or []) != [p for p in excluded if p not in all_edition_patterns]:
+        errors.append("_config_preview.yml: 'exclude' must repeat _config.yml without the edition folders")
+    if config.get("preview_editions"):
+        errors.append("_config.yml: preview_editions belongs in _config_preview.yml only")
+
+
 def main() -> int:
     errors = []
     warnings = []
+    validate_edition_config(errors)
 
     authors_data = yaml.safe_load((ROOT / "_data/authors/authors.yml").read_text(encoding="utf-8"))
     if isinstance(authors_data, list):
@@ -127,7 +170,7 @@ def main() -> int:
                 if not isinstance(dv, int) or dv <= 0:
                     errors.append(f"_data/images.yml[{iid}]: invalid {dim} '{dv}'")
 
-            for req_txt in ("alt_en", "alt_de", "alt_fr", "caption_en", "caption_de", "caption_fr"):
+            for req_txt in [f"{kind}_{lang}" for kind in ("alt", "caption") for lang in ENABLED_LANGS]:
                 tv = img.get(req_txt)
                 if not tv or not isinstance(tv, str) or not tv.strip():
                     errors.append(f"_data/images.yml[{iid}]: missing {req_txt}")
@@ -165,8 +208,8 @@ def main() -> int:
     records = []
 
     # Blog category taxonomy (used for /blog/category/#<slug> fragment targets)
-    category_slugs_by_lang: dict[str, set[str]] = {lang: set() for lang in VALID_LANGS}
-    for lang in VALID_LANGS:
+    category_slugs_by_lang: dict[str, set[str]] = {lang: set() for lang in JOURNAL_LANGS}
+    for lang in JOURNAL_LANGS:
         cat_path = ROOT / "_data" / "categories" / f"{lang}.yml"
         if not cat_path.exists():
             errors.append(f"_data/categories/{lang}.yml: missing category taxonomy")
@@ -228,7 +271,13 @@ def main() -> int:
             if not fm.get("last_modified_at"):
                 errors.append(f"{rel}: missing last_modified_at")
 
-            if coll == "_posts" and lang in VALID_LANGS:
+            if coll == "_posts" and lang in VALID_LANGS and lang not in JOURNAL_LANGS:
+                errors.append(f"{rel}: edition '{lang}' has no journal, so it cannot have posts")
+
+            if lang == "fa" and is_companion_article_linked(raw):
+                errors.append(f"{rel}: the Persian edition must not link to kavehrs.com articles")
+
+            if coll == "_posts" and lang in JOURNAL_LANGS:
                 cat_slug = fm.get("category_slug") or fm.get("category")
                 allowed = category_slugs_by_lang.get(lang) or set()
                 if not cat_slug:
@@ -358,15 +407,17 @@ def main() -> int:
                 errors.append(f"{rel}: draft must have status 'draft' or 'review'")
 
     # 3b. Validate hero_image_id / card_image / hero_image references on top-level language pages
-    for lang_dir in ("en", "de", "fr"):
+    for lang_dir in codes(EDITIONS):
         ld = ROOT / lang_dir
         if not ld.exists():
             continue
         for md in sorted(ld.rglob("*.md")):
             rel = md.relative_to(ROOT).as_posix()
-            fm, _ = parse_front_matter(md)
+            fm, raw = parse_front_matter(md)
             if not isinstance(fm, dict):
                 continue
+            if lang_dir == "fa" and is_companion_article_linked(raw):
+                errors.append(f"{rel}: the Persian edition must not link to kavehrs.com articles")
             for img_field in ("hero_image_id", "card_image", "hero_image"):
                 img_id = fm.get(img_field)
                 if img_id and img_id not in valid_images:

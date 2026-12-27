@@ -1,16 +1,8 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign image = site.data.images | where: "id", include.id | first %}
 {% if image %}
-  {% if current_lang == "de" %}
-    {% assign alt = image.alt_de %}
-    {% assign caption = image.caption_de %}
-  {% elsif current_lang == "fr" %}
-    {% assign alt = image.alt_fr %}
-    {% assign caption = image.caption_fr %}
-  {% else %}
-    {% assign alt = image.alt_en %}
-    {% assign caption = image.caption_en %}
-  {% endif %}
+  {% assign alt_key = "alt_" | append: current_lang %}
+  {% assign alt = image[alt_key] | default: image.alt_en %}
   {% assign loading = include.loading | default: "lazy" %}
   {% assign sizes = include.sizes | default: "(min-width: 900px) 50vw, 100vw" %}
   <img

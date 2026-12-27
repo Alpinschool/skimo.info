@@ -2,7 +2,7 @@
 {% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
 {% assign lang_prefix = lang_obj.prefix %}
 {% assign lang_home_url = lang_obj.home_url | default: "/" %}
-{% assign t = site.data.translations[current_lang] %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign cfg = site.data.site.config %}
 {% assign contact_configured = false %}
 {% if site.contact_form.endpoint and site.contact_form.endpoint != "" %}{% assign contact_configured = true %}{% endif %}
@@ -36,7 +36,7 @@
       </div>
       <label class="form-checkbox">
         <input type="checkbox" name="privacy_consent" required>
-        <span>{{ t.form_privacy_consent }} (<a href="{{ lang_prefix | append: '/privacy/' | relative_url }}">Privacy</a>)</span>
+        <span>{{ t.form_privacy_consent }} (<a href="{{ lang_prefix | append: '/privacy/' | relative_url }}">{{ t.privacy_link_label }}</a>)</span>
       </label>
       <p class="form-status" data-form-status hidden aria-live="polite"></p>
       <div><button type="submit" class="btn btn--primary">{{ t.form_send }}</button></div>

@@ -9,6 +9,9 @@ Audits the generated `_site/` directory for:
 3. Built JSON (search/map indexes) and XML (sitemaps/Atom feeds) well-formedness.
 4. Commit-SHA asset versioning (no Unix timestamp `?v=`) and lazy Leaflet loading
    on destination and route pages.
+5. Language editions from `_data/site/languages.yml`: switched-off editions leave no
+   pages or references, editions without a journal have no blog or feed links, and
+   `dir` matches the edition's text direction.
 """
 
 from __future__ import annotations
@@ -21,6 +24,8 @@ import re
 import sys
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
+
+from editions import codes, is_companion_article, load_editions, published
 
 SITE_ORIGIN = "https://skimo.info"
 KAVEHRS_ORIGIN = "https://www.kavehrs.com"
@@ -52,8 +57,11 @@ class PageMetadataParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.html_lang: str | None = None
+        self.html_dir = ""
+        self.links: list[tuple[str, str]] = []
         self.canonical: str | None = None
         self.robots: list[str] = []
+        self.alternate_locales: list[str] = []
         self.is_redirect = False
         self.hreflangs: list[tuple[str, str]] = []
         self.jsonld_blocks: list[str] = []
@@ -66,15 +74,20 @@ class PageMetadataParser(HTMLParser):
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         attr_map = {k.lower(): (v or "") for k, v in attrs}
         t = tag.lower()
+        if t in ("a", "link") and attr_map.get("href"):
+            self.links.append((t, attr_map["href"].strip()))
 
         if t == "html" and "lang" in attr_map:
             self.html_lang = attr_map["lang"].strip().lower()
+            self.html_dir = attr_map.get("dir", "").strip().lower()
         elif t == "meta":
             name = attr_map.get("name", "").strip().lower()
             http_equiv = attr_map.get("http-equiv", "").strip().lower()
             content = attr_map.get("content", "").strip()
             if name == "robots" and content:
                 self.robots.append(content.lower())
+            if attr_map.get("property") == "og:locale:alternate":
+                self.alternate_locales.append(content)
             if http_equiv == "refresh":
                 self.is_redirect = True
         elif t == "link":
@@ -83,7 +96,7 @@ class PageMetadataParser(HTMLParser):
             if "canonical" in rels and href:
                 self.canonical = href
             if "alternate" in rels and "hreflang" in attr_map and href:
-                self.hreflangs.append((attr_map["hreflang"].strip().lower(), href))
+                self.hreflangs.append((attr_map["hreflang"].lower(), href))
             if "stylesheet" in rels and href:
                 self.stylesheets.append(href)
         elif t == "script":
@@ -210,25 +223,63 @@ def validate_jsonld_block(raw: str, rel: str, idx: int, errors: list[str]) -> No
             validate_jsonld_node(root, rel, idx, errors)
 
 
-def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int, int]:
+def edition_of_path(path: str, edition_codes: list[str]) -> str | None:
+    first = path.lstrip("/").split("/", 1)[0]
+    return first if first in edition_codes else None
+
+
+def validate_edition_page(
+    rel: str,
+    hp: PageMetadataParser,
+    editions: list[dict],
+    active_codes: list[str],
+    errors: list[str],
+) -> None:
+    all_codes = codes(editions)
+    by_code = {entry["code"]: entry for entry in editions}
+    page_lang = by_code.get(hp.html_lang or "")
+    if page_lang and hp.html_dir != page_lang.get("direction", "ltr"):
+        errors.append(f"{rel}: <html dir='{hp.html_dir}'> does not match edition '{hp.html_lang}'")
+
+    for tag, href in hp.links:
+        if hp.html_lang == "fa" and is_companion_article(href):
+            errors.append(f"{rel}: Persian page links to a kavehrs.com article: {href}")
+        parsed = urlparse(href)
+        if parsed.netloc and f"{parsed.scheme}://{parsed.netloc}" != SITE_ORIGIN:
+            continue
+        target = edition_of_path(parsed.path, all_codes) if parsed.path.startswith("/") else None
+        if target is None:
+            continue
+        if target not in active_codes:
+            errors.append(f"{rel}: <{tag}> points to switched-off edition '{target}': {href}")
+        elif not by_code[target].get("has_journal") and parsed.path.startswith(f"/{target}/blog/"):
+            errors.append(f"{rel}: <{tag}> points to a blog that edition '{target}' does not have: {href}")
+    if page_lang and not page_lang.get("has_journal"):
+        for tag, href in hp.links:
+            path = urlparse(href).path
+            if path.startswith("/blog/") or path.endswith("/blog/feed.xml"):
+                errors.append(f"{rel}: edition '{hp.html_lang}' has no journal but <{tag}> links to {href}")
+
+
+def validate_xml_and_json_files(
+    site_dir: Path, editions: list[dict], preview: bool, errors: list[str]
+) -> tuple[int, int]:
+    active = published(editions, preview)
+    enabled_codes = codes(published(editions))
     json_checked = 0
-    for jrel in (
-        "search.json",
-        "en/search.json",
-        "de/search.json",
-        "fr/search.json",
-        "map-data.json",
-        "en/map-data.json",
-        "de/map-data.json",
-        "fr/map-data.json",
-    ):
+    json_files = {"search.json": True, "map-data.json": True}
+    for code in codes(active):
+        # A previewed edition may still have no reference items.
+        json_files[f"{code}/search.json"] = code in enabled_codes
+        json_files[f"{code}/map-data.json"] = code in enabled_codes
+    for jrel, must_have_items in json_files.items():
         jpath = site_dir / jrel
         if not jpath.is_file():
             errors.append(f"{jrel}: expected built JSON file is missing")
             continue
         try:
             parsed = json.loads(jpath.read_text(encoding="utf-8"))
-            if not isinstance(parsed, list) or len(parsed) == 0:
+            if not isinstance(parsed, list) or (must_have_items and len(parsed) == 0):
                 errors.append(f"{jrel}: expected non-empty JSON array")
         except Exception as exc:
             errors.append(f"{jrel}: invalid JSON: {exc}")
@@ -238,7 +289,11 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
     xml_files = sorted(
         list(site_dir.glob("sitemap*.xml"))
         + [site_dir / "blog" / "feed.xml"]
-        + [site_dir / lang / "blog" / "feed.xml" for lang in ("en", "de", "fr")]
+        + [
+            site_dir / entry["code"] / "blog" / "feed.xml"
+            for entry in active
+            if entry.get("has_journal")
+        ]
     )
     ns = {
         "sm": "http://www.sitemaps.org/schemas/sitemap/0.9",
@@ -271,14 +326,14 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
                 links: dict[str, str] = {}
                 for xel in url_el.findall("xhtml:link", ns):
                     if xel.attrib.get("rel") == "alternate" and "hreflang" in xel.attrib:
-                        hl = xel.attrib["hreflang"].strip().lower()
+                        hl = xel.attrib["hreflang"].lower()
                         href = xel.attrib.get("href", "").strip()
                         if hl in links:
                             errors.append(f"{rel}: duplicate xhtml:link hreflang='{hl}' on {loc}")
                         links[hl] = href
                         if is_published_persian_alternate(hl, href):
                             continue
-                        if hl == "fa":
+                        if hl == "fa" and "fa" not in codes(active):
                             errors.append(
                                 f"{rel}: xhtml:link hreflang='fa' must point to a published "
                                 f"{KAVEHRS_ORIGIN}/blog/... companion note, got {href}"
@@ -311,6 +366,11 @@ def validate_xml_and_json_files(site_dir: Path, errors: list[str]) -> tuple[int,
 def main() -> int:
     parser = argparse.ArgumentParser(description="Validate SKIMO built _site SEO, JSON-LD, and hreflang reciprocity.")
     parser.add_argument("--site-dir", default="_site", help="Path to built Jekyll _site directory")
+    parser.add_argument(
+        "--preview-editions",
+        action="store_true",
+        help="The site was built with _config_preview.yml, so switched-off editions are expected",
+    )
     args = parser.parse_args()
 
     site_dir = Path(args.site_dir).resolve()
@@ -319,6 +379,12 @@ def main() -> int:
         return 1
 
     errors: list[str] = []
+    editions = load_editions()
+    active_codes = codes(published(editions, args.preview_editions))
+    for code in codes(editions):
+        if code not in active_codes and (site_dir / code).exists():
+            errors.append(f"{code}/: edition is switched off in languages.yml but was built")
+
     html_files = sorted(site_dir.rglob("*.html"))
     if not html_files:
         print(f"ERROR: No HTML files found under {site_dir}", file=sys.stderr)
@@ -345,6 +411,8 @@ def main() -> int:
         if hp.is_redirect:
             redirect_count += 1
             continue
+
+        validate_edition_page(rel, hp, editions, active_codes, errors)
 
         # Validate every JSON-LD block even on noindex pages
         for idx, block in enumerate(hp.jsonld_blocks, start=1):
@@ -382,7 +450,7 @@ def main() -> int:
             hreflang_map[hl] = href
             if is_published_persian_alternate(hl, href):
                 continue
-            if hl == "fa":
+            if hl == "fa" and "fa" not in active_codes:
                 errors.append(
                     f"{rel}: hreflang='fa' must point to a published {KAVEHRS_ORIGIN}/blog/... "
                     f"companion note, got {href}"
@@ -390,6 +458,9 @@ def main() -> int:
                 continue
             if url_to_site_file(site_dir, href) is None:
                 errors.append(f"{rel}: hreflang='{hl}' target does not exist in _site: {href}")
+
+        if not all(hp.alternate_locales):
+            errors.append(f"{rel}: empty og:locale:alternate")
 
         if not hreflang_map:
             errors.append(f"{rel}: indexable page missing hreflang annotations")
@@ -428,7 +499,7 @@ def main() -> int:
                     f"({sorted(hl_map.items())} != {sorted(target_map.items())})"
                 )
 
-    json_checked, xml_checked = validate_xml_and_json_files(site_dir, errors)
+    json_checked, xml_checked = validate_xml_and_json_files(site_dir, editions, args.preview_editions, errors)
 
     print(
         f"Audited {len(html_files)} HTML files "

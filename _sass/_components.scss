@@ -264,7 +264,7 @@
 .callout {
   padding: 1.25rem 1.45rem;
   border: 1px solid var(--line);
-  border-left: 4px solid var(--glacier);
+  border-inline-start: 4px solid var(--glacier);
   background: var(--surface);
   border-radius: var(--radius);
   margin: 1.5rem 0;
@@ -273,13 +273,13 @@
 .callout--answer {
   background: var(--glacier-tint);
   border-color: var(--line);
-  border-left-color: var(--glacier);
+  border-inline-start-color: var(--glacier);
 }
 
 .callout--safety {
   background: var(--orange-tint);
   border-color: var(--line);
-  border-left-color: var(--orange);
+  border-inline-start-color: var(--orange);
 }
 
 .callout__title {
@@ -494,7 +494,7 @@
 }
 
 .toc-list li.toc-sub {
-  padding-left: 0.85rem;
+  padding-inline-start: 0.85rem;
   font-size: 0.86rem;
 }
 
@@ -555,7 +555,7 @@
   cursor: pointer;
   display: block;
   width: 100%;
-  text-align: left;
+  text-align: start;
 }
 
 dialog.lightbox {
@@ -1022,7 +1022,7 @@ dialog.lightbox::backdrop {
 }
 
 .map-gpx-toggle {
-  margin-right: auto;
+  margin-inline-end: auto;
   align-items: center;
 }
 
@@ -1091,7 +1091,7 @@ dialog.lightbox::backdrop {
   max-height: 700px;
   height: 64vh;
   min-height: 540px;
-  border-left: 1px solid var(--line);
+  border-inline-start: 1px solid var(--line);
   background: var(--paper);
 }
 
@@ -1118,7 +1118,7 @@ dialog.lightbox::backdrop {
 
 .map-list-item {
   width: 100%;
-  text-align: left;
+  text-align: start;
   padding: 0.8rem 0.9rem;
   background: var(--surface);
   border: 1px solid var(--line);
@@ -1163,7 +1163,7 @@ dialog.lightbox::backdrop {
   font: inherit;
   font-weight: 700;
   color: var(--ink);
-  text-align: left;
+  text-align: start;
   cursor: pointer;
 }
 
@@ -1347,7 +1347,7 @@ dialog.lightbox::backdrop {
   }
 
   .map-sidebar {
-    border-left: 0;
+    border-inline-start: 0;
     border-top: 1px solid var(--line);
     min-height: 280px;
     height: auto;
@@ -1559,7 +1559,7 @@ dialog.lightbox::backdrop {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--muted);
-  margin-right: 0.15rem;
+  margin-inline-end: 0.15rem;
 }
 
 .discipline-pills a.badge {

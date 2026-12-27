@@ -4,41 +4,18 @@
     <loc>{{ loc }}</loc>
     {% assign lastmod_val = item.last_modified_at | default: item.updated | default: item.date %}
     {% if lastmod_val %}<lastmod>{{ lastmod_val | date: "%Y-%m-%d" }}</lastmod>{% endif %}
-    {% if item.layout == "landing" or item.translation_id == "home" %}
-    <xhtml:link rel="alternate" hreflang="en" href="{{ '/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="de" href="{{ '/de/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="fr" href="{{ '/fr/' | absolute_url }}" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}" />
-    {% elsif item.translation_id %}
-      {% assign m_pages = site.pages | where: "translation_id", item.translation_id %}
-      {% assign m_docs = site.documents | where: "translation_id", item.translation_id %}
-      {% assign url_en = nil %}{% assign url_de = nil %}{% assign url_fr = nil %}{% assign url_fa = nil %}
-      {% include persian-companion-url.html translation_id=item.translation_id %}
-      {% if persian_companion_url %}{% assign url_fa = persian_companion_url %}{% endif %}
-      {% for m in m_pages %}
-        {% unless m.noindex == true or m.sitemap == false or m.status == "draft" %}
-          {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-          {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-          {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% endunless %}
+    {% if item.translation_id %}
+      {% capture alternates_raw %}{% include_cached translation-urls.html tid=item.translation_id mode="sitemap" %}{% endcapture %}
+      {% assign alternates = alternates_raw | strip | split: ";" %}
+      {% assign x_default = nil %}
+      {% for alt in alternates %}
+        {% assign alt_parts = alt | split: "|" %}
+        {% if x_default == nil and alt_parts[2] == "site" %}{% assign x_default = alt_parts[1] %}{% endif %}
+        <xhtml:link rel="alternate" hreflang="{{ alt_parts[0] }}" href="{{ alt_parts[1] }}" />
       {% endfor %}
-      {% for m in m_docs %}
-        {% unless m.noindex == true or m.sitemap == false or m.status == "draft" %}
-          {% if m.lang == "en" %}{% assign url_en = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-          {% if m.lang == "de" %}{% assign url_de = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-          {% if m.lang == "fr" %}{% assign url_fr = m.url | replace: "index.html", "" | absolute_url %}{% endif %}
-        {% endunless %}
-      {% endfor %}
-      {% if url_en %}<xhtml:link rel="alternate" hreflang="en" href="{{ url_en }}" />{% endif %}
-      {% if url_de %}<xhtml:link rel="alternate" hreflang="de" href="{{ url_de }}" />{% endif %}
-      {% if url_fr %}<xhtml:link rel="alternate" hreflang="fr" href="{{ url_fr }}" />{% endif %}
-      {% if url_fa %}<xhtml:link rel="alternate" hreflang="fa" href="{{ url_fa }}" />{% endif %}
-      {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
-      {% if url_en %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_en }}" />{% elsif url_de %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_de }}" />{% elsif url_fr %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ url_fr }}" />{% else %}<xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />{% endif %}
+      <xhtml:link rel="alternate" hreflang="x-default" href="{{ x_default | default: loc }}" />
     {% else %}
     <xhtml:link rel="alternate" hreflang="{{ item.lang | default: 'en' }}" href="{{ loc }}" />
-    {% include persian-companion-url.html translation_id=item.translation_id %}
-    {% if persian_companion_url %}<xhtml:link rel="alternate" hreflang="fa" href="{{ persian_companion_url }}" />{% endif %}
     <xhtml:link rel="alternate" hreflang="x-default" href="{{ loc }}" />
     {% endif %}
   </url>

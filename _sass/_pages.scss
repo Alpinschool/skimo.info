@@ -28,7 +28,7 @@
   inset: 0;
   z-index: 1;
   background: linear-gradient(
-    108deg,
+    var(--hero-scrim-angle, 108deg),
     rgba(6, 23, 34, 0.92) 0%,
     rgba(6, 23, 34, 0.74) 50%,
     rgba(6, 23, 34, 0.42) 100%
@@ -125,7 +125,7 @@
   margin: 1.75rem 0 0;
   font-size: 0.78rem;
   color: rgba(226, 238, 246, 0.82);
-  text-align: right;
+  text-align: end;
 }
 
 .section-head {
@@ -189,7 +189,7 @@
     grid-template-columns: 1fr;
   }
   .hero-credit {
-    text-align: left;
+    text-align: start;
   }
 }
 
@@ -224,7 +224,7 @@
   inset: 0;
   z-index: 1;
   background: linear-gradient(
-    102deg,
+    var(--hero-scrim-angle, 102deg),
     rgba(6, 23, 34, 0.92) 0%,
     rgba(6, 23, 34, 0.76) 48%,
     rgba(6, 23, 34, 0.34) 100%

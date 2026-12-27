@@ -45,60 +45,26 @@
 {% endif %}
 <link rel="canonical" href="{{ canonical_url }}">
 
-{% comment %} Resolve actual published translations via translation_id {% endcomment %}
-{% assign alt_en = nil %}
-{% assign alt_de = nil %}
-{% assign alt_fr = nil %}
-{% assign alt_fa = nil %}
-{% include persian-companion-url.html translation_id=page.translation_id %}
-{% if persian_companion_url %}{% assign alt_fa = persian_companion_url %}{% endif %}
-{% if page.layout == "landing" or page.translation_id == "home" %}
-  {% assign alt_en = '/' | absolute_url %}
-  {% assign alt_de = '/de/' | absolute_url %}
-  {% assign alt_fr = '/fr/' | absolute_url %}
-  <link rel="alternate" hreflang="en" href="{{ alt_en }}">
-  <link rel="alternate" hreflang="de" href="{{ alt_de }}">
-  <link rel="alternate" hreflang="fr" href="{{ alt_fr }}">
-  <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">
-{% elsif page.translation_id %}
-  {% assign matched_pages = site.pages | where: "translation_id", page.translation_id %}
-  {% assign matched_docs = site.documents | where: "translation_id", page.translation_id %}
-  {% for item in matched_pages %}
-    {% unless item.noindex == true or item.status == "draft" %}
-      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% endunless %}
+{% comment %} Published versions of this page as "code|url|kind" records; also used by structured-data.html {% endcomment %}
+{% assign alternates = "" | split: ";" %}
+{% if page.translation_id %}
+  {% capture alternates_raw %}{% include_cached translation-urls.html tid=page.translation_id mode="seo" %}{% endcapture %}
+  {% assign alternates = alternates_raw | strip | split: ";" %}
+  {% comment %} x-default is the first on-site version in edition order, so every page of a cluster names the same one {% endcomment %}
+  {% assign x_default = nil %}
+  {% for alt in alternates %}
+    {% assign alt_parts = alt | split: "|" %}
+    {% if x_default == nil and alt_parts[2] == "site" %}{% assign x_default = alt_parts[1] %}{% endif %}
+    <link rel="alternate" hreflang="{{ alt_parts[0] }}" href="{{ alt_parts[1] }}">
   {% endfor %}
-  {% for item in matched_docs %}
-    {% unless item.noindex == true or item.status == "draft" %}
-      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% endunless %}
-  {% endfor %}
-  {% if alt_en %}<link rel="alternate" hreflang="en" href="{{ alt_en }}">{% endif %}
-  {% if alt_de %}<link rel="alternate" hreflang="de" href="{{ alt_de }}">{% endif %}
-  {% if alt_fr %}<link rel="alternate" hreflang="fr" href="{{ alt_fr }}">{% endif %}
-  {% if alt_fa %}<link rel="alternate" hreflang="fa" href="{{ alt_fa }}">{% endif %}
-  {% comment %} Stable x-default across the cluster (EN > DE > FR) so DE/FR-only pairs stay reciprocal {% endcomment %}
-  {% if alt_en %}
-    <link rel="alternate" hreflang="x-default" href="{{ alt_en }}">
-  {% elsif alt_de %}
-    <link rel="alternate" hreflang="x-default" href="{{ alt_de }}">
-  {% elsif alt_fr %}
-    <link rel="alternate" hreflang="x-default" href="{{ alt_fr }}">
-  {% else %}
-    <link rel="alternate" hreflang="x-default" href="{{ canonical_url }}">
-  {% endif %}
+  <link rel="alternate" hreflang="x-default" href="{{ x_default | default: canonical_url }}">
 {% else %}
   <link rel="alternate" hreflang="{{ current_lang }}" href="{{ canonical_url }}">
-  {% if alt_fa %}<link rel="alternate" hreflang="fa" href="{{ alt_fa }}">{% endif %}
   <link rel="alternate" hreflang="x-default" href="{{ canonical_url }}">
 {% endif %}
 
 {% comment %} Language-specific Atom feed autodiscovery {% endcomment %}
-{% if lang_obj %}
+{% if lang_obj.has_journal %}
 <link rel="alternate" type="application/atom+xml" title="{{ site.title }} {{ lang_obj.label }} Journal" href="{{ lang_obj.feed_url | absolute_url }}">
 {% endif %}
 
@@ -119,10 +85,10 @@
 {% if lang_obj %}
 <meta property="og:locale" content="{{ lang_obj.og_locale }}">
 {% endif %}
-{% if alt_en and current_lang != "en" %}<meta property="og:locale:alternate" content="en_US">{% endif %}
-{% if alt_de and current_lang != "de" %}<meta property="og:locale:alternate" content="de_DE">{% endif %}
-{% if alt_fr and current_lang != "fr" %}<meta property="og:locale:alternate" content="fr_FR">{% endif %}
-{% if alt_fa %}<meta property="og:locale:alternate" content="fa_IR">{% endif %}
+{% for alt in alternates %}
+{% assign alt_code = alt | split: "|" | first %}
+{% if alt_code != current_lang %}{% assign alt_lang = lang_list | where: "code", alt_code | first %}<meta property="og:locale:alternate" content="{{ alt_lang.og_locale }}">{% endif %}
+{% endfor %}
 
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ social_title | escape }}">

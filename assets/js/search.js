@@ -4,6 +4,9 @@
   var app = document.querySelector("[data-search-app]");
   if (!app) return;
 
+  var foldText = window.SKIMO.foldText;
+  var localizeDigits = window.SKIMO.localizeDigits;
+
   var input = app.querySelector("[data-search-input]");
   var scopeSelect = app.querySelector("[data-search-scope]");
   var typeSelect = app.querySelector("[data-search-type]");
@@ -51,6 +54,17 @@
       .replace(/</g, "&lt;")
       .replace(/>/g, "&gt;")
       .replace(/"/g, "&quot;");
+  }
+
+  // Editions with their own digits also use their own calendar for displayed dates.
+  function localizeDate(iso) {
+    if (localizeDigits(1) === "1") return iso;
+    return new Date(iso + "T00:00:00Z").toLocaleDateString(currentLang, {
+      timeZone: "UTC",
+      year: "numeric",
+      month: "long",
+      day: "numeric"
+    });
   }
 
   function populateFacet(selectEl, entries, preserveValue) {
@@ -124,13 +138,13 @@
   }
 
   function scoreItem(item, tokens) {
-    var title = (item.title || "").toLowerCase();
-    var summary = (item.summary || "").toLowerCase();
-    var tagsStr = (Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "").toLowerCase();
-    var discStr = ((Array.isArray(item.disciplines) ? item.disciplines.join(" ") : "") + " " + (item.primary_activity || "") + " " + (item.primary_activity_label || "")).toLowerCase();
-    var geoStr = ((item.continent_label || "") + " " + (item.classification_label || "") + " " + (item.country || "") + " " + (item.mountain_range || "")).toLowerCase();
-    var catStr = ((item.category || "") + " " + (item.category_label || "") + " " + (item.equipment_label || "")).toLowerCase();
-    var content = (item.content || "").toLowerCase();
+    var title = foldText(item.title || "");
+    var summary = foldText(item.summary || "");
+    var tagsStr = foldText(Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "");
+    var discStr = foldText((Array.isArray(item.disciplines) ? item.disciplines.join(" ") : "") + " " + (item.primary_activity || "") + " " + (item.primary_activity_label || ""));
+    var geoStr = foldText((item.continent_label || "") + " " + (item.classification_label || "") + " " + (item.country || "") + " " + (item.mountain_range || ""));
+    var catStr = foldText((item.category || "") + " " + (item.category_label || "") + " " + (item.equipment_label || ""));
+    var content = foldText(item.content || "");
     var score = 0;
 
     for (var i = 0; i < tokens.length; i++) {
@@ -254,7 +268,7 @@
       var equipFilter = equipmentSelect ? equipmentSelect.value : "all";
       var diffFilter = difficultySelect ? difficultySelect.value : "all";
       var sortBy = sortSelect ? sortSelect.value : "relevance";
-      var q = (input ? input.value : "").trim().toLowerCase();
+      var q = foldText(input ? input.value : "").trim();
 
       var filtered = scopedItems.filter(function (item) {
         if (typeFilter !== "all" && item.type !== typeFilter) return false;
@@ -312,7 +326,7 @@
 
       renderChips();
       if (statusEl) {
-        statusEl.textContent = totalMatched + " " + countLabel;
+        statusEl.textContent = localizeDigits(totalMatched) + " " + countLabel;
       }
       if (!resultsEl) return;
 
@@ -331,7 +345,7 @@
           if (item.country) metaParts.push("<span>" + escapeHtml(item.country) + "</span>");
           if (item.mountain_range) metaParts.push("<span>" + escapeHtml(item.mountain_range) + "</span>");
           if (item.difficulty_label) metaParts.push("<span class='badge badge--orange'>" + escapeHtml(item.difficulty_label) + "</span>");
-          if (item.date) metaParts.push("<span class='tabular'>" + escapeHtml(item.date) + "</span>");
+          if (item.date) metaParts.push("<span class='tabular'>" + escapeHtml(localizeDate(item.date)) + "</span>");
 
           var tagsHtml = "";
           if (Array.isArray(item.tags) && item.tags.length > 0) {

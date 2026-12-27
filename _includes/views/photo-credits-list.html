@@ -1,21 +1,14 @@
 {% assign current_lang = page.lang | default: "en" %}
-{% assign t = site.data.translations[current_lang] %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 
 <div class="gallery-grid">
   {% for img in site.data.images %}
-    {% if current_lang == "de" %}
-      {% assign cap = img.caption_de %}
-      {% assign alt = img.alt_de %}
-      {% assign loc = img.location_de %}
-    {% elsif current_lang == "fr" %}
-      {% assign cap = img.caption_fr %}
-      {% assign alt = img.alt_fr %}
-      {% assign loc = img.location_fr %}
-    {% else %}
-      {% assign cap = img.caption_en %}
-      {% assign alt = img.alt_en %}
-      {% assign loc = img.location_en %}
-    {% endif %}
+    {% assign cap_key = "caption_" | append: current_lang %}
+    {% assign alt_key = "alt_" | append: current_lang %}
+    {% assign loc_key = "location_" | append: current_lang %}
+    {% assign cap = img[cap_key] | default: img.caption_en %}
+    {% assign alt = img[alt_key] | default: img.alt_en %}
+    {% assign loc = img[loc_key] | default: img.location_en %}
     <figure class="editorial-figure" style="margin:0;">
       <button type="button" class="gallery-btn"
         data-lightbox-src="{{ img.src | relative_url }}"

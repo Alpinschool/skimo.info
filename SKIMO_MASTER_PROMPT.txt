@@ -6,10 +6,11 @@ Project:           SKIMO
 Canonical Domain:  https://skimo.info
 Repository:        https://github.com/Alpinschool/skimo.info
 Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
-Languages:         English (unprefixed /), German (/de/), French (/fr/)
+Languages:         English (unprefixed /), German (/de/), French (/fr/);
+                   Persian (/fa/) and Arabic (/ar/) approved, not yet public
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-19 (reciprocal Persian fa hreflang for published companion notes)
+Last Reviewed: 2026-12-27 (Persian and Arabic editions approved; groundwork built, switched off)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -372,14 +373,24 @@ contexts rather than serving as the default global hero image.
 
 
 --------------------------------------------------------------------------------
-6. THREE INDEPENDENT LANGUAGE EDITIONS
+6. INDEPENDENT LANGUAGE EDITIONS
 --------------------------------------------------------------------------------
 
-6.1 First-Class Trilingual Architecture
-SKIMO publishes three independent, first-class language editions:
+6.1 First-Class Multilingual Architecture
+SKIMO publishes three independent, first-class language editions with a journal:
 - English: unprefixed root URLs (/, /blog/, /guides/, /destinations/, …)
 - German:  /de/
 - French:  /fr/
+
+Two further editions without a journal are owner-approved (2026-12-27):
+- Persian: /fa/ (right-to-left, Solar Hijri dates and Persian digits, matching
+  https://www.kavehrs.com)
+- Arabic:  /ar/ (right-to-left)
+Their first public release contains the hub pages together with all 131
+reference items (destinations, routes, equipment, guides, research, events,
+trip reports, glossary) in both languages. Until that content is complete and
+reviewed, both editions stay switched off in production: no public pages,
+switcher entries, hreflang, or sitemap entries.
 
 English is the default edition: its canonical URLs have no /en/ prefix, and
 hreflang x-default points to the English (unprefixed) URL of each translation
@@ -392,6 +403,9 @@ Language switching never uses forced Accept-Language redirects that harm
 crawlability or user choice.
 
 6.2 Per-Edition Capabilities
+The Persian and Arabic editions have no journal: no posts, blog, category, tag,
+author, or archive pages, pagination, or Atom feed, and no links or empty
+sections that point to them. Every other capability below applies to them too.
 Every language edition independently supports:
 - Dedicated localized homepage
 - Localized primary, secondary, and footer navigation
@@ -416,7 +430,12 @@ Every language edition independently supports:
   one is published; otherwise they direct visitors cleanly to the target
   language's corresponding section or homepage without generating broken links.
 - Every page emits a self-referencing canonical URL and accurate hreflang
-  annotations for existing translations across en, de, fr, and x-default.
+  annotations for existing translations across en, de, fr, and x-default, plus
+  fa and ar once those editions are public.
+- The Persian edition never links to the articles on https://www.kavehrs.com.
+  The fa hreflang alternates that EN/DE/FR posts carry for their published
+  companion notes (Section 6.5) are not affected.
+- Text direction, digits, and calendar follow the edition's language data.
 
 6.4 Localized Terminology and Discipline Accuracy Policy (DE / FR)
 - German (/de/): Titles, meta descriptions, and general touring copy use
@@ -456,14 +475,17 @@ Every language edition independently supports:
      commands, and URLs unchanged)
   6. Tone and final proofread
 - All review findings must be applied prior to publication.
+- The same six-pass gate applies to all text of the Persian and Arabic editions
+  on skimo.info, with the target-language lenses adapted for Arabic.
 
 
 --------------------------------------------------------------------------------
 7. INDEPENDENT EDITORIAL BLOGS
 --------------------------------------------------------------------------------
 
-Each language operates an independent editorial journal (/blog/, /de/blog/,
-/fr/blog/) supporting:
+English, German, and French each operate an independent editorial journal
+(/blog/, /de/blog/, /fr/blog/); the Persian and Arabic editions have none
+(Section 6.2). Each journal supports:
 - Featured articles
 - Latest articles
 - Localized categories
@@ -915,7 +937,7 @@ Operator identity:
 - SKIMO (https://skimo.info) is operated by Kaveh Rezaei Shiraz
   (https://www.kavehrs.com).
 
-All three language editions provide complete editorial and legal governance
+Every language edition provides complete editorial and legal governance
 documentation:
 - About SKIMO
 - Mission and vision
@@ -952,14 +974,15 @@ commercial partnerships.
 - Self-referencing canonical URLs under https://skimo.info
 - Strict reciprocal hreflang annotations (en, de, fr, x-default, plus fa
   pointing to published companion notes on https://www.kavehrs.com/notes/ per
-  Section 6.5) emitted only for published translations
+  Section 6.5) emitted only for published translations; a Persian page on
+  skimo.info takes precedence over a companion note for the same translation
 - Complete Open Graph and social card metadata
-- Localized metadata and language attributes (html lang, og:locale)
+- Localized metadata and language attributes (html lang and dir, og:locale)
 - Segmented XML sitemap index and child sitemaps
 - Multilingual xhtml:link alternates in XML sitemaps
 - Clean robots.txt referencing the sitemap index and openly allowing search
   engine crawlers and AI search, citation, user-agent, and model-training bots
-- Per-language RSS/Atom feeds
+- RSS/Atom feeds for each edition with a journal
 - Visible and structured breadcrumbs
 - Accurate, descriptive image alt text
 - Semantic internal linking across hubs, collections, and glossary
@@ -1159,7 +1182,7 @@ Engineering standards:
 
 27.2 Quality Assurance Scope
 Pre-release and post-change verification covers all 18 operational areas:
-1.  All three language editions (/, /de/, /fr/)
+1.  All public language editions (/, /de/, /fr/; /fa/ and /ar/ once released)
 2.  Root multilingual landing page (/)
 3.  Primary, secondary, mobile, and footer navigation
 4.  Independent language blogs (categories, tags, authors, archives, pagination)
@@ -1220,7 +1243,11 @@ Status Vocabulary:
            scripts/validate_project.py, scripts/git_safety_check.py,
            scripts/test_validate_project.py, lighthouserc.json,
            docs/DEPLOYMENT.md, docs/LOCAL-DEVELOPMENT.md, docs/SEARCH-PINGS.md
-   Notes:  Uses github-pages gem and jekyll-redirect-from only. Local-first
+   Notes:  Uses the github-pages gem with jekyll-redirect-from and
+           jekyll-include-cache (both on the GitHub Pages plugin list). The
+           cached translation index replaces a per-page scan of all pages
+           and documents and cut the full local build from over 20 minutes to
+           about 3 minutes (2026-12-27). Local-first
            validation orchestrator (scripts/validate_project.py) reuses
            scripts/validate-editorial.py and scripts/validate-site-seo.py,
            writes commit-SHA asset version before local production builds,
@@ -1319,6 +1346,26 @@ Status Vocabulary:
            skimo.info articles is implemented via `_data/persian_companions.yml`
            and emitted only after each note's `published_at` (site.time gate).
 
+   3b. Persian (/fa/) and Arabic (/ar/) Editions Without a Journal
+   Status: Partially implemented
+   Paths:  _data/site/languages.yml, _config.yml, _config_preview.yml,
+           _includes/active-languages.html, _includes/translation-index.html,
+           _includes/translation-urls.html, _includes/local-date.html,
+           _includes/localize-digits.html, _includes/type-label.html,
+           _sass/_rtl.scss, assets/fonts/vazirmatn-arabic.woff2,
+           scripts/editions.py
+   Notes:  Technical groundwork only; both editions are switched off in
+           production (enabled: false) and have no content in the repository.
+           languages.yml now drives the switcher, footer, hreflang, sitemaps,
+           structured data, search scopes, 404 page, and validators.
+           has_journal: false removes blog and feed links and article
+           sections. Right-to-left styles, self-hosted Vazirmatn (OFL 1.1),
+           Persian digits, and Solar Hijri dates are in place. The validators
+           fail if a switched-off edition is built or referenced, if an
+           edition without a journal links to a blog or feed, or if a Persian
+           page links to a kavehrs.com article. Hub pages, UI strings, and the
+           131 reference items per language are not written yet.
+
 4. Homepage & Visual Identity
    Status: Implemented and verified
    Paths:  _layouts/default.html, _layouts/home.html, _layouts/landing.html,
@@ -1328,7 +1375,8 @@ Status Vocabulary:
    Notes:  Design tokens implement charcoal/snow-white palette, glacier blue
            (#0e5470), alpine orange (#b84414), light/dark themes, complete
            CSS custom properties (--radius-lg, --ink-muted, --font-sans),
-           and self-hosted Newsreader + Source Sans 3 WOFF2 fonts. All CSS/JS
+           and self-hosted Newsreader + Source Sans 3 WOFF2 fonts (Vazirmatn
+           for right-to-left editions). All CSS/JS
            assets include commit-SHA cache-busting (?v=<12-char-sha>) in
            _layouts/default.html (populated from GITHUB_SHA in CI into
            _data/generated/asset_version.yml with site.github.build_revision
@@ -1750,6 +1798,7 @@ Status Vocabulary:
             sitemap.xml,
             sitemap-{pages,articles,guides,destinations,routes,reference}.xml,
             _includes/sitemap-url.xml, _includes/persian-companion-url.html,
+            _includes/translation-index.html, _includes/translation-urls.html,
             _data/persian_companions.yml, _data/site/config.yml,
             scripts/submit-indexnow.py, scripts/validate-site-seo.py,
             .github/workflows/jekyll.yml, .github/workflows/quality-gates.yml,

@@ -4,6 +4,8 @@
 {% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign cfg = site.data.site.config %}
+{% include active-languages.html %}
+{% assign edition_codes = active_langs | map: "code" %}
 {% assign op = cfg.operator %}
 {% assign wd = site.data.entities.wikidata %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
@@ -47,40 +49,10 @@
 {% assign has_org_address = false %}
 {% if org_street != "" or org_postal != "" or org_city != "" or org_country != "" %}{% assign has_org_address = true %}{% endif %}
 
-{% comment %} Resolve published translations (EN/DE/FR) for workTranslation / translationOfWork {% endcomment %}
-{% assign alt_en = nil %}
-{% assign alt_de = nil %}
-{% assign alt_fr = nil %}
-{% if page.layout == "landing" or page.translation_id == "home" %}
-  {% assign alt_en = '/' | absolute_url %}
-  {% assign alt_de = '/de/' | absolute_url %}
-  {% assign alt_fr = '/fr/' | absolute_url %}
-{% elsif page.translation_id %}
-  {% assign matched_pages = site.pages | where: "translation_id", page.translation_id %}
-  {% assign matched_docs = site.documents | where: "translation_id", page.translation_id %}
-  {% for item in matched_pages %}
-    {% unless item.noindex == true or item.status == "draft" %}
-      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% endunless %}
-  {% endfor %}
-  {% for item in matched_docs %}
-    {% unless item.noindex == true or item.status == "draft" %}
-      {% if item.lang == "en" %}{% assign alt_en = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "de" %}{% assign alt_de = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-      {% if item.lang == "fr" %}{% assign alt_fr = item.url | replace: "index.html", "" | absolute_url %}{% endif %}
-    {% endunless %}
-  {% endfor %}
-{% endif %}
-
+{% comment %} workTranslation / translationOfWork from the on-site versions resolved in seo.html {% endcomment %}
 {% assign translation_of_url = nil %}
 {% assign translation_of_lang = nil %}
-{% if current_lang != "en" and page.layout != "landing" and alt_en and alt_en != canonical_url %}
-  {% assign translation_of_url = alt_en %}
-  {% assign translation_of_lang = "en" %}
-{% endif %}
-{% capture work_translations %}{% assign first_wt = true %}{% if current_lang != "en" and translation_of_url == nil and alt_en and alt_en != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_en | append: "#webpage" | jsonify }}, "url": {{ alt_en | jsonify }}, "inLanguage": "en" }{% endif %}{% if current_lang != "de" and alt_de and alt_de != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_de | append: "#webpage" | jsonify }}, "url": {{ alt_de | jsonify }}, "inLanguage": "de" }{% endif %}{% if current_lang != "fr" and alt_fr and alt_fr != canonical_url %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_fr | append: "#webpage" | jsonify }}, "url": {{ alt_fr | jsonify }}, "inLanguage": "fr" }{% endif %}{% endcapture %}
+{% capture work_translations %}{% assign first_wt = true %}{% for alt in alternates %}{% assign alt_parts = alt | split: "|" %}{% if alt_parts[2] == "site" and alt_parts[0] != current_lang and alt_parts[1] != canonical_url %}{% if alt_parts[0] == "en" %}{% assign translation_of_url = alt_parts[1] %}{% assign translation_of_lang = "en" %}{% else %}{% unless first_wt %},{% endunless %}{% assign first_wt = false %}{ "@type": "WebPage", "@id": {{ alt_parts[1] | append: "#webpage" | jsonify }}, "url": {{ alt_parts[1] | jsonify }}, "inLanguage": {{ alt_parts[0] | jsonify }} }{% endif %}{% endif %}{% endfor %}{% endcapture %}
 {% assign work_translations = work_translations | strip %}
 
 {% comment %} Determine reviewer & lastReviewed from real front matter only {% endcomment %}
@@ -198,7 +170,7 @@
         "contactType": "editorial",
         "email": {{ org_email | jsonify }},
         "url": "{{ site.url }}/{{ current_lang }}/contact/",
-        "availableLanguage": ["en", "de", "fr"]
+        "availableLanguage": {{ edition_codes | jsonify }}
       }{% endif %}{% if has_org_address %},
       "address": {
         "@type": "PostalAddress"{% if org_street != "" %},
@@ -223,9 +195,9 @@
       "alternateName": ["skimo", "skimo.info"],
       "url": {{ site.url | jsonify }},
       "description": {{ site.description | jsonify }},
-      "inLanguage": ["en", "de", "fr"],
+      "inLanguage": {{ edition_codes | jsonify }},
       "publisher": { "@id": "{{ site.url }}/#organization" },
-      "copyrightHolder": {% if org_founder_obj and org_founder_obj.type == "person" %}{ "@id": "{{ site.url }}/{{ current_lang }}/blog/author/#{{ org_founder_id }}" }{% else %}{
+      "copyrightHolder": {% if org_founder_obj and org_founder_obj.type == "person" %}{ "@id": "{{ site.url }}/{{ current_lang }}/{% if lang_obj.has_journal %}blog/author{% else %}about{% endif %}/#{{ org_founder_id }}" }{% else %}{
         "@type": "Organization",
         "name": {{ cfg.copyright_holder | default: site.title | jsonify }}{% if cfg.copyright_url and cfg.copyright_url != "" %},
         "url": {{ cfg.copyright_url | jsonify }}{% endif %}
@@ -439,7 +411,7 @@
     {% elsif page.layout == "glossary" %}
       {% assign gloss_wd = wd.by_translation_id[page.translation_id] %}
       {% assign seen_alts = "|" | append: page_title | downcase | append: "|" %}
-      {% capture gloss_alts %}{% assign first_ga = true %}{% if page.alternate_names %}{% for an in page.alternate_names %}{% assign an_trim = an | default: "" | strip %}{% if an_trim != "" %}{% assign tok = "|" | append: an_trim | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: an_trim | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ an_trim | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endif %}{% if page.term_en and page.term_en != "" %}{% assign tok = "|" | append: page.term_en | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_en | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_en | jsonify }}{% endunless %}{% endif %}{% if page.term_de and page.term_de != "" %}{% assign tok = "|" | append: page.term_de | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_de | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_de | jsonify }}{% endunless %}{% endif %}{% if page.term_fr and page.term_fr != "" %}{% assign tok = "|" | append: page.term_fr | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: page.term_fr | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ page.term_fr | jsonify }}{% endunless %}{% endif %}{% endcapture %}
+      {% capture gloss_alts %}{% assign first_ga = true %}{% if page.alternate_names %}{% for an in page.alternate_names %}{% assign an_trim = an | default: "" | strip %}{% if an_trim != "" %}{% assign tok = "|" | append: an_trim | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: an_trim | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ an_trim | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endif %}{% for term_lang in active_langs %}{% assign term_key = "term_" | append: term_lang.code %}{% assign term_val = page[term_key] | default: "" %}{% if term_val != "" %}{% assign tok = "|" | append: term_val | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: term_val | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ term_val | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
       {% assign gloss_alts = gloss_alts | strip %}
     ,{
       "@type": "DefinedTerm",

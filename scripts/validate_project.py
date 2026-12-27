@@ -38,10 +38,14 @@ from urllib.error import HTTPError
 from urllib.parse import unquote, urlparse
 from urllib.request import Request, urlopen
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from editions import codes, load_editions, published  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE_DIR_NAME = "_site"
 PRODUCTION_URL = "https://skimo.info"
-VALID_LANGS = ("en", "de", "fr")
+EDITIONS = published(load_editions())
+VALID_LANGS = tuple(codes(EDITIONS))
 ASSET_WARN_BYTES = 500 * 1024
 ASSET_FAIL_BYTES = 2 * 1024 * 1024
 EXTERNAL_LINK_TIMEOUT = 8
@@ -1047,7 +1051,7 @@ def check_seo_i18n(report: Report, site_dir: Path, pages: dict[Path, PageParser]
         if PRODUCTION_URL not in robots_text and "skimo.info" not in robots_text:
             warnings.append("robots.txt does not mention skimo.info")
 
-    for lang in VALID_LANGS:
+    for lang in codes([entry for entry in EDITIONS if entry.get("has_journal")]):
         feed = site_dir / lang / "blog" / "feed.xml"
         if not feed.is_file():
             alt = list((site_dir / lang).rglob("feed.xml")) if (site_dir / lang).is_dir() else []

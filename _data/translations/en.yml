@@ -176,6 +176,7 @@ form_email: Email address
 form_subject: Subject
 form_message: Message
 form_privacy_consent: I have read the Privacy Policy and understand how my inquiry is handled.
+privacy_link_label: Privacy
 form_send: Send message
 form_error_required: Please complete all required fields with valid information.
 
@@ -196,7 +197,7 @@ months:
 
 # 404
 not_found_title: Page not found
-not_found_body: The requested address does not exist on skimo.info. Choose a language environment below or search the platform.
+not_found_body: The requested address does not exist on skimo.info. Explore the English edition or search across all sections.
 
 # Interactive Global Map
 section_map: Interactive Map
@@ -264,7 +265,7 @@ federation_news_visit_source: Open official source
 # Advanced Content Discovery
 search_filter_lang: Language
 search_lang_current: English (current)
-search_lang_all: All languages (EN / DE / FR)
+search_lang_all: All languages
 search_lang_en: English (EN)
 search_lang_de: German (DE)
 search_lang_fr: French (FR)

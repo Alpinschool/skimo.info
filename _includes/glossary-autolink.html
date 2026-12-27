@@ -1,7 +1,7 @@
 {%- assign raw_html = include.html -%}
 {%- assign cur_lang = include.lang | default: page.lang | default: "en" -%}
 {%- assign gloss_docs = site.glossary | where: "lang", cur_lang -%}
-{%- assign word_chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789äöüÄÖÜßéèêëàâîïôùûçÉÈÊËÀÂÎÏÔÙÛÇœŒæÆ-" -%}
+{%- assign word_chars = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789äöüÄÖÜßéèêëàâîïôùûçÉÈÊËÀÂÎÏÔÙÛÇœŒæÆءآأؤإئابةتثجحخدذرزسشصضطظعغفقكلمنهوىيپچژکگی‌-" -%}
 {%- assign skip_open_tags = "|a|h1|h2|h3|h4|h5|h6|code|pre|script|style|figcaption|button|summary|label|th|dt|option|svg|" -%}
 {%- assign max_links = 6 -%}
 

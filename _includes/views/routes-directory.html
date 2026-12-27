@@ -2,7 +2,7 @@
 {% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
 {% assign lang_prefix = lang_obj.prefix %}
 {% assign lang_home_url = lang_obj.home_url | default: "/" %}
-{% assign t = site.data.translations[current_lang] %}
+{% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign items = site.routes | where: "lang", current_lang | sort: "order" %}
 {% assign aw = site.data.disciplines.alpine_world %}
 

@@ -3,6 +3,8 @@
 
   if (typeof window.L === "undefined") return;
   var L = window.L;
+  var localizeDigits = window.SKIMO.localizeDigits;
+  var forwardArrow = document.documentElement.dir === "rtl" ? "&larr;" : "&rarr;";
 
   function escapeHtml(str) {
     return String(str || "")
@@ -180,7 +182,7 @@
         escapeHtml(item.url) +
         "'>" +
         escapeHtml(labels.open) +
-        " &rarr;</a></div>" +
+        " " + forwardArrow + "</a></div>" +
         "</div>"
       );
     }
@@ -271,7 +273,7 @@
       });
 
       if (statusEl) {
-        statusEl.textContent = filtered.length + " " + labels.count;
+        statusEl.textContent = localizeDigits(filtered.length) + " " + labels.count;
       }
 
       if (listEl) {
@@ -327,7 +329,7 @@
                 escapeHtml(item.url) +
                 "'>" +
                 escapeHtml(labels.open) +
-                " &rarr;</a>" +
+                " " + forwardArrow + "</a>" +
                 "</div>" +
                 "</article>"
               );

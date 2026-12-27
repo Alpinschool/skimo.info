@@ -66,6 +66,7 @@ JEKYLL_ENV=production bundle exec jekyll build --strict_front_matter
 ```text
 _config.yml                 Production configuration (https://skimo.info)
 _config_dev.yml             Local development override
+_config_preview.yml         Local preview of switched-off editions (fa, ar)
 CNAME                       skimo.info
 robots.txt                  Crawler rules & sitemap index pointer
 llms.txt                    Experimental LLM discovery reference

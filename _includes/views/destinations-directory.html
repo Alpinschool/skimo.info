@@ -6,8 +6,7 @@
 {% assign items = site.destinations | where: "lang", current_lang | sort: "order" %}
 {% assign classifications = site.data.discovery.classifications %}
 {% assign continents = site.data.discovery.continents %}
-{% assign discovery_url = "/beyond-the-peaks/" %}
-{% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
+{% assign discovery_url = lang_obj.discovery_url %}
 
 <div class="callout callout--answer" style="margin-top:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;">
   <div>

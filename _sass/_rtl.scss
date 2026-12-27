@@ -1,0 +1,58 @@
+// Right-to-left editions (Persian, Arabic). Layout mirrors through logical
+// properties in the other partials; this file holds what they cannot express.
+
+[dir="rtl"] {
+  --serif: "Vazirmatn", "Newsreader", Tahoma, serif;
+  --sans: "Vazirmatn", "Source Sans 3", Tahoma, Arial, sans-serif;
+  --hero-scrim-angle: 252deg;
+  line-height: 1.8;
+
+  // Tracking breaks the joins between Arabic-script letters
+  &,
+  * {
+    letter-spacing: 0 !important;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .card__title {
+    line-height: 1.45;
+    font-weight: 600;
+  }
+
+  em,
+  i,
+  blockquote {
+    font-style: normal;
+  }
+
+  code,
+  pre,
+  .map-list-item__coords,
+  .minimap-placeholder__coords {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  .map-list-item__coords {
+    text-align: right;
+  }
+
+  // Leaflet positions panes and controls from the physical left edge
+  .map-canvas,
+  .minimap-canvas {
+    direction: ltr;
+  }
+
+  .leaflet-popup-content,
+  .minimap-placeholder__note {
+    direction: rtl;
+    text-align: right;
+  }
+
+  .leaflet-popup-content {
+    font-family: var(--sans);
+  }
+}

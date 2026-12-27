@@ -47,12 +47,25 @@ references:
 
 ### How `translation_id` Works
 
-- If an article exists **only in one language**, omit `translation_id` (or give it a unique ID). The language switcher will automatically direct visitors to the other languages' blog homepages, and `hreflang` will emit **only** the existing language URL—never a broken link.
+- If an article exists **only in one language**, omit `translation_id` (or give it a unique ID). The language switcher will automatically direct visitors to the other languages' blog homepages (or to the home page of an edition without a journal), and `hreflang` will emit **only** the existing language URL—never a broken link.
 - If a genuine native translation is published later in German or French, add the **same** `translation_id` to both files. The language switcher, in-article translation bar, `<link rel="alternate" hreflang="...">`, and XML sitemaps will link them automatically on the next build.
 
 ### Blog Pagination
 
 Each language blog displays 5 posts per page (`blog_posts_per_page: 5` in `_config.yml`). When a language's post count exceeds `5 × N`, add a thin pagination file `<lang>/blog/page/<N+1>/index.md` with `layout: blog`, `blog_page: <N+1>`, and `sitemap: false`.
+
+### Language Editions
+
+`_data/site/languages.yml` lists every edition. Templates, hreflang, sitemaps, the search page, and the validators read it, so there are no language lists to edit elsewhere.
+
+- `has_journal: false` (Persian, Arabic): no posts, blog pages, or feed. Do not add `_posts/fa/` or `_posts/ar/`, or link to a blog from their pages. Persian pages must not link to articles on kavehrs.com.
+- `enabled: false`: the edition is not built or referenced in production. Preview it with `_config_preview.yml` (see `docs/LOCAL-DEVELOPMENT.md`).
+
+To publish an edition, once its content is complete and reviewed:
+
+1. Set `enabled: true` in `_data/site/languages.yml`.
+2. Remove its two `exclude` lines (`xx/` and `_*/xx/*`) from `_config.yml`.
+3. Run `python3 scripts/validate-editorial.py`. It checks that both settings agree and that UI strings and image texts exist for the edition.
 
 ---
 
