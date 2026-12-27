@@ -19,6 +19,11 @@
           return String(d.charCodeAt(0) & 15);
         });
     },
+    // A label may place the number itself with {n}; otherwise the number comes first.
+    countText: function (count, label) {
+      var number = this.localizeDigits(count);
+      return label.indexOf("{n}") === -1 ? number + " " + label : label.replace("{n}", number);
+    },
     localizeDigits: function (value) {
       return String(value).replace(/[0-9]/g, function (d) {
         return editionDigits[d] || d;

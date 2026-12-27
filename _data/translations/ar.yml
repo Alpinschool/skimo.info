@@ -22,7 +22,7 @@ search_scope_lang: العربية فقط
 search_scope_all: كل اللغات
 search_button: بحث
 search_no_results: لا توجد نتائج مطابقة. جرّب كلمات أعم أو امسح عوامل التصفية.
-search_results_count: نتيجة
+search_results_count: "عدد النتائج: {n}"
 search_loading: جارٍ تحميل فهرس البحث...
 
 # Editorial metadata
@@ -69,9 +69,9 @@ editorial_sample_notice: مادة مرجعية أعدّها فريق التحر�
 
 # Safety & integrity notices
 safety_disclaimer_title: تنبيه السلامة الجبلية
-safety_disclaimer_body: "تسلق الجبال بالزلاجات رياضة محفوفة بالأخطار بطبيعتها: أخطار الجبال العالية والانهيارات الثلجية والأنهار الجليدية والطقس. ولا يغني ما تقرؤه على الإنترنت أبدًا عن التدريب الجبلي على يد مدربين معتمدين، ولا عن التمرّن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية."
+safety_disclaimer_body: "تسلق الجبال بالزلاجات رياضة محفوفة بالأخطار بطبيعتها: أخطار الجبال العالية والانهيارات الثلجية والأنهار الجليدية والطقس. ولا يغني ما تقرؤه على الإنترنت أبدًا عن التدريب الجبلي على يد مدربين معتمدين، ولا عن التمرن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية."
 route_disclaimer_title: معلومات تاريخية عن المسارات، للاطلاع فقط
-route_disclaimer_body: معلومات المسارات هنا جغرافية وتاريخية عامة، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. فلا تعتمد أبدًا في تحديد طريقك على وصف مكتوب لا يتغيّر بتغيّر الأحوال، أو على مسار GPS لم يُتحقَّق منه.
+route_disclaimer_body: معلومات المسارات هنا جغرافية وتاريخية عامة، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. فلا تعتمد أبدًا في تحديد طريقك على وصف مكتوب لا يتغير بتغير الأحوال، ولا على مسار GPS لم يُتحقَّق منه.
 ismf_disclaimer: SKIMO موقع مستقل لا يرتبط رسميًا بالاتحاد الدولي لتسلق الجبال بالزلاجات (ISMF) ولا بأي هيئة وطنية مشرفة على هذه الرياضة.
 no_gpx: لا يوجد ملف GPX متحقق منه
 gpx_download: تنزيل ملف GPX المتحقق منه
@@ -158,7 +158,7 @@ glossary_pronunciation: ملاحظات حول الاستخدام
 glossary_related_terms: مصطلحات ذات صلة
 glossary_related_articles: قراءات ذات صلة
 glossary_expert_review_pending: بانتظار مراجعة مختص مستقل
-glossary_expert_review_note: أعدّ مكتب السلامة الجبلية في SKIMO هذه المادة استنادًا إلى معايير راسخة في مجال الانهيارات الثلجية والجبال، ومن المقرر أن يراجعها مختص خارجي مستقل.
+glossary_expert_review_note: أعدّ قسم السلامة الجبلية في SKIMO هذه المادة استنادًا إلى معايير راسخة في مجال الانهيارات الثلجية والجبال، ومن المقرر أن يراجعها مختص خارجي مستقل.
 
 # Route metadata labels
 route_country: البلد
@@ -191,7 +191,7 @@ form_name: الاسم الكامل
 form_email: البريد الإلكتروني
 form_subject: الموضوع
 form_message: الرسالة
-form_privacy_consent: قرأت سياسة الخصوصية وأعرف كيف تُعالج رسالتي.
+form_privacy_consent: قرأت سياسة الخصوصية وأعرف كيف تُعالَج رسالتي.
 privacy_link_label: الخصوصية
 form_send: إرسال الرسالة
 form_error_required: يرجى ملء جميع الحقول المطلوبة بمعلومات صحيحة.
@@ -234,7 +234,7 @@ map_coordinates: إحداثيات متحقق منها (WGS84)
 map_coordinates_source: مصدر الإحداثيات
 map_view_on_map: عرض على الخريطة العالمية
 map_open_detail: عرض التفاصيل كاملة
-map_showing_count: موقع معروض
+map_showing_count: "المواقع المعروضة: {n}"
 map_no_results: لا توجد وجهات أو مسارات تطابق عوامل التصفية المختارة.
 map_attribution_note: خرائط الخلفية من مساهمي OpenStreetMap ‏(ODbL) وOpenTopoMap ‏(CC-BY-SA). محرك الخريطة Leaflet ‏(BSD-2-Clause).
 map_no_js_notice: لا تعمل الخريطة التفاعلية من دون JavaScript، لكنك تجد كل المواقع والإحداثيات والروابط في القائمة أدناه.
@@ -245,7 +245,7 @@ map_lazy_placeholder: تُحمَّل الخريطة تلقائيًا عند ال
 section_newsletter: النشرة البريدية
 section_feed: أخبار الاتحادات الدولية (بالإنجليزية)
 newsletter_page_title: نشرة SKIMO بعدة لغات
-newsletter_page_lede: نشرة عن تسلق الجبال بالزلاجات تختار موضوعاتها بنفسك، ولا يبدأ اشتراكك فيها إلا بعد أن تؤكده، وتأتي خصوصيتك فيها أولًا.
+newsletter_page_lede: "نشرة عن تسلق الجبال بالزلاجات تراعي خصوصيتك: تختار موضوعاتها بنفسك، ولا يبدأ اشتراكك فيها إلا بعد أن تؤكده."
 newsletter_segment_badge: النسخة العربية (AR)
 newsletter_name_label: الاسم الأول (اختياري)
 newsletter_topics_heading: الموضوعات المفضلة (اختياري)
@@ -270,9 +270,9 @@ federation_news_eyebrow: الاتحادات الجبلية الدولية
 federation_news_heading: أخبار الاتحادات الدولية
 federation_news_intro: عناوين من أخبار الاتحادات والمؤسسات العالمية المعنية بتسلق الجبال بالزلاجات وبالرياضات الجبلية التي تُمارَس إلى جانبه.
 federation_news_independence_title: استقلالية التحرير
-federation_news_independence_body: نأخذ العناوين، للاطلاع، من خلاصات RSS العامة التي تنشرها الاتحادات. وSKIMO موقع مستقل لا يرتبط بهذه المنظمات.
+federation_news_independence_body: نأخذ عناوين الأخبار من خلاصات RSS العامة التي تنشرها الاتحادات، ونعرضها للاطلاع. وSKIMO موقع مستقل لا يرتبط بهذه المنظمات.
 federation_news_updated_label: آخر تحديث للأخبار
-federation_news_empty: تعذّر عرض عناوين الاتحادات مؤقتًا. يمكنك زيارة مواقعها أدناه، أو العودة بعد التحديث المقبل للموقع.
+federation_news_empty: يتعذّر مؤقتًا عرض عناوين الأخبار. يمكنك زيارة مواقع الاتحادات أدناه، أو العودة بعد التحديث المقبل للموقع.
 federation_news_sources_heading: المصادر حسب الاتحاد
 federation_news_live_badge: خلاصة RSS
 federation_news_portal_badge: بوابة إخبارية
@@ -335,7 +335,7 @@ discovery_home_title: ما وراء القمم الشهيرة — اكتشف و�
 discovery_home_lede: مختارات متجددة من قارات العالم، تجمع وجهات معروفة ومناطق جبلية ناشئة أو نائية أو أقل شهرة.
 discovery_home_cta: استكشف ما وراء القمم الشهيرة
 discovery_explore_cta: استكشف ما وراء القمم الشهيرة
-discovery_all_destinations_cta: تصفح دليل الوجهات العالمي
+discovery_all_destinations_cta: تصفّح دليل الوجهات العالمي
 discovery_filter_continent: القارة / المنطقة
 discovery_filter_classification: التصنيف
 discovery_filter_season: موسم الثلج
@@ -393,6 +393,6 @@ alpine_tagged_content_heading: أدلة ومعدات ومسارات مشتركة
 route_activity_label: النشاط الأساسي
 filter_activity: النشاط / الرياضة
 dest_alpine_activities: أنشطة جبلية إلى جانب تسلق الجبال بالزلاجات
-dest_alpine_activities_note: نوثّق الأنشطة أدناه منفصلةً عن مسارات تسلق الجبال بالزلاجات، فلا يُصنَّف خطأً مسار تسلق أو مسار على نهر جليدي في منطقة تزلج على أنه تسلق جبال بالزلاجات.
+dest_alpine_activities_note: نوثق الأنشطة أدناه منفصلةً عن مسارات تسلق الجبال بالزلاجات، فلا يُصنَّف خطأً مسار تسلق أو مسار على نهر جليدي في منطقة تزلج على أنه تسلق جبال بالزلاجات.
 related_disciplines_label: رياضات ذات صلة
 social_profiles_label: الحسابات الرسمية

@@ -30,6 +30,26 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic home pages published
+
+- **Change type:** Implementation status update
+- **Sections affected:** Header, Part A Sections 6.3 and 27.2 (wording only), Part B Section 28.1 (3b. Persian and Arabic Editions, 13. Mountain Safety)
+- **Summary:** Both editions are switched on, and `/fa/` and `/ar/` are public. The home pages, navigation, and UI strings have passed the six reviews in each language. Every other Persian and Arabic page stays unpublished until its own six reviews are done; the home pages name those sections without linking to them. Count labels in the search and map scripts can now place the number themselves, for correct Arabic plurals. Also recorded: the owner keeps the pending expert review notice off the English, German, and French safety hubs and guides until the review of those languages starts.
+- **Reason for change:** Owner decision to publish the two home pages first and every other page as soon as it is ready.
+- **Related implementation paths / commits:** `fa/index.md`, `ar/index.md`, `_data/translations/{fa,ar}.yml`, `_data/navigation/{fa,ar}.yml`, `_data/images.yml`, `_data/site/languages.yml`, `_config.yml`, `llms.txt`, `assets/js/{main,map,search}.js`
+
+---
+
+## 2026-12-27 — Pending expert review notice on Persian and Arabic safety pages and guides
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (13. Mountain Safety)
+- **Summary:** Safety hubs and guides flagged `expert_review_status: pending_external_review` can now show the notice that articles and glossary entries already show. `page_review_notice: true` in `_data/site/languages.yml` switches it on per language. It is on for Persian and Arabic; English, German, and French output is unchanged. CI fails if a flagged page in a switched-on language does not show the notice.
+- **Reason for change:** The flag must be visible to readers before the Persian and Arabic safety pages go live.
+- **Related implementation paths / commits:** `_includes/expert-review-notice.html`, `_layouts/page.html`, `_layouts/guide.html`, `_data/site/languages.yml`, `_data/translations/fa.yml`, `scripts/validate-site-seo.py`, `scripts/editions.py`
+
+---
+
 ## 2026-12-27 — Persian and Arabic editions go live page by page
 
 - **Change type:** Both

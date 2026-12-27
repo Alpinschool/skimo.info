@@ -14,6 +14,8 @@ Audits the generated `_site/` directory for:
    `dir` matches the edition's text direction.
 6. Editions that publish page by page: the build contains exactly the pages marked
    `published: true`, and no built file mentions a page that is not live.
+7. Editions with `page_review_notice`: every built page flagged
+   `expert_review_status: pending_external_review` says so visibly.
 """
 
 from __future__ import annotations
@@ -27,7 +29,7 @@ import sys
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
-from editions import codes, edition_sources, is_companion_article, is_live, load_editions, published
+from editions import codes, edition_sources, is_companion_article, is_live, load_editions, load_strings, published
 
 SITE_ORIGIN = "https://skimo.info"
 KAVEHRS_ORIGIN = "https://www.kavehrs.com"
@@ -292,6 +294,20 @@ def validate_live_pages(site_dir: Path, editions: list[dict], active_codes: list
                 errors.append(f"{path.relative_to(site_dir).as_posix()}: mentions {url}, which is not live")
 
 
+def validate_review_notices(site_dir: Path, editions: list[dict], active_codes: list[str], errors: list[str]) -> None:
+    for entry in editions:
+        code = entry["code"]
+        if code not in active_codes or not entry.get("page_review_notice"):
+            continue
+        label = load_strings(code)["glossary_expert_review_pending"]
+        for _, url, data in edition_sources(code):
+            if data.get("expert_review_status") != "pending_external_review":
+                continue
+            built = url_to_site_file(site_dir, SITE_ORIGIN + url)
+            if built and label not in built.read_text(encoding="utf-8"):
+                errors.append(f"{url}: pending external review, but the page does not say so")
+
+
 def validate_xml_and_json_files(
     site_dir: Path, editions: list[dict], preview: bool, errors: list[str]
 ) -> tuple[int, int]:
@@ -420,6 +436,7 @@ def main() -> int:
         if code not in active_codes and (site_dir / code).exists():
             errors.append(f"{code}/: edition is switched off in languages.yml but was built")
     validate_live_pages(site_dir, editions, active_codes, args.preview_editions, errors)
+    validate_review_notices(site_dir, editions, active_codes, errors)
 
     html_files = sorted(site_dir.rglob("*.html"))
     if not html_files:

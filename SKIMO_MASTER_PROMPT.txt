@@ -7,10 +7,10 @@ Canonical Domain:  https://skimo.info
 Repository:        https://github.com/Alpinschool/skimo.info
 Primary Stack:     Jekyll / Liquid / HTML5 / SCSS / Vanilla JS / GitHub Pages
 Languages:         English (unprefixed /), German (/de/), French (/fr/);
-                   Persian (/fa/) and Arabic (/ar/) approved, not yet public
+                   Persian (/fa/) and Arabic (/ar/), published page by page
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-27 (Persian and Arabic hub pages and reference items drafted; pages go live after six reviews)
+Last Reviewed: 2026-12-27 (Persian and Arabic home pages published; other pages follow after six reviews)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -434,7 +434,7 @@ Every language edition independently supports:
   language's corresponding section or homepage without generating broken links.
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default, plus
-  fa and ar once those editions are public.
+  fa and ar where that page is published.
 - The Persian edition never links to the articles on https://www.kavehrs.com.
   The fa hreflang alternates that EN/DE/FR posts carry for their published
   companion notes (Section 6.5) are not affected.
@@ -1187,7 +1187,7 @@ Engineering standards:
 
 27.2 Quality Assurance Scope
 Pre-release and post-change verification covers all 18 operational areas:
-1.  All public language editions (/, /de/, /fr/; /fa/ and /ar/ once released)
+1.  All public language editions (/, /de/, /fr/, and the published /fa/ and /ar/ pages)
 2.  Root multilingual landing page (/)
 3.  Primary, secondary, mobile, and footer navigation
 4.  Independent language blogs (categories, tags, authors, archives, pagination)
@@ -1364,12 +1364,15 @@ Status Vocabulary:
            _data/navigation/{fa,ar}.yml, _data/tag_labels/{fa,ar}.yml,
            _includes/tag-labels.html, fa/ar keys in the shared _data files,
            fa/ and ar/ folders of all eight reference collections
-   Notes:  Both editions are switched off in production (enabled: false).
-           Written as unreviewed drafts: UI strings, navigation, shared data
-           strings (disciplines, map regions, federations, photo captions and
-           alt text), all 31 hub pages, and all 131 reference items per
-           language (41 destinations, 41 glossary terms, 21 routes, 14 guides,
-           7 equipment pages, 3 research summaries, 3 events, 1 trip report).
+   Notes:  Both editions are switched on (enabled: true). Published in both:
+           the home page, with the navigation, UI strings, and hero photo text
+           it uses, after all six reviews (Section 6.5).
+           Drafted, not public until their six reviews are done: the shared
+           data strings (disciplines, map regions, federations, other photo
+           captions and alt text), the other hub pages, and all 131 reference
+           items per language (41 destinations, 41 glossary terms, 21 routes,
+           14 guides, 7 equipment pages, 3 research summaries, 3 events,
+           1 trip report).
            Links to journal articles in the English source point to reference
            items or hubs here. Reference items keep the source's safety notices
            and pending external review flags.
@@ -1388,8 +1391,8 @@ Status Vocabulary:
            not live. The validators fail on a published page without a review
            date, an unreviewed page in the build, or a mention of a page that
            is not live.
-           Still missing: the six-pass review (Section 6.5) of everything
-           drafted, in both languages.
+           Still missing: the six-pass review (Section 6.5) of the drafted
+           hub pages, reference items, and shared data, in both languages.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
@@ -1675,7 +1678,14 @@ Status Vocabulary:
             ice/mixed safety guides were depth-refreshed the same day and
             carry the pending flag. Safety guides and articles without a
             verified credentialed human reviewer still require this explicit
-            flag.
+            flag. Safety hubs and guides show the notice through
+            `_includes/expert-review-notice.html` in languages with
+            `page_review_notice: true` in `_data/site/languages.yml`: fa and
+            ar have it (their safety pages are not public yet). It is off in EN,
+            DE, and FR, where /safety/ and the glacier, rope-systems, and
+            winter ice/mixed guides carry the flag without showing it. The
+            owner decided on 2026-12-27 to leave this as it is until the
+            review of those three languages starts.
 
 14. Training & Performance
     Status: Partially implemented

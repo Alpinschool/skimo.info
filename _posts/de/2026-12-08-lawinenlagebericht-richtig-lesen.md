@@ -8,7 +8,7 @@ title: Lawinenlagebericht richtig lesen für Skitouren
 subtitle: Warnstufen, Lawinenprobleme, Expositions- und Höhenrose — und warum der Lagebericht allein nie über Go oder No-Go entscheidet.
 description: 'Lawinenlagebericht richtig lesen für Skitouren: Warnstufen, Lawinenprobleme, Exposition/Höhe, Tendenz und Planungsgrenzen.'
 date: 2026-12-08
-last_modified_at: '2026-12-08'
+last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 expert_review_status: pending_external_review
@@ -63,11 +63,11 @@ Europäische Warndienste nutzen die fünf stufige [EAWS-Lawinenwarnskala]({{ '/d
 
 | Stufe | Bezeichnung | Bedeutung für Skitouren |
 | --- | --- | --- |
-| **1** | Gering | Schneedecke meist gut verfestigt; Auslösung vor allem bei großer Zusatzbelastung an sehr wenigen Extremhängen. |
-| **2** | Mäßig | Nur an einigen Steilhängen mäßig verfestigt; vor allem große Zusatzbelastung an genannten Expositionen/Höhen. |
-| **3** | Erheblich | An vielen Steilhängen mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen; einzelne spontane Lawinen möglich. |
-| **4** | Groß | An den meisten Steilhängen schwach verfestigt; Auslösung schon bei geringer Belastung wahrscheinlich; viele mittlere und oft große spontane Lawinen. |
-| **5** | Sehr groß | Weitgehend instabil; zahlreiche sehr große / extrem große spontane Lawinen zu erwarten. |
+| **1** | Gering | Schneedecke allgemein gut verfestigt und stabil; Auslösung allgemein nur bei großer Zusatzbelastung an vereinzelten Stellen im extremen Steilgelände möglich; spontan sind nur kleine und mittlere Lawinen möglich. |
+| **2** | Mäßig | An einigen Steilhängen nur mäßig verfestigt, ansonsten allgemein gut verfestigt; Auslösung insbesondere bei großer Zusatzbelastung möglich, vor allem an den angegebenen Steilhängen; sehr große spontane Lawinen sind nicht zu erwarten. |
+| **3** | Erheblich | An vielen Steilhängen nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, vor allem an den angegebenen Steilhängen; fallweise sind spontan einige große, vereinzelt aber auch sehr große Lawinen möglich. |
+| **4** | Groß | An den meisten Steilhängen schwach verfestigt; Auslösung bereits bei geringer Zusatzbelastung an zahlreichen Steilhängen wahrscheinlich; fallweise sind spontan viele große, mehrfach auch sehr große Lawinen zu erwarten. |
+| **5** | Sehr groß | Allgemein schwach verfestigt und weitgehend instabil; spontan sind viele sehr große, mehrfach auch extrem große Lawinen zu erwarten, auch in mäßig steilem Gelände. |
 
 **Stufe 3 (Erheblich)** ist für Skitouren der häufigste „ernste Entscheidungstag“. Sie ist keine Freigabe. Sie bedeutet: Viele Steilhänge können bei Übereinstimmung von Problem, Höhe und Exposition schon durch eine einzelne Person versagen. Stufen 4 und 5 verschieben Freizeitgruppen in der Regel zu flachem, klar definiertem Gelände oder zu einem anderen Ziel—Formulierung und Reisehinweise immer am offiziellen Host des Tages prüfen. Zur Skala selbst—Stabilität, Verteilung, Unfallstatistik und Fehldeutungen wie „2 heißt sicher“—siehe [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
 
