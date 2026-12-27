@@ -48,7 +48,7 @@ secondary:
 - title: واژه‌نامه
   url: /fa/glossary/
   section: glossary
-- title: جامعه
+- title: مشارکت
   url: /fa/community/
   section: community
 - title: خبرهای فدراسیون‌ها
@@ -93,7 +93,7 @@ footer:
       url: /fa/media/
     - title: واژه‌نامهٔ فنی
       url: /fa/glossary/
-    - title: جامعه و منابع
+    - title: مشارکت و منابع
       url: /fa/community/
   editorial:
     heading: جست‌وجو و خبر
@@ -111,7 +111,7 @@ footer:
     - title: سیاست تحریریه و بازبینی
       url: /fa/editorial-policy/
       fallback_url: /editorial-policy/
-    - title: اعتبار عکس‌ها و مجوزها
+    - title: منبع و مجوز عکس‌ها
       url: /fa/photo-credits/
       fallback_url: /photo-credits/
     - title: سیاست حریم خصوصی و کوکی

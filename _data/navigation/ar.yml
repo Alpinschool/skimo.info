@@ -1,8 +1,8 @@
 primary:
-- title: تعرّف
+- title: عن الرياضة
   url: /ar/discover/
   section: discover
-- title: تعلّم
+- title: التعلّم
   url: /ar/learn/
   section: learn
 - title: السلامة
@@ -39,19 +39,19 @@ secondary:
 - title: المنافسات
   url: /ar/competitions/
   section: competitions
-- title: السفر والبعثات
+- title: السفر والبعثات الجبلية
   url: /ar/travel/
   section: travel
-- title: الوسائط
+- title: الصور
   url: /ar/media/
   section: media
-- title: المسرد
+- title: مسرد المصطلحات
   url: /ar/glossary/
   section: glossary
 - title: المجتمع
   url: /ar/community/
   section: community
-- title: أخبار الاتحادات
+- title: أخبار الاتحادات الدولية
   url: /feed/
   section: feed
 footer:
@@ -83,15 +83,15 @@ footer:
       url: /ar/map/
     - title: الوجهات
       url: /ar/destinations/
-    - title: قاعدة المسارات
+    - title: قاعدة بيانات المسارات
       url: /ar/routes/
     - title: المنافسات
       url: /ar/competitions/
-    - title: السفر والبعثات
+    - title: السفر والبعثات الجبلية
       url: /ar/travel/
-    - title: الوسائط والمعارض
+    - title: الصور والمعارض
       url: /ar/media/
-    - title: المسرد التقني
+    - title: مسرد المصطلحات
       url: /ar/glossary/
     - title: المجتمع والموارد
       url: /ar/community/
@@ -100,10 +100,10 @@ footer:
     links:
     - title: ابحث في SKIMO
       url: /ar/search/
-    - title: أخبار الاتحادات
+    - title: أخبار الاتحادات الدولية
       url: /feed/
   governance:
-    heading: عن الموقع والسياسات
+    heading: الموقع وسياساته
     links:
     - title: عن SKIMO
       url: /ar/about/
