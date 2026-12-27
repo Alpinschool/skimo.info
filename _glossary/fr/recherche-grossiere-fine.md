@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la terminologie ANENA / SLF / ENSA (« recherche 
 term_en: Coarse search / Fine search
 term_de: Grobsuche / Feinsuche
 term_fr: Recherche approchée (grossière) / Recherche fine
+term_fa: جست‌وجوی تقریبی / جست‌وجوی دقیق
+term_ar: البحث التقريبي / البحث الدقيق
 alternate_names:
 - Recherche approchée
 - Recherche grossière

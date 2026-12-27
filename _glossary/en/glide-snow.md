@@ -15,6 +15,8 @@ expert_review_notes: Verify alignment with EAWS "Gliding snow" problem wording a
 term_en: Glide snow / Glide crack
 term_de: Gleitschnee / Gleitschneeriss (Fischmaul)
 term_fr: Neige de glissement / Fissure de glissement
+term_fa: برف لغزنده / ترک لغزشی
+term_ar: الثلج المنزلق / شق الانزلاق
 alternate_names:
 - Gliding snow
 - Glide-snow avalanche

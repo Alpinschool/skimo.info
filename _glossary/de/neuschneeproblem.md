@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung auf Übereinstimmung mit dem EAWS-Standard zum
 term_en: New snow (avalanche problem)
 term_de: Neuschnee / Neuschneeproblem
 term_fr: Neige fraîche
+term_fa: مشکل برف تازه
+term_ar: مشكلة الثلج الجديد
 alternate_names:
 - Neuschnee
 - Neuschneeproblem

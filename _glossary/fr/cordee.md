@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la présentation équilibrée entre encordement s
 term_en: Rope team
 term_de: Seilschaft
 term_fr: Cordée
+term_fa: گروه طناب
+term_ar: فريق الحبل
 alternate_names:
 - Cordée glaciaire
 - Rope team

@@ -15,6 +15,8 @@ expert_review_notes: Verify alignment with EAWS 8-sector compass-rose notation a
 term_en: Aspect / Slope orientation
 term_de: Exposition / Hangexposition
 term_fr: Orientation / Exposition d'une pente
+term_fa: جهت شیب / جبهه
+term_ar: اتجاه المنحدر
 alternate_names:
 - Slope aspect
 - Slope orientation

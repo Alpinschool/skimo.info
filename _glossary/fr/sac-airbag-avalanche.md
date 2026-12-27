@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la formulation prudente sur la ségrégation inve
 term_en: Avalanche airbag / Airbag pack
 term_de: Lawinenairbag / Lawinenrucksack
 term_fr: Sac airbag d'avalanche
+term_fa: ایربگ بهمن
+term_ar: حقيبة الوسادة الهوائية
 alternate_names:
 - Sac airbag
 - Sac à dos airbag

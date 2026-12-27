@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung der siebenstufigen SAC-Skitourenskala (L, WS, 
 term_en: SAC ski touring scale
 term_de: SAC-Skitourenskala
 term_fr: Échelle CAS de ski de randonnée
+term_fa: مقیاس اسکی تورینگ SAC
+term_ar: مقياس SAC للتجوال بالزلاجات
 alternate_names:
 - Skitourenskala
 - CAS-Skala

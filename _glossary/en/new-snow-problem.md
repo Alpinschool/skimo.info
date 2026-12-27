@@ -15,6 +15,8 @@ expert_review_notes: Verify alignment with EAWS "New snow" avalanche problem wor
 term_en: New snow (avalanche problem)
 term_de: Neuschnee / Neuschneeproblem
 term_fr: Neige fraîche
+term_fa: مشکل برف تازه
+term_ar: مشكلة الثلج الجديد
 alternate_names:
 - New snow
 - Storm snow problem

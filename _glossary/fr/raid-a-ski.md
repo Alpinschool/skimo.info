@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Hut-to-hut ski traverse / Multi-day ski tour
 term_de: Skidurchquerung / Mehrtagesskitour
 term_fr: Raid à ski / Traversée de refuge en refuge
+term_fa: تراورس کلبه‌به‌کلبه
+term_ar: الجولة الممتدة بين الملاجئ
 alternate_names:
 - Traversée à ski
 - Raid de refuge en refuge

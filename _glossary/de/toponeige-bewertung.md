@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung der dreiteiligen Toponeige-Systematik (Skischw
 term_en: Toponeige rating
 term_de: Toponeige-Bewertung (Französische Skiskala)
 term_fr: Cotation Toponeige (Ski / Exposition / Alpinisme)
+term_fa: درجه‌بندی Toponeige
+term_ar: تصنيف Toponeige
 alternate_names:
 - Französische Skiskala
 - Toponeige-Skala
