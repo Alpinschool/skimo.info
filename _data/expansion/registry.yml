@@ -18,7 +18,7 @@ modules:
       en: Open Git-based pull request and email submission workflow for articles, route updates, glossary entries, and openly licensed alpine photography.
       de: Offener Git-Pull-Request- und E-Mail-Einreichungsprozess für Fachartikel, Routenaktualisierungen, Glossareinträge und frei lizenzierte Bergfotografie.
       fr: Processus ouvert par Pull Request Git ou courriel pour les articles, mises à jour d'itinéraires, entrées du glossaire et photographies alpines sous licence libre.
-      fa: "راه ارسال باز است: مقاله، به‌روزرسانی مسیر، مدخل واژه‌نامه و عکس کوهستان با مجوز آزاد را از راه Pull Request در Git یا با ایمیل بفرستید."
+      fa: "راه ارسال باز است: مقاله، به‌روزرسانی مسیر، مدخل واژه‌نامه و عکس کوهستان با مجوز آزاد را با ایمیل بفرستید یا، اگر با Git کار می‌کنید، از راه Pull Request."
       ar: "أرسل مقالًا أو تحديثًا لمسار أو مدخلًا لمسرد المصطلحات أو صورة جبلية ذات رخصة مفتوحة، عبر Pull Request في Git أو بالبريد الإلكتروني."
     required_fields: [content_id, lang, content_type, status, author, sources]
     backend_required: false
@@ -31,7 +31,7 @@ modules:
       en: Contributor Trip & Field Reports
       de: Touren- & Feldberichte von Mitwirkenden
       fr: Récits de sortie & comptes rendus de terrain
-      fa: "گزارش برنامه و گزارش میدانی مشارکت‌کنندگان"
+      fa: "گزارش برنامهٔ کوهستان و گزارش میدانی مشارکت‌کنندگان"
       ar: "تقارير الرحلات والتقارير الميدانية من المساهمين"
     summary:
       en: Structured historical field reports documenting mountain geography, seasonal logistics, and lessons learned—strictly distinguished from live snow bulletins.
@@ -75,7 +75,7 @@ modules:
       en: Long-form Q&A transcripts with snow scientists, mountain guides, endurance physiologists, and athletes, supporting multilingual editions via translation_id.
       de: Ausführliche Fachgespräche mit Schneeforschenden, Bergführerinnen und Bergführern, Sportphysiologen und Athleten mit optionaler translation_id-Verknüpfung.
       fr: Entretiens approfondis avec des nivologues, guides de haute montagne, physiologistes et athlètes, avec liaison multilingue optionnelle via translation_id.
-      fa: "متن کامل گفت‌وگو با برف‌شناسان، راهنمایان کوهستان، فیزیولوژیست‌های استقامت و ورزشکاران، با امکان انتشار به چند زبان از راه translation_id."
+      fa: "متن کامل گفت‌وگو با برف‌شناسان، راهنمایان کوهستان، فیزیولوژیست‌های استقامت و ورزشکاران، با امکان انتشار به چند زبان."
       ar: "مقابلات مطولة، سؤال وجواب، مع علماء الثلج ومرشدي الجبال واختصاصيي فسيولوجيا التحمل والرياضيين. ويمكن نشرها بلغات متعددة عبر translation_id."
     required_fields: [content_id, lang, interviewee, affiliation_verified, interview_date, transcript_reviewed]
     backend_required: false
@@ -132,7 +132,7 @@ modules:
       en: Structured intake workflow for mountain safety workshops, regional ski-mountaineering races, and alpine festivals using GitHub issue forms or moderated webhooks.
       de: Strukturierte Einreichung von Sicherheits-Workshops, regionalen Skimo-Rennen und Bergsport-Veranstaltungen über moderierte GitHub-Formulare oder Webhooks.
       fr: Procédure structurée de soumission de stages sécurité, courses régionales et rencontres alpines via formulaires GitHub modérés ou webhooks.
-      fa: "راهی منظم برای ثبت کارگاه‌های ایمنی کوهستان، مسابقه‌های منطقه‌ای اسکی کوهستان و جشنواره‌های کوهستانی، با فرم‌های GitHub یا وب‌هوک زیر نظر تحریریه."
+      fa: "راهی منظم برای ثبت کارگاه‌های ایمنی کوهستان، مسابقه‌های منطقه‌ای اسکی کوهستان و جشنواره‌های کوهستانی، با فرم‌های GitHub یا دریافت خودکار (وب‌هوک)، زیر نظر تحریریه."
       ar: "طريقة منظمة لإبلاغنا بورش السلامة الجبلية والسباقات الإقليمية لتسلق الجبال بالزلاجات والمهرجانات الجبلية، عبر نماذج GitHub أو إشعارات آلية (webhooks) نراجعها قبل النشر."
     required_fields: [content_id, lang, title, start_date, end_date, location, organizer_url]
     backend_required: true

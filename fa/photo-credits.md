@@ -4,10 +4,10 @@ lang: fa
 section: media
 translation_id: photo-credits
 title: "منبع و مجوز عکس‌ها"
-eyebrow: "عکس‌ها از کیست و چه عکس‌هایی لازم داریم"
-lede: "منبع کامل همهٔ عکس‌های دارای مجوز در SKIMO، همراه با فهرست موضوع‌هایی که هنوز عکس زمستانی راستی‌آزمایی‌شده لازم دارند."
+eyebrow: "عکس‌ها از کیست"
+lede: "نام عکاس، منبع و مجوز همهٔ عکس‌هایی که در SKIMO منتشر شده‌اند."
 permalink: /fa/photo-credits/
-description: "منبع کامل عکس‌های ویکی‌مدیا کامنز، مجوزها و فهرست عکس‌هایی که SKIMO لازم دارد."
+description: "منبع کامل عکس‌های ویکی‌مدیا کامنز در SKIMO و مجوز آن‌ها."
 last_modified_at: 2026-12-27
 published: false
 ---

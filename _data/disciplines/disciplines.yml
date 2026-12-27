@@ -55,7 +55,7 @@
     en: Descent-oriented backcountry skiing using wider skis and stiffer boots to access powder slopes beyond lift-served boundaries via moderate skin tracks.
     de: Abfahrtsorientiertes Tourengehen mit breiteren Ski und steiferen Schuhen, um unverspurte Hänge abseits der Liftanlagen über kürzere bis mittlere Aufstiege zu erreichen.
     fr: Pratique orientée descente avec des skis plus larges et des chaussures rigides pour rejoindre des pentes vierges hors des domaines équipés après des montées modérées.
-    fa: "اسکی خارج از پیست به عشق فرود؛ با اسکی پهن‌تر، بوت سفت‌تر و صعودی نه‌چندان سنگین با پوست به شیب‌های پودری بیرون از محدودهٔ بالابرها می‌رسید."
+    fa: "اسکی خارج از پیست به عشق فرود؛ با اسکی پهن‌تر، بوت سفت‌تر و صعودی نه‌چندان سنگین با پوست به شیب‌های پوشیده از برف پودری بیرون از محدودهٔ بالابرها می‌رسید."
     ar: "تزلج خارج المنحدرات المجهزة محوره النزول، بزلاجات أعرض وأحذية أكثر صلابة. تصعد صعودًا معتدلًا بجلود التسلق لتصل إلى منحدرات الثلج البودرة التي لا تبلغها المصاعد."
 
 - id: sprint
@@ -65,12 +65,12 @@
     de: Sprint (Wettkampf)
     fr: Sprint (Compétition)
     fa: "اسپرینت (مسابقه)"
-    ar: "السبرنت (منافسات)"
+    ar: "سباق السرعة (منافسات)"
   summary:
     en: Short, high-intensity knockout format (~3 minutes) combining skinning, diamonds/kick turns, a bootpack section, rapid transitions, and a technical slalom descent. Olympic debut format at Milano Cortina 2026.
     de: Kurzes, hochintensives K.-o.-Format (ca. 3 Minuten) mit Fellaufstieg, Spitzkehren, Tragepassage, blitzschnellen Wechseln und technischer Slalomabfahrt. Olympische Premiere bei Milano Cortina 2026.
     fr: Format court à élimination directe (environ 3 minutes) combinant montée en peaux, conversions, portage, transitions rapides et descente slalom. Discipline olympique à Milan-Cortina 2026.
-    fa: "مادهٔ کوتاه، پرشدت و حذفی (حدود ۳ دقیقه) شامل صعود با پوست، بخش الماسی و کیک‌ترن، صعود پیاده با اسکی روی کوله، تغییر وضعیت سریع و فرود فنی اسلالوم. اسپرینت در میلان–کورتینا ۲۰۲۶ برای نخستین بار به المپیک راه یافت."
+    fa: "مادهٔ کوتاه، پرشدت و حذفی (حدود ۳ دقیقه) شامل صعود با پوست، بخش زیگزاگ لوزی‌شکل با کیک‌ترن، صعود پیاده با اسکی روی کوله، تغییر وضعیت سریع و فرود فنی اسلالوم. اسپرینت در میلان–کورتینا ۲۰۲۶ برای نخستین بار به المپیک راه یافت."
     ar: "سباق إقصائي قصير عالي الشدة (نحو 3 دقائق)، يجمع بين الصعود بجلود التسلق وانعطافات الركلة ومقطع على الأقدام مع حمل الزلاجات وتحويلات سريعة ونزول متعرج تقني. دخل الأولمبياد لأول مرة في ميلانو كورتينا 2026."
 
 - id: vertical
@@ -85,7 +85,7 @@
     en: Pure uphill mass-start race on skins with a single continuous climb (typically 500–700 m vertical gain) and no timed descent or skin-removal transition.
     de: Reines Aufstiegsrennen im Massenstart auf Fellen mit durchgehendem Anstieg (typisch 500–700 Höhenmeter) ohne gezeitete Abfahrt oder Fellabziehen.
     fr: Course exclusivement en montée avec départ en masse sur peaux (généralement 500 à 700 m de dénivelé positif), sans descente chronométrée ni transition.
-    fa: "مسابقه‌ای سراسر صعود با شروع گروهی: یک صعود پیوسته با پوست (معمولاً ۵۰۰ تا ۷۰۰ متر اختلاف ارتفاع)، بدون فرود زمان‌دار و بدون کندن پوست."
+    fa: "مسابقه‌ای سراسر صعود با شروع گروهی: یک صعود پیوسته با پوست (معمولاً ۵۰۰ تا ۷۰۰ متر اختلاف ارتفاع)، بدون فرود زمان‌دار و بدون توقف برای جدا کردن پوست از اسکی."
     ar: "سباق صعود فقط على جلود التسلق، ينطلق فيه الجميع معًا في صعود واحد متواصل (مقدار الصعود عادةً 500 إلى 700 م)، من دون نزول محسوب الزمن ومن دون تحويل لنزع الجلود."
 
 - id: individual
@@ -175,8 +175,8 @@
     en: Roped movement across crevassed glaciers, serac zones, and firm spring snowfields—requiring crevasse-rescue readiness, self-arrest skills, and disciplined timing around freeze-thaw cycles.
     de: Angeseilte Fortbewegung über spaltenreiche Gletscher, Serac-Zonen und harte Firnhänge — einschließlich Spaltenbergung, Bremsen mit dem Pickel und tageszeitlicher Zeitplanung.
     fr: Déplacement encordé sur glaciers crevassés, zones de séracs et névés durs, exigeant maîtrise du secours en crevasse, arrêt au piolet et gestion horaire du regel.
-    fa: "حرکت هم‌طناب روی یخچال‌های پرشکاف، محدودهٔ سراک‌ها و برفچال‌های سفت بهاری؛ باید برای نجات از شکاف آماده باشید، ترمز با کلنگ را بلد باشید و زمان حرکت را با دقت با یخ زدن و آب شدن برف تنظیم کنید."
-    ar: "التنقل مع الارتباط بالحبل على أنهار جليدية متشققة، وتحت كتل السيراك، وعلى حقول ثلج ربيعية صلبة. يتطلب الاستعداد للإنقاذ من الشقوق، ومهارة إيقاف الانزلاق، وتوقيتًا منضبطًا بحسب تجمد الثلج وذوبانه."
+    fa: "حرکت هم‌طناب روی یخچال‌های پرشکاف، محدودهٔ سراک‌ها (برج‌های یخی) و برفچال‌های سفت بهاری؛ باید برای نجات از شکاف آماده باشید، ترمز با کلنگ را بلد باشید و زمان حرکت را با دقت با یخ زدن و آب شدن برف تنظیم کنید."
+    ar: "التنقل مع الارتباط بالحبل على أنهار جليدية متشققة، وتحت كتل السيراك، وعلى حقول ثلج ربيعية صلبة. يتطلب الاستعداد للإنقاذ من الشقوق، ومهارة إيقاف الانزلاق بالفأس، وتوقيتًا منضبطًا بحسب تجمد الثلج وذوبانه."
 
 - id: technical-snow-ice
   category: closely_related
@@ -191,7 +191,7 @@
     de: Klettern in steilen Schnee- und Eisflanken sowie Wasserfalleis mit Frontalzackentechnik, Eisschrauben und Standplatzbau — eng verbunden mit anspruchsvollen Steilrinnen und Winterzustiegen.
     fr: Progression en face de neige raide, goulotte et cascade de glace avec cramponnage pointes avant, broches et relais, étroitement liée aux couloirs techniques à ski.
     fa: "صعود از دیواره‌های تند برفی، آبشارهای یخی و دیواره‌های یخی کوهستان با نیش‌های جلوی کرامپون، پیچ یخ و کارگاه حمایت؛ با دهلیزهای فنی اسکی کوهستان و راه‌های دسترسی زمستانی پیوند نزدیکی دارد."
-    ar: "تسلق الواجهات الثلجية الشديدة الانحدار والشلالات المتجمدة والواجهات الجليدية بالأشواك الأمامية للكرامبون وبراغي الجليد ومحطات التأمين. وهو وثيق الصلة بالأخاديد التقنية التي يقصدها متسلقو الجبال بالزلاجات وبطرق الوصول شتاءً."
+    ar: "تسلق الواجهات الثلجية الشديدة الانحدار والشلالات المتجمدة والواجهات الجليدية بالأسنان الأمامية للكرامبون وبراغي الجليد ومحطات التأمين. وهو وثيق الصلة بالأخاديد التقنية التي يقصدها متسلقو الجبال بالزلاجات وبطرق الوصول شتاءً."
 
 - id: high-altitude-expedition
   category: closely_related

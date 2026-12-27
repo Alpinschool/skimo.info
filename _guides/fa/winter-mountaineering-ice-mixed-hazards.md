@@ -82,5 +82,5 @@ published: false
 ## مطالعهٔ بیشتر
 
 - [اصول حرکت روی یخچال]({{ '/fa/guides/glacier-travel-crevasse-fundamentals/' | relative_url }})
-- [جایی که رشته‌ها به هم می‌رسند]({{ '/fa/guides/where-disciplines-meet-skimo-mixed-glacier/' | relative_url }})
+- [جایی که ورزش‌های کوهستان به هم می‌رسند]({{ '/fa/guides/where-disciplines-meet-skimo-mixed-glacier/' | relative_url }})
 - [لایهٔ ضعیف ماندگار]({{ '/fa/glossary/persistent-weak-layer/' | relative_url }})

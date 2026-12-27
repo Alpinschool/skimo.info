@@ -4,10 +4,10 @@ lang: ar
 section: media
 translation_id: photo-credits
 title: "حقوق الصور والرخص"
-eyebrow: "المصورون والرخص والصور المطلوبة"
-lede: "المصدر واسم المصور والرخصة لكل صورة منشورة في SKIMO، مع قائمة مفتوحة بالموضوعات الجبلية التي نحتاج لها إلى صور شتوية متحقق منها."
+eyebrow: "المصورون والرخص"
+lede: "المصدر واسم المصور والرخصة لكل صورة منشورة في SKIMO."
 permalink: /ar/photo-credits/
-description: "مصادر صور ويكيميديا كومنز في SKIMO وأسماء مصوريها ورخصها، وقائمة الصور المطلوبة."
+description: "مصادر صور ويكيميديا كومنز في SKIMO وأسماء مصوريها ورخصها."
 last_modified_at: 2026-12-27
 published: false
 ---
