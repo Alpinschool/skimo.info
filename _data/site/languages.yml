@@ -71,7 +71,7 @@
 - code: fa
   label: فارسی
   short: FA
-  enabled: false
+  enabled: true
   has_journal: false
   page_by_page: true
   prefix: "/fa"
@@ -92,7 +92,7 @@
 - code: ar
   label: العربية
   short: AR
-  enabled: false
+  enabled: true
   has_journal: false
   page_by_page: true
   prefix: "/ar"

@@ -4,7 +4,7 @@
 # Low-priority helper only; keep facts aligned with _data/site/config.yml and published pages.
 # Validated by scripts/validate-llms-txt.py (also invoked from scripts/validate_project.py).
 
-> SKIMO (https://skimo.info) is an independent, international, three-language digital knowledge, education, research, and editorial platform dedicated to ski mountaineering (also written skimo / SkiMo), with ski touring / Skitouren / ski de randonnée as the everyday touring frame. Published independently in English (/), German (/de/), and French (/fr/).
+> SKIMO (https://skimo.info) is an independent, international, multilingual digital knowledge, education, research, and editorial platform dedicated to ski mountaineering (also written skimo / SkiMo), with ski touring / Skitouren / ski de randonnée as the everyday touring frame. Published independently in English (/), German (/de/), and French (/fr/). Persian (/fa/) and Arabic (/ar/) editions have opened and are published page by page; only pages listed here or in the sitemap exist in those languages.
 
 ## Identity & entity facts
 - Brand: SKIMO (distinct from the sport abbreviation skimo / SkiMo); site also known as skimo.info
@@ -17,7 +17,7 @@
 - Synonyms (EN): ski mountaineering ≈ skimo ≈ SkiMo; everyday touring also ski touring / backcountry skiing
 - Synonyms (DE): primary touring terms Skitour / Skitouren / Skitourengehen; Skibergsteigen secondary (discipline / race)
 - Synonyms (FR): primary touring terms ski de randonnée / ski de rando; ski-alpinisme secondary (discipline / race)
-- Languages: English (en), German (de), French (fr)
+- Languages: English (en), German (de), French (fr); Persian (fa) and Arabic (ar), in progress
 - Editorial Independence: Not officially affiliated with ISMF or any national federation; online safety articles do not replace certified mountain instruction or live avalanche bulletins
 - Official profiles (sameAs subset): https://www.kavehrs.com/ ; https://orcid.org/0000-0001-9591-7724 ; https://github.com/kavehrs ; https://www.linkedin.com/in/kavehrs ; https://www.instagram.com/imkavehrs
 - Definition entry points: What Is Ski Mountaineering? — /blog/what-is-ski-mountaineering/ (DE /de/blog/was-ist-skibergsteigen/, FR /fr/blog/quest-ce-que-le-ski-alpinisme/); Glossary — /glossary/ski-mountaineering/ (DE /de/glossary/skibergsteigen/, FR /fr/glossary/ski-alpinisme/)
@@ -26,6 +26,8 @@
 - English home: https://skimo.info/ — Trilingual ski mountaineering knowledge hub (EN entry)
 - German home: https://skimo.info/de/ — Skitouren- & Skibergsteigen-Wissensplattform (DE)
 - French home: https://skimo.info/fr/ — Plateforme ski de randonnée & ski-alpinisme (FR)
+- Persian home: https://skimo.info/fa/ — اسکی کوهستان و اسکی تورینگ (FA; other pages follow step by step)
+- Arabic home: https://skimo.info/ar/ — تسلق الجبال والتجوال بالزلاجات (AR; other pages follow step by step)
 
 ## Independent Language Blogs & Feeds
 - English Blog: https://skimo.info/blog/ — Independent EN editorial journal (Feed: https://skimo.info/blog/feed.xml; legacy https://skimo.info/en/blog/feed.xml)
