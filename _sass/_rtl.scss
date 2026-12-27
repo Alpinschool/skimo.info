@@ -61,3 +61,8 @@
     font-family: var(--sans);
   }
 }
+
+// :where() keeps the specificity of a bare "ol", so lists that hide their markers still do
+:where(:lang(fa)) ol {
+  list-style-type: persian;
+}
