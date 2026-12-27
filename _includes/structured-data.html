@@ -8,10 +8,13 @@
 {% assign edition_codes = active_langs | map: "code" %}
 {% assign has_search_page = true %}{% assign has_parent = false %}{% if page.parent_title and page.parent_url %}{% assign has_parent = true %}{% endif %}
 {% capture people_url %}/{{ current_lang }}/{% if lang_obj.has_journal %}blog/author{% else %}about{% endif %}/{% endcapture %}
+{% capture policy_url %}/{{ current_lang }}/editorial-policy/{% endcapture %}{% capture contact_url %}/{{ current_lang }}/contact/{% endcapture %}
 {% if lang_obj.page_by_page %}
   {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
   {% unless live_pages contains lang_obj.search_url %}{% assign has_search_page = false %}{% endunless %}
   {% unless live_pages contains people_url %}{% assign people_url = "/en/blog/author/" %}{% endunless %}
+  {% unless live_pages contains policy_url %}{% assign policy_url = "/editorial-policy/" %}{% endunless %}
+  {% unless live_pages contains contact_url %}{% assign contact_url = "/contact/" %}{% endunless %}
   {% capture parent_token %}|{{ page.parent_url }}|{% endcapture %}
   {% unless live_pages contains parent_token %}{% assign has_parent = false %}{% endunless %}
 {% endif %}
@@ -170,7 +173,7 @@
         "url": {{ logo_url | jsonify }},
         "contentUrl": {{ logo_url | jsonify }}
       },
-      "publishingPrinciples": "{{ site.url }}/{{ current_lang }}/editorial-policy/"{% if org_legal_name != "" %},
+      "publishingPrinciples": "{{ site.url }}{{ policy_url }}"{% if org_legal_name != "" %},
       "legalName": {{ org_legal_name | jsonify }}{% endif %}{% if org_founder_obj and org_founder_obj.type == "person" %},
       "founder": {% include schema/contributor.json id=org_founder_id lang=current_lang %}{% endif %}{% if org_email != "" %},
       "email": {{ org_email | jsonify }},
@@ -178,7 +181,7 @@
         "@type": "ContactPoint",
         "contactType": "editorial",
         "email": {{ org_email | jsonify }},
-        "url": "{{ site.url }}/{{ current_lang }}/contact/",
+        "url": "{{ site.url }}{{ contact_url }}",
         "availableLanguage": {{ edition_codes | jsonify }}
       }{% endif %}{% if has_org_address %},
       "address": {
