@@ -19,6 +19,7 @@ hub_answer_body: "الفترة من أواخر الشتاء إلى الربيع 
 hub_destinations_heading: "وجهات النرويج"
 hub_routes_heading: "مسارات مرجعية في النرويج"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

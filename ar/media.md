@@ -9,6 +9,7 @@ lede: "صور جبلية مرخصة بنسبة كاملة إلى ويكيميد�
 permalink: /ar/media/
 description: "صور SKIMO التحريرية ومعارض المناظر الجبلية وتراخيص الصور المتحقق منها والتوثيق الميداني الشفاف."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout">

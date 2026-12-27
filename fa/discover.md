@@ -10,6 +10,7 @@ permalink: /fa/discover/
 description: "آشنایی با اسکی تورینگ، اسکی خارج از پیست و اسکی کوهستان: تعریف‌ها، مقایسه، مسیر شروع برای مبتدی‌ها، تاریخ و اخلاق کوهستان."
 hero_image_id: kackar-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

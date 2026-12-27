@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "سفر برای اسکی تورینگ و اسکی کوهستان: پناهگاه‌ها، راهنمایان IFMGA، تدارکات اکسپدیشن چندروزه و معیار گزارش برنامه در SKIMO."
 hero_image_id: konstanzer-winterraum
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

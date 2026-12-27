@@ -9,6 +9,7 @@ lede: "شرایط اصلی استفاده از مطالب آموزشی SKIMO، �
 permalink: /fa/terms/
 description: "شرایط استفاده، سلب مسئولیت ایمنی کوهستان، حق نشر و سیاست پیوندهای بیرونی SKIMO (skimo.info)."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 ## سلب مسئولیت ایمنی کوهستان

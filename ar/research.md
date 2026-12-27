@@ -11,6 +11,7 @@ is_collection_page: true
 description: "علوم تسلق الجبال بالزلاجات: علم الثلج وأبحاث الانهيارات والأرصاد الجبلية وفسيولوجيا التحمل والميكانيكا الحيوية والمناخ."
 hero_image_id: aletsch-glacier-cryosphere
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

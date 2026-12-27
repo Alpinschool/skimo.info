@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "پیوند اسکی کوهستان با کوهنوردی آلپی، صعود میکس، پیمایش یخچال، خط‌الرأس زمستانی، یخ‌نوردی و تدارکات اکسپدیشن در SKIMO."
 hero_image_id: ice-climbing-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

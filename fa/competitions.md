@@ -11,6 +11,7 @@ is_collection_page: true
 description: "قالب‌های مسابقهٔ اسکی کوهستان، مسابقه‌های کلاسیک آلپ و نخستین حضور در المپیک میلان–کورتینا ۲۰۲۶؛ مروری مستقل."
 hero_image_id: skimo-world-cup-race
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout">

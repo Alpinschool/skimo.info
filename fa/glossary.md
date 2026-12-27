@@ -10,6 +10,7 @@ permalink: /fa/glossary/
 is_collection_page: true
 description: "واژه‌نامهٔ فارسی اسکی کوهستان و اسکی تورینگ با برابرهای انگلیسی، آلمانی و فرانسوی: برف‌شناسی، ایمنی بهمن، تکنیک صعود و تجهیزات."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

@@ -10,6 +10,7 @@ permalink: /ar/beyond-the-peaks/
 description: "اكتشف على SKIMO وجهات راسخة وإقليمية وناشئة وأقل شهرة ونائية لتسلق الجبال بالزلاجات عبر ست قارات."
 hero_image_id: svaneti-mount-ushba
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/discovery-engine.html %}

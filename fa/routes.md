@@ -11,6 +11,7 @@ is_collection_page: true
 description: "مسیرهای کلاسیک اسکی کوهستان با ارتفاع، درجهٔ دشواری و نکته‌های ایمنی؛ فقط مرجع تاریخی، نه گزارش شرایط زنده."
 hero_image_id: haute-route-vignettes
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

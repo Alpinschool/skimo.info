@@ -10,6 +10,7 @@ permalink: /ar/glossary/
 is_collection_page: true
 description: "مسرد عربي لتسلق الجبال والتجوال بالزلاجات بمقابلات إنجليزية وألمانية وفرنسية: علوم الثلج والسلامة من الانهيارات وتقنية الصعود والمعدات."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

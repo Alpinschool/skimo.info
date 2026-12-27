@@ -10,6 +10,7 @@ primary_nav: التنقل الرئيسي
 secondary_nav: أقسام إضافية
 breadcrumb: مسار الصفحة
 language: اللغة
+in_english: بالإنجليزية
 switch_language: تغيير اللغة
 languages_available: متاح أيضًا بـ
 theme_toggle: تبديل نمط الألوان
@@ -212,7 +213,7 @@ months:
 
 # 404
 not_found_title: الصفحة غير موجودة
-not_found_body: العنوان المطلوب غير موجود على skimo.info. انتقل إلى الصفحة الرئيسية العربية أو ابحث في الموقع.
+not_found_body: العنوان المطلوب غير موجود على skimo.info. تابع من الصفحة الرئيسية العربية.
 
 # Interactive Global Map
 section_map: الخريطة التفاعلية

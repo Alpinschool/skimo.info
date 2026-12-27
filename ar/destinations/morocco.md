@@ -18,6 +18,7 @@ hub_answer_body: "في السنوات الجيدة الثلج يوثَّق تس�
 hub_destinations_heading: "وجهات المغرب"
 hub_routes_heading: "مسارات مرجعية في المغرب"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

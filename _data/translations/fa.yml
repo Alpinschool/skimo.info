@@ -10,6 +10,7 @@ primary_nav: ناوبری اصلی
 secondary_nav: بخش‌های دیگر
 breadcrumb: مسیر صفحه
 language: زبان
+in_english: به انگلیسی
 switch_language: تغییر زبان
 languages_available: به زبان‌های دیگر
 theme_toggle: تغییر حالت رنگ
@@ -212,7 +213,7 @@ months:
 
 # 404
 not_found_title: صفحه پیدا نشد
-not_found_body: این نشانی در skimo.info وجود ندارد. به صفحهٔ اصلی فارسی بروید یا در سایت جست‌وجو کنید.
+not_found_body: این نشانی در skimo.info وجود ندارد. از صفحهٔ اصلی فارسی ادامه دهید.
 
 # Interactive Global Map
 section_map: نقشهٔ تعاملی

@@ -12,6 +12,7 @@ expert_review_status: pending_external_review
 description: "السلامة الجبلية في التجوال بالزلاجات: قراءة نشرة الانهيارات ودرجات الخطر والمشكلات الخمس والتدرب على إنقاذ الرفاق، من دون أحوال آنية."
 hero_image_id: avalanche-rescue-training
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

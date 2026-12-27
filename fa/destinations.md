@@ -12,6 +12,7 @@ show_safety_notice: true
 description: "رشته‌کوه‌های راستی‌آزمایی‌شده برای اسکی تورینگ در جهان؛ از آلپ تا قفقاز و غرب، مرکز و جنوب آسیا، بدون گزارش زندهٔ برف."
 hero_image_id: tre-cime-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

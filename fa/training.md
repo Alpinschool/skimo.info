@@ -10,6 +10,7 @@ permalink: /fa/training/
 description: "اصول تمرین اسکی کوهستان: پایهٔ هوازی، قدرت، اقتصاد حرکت در صعود، تاب‌آوری در فرود، تغذیه و بازیابی."
 hero_image_id: pollux-glacier-skimo
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

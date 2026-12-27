@@ -10,6 +10,7 @@ permalink: /fa/alpine-world/
 description: "پیوند اسکی کوهستان با کوهنوردی آلپی، پیمایش یخچال، صعود میکس و یخ‌نوردی، کوهنوردی زمستانی و مرزهای تجهیزات."
 hero_image_id: cosmiques-arete
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/alpine-world.html %}

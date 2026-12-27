@@ -12,6 +12,7 @@ show_safety_notice: true
 description: "سلاسل جبلية متحقق منها للتجوال بالزلاجات حول العالم، من الألب إلى القوقاز وغرب آسيا ووسطها وجنوبها، من دون أحوال ثلج آنية."
 hero_image_id: tre-cime-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

@@ -11,6 +11,7 @@ is_collection_page: true
 description: "كيف تختار معدات التجوال وتسلق الجبال بالزلاجات: عرض الزلاجة والمثبتات والأحذية وجلود التسلق وثلاثي الإنقاذ، من دون تقييمات أو أسعار مختلقة."
 hero_image_id: pin-binding-closeup
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

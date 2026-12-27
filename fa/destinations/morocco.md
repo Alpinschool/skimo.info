@@ -18,6 +18,7 @@ hub_answer_body: "در سال‌های پربرف، اسکی کوهستان زم
 hub_destinations_heading: "مقصدهای مراکش"
 hub_routes_heading: "مسیرهای مرجع مراکش"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

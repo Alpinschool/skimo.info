@@ -11,6 +11,7 @@ needs_search_js: true
 noindex: true
 description: "البحث في منصة SKIMO الدولية لتسلق الجبال بالزلاجات بالعربية أو بكل اللغات."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/search-page.html %}

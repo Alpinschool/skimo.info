@@ -107,13 +107,21 @@ footer:
     links:
     - title: دربارهٔ SKIMO
       url: /fa/about/
+      fallback_url: /about/
     - title: سیاست تحریریه و بازبینی
       url: /fa/editorial-policy/
+      fallback_url: /editorial-policy/
     - title: اعتبار عکس‌ها و مجوزها
       url: /fa/photo-credits/
+      fallback_url: /photo-credits/
     - title: سیاست حریم خصوصی و کوکی
       url: /fa/privacy/
+      fallback_url: /privacy/
     - title: شرایط استفاده
       url: /fa/terms/
+      fallback_url: /terms/
     - title: تماس
       url: /fa/contact/
+      fallback_url: /contact/
+    - title: اطلاعات حقوقی (به انگلیسی)
+      url: /legal-notice/

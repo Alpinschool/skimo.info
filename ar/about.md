@@ -9,6 +9,7 @@ lede: "منصة دولية مستقلة في صميمها تسلق الجبال 
 permalink: /ar/about/
 description: "عن SKIMO (skimo.info): الرسالة والرؤية ونطاق الرياضات الجبلية والشتوية واكتشاف جبال العالم والاستقلال التحريري."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 ## الرسالة
