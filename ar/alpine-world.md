@@ -10,7 +10,8 @@ permalink: /ar/alpine-world/
 description: "ما يربط تسلق الجبال بالزلاجات بالتسلق الألبي والأنهار الجليدية والتسلق المختلط وتسلق الجليد وتسلق الجبال الشتوي، ومتى لا يحل بعض المعدات محل بعض."
 hero_image_id: cosmiques-arete
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 {% include views/alpine-world.html %}

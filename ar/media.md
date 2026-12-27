@@ -9,7 +9,8 @@ lede: "صور جبلية من ويكيميديا كومنز برخص مفتوح�
 permalink: /ar/media/
 description: "صور SKIMO: مناظر جبلية برخص متحقق منها وتوثيق ميداني شفاف."
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 <div class="callout">
