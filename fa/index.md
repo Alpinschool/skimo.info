@@ -18,7 +18,8 @@ destinations_heading: "مقصدهای برگزیده"
 permalink: /fa/
 description: "مرجع فارسی اسکی کوهستان و اسکی تورینگ در سراسر جهان: مقصدها، مسیرها، ایمنی در برابر بهمن، تجهیزات، علم و واژه‌نامهٔ فنی."
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}

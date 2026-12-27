@@ -18,7 +18,8 @@ destinations_heading: "وجهات جبلية مختارة"
 permalink: /ar/
 description: "مرجع بالعربية في التجوال وتسلق الجبال بالزلاجات حول العالم: الوجهات والمسارات، والسلامة من الانهيارات الثلجية، والمعدات والعلوم، ومسرد للمصطلحات."
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
