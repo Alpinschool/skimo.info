@@ -13,13 +13,13 @@ modules:
       de: Redaktionelle Community-Beiträge
       fr: Contributions éditoriales communautaires
       fa: "مشارکت خوانندگان در مطالب"
-      ar: "مساهمات المجتمع التحريرية"
+      ar: "المساهمة في المحتوى"
     summary:
       en: Open Git-based pull request and email submission workflow for articles, route updates, glossary entries, and openly licensed alpine photography.
       de: Offener Git-Pull-Request- und E-Mail-Einreichungsprozess für Fachartikel, Routenaktualisierungen, Glossareinträge und frei lizenzierte Bergfotografie.
       fr: Processus ouvert par Pull Request Git ou courriel pour les articles, mises à jour d'itinéraires, entrées du glossaire et photographies alpines sous licence libre.
       fa: "راه ارسال باز است: مقاله، به‌روزرسانی مسیر، مدخل واژه‌نامه و عکس کوهستان با مجوز آزاد را از راه Pull Request در Git یا با ایمیل بفرستید."
-      ar: "مسار مفتوح للمساهمة عبر Pull Request في Git أو البريد الإلكتروني للمقالات وتحديثات المسارات ومداخل المسرد وصور الجبال ذات الرخص المفتوحة."
+      ar: "أرسل مقالًا أو تحديثًا لمسار أو مدخلًا لمسرد المصطلحات أو صورة جبلية ذات رخصة مفتوحة، عبر Pull Request في Git أو بالبريد الإلكتروني."
     required_fields: [content_id, lang, content_type, status, author, sources]
     backend_required: false
 
@@ -32,13 +32,13 @@ modules:
       de: Touren- & Feldberichte von Mitwirkenden
       fr: Récits de sortie & comptes rendus de terrain
       fa: "گزارش برنامه و گزارش میدانی مشارکت‌کنندگان"
-      ar: "تقارير الرحلات والتقارير الميدانية للمساهمين"
+      ar: "تقارير الرحلات والتقارير الميدانية من المساهمين"
     summary:
       en: Structured historical field reports documenting mountain geography, seasonal logistics, and lessons learned—strictly distinguished from live snow bulletins.
       de: Strukturierte historische Feldberichte zu Gebirgsgeografie, saisonaler Logistik und Erfahrungen — klar getrennt von tagesaktuellen Lawinenlageberichten.
       fr: Comptes rendus de terrain structurés documentant la géographie, la logistique saisonnière et les retours d'expérience — distincts des bulletins nivologiques en direct.
       fa: "گزارش‌های میدانی منظم و تاریخ‌دار دربارهٔ جغرافیای کوهستان، تدارکات هر فصل و آنچه در راه آموخته‌اند؛ کاملاً جدا از گزارش لحظه‌ای برف."
-      ar: "تقارير ميدانية تاريخية منظمة توثق جغرافيا الجبال واللوجستيات الموسمية والدروس المستفادة، منفصلة تمامًا عن نشرات الثلج الآنية."
+      ar: "تقارير منظمة عن رحلات سابقة، توثق جغرافيا الجبال وترتيبات الرحلة في موسمها والدروس المستفادة. وهي ليست نشرات عن أحوال الثلج الآنية."
     required_fields: [content_id, lang, date, author, region, season, show_safety_notice]
     backend_required: false
 
@@ -51,13 +51,13 @@ modules:
       de: Druckbare & herunterladbare Lernressourcen
       fr: Ressources pédagogiques imprimables & téléchargeables
       fa: "منابع آموزشی برای چاپ و دریافت"
-      ar: "موارد تعليمية للتنزيل والطباعة"
+      ar: "مواد تعليمية للتنزيل والطباعة"
     summary:
       en: Print-optimized pre-tour checklists, companion-rescue review sheets, and verified GPX attachments hosted as static assets with open attribution.
       de: Druckoptimierte Tourenplanungs-Checklisten, Kameradenrettungs-Übersichten und verifizierte GPX-Anhänge als statische Ressourcen mit offener Lizenz.
       fr: Listes de contrôle imprimables avant sortie, fiches de révision secours en avalanche et traces GPX vérifiées hébergées en ressources statiques.
       fa: "چک‌لیست چاپی پیش از تور، برگه‌های مرور امداد و نجات همراهان و فایل‌های GPX تأییدشده؛ همه به‌صورت فایل ثابت و با ذکر منبع."
-      ar: "قوائم تحقق قبل الجولة مهيأة للطباعة وأوراق مراجعة لإنقاذ الرفاق ومرفقات GPX متحقق منها، تُستضاف ملفات ثابتة مع نسبة واضحة للمصادر."
+      ar: "قوائم تحقق تطبعها قبل الجولة، وأوراق لمراجعة خطوات إنقاذ الرفاق، وملفات GPX متحقق منها، مع ذكر المصدر بوضوح."
     required_fields: [resource_id, lang, title, format, license, version_date]
     backend_required: false
 
@@ -76,7 +76,7 @@ modules:
       de: Ausführliche Fachgespräche mit Schneeforschenden, Bergführerinnen und Bergführern, Sportphysiologen und Athleten mit optionaler translation_id-Verknüpfung.
       fr: Entretiens approfondis avec des nivologues, guides de haute montagne, physiologistes et athlètes, avec liaison multilingue optionnelle via translation_id.
       fa: "متن کامل گفت‌وگو با برف‌شناسان، راهنمایان کوهستان، فیزیولوژیست‌های استقامت و ورزشکاران، با امکان انتشار به چند زبان از راه translation_id."
-      ar: "نصوص مقابلات مطولة مع علماء الثلج ومرشدي الجبال واختصاصيي فسيولوجيا التحمل والرياضيين، مع دعم نسخ متعددة اللغات عبر translation_id."
+      ar: "مقابلات مطولة، سؤال وجواب، مع علماء الثلج ومرشدي الجبال واختصاصيي فسيولوجيا التحمل والرياضيين. ويمكن نشرها بلغات متعددة عبر translation_id."
     required_fields: [content_id, lang, interviewee, affiliation_verified, interview_date, transcript_reviewed]
     backend_required: false
 
@@ -89,13 +89,13 @@ modules:
       de: Verzeichnis geprüfter Bergführer & Ausbilder
       fr: Annuaire des guides et moniteurs vérifiés
       fa: "فهرست راهنمایان و مربیان تأییدشده"
-      ar: "دليل المرشدين والمدربين المتحقق منهم"
+      ar: "دليل مرشدين ومدربين متحقق من مؤهلاتهم"
     summary:
       en: Architecture prepared for IFMGA/UIAGM-certified mountain guides and national ski-mountaineering instructors, published strictly after credential verification.
       de: Architektur für staatlich geprüfte IVBV/UIAGM-Bergführerinnen und -Bergführer sowie Skibergsteigen-Ausbilder — Veröffentlichung ausschließlich nach Qualifikationsprüfung.
       fr: Architecture conçue pour les guides de haute montagne UIAGM/IFMGA et moniteurs certifiés, publiés uniquement après vérification des diplômes.
       fa: "ساختار این فهرست برای راهنمایان کوهستان دارای گواهی IFMGA/UIAGM و مربیان ملی اسکی کوهستان آماده است؛ نام‌ها فقط پس از راستی‌آزمایی مدرک منتشر می‌شوند."
-      ar: "بنية مُعدّة لمرشدي الجبال المعتمدين من IFMGA/UIAGM والمدربين الوطنيين لتسلق الجبال بالزلاجات، ولا يُنشر فيها إلا بعد التحقق من المؤهلات."
+      ar: "قسم مُعدّ لمرشدي الجبال المعتمدين من IFMGA/UIAGM والمدربين الوطنيين في تسلق الجبال بالزلاجات. ولا يُنشر فيه اسم إلا بعد التحقق من مؤهلاته."
     required_fields: [content_id, name, certification_body, license_verified, operating_regions, languages]
     backend_required: true
 
@@ -114,7 +114,7 @@ modules:
       de: Internationales Verzeichnis von Alpenvereinen, Skitouren-Sektionen und gemeinnützigen Ausbildungsgruppen, filterbar nach Land und Region.
       fr: Répertoire international de clubs alpins, sections ski-alpinisme et associations de formation sécurité, filtrable par pays et massif.
       fa: "فهرست بین‌المللی باشگاه‌های کوهنوردی، بخش‌های اسکی کوهستان و گروه‌های غیرانتفاعی آموزش ایمنی کوهستان که می‌شود آن را بر پایهٔ کشور و منطقه مرور کرد."
-      ar: "دليل دولي للأندية الجبلية وأقسام تسلق الجبال بالزلاجات ومجموعات التدريب غير الربحية على السلامة الجبلية، قابل للتصفية حسب البلد والمنطقة."
+      ar: "دليل دولي للأندية الجبلية وأقسام تسلق الجبال بالزلاجات والمجموعات غير الربحية التي تدرّب على السلامة الجبلية. ويمكن تصفيته حسب البلد والمنطقة."
     required_fields: [content_id, name, country, region, website, non_affiliation_notice]
     backend_required: false
 
@@ -127,13 +127,13 @@ modules:
       de: Einreichung von Veranstaltungen & Wettkämpfen
       fr: Soumission d'événements et compétitions
       fa: "ثبت رویداد و مسابقه"
-      ar: "إرسال الفعاليات والسباقات"
+      ar: "إضافة الفعاليات والسباقات"
     summary:
       en: Structured intake workflow for mountain safety workshops, regional ski-mountaineering races, and alpine festivals using GitHub issue forms or moderated webhooks.
       de: Strukturierte Einreichung von Sicherheits-Workshops, regionalen Skimo-Rennen und Bergsport-Veranstaltungen über moderierte GitHub-Formulare oder Webhooks.
       fr: Procédure structurée de soumission de stages sécurité, courses régionales et rencontres alpines via formulaires GitHub modérés ou webhooks.
       fa: "راهی منظم برای ثبت کارگاه‌های ایمنی کوهستان، مسابقه‌های منطقه‌ای اسکی کوهستان و جشنواره‌های کوهستانی، با فرم‌های GitHub یا وب‌هوک زیر نظر تحریریه."
-      ar: "مسار منظم لاستقبال ورش السلامة الجبلية والسباقات الإقليمية لتسلق الجبال بالزلاجات والمهرجانات الجبلية عبر نماذج GitHub أو خطافات ويب خاضعة للإشراف."
+      ar: "طريقة منظمة لإبلاغنا بورش السلامة الجبلية والسباقات الإقليمية لتسلق الجبال بالزلاجات والمهرجانات الجبلية، عبر نماذج GitHub أو إشعارات آلية (webhooks) نراجعها قبل النشر."
     required_fields: [content_id, lang, title, start_date, end_date, location, organizer_url]
     backend_required: true
 
@@ -146,13 +146,13 @@ modules:
       de: Herstellerprofile für Ausrüstung
       fr: Profils de fabricants d'équipement
       fa: "معرفی سازندگان تجهیزات"
-      ar: "تعريف بمصنّعي المعدات"
+      ar: "صفحات عن مصنّعي المعدات"
     summary:
       en: Factual, non-sponsored reference profiles documenting binding/boot standards (e.g., ISO 9523), technical innovations, and repairability programs.
       de: Sachliche, ungesponserte Referenzprofile zu Bindungs- und Schuhnormen (z. B. ISO 9523), technischen Entwicklungen und Reparaturprogrammen.
       fr: Fiches de référence factuelles et non sponsorisées sur les normes chaussures/fixations (ex. ISO 9523), innovations techniques et réparabilité.
       fa: "معرفی سازندگان بر پایهٔ واقعیت‌ها و بدون حمایت مالی آن‌ها: استانداردهای فیکس و بوت (مثل ISO 9523)، نوآوری‌های فنی و برنامه‌های تعمیر محصول."
-      ar: "صفحات مرجعية قائمة على الحقائق ومن دون رعاية توثق معايير المثبتات والأحذية (مثل ISO 9523) والابتكارات التقنية وبرامج قابلية الإصلاح."
+      ar: "صفحات مرجعية تلتزم بالحقائق ولا يرعاها أحد، توثق معايير المثبتات والأحذية (مثل ISO 9523) والابتكارات التقنية وبرامج الإصلاح."
     required_fields: [content_id, name, headquarters_country, equipment_categories, disclosure_policy]
     backend_required: false
 
@@ -171,6 +171,6 @@ modules:
       de: Aufbauende theoretische Selbstlernmodule (Grundlagen, Schneekunde, Gletschersysteme, Physiologie) — klar abgegrenzt von praktischen Kursen im Gelände.
       fr: Parcours théoriques progressifs (fondamentaux, nivologie, glacier, physiologie) clairement distincts de la formation pratique encadrée en montagne.
       fa: "درس‌های نظری برای خودآموزی گام‌به‌گام (مبانی، برف‌شناسی، سیستم‌های یخچال، فیزیولوژی استقامت)؛ کاملاً جدا از آموزش عملی میدانی نزد مربی دارای گواهینامه."
-      ar: "مناهج نظرية متدرجة للتعلم الذاتي (الأساسيات وعلوم الثلج وأنظمة الأنهار الجليدية وفسيولوجيا التحمل) منفصلة بوضوح عن التعليم الميداني العملي المعتمد."
+      ar: "مناهج نظرية متدرجة للتعلّم الذاتي (الأساسيات، وعلوم الثلج، وأنظمة الحبال والإنقاذ على الأنهار الجليدية، وفسيولوجيا التحمل). وهي منفصلة بوضوح عن التدريب العملي المعتمد في الميدان."
     required_fields: [content_id, lang, title, level, module_ids, learning_outcomes, safety_notice]
     backend_required: false

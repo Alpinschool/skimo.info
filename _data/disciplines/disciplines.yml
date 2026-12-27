@@ -11,7 +11,7 @@
     de: Eigenständige Winter- und Frühjahrsbesteigungen vergletscherter oder technischer Gipfel, die Skifahren mit Steigeisen, Pickel, Seiltechnik und alpiner Routenwahl verbinden.
     fr: Ascensions hivernales et printanières en autonomie de sommets glaciaires ou techniques, combinant ski, crampons, piolet, encordement et lecture du terrain alpin.
     fa: "صعود به قله‌های یخچالی یا فنی در زمستان و بهار، با توان خود؛ اسکی در کنار کرامپون، کلنگ، کار با طناب و مسیریابی کوهستان."
-    ar: "صعود شتوي وربيعي بالجهد الذاتي إلى قمم جليدية أو تقنية يجمع بين التزلج والكرامبون وفأس الجليد والعمل بالحبال وإيجاد الطريق في الجبال."
+    ar: "صعود بالقوة الذاتية شتاءً وربيعًا إلى قمم جليدية أو تقنية، يجمع بين التزلج واستخدام الكرامبون وفأس الجليد والحبال وتحديد الطريق في الجبال."
 
 - id: ski-touring
   category: backcountry
@@ -26,7 +26,7 @@
     de: Skitouren mit Steigfellen in unvergletschertem oder gemäßigtem alpinem Gelände mit Schwerpunkt auf effizientem Aufstieg und Abfahrt.
     fr: Parcours en montagne avec peaux de phoque sur terrain non glaciaire ou modéré, axé sur la progression en montée et le plaisir de la descente.
     fa: "پیمایش خارج از پیست با پوست اسکی در زمین بدون یخچال یا با دشواری متوسط؛ مهم این است که صعود کارآمد باشد و فرود دلپذیر."
-    ar: "تنقل خارج المنحدرات المجهزة باستخدام جلود التسلق في تضاريس غير جليدية أو معتدلة، مع التركيز على كفاءة الصعود ومتعة النزول."
+    ar: "جولات خارج المنحدرات المجهزة بجلود التسلق، في تضاريس غير جليدية أو جبال معتدلة الصعوبة، محورها صعود فعال ونزول ممتع."
 
 - id: steep-skiing
   category: backcountry
@@ -41,7 +41,7 @@
     de: Befahrungen anhaltend steiler Hänge, Rinnen und exponierter Flanken, die Abseilen, Verankerungen, präzise Umsprungtechnik und exaktes Schneedecken-Timing verlangen.
     fr: Descente de pentes soutenues, couloirs et faces exposées exigeant rappels, maîtrise des ancrages, virages sautés précis et choix rigoureux des conditions de neige.
     fa: "فرود از شیب‌های تند پیوسته، دهلیزها و دیواره‌های پرتگاهی؛ فرود با طناب، کارگاه برفی و پیچ پرشی دقیق می‌خواهد و زمان آن را باید سخت‌گیرانه با وضعیت برف تنظیم کرد."
-    ar: "نزول منحدرات شديدة متواصلة وأخاديد ثلجية وواجهات مكشوفة يتطلب النزول بالحبل ومهارات التثبيت في الثلج وانعطافات قفز دقيقة وتوقيتًا صارمًا وفق حالة الغطاء الثلجي."
+    ar: "نزول على منحدرات شديدة طويلة وأخاديد وواجهات مكشوفة. يتطلب النزول بالحبل، وإعداد نقاط تثبيت في الثلج، وانعطافات قفز دقيقة، وتوقيتًا صارمًا بحسب حالة الغطاء الثلجي."
 
 - id: freeride-touring
   category: backcountry
@@ -56,7 +56,7 @@
     de: Abfahrtsorientiertes Tourengehen mit breiteren Ski und steiferen Schuhen, um unverspurte Hänge abseits der Liftanlagen über kürzere bis mittlere Aufstiege zu erreichen.
     fr: Pratique orientée descente avec des skis plus larges et des chaussures rigides pour rejoindre des pentes vierges hors des domaines équipés après des montées modérées.
     fa: "اسکی خارج از پیست به عشق فرود؛ با اسکی پهن‌تر، بوت سفت‌تر و صعودی نه‌چندان سنگین با پوست به شیب‌های پودری بیرون از محدودهٔ بالابرها می‌رسید."
-    ar: "تزلج خارج المنحدرات المجهزة محوره النزول، بزلاجات أعرض وأحذية أصلب، للوصول إلى منحدرات الثلج البودرة خارج نطاق المصاعد عبر صعود معتدل بجلود التسلق."
+    ar: "تزلج خارج المنحدرات المجهزة محوره النزول، بزلاجات أعرض وأحذية أكثر صلابة. تصعد صعودًا معتدلًا بجلود التسلق لتصل إلى منحدرات الثلج البودرة التي لا تبلغها المصاعد."
 
 - id: sprint
   category: competition
@@ -65,13 +65,13 @@
     de: Sprint (Wettkampf)
     fr: Sprint (Compétition)
     fa: "اسپرینت (مسابقه)"
-    ar: "السبرينت (منافسات)"
+    ar: "السبرنت (منافسات)"
   summary:
     en: Short, high-intensity knockout format (~3 minutes) combining skinning, diamonds/kick turns, a bootpack section, rapid transitions, and a technical slalom descent. Olympic debut format at Milano Cortina 2026.
     de: Kurzes, hochintensives K.-o.-Format (ca. 3 Minuten) mit Fellaufstieg, Spitzkehren, Tragepassage, blitzschnellen Wechseln und technischer Slalomabfahrt. Olympische Premiere bei Milano Cortina 2026.
     fr: Format court à élimination directe (environ 3 minutes) combinant montée en peaux, conversions, portage, transitions rapides et descente slalom. Discipline olympique à Milan-Cortina 2026.
     fa: "مادهٔ کوتاه، پرشدت و حذفی (حدود ۳ دقیقه) شامل صعود با پوست، بخش الماسی و کیک‌ترن، صعود پیاده با اسکی روی کوله، تغییر وضعیت سریع و فرود فنی اسلالوم. اسپرینت در میلان–کورتینا ۲۰۲۶ برای نخستین بار به المپیک راه یافت."
-    ar: "صيغة إقصائية قصيرة عالية الشدة (نحو 3 دقائق) تجمع بين الصعود بجلود التسلق وانعطافات الركلة ومقطع صعود سيرًا مع حمل الزلاجات وتحويلات سريعة ونزول تعرجي تقني. دخلت الأولمبياد لأول مرة في ميلانو كورتينا 2026."
+    ar: "سباق إقصائي قصير عالي الشدة (نحو 3 دقائق)، يجمع بين الصعود بجلود التسلق وانعطافات الركلة ومقطع على الأقدام مع حمل الزلاجات وتحويلات سريعة ونزول متعرج تقني. دخل الأولمبياد لأول مرة في ميلانو كورتينا 2026."
 
 - id: vertical
   category: competition
@@ -86,7 +86,7 @@
     de: Reines Aufstiegsrennen im Massenstart auf Fellen mit durchgehendem Anstieg (typisch 500–700 Höhenmeter) ohne gezeitete Abfahrt oder Fellabziehen.
     fr: Course exclusivement en montée avec départ en masse sur peaux (généralement 500 à 700 m de dénivelé positif), sans descente chronométrée ni transition.
     fa: "مسابقه‌ای سراسر صعود با شروع گروهی: یک صعود پیوسته با پوست (معمولاً ۵۰۰ تا ۷۰۰ متر اختلاف ارتفاع)، بدون فرود زمان‌دار و بدون کندن پوست."
-    ar: "سباق صعود خالص بانطلاق جماعي على جلود التسلق، بصعود واحد متواصل (عادةً 500 إلى 700 م من فرق الارتفاع) من دون نزول موقوت أو تحويل لنزع الجلود."
+    ar: "سباق صعود فقط على جلود التسلق، ينطلق فيه الجميع معًا في صعود واحد متواصل (مقدار الصعود عادةً 500 إلى 700 م)، من دون نزول محسوب الزمن ومن دون تحويل لنزع الجلود."
 
 - id: individual
   category: competition
@@ -101,7 +101,7 @@
     de: Traditionelles Ausdauerrennen im Skibergsteigen mit mehreren Anstiegen, Tragepassagen, Gratüberquerungen und Abfahrten im freien alpinen Gelände.
     fr: Course d'endurance traditionnelle enchaînant plusieurs montées, portages, traversées d'arêtes et descentes en terrain alpin naturel.
     fa: "مسابقهٔ سنتی و استقامتی اسکی کوهستان در زمین طبیعی: چند صعود، بخش‌های پیاده با اسکی روی کوله، تراورس خط‌الرأس و فرود خارج از پیست."
-    ar: "سباق التحمل التقليدي في تسلق الجبال بالزلاجات، ويضم عدة صعودات ومقاطع سير مع حمل الزلاجات وعبور حواف ونزولًا خارج المنحدرات المجهزة في تضاريس جبلية طبيعية."
+    ar: "سباق التحمل التقليدي في تسلق الجبال بالزلاجات. يصعد فيه المتسابق أكثر من مرة، ويسير حاملًا زلاجاته، ويعبر الحواف، وينزل خارج المنحدرات المجهزة في جبال طبيعية."
 
 - id: mixed-relay
   category: competition
@@ -116,7 +116,7 @@
     de: Teamformat, bei dem Athletinnen und Athleten abwechselnd kurze Runden mit Anstiegen, Tragepassagen, Wechseln und Abfahrten absolvieren. Die Mixed-Staffel ist Teil des olympischen Programms 2026.
     fr: Format par équipe où les athlètes enchaînent des boucles courtes avec montées, portages, transitions et descentes. Le relais mixte (une femme, un homme) figure au programme olympique 2026.
     fa: "مسابقهٔ تیمی که در آن ورزشکاران به‌نوبت دورهای کوتاهی را با صعود، بخش پیاده، تغییر وضعیت و فرود طی می‌کنند. امدادی مختلط (یک زن و یک مرد) از ماده‌های المپیک میلان–کورتینا ۲۰۲۶ است."
-    ar: "صيغة جماعية يتناوب فيها الرياضيون على لفات قصيرة تشمل الصعود والسير مع حمل الزلاجات والتحويلات والنزول. والتتابع المختلط (امرأة ورجل) جزء من البرنامج الأولمبي لميلانو كورتينا 2026."
+    ar: "سباق فرق يتناوب فيه الرياضيون على لفات قصيرة تشمل الصعود والسير مع حمل الزلاجات والتحويل والنزول. والتتابع المختلط (امرأة ورجل) جزء من البرنامج الأولمبي لميلانو كورتينا 2026."
 
 - id: alpine-mountaineering
   category: closely_related
@@ -131,7 +131,7 @@
     de: Besteigung vergletscherter und felsiger Gipfel mit kombinierter Schnee-, Eis- und Felsbewegung, Routenwahl, Wetterbeurteilung und Seiltechnik — häufig im direkten Verbund mit Skihochtouren.
     fr: Ascension de sommets glaciaires et rocheux mêlant neige, glace et rocher, lecture d'itinéraire, gestion météo et encordement, partageant souvent approches et sommets avec le ski-alpinisme.
     fa: "صعود به قله‌های یخچالی و سنگی با حرکت روی برف، یخ و سنگ، مسیریابی، ارزیابی هوا و کار با طناب؛ راه دسترسی زمستانی و بهاری آن اغلب با اسکی کوهستان مشترک است."
-    ar: "صعود قمم جليدية وصخرية يجمع بين الحركة على الثلج والجليد والصخر وإيجاد الطريق وتقدير الطقس وأنظمة الحبال، وكثيرًا ما يشترك مع تسلق الجبال بالزلاجات في طرق الاقتراب شتاءً وربيعًا."
+    ar: "صعود قمم جليدية وصخرية على الثلج والجليد والصخر، مع تحديد الطريق وتقدير الطقس واستخدام أنظمة الحبال. وكثيرًا ما يصل إليها المتسلقون شتاءً وربيعًا بالطرق نفسها التي يسلكها متسلقو الجبال بالزلاجات."
 
 - id: winter-mountaineering
   category: closely_related
@@ -146,7 +146,7 @@
     de: Bergsteigen unter winterlichen Bedingungen mit Kälte, kurzen Tagen, windbeeinflusster Schneedecke und Sturmexposition, bei dem Skizustiege oft das Spuren und den Abstieg erleichtern.
     fr: Alpinisme en conditions hivernales — froid intense, journées courtes, neige travaillée par le vent — où l'approche à skis facilite progression et repli.
     fa: "صعود در کوهستان بلند، در سرما و روزهای کوتاه زمستان، روی برف بادزده و با خطر توفان؛ اگر تا پای کوه با اسکی بروید، اغلب کمتر برف‌کوبی می‌کنید و زودتر برمی‌گردید."
-    ar: "تسلق الجبال العالية في برد الشتاء وقصر النهار وغطاء ثلجي متأثر بالرياح واحتمال العواصف، وكثيرًا ما يقلل الاقتراب بالزلاجات جهد شق الطريق وزمن الخروج."
+    ar: "تسلق الجبال العالية في برد الشتاء ونهاره القصير، على غطاء ثلجي غيّرته الرياح ومع احتمال العواصف. وكثيرًا ما توفر الزلاجات جهد شق الطريق في الثلج وتختصر وقت العودة."
 
 - id: mixed-climbing
   category: closely_related
@@ -161,7 +161,7 @@
     de: Technische Kletterei über wechselnden Fels, gefrorenen Schnee und dünnes Eis mit Steigeisen und Eisgeräten — unmittelbar relevant in steilen Rinnen, an Graten und bei technischen Gipfelausstiegen.
     fr: Progression technique alternant rocher, neige compacte et glace fine en crampons et piolets, rencontrée dans les couloirs raides, arêtes et sorties sommitales techniques.
     fa: "پیشروی فنی با کرامپون و تبر یخ روی سنگ، چمن یخ‌زده، برف و یخ نازک؛ در دهلیزهای تند، روی خط‌الرأس‌ها و نزدیک قله، جایی که سنگ خشک به یخ می‌رسد، با آن روبه‌رو می‌شوید."
-    ar: "تقدم تقني على صخر وعشب متجمد وثلج وجليد رقيق متصل باستخدام الكرامبون وأدوات الجليد، ويصادفه المتسلق مباشرة في الأخاديد الشديدة والحواف ومخارج القمم."
+    ar: "تسلق تقني بالكرامبون وأدوات الجليد ينتقل بين الصخر والتربة العشبية المتجمدة والثلج والجليد الرقيق. وتصادفه في الأخاديد الشديدة الانحدار والحواف والأمتار الأخيرة قبل القمة."
 
 - id: glacier-snowfield-travel
   category: closely_related
@@ -176,7 +176,7 @@
     de: Angeseilte Fortbewegung über spaltenreiche Gletscher, Serac-Zonen und harte Firnhänge — einschließlich Spaltenbergung, Bremsen mit dem Pickel und tageszeitlicher Zeitplanung.
     fr: Déplacement encordé sur glaciers crevassés, zones de séracs et névés durs, exigeant maîtrise du secours en crevasse, arrêt au piolet et gestion horaire du regel.
     fa: "حرکت هم‌طناب روی یخچال‌های پرشکاف، محدودهٔ سراک‌ها و برفچال‌های سفت بهاری؛ باید برای نجات از شکاف آماده باشید، ترمز با کلنگ را بلد باشید و زمان حرکت را با دقت با یخ زدن و آب شدن برف تنظیم کنید."
-    ar: "حركة بالحبال على أنهار جليدية متشققة ومناطق السيراك وحقول ثلج ربيعية صلبة، تتطلب الاستعداد للإنقاذ من الشقوق ومهارة إيقاف الانزلاق وتوقيتًا منضبطًا وفق دورات التجمد والذوبان."
+    ar: "التنقل مع الارتباط بالحبل على أنهار جليدية متشققة، وتحت كتل السيراك، وعلى حقول ثلج ربيعية صلبة. يتطلب الاستعداد للإنقاذ من الشقوق، ومهارة إيقاف الانزلاق، وتوقيتًا منضبطًا بحسب تجمد الثلج وذوبانه."
 
 - id: technical-snow-ice
   category: closely_related
@@ -191,7 +191,7 @@
     de: Klettern in steilen Schnee- und Eisflanken sowie Wasserfalleis mit Frontalzackentechnik, Eisschrauben und Standplatzbau — eng verbunden mit anspruchsvollen Steilrinnen und Winterzustiegen.
     fr: Progression en face de neige raide, goulotte et cascade de glace avec cramponnage pointes avant, broches et relais, étroitement liée aux couloirs techniques à ski.
     fa: "صعود از دیواره‌های تند برفی، آبشارهای یخی و دیواره‌های یخی کوهستان با نیش‌های جلوی کرامپون، پیچ یخ و کارگاه حمایت؛ با دهلیزهای فنی اسکی کوهستان و راه‌های دسترسی زمستانی پیوند نزدیکی دارد."
-    ar: "تسلق الواجهات الثلجية الشديدة والشلالات المتجمدة والواجهات الجليدية بالأشواك الأمامية وبراغي الجليد ومحطات التأمين، وهو وثيق الصلة بالأخاديد التقنية وطرق الاقتراب الشتوية."
+    ar: "تسلق الواجهات الثلجية الشديدة الانحدار والشلالات المتجمدة والواجهات الجليدية بالأشواك الأمامية للكرامبون وبراغي الجليد ومحطات التأمين. وهو وثيق الصلة بالأخاديد التقنية التي يقصدها متسلقو الجبال بالزلاجات وبطرق الوصول شتاءً."
 
 - id: high-altitude-expedition
   category: closely_related
@@ -200,13 +200,13 @@
     de: Höhenbergsteigen & Expeditionsalpinismus
     fr: Alpinisme de haute altitude & expéditions
     fa: "کوهنوردی در ارتفاع بالا و اکسپدیشن"
-    ar: "تسلق الارتفاعات العالية والبعثات"
+    ar: "تسلق الجبال الشاهقة والبعثات"
   summary:
     en: Multi-day and high-elevation ascents above 4,500–5,500 m requiring acclimatization planning, cold-injury prevention, logistics, and conservative margin management on remote peaks and ranges.
     de: Mehrtägige Besteigungen und Hochlagen über 4.500–5.500 m mit Akklimatisationsplanung, Kälteschutz, Expeditionslogistik und großzügigen Sicherheitsreserven in abgelegenen Gebirgen.
     fr: Ascensions de plusieurs jours et sommets de haute altitude au-delà de 4 500–5 500 m exigeant acclimatation, prévention du froid, logistique autonome et marges de sécurité élevées.
     fa: "صعودهای چندروزه بالاتر از ۴٬۵۰۰ تا ۵٬۵۰۰ متر در قله‌ها و رشته‌کوه‌های دورافتاده؛ برنامهٔ هم‌هوایی، پیشگیری از آسیب سرما، تدارکات و حاشیهٔ ایمنی محتاطانه می‌خواهد."
-    ar: "صعودات تمتد أيامًا وعلى ارتفاعات تفوق 4,500 إلى 5,500 م تتطلب تخطيط التأقلم والوقاية من إصابات البرد واللوجستيات وهوامش أمان متحفظة في قمم وسلاسل نائية."
+    ar: "صعود يمتد أيامًا على ارتفاعات تفوق 4,500 إلى 5,500 م في قمم وسلاسل نائية. يتطلب التخطيط للتأقلم، والوقاية من إصابات البرد، وتنظيم الإمداد والتنقل، وهامش أمان واسعًا."
 
 - id: alpine-rock-ridge
   category: wider_related
@@ -221,7 +221,7 @@
     de: Lange alpine Felsrouten, exponierte Grate und große Wände, die Routenfindung, mobile Absicherung, zügigen Standplatzbau und Wettergespür für anspruchsvolles Wintergelände schulen.
     fr: Grandes voies rocheuses, arêtes aériennes et parois alpines développant lecture d'itinéraire, pose de protections, efficacité aux relais et jugement météo transposables en hiver.
     fa: "مسیرهای بلند سنگی، تیغه‌های پرتگاهی و دیواره‌های بزرگ کوهستان؛ در آن‌ها مسیریابی، حمایت سنتی، کار سریع در کارگاه و توجه به هوا را می‌آموزید و همین قضاوت در زمین فنی زمستانی هم به کارتان می‌آید."
-    ar: "مسارات صخرية طويلة وحواف مكشوفة وجدران جبلية كبيرة، يبني فيها إيجاد الطريق والحماية التقليدية وسرعة العمل في المحطات والوعي بالطقس حسن تقدير ينفع في التضاريس الشتوية التقنية."
+    ar: "مسارات صخرية طويلة وحواف مكشوفة وجدران جبلية كبيرة. تتعلم فيها تحديد الطريق ووضع الحماية بنفسك والعمل السريع في محطات التأمين ومراقبة الطقس، فتكتسب حسن تقدير ينفعك في التضاريس الشتوية التقنية."
 
 - id: navigation-rescue-safety
   category: wider_related
@@ -230,10 +230,10 @@
     de: Orientierung im Gebirge, Technische Bergrettung & Sicherheitssysteme
     fr: Orientation en montagne, secours technique & systèmes de sécurité
     fa: "مسیریابی کوهستان، امداد فنی و سیستم‌های ایمنی"
-    ar: "الملاحة الجبلية والإنقاذ التقني وأنظمة السلامة"
+    ar: "تحديد الطريق في الجبال والإنقاذ التقني وأنظمة السلامة"
   summary:
     en: Topographic navigation in whiteouts, avalanche companion rescue, crevasse hauling systems, improvised bivouacs, and structured group risk management across all winter and alpine disciplines.
     de: Karten- und Geländenavigation bei schlechter Sicht, Lawinenkameradenrettung, Spaltenbergungssysteme, Notbiwaks und strukturiertes Risikomanagement über alle alpinen Disziplinen hinweg.
     fr: Orientation topographique par visibilité réduite, secours en avalanche, mouflage en crevasse, bivouac d'urgence et gestion collective du risque dans l'ensemble des disciplines alpines.
     fa: "مسیریابی با نقشه در سپیدکوری، امداد و نجات همراهان در بهمن، سیستم‌های بالاکشی از شکاف، شب‌مانی اضطراری و مدیریت منظم خطر در گروه؛ در همهٔ رشته‌های کوهستان و زمستان."
-    ar: "الملاحة بالخرائط عند انعدام الرؤية، وإنقاذ الرفاق في الانهيارات الثلجية، وأنظمة السحب من الشقوق، والمبيت الاضطراري، والإدارة المنظمة لمخاطر المجموعة في كل الرياضات الشتوية والجبلية."
+    ar: "تحديد الطريق بالخريطة عند انعدام الرؤية، وإنقاذ الرفاق من الانهيارات الثلجية، وأنظمة السحب من الشقوق، والمبيت الاضطراري في العراء، وإدارة مخاطر المجموعة بطريقة منظمة في كل رياضات الجبل والشتاء."
