@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Winter room
 term_de: Winterraum
 term_fr: Local d'hiver / Refuge d'hiver
+term_fa: اتاق زمستانی
+term_ar: غرفة شتوية
 alternate_names:
 - Refuge d'hiver
 - Partie hors sac d'hiver

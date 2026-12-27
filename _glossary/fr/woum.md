@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la formulation sur l'effondrement de couche fragi
 term_en: Whumpf / Whumpfing
 term_de: Wumm-Geräusch (Setzungsgeräusch)
 term_fr: Woum / Bruit de tassement
+term_fa: وومف
+term_ar: Whumpf / صوت الانهيار الداخلي للثلج
 alternate_names:
 - Woum
 - Woumf

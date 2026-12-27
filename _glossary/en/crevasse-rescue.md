@@ -15,6 +15,8 @@ expert_review_notes: Verify conservative alpine-safety framing of arrest, anchor
 term_en: Crevasse rescue
 term_de: Spaltenbergung
 term_fr: Sauvetage en crevasse
+term_fa: نجات از شکاف
+term_ar: الإنقاذ من الشقوق الجليدية
 alternate_names:
 - Crevasse extraction
 - Spaltenbergung

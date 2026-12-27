@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la référence à la norme volontaire UIAA 156, l
 term_en: Avalanche shovel
 term_de: Lawinenschaufel
 term_fr: Pelle à neige / Pelle d'avalanche
+term_fa: بیل بهمن
+term_ar: مجرفة الانهيارات الثلجية
 alternate_names:
 - Pelle d'avalanche
 - Pelle à neige

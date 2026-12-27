@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la terminologie EAWS / Météo-France / SLF (« o
 term_en: Aspect / Slope orientation
 term_de: Exposition / Hangexposition
 term_fr: Orientation / Exposition d'une pente
+term_fa: جهت شیب / جبهه
+term_ar: اتجاه المنحدر
 alternate_names:
 - Orientation d'une pente
 - Exposition d'une pente

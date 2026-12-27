@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Kick turn
 term_de: Spitzkehre
 term_fr: Conversion
+term_fa: کیک‌ترن / پیچ پا
+term_ar: انعطاف الركلة
 definition: Richtungswechsel um bis zu 180° im steilen Aufstieg aus dem Stand, bei dem zunächst der Bergski in die neue Spur umgesetzt und anschließend der Talski kontrolliert nachgeschwungen wird.
 description: "Spitzkehre im Skibergsteigen: stationärer Richtungswechsel um bis zu 180° im steilen Aufstieg durch Umsetzen des Bergskis und Nachführen des Talskis."
 usage_notes: Zentrale Aufstiegstechnik ab etwa 20° Hangneigung, sobald flache Bögen nicht mehr sinnvoll oder sicher sind.

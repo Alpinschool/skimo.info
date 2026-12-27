@@ -15,6 +15,8 @@ expert_review_notes: Verify alignment with EAWS / SLF / ICAR companion-rescue wo
 term_en: Companion rescue
 term_de: Kameradenrettung
 term_fr: Secours entre pratiquants (Auto-secours)
+term_fa: امداد و نجات همراهان
+term_ar: إنقاذ الرفاق
 alternate_names:
 - Avalanche companion rescue
 - Kameradenrettung

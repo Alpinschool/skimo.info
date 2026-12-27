@@ -50,6 +50,9 @@
       {% assign pub_date = doc.date | date: "%Y-%m-%d" %}
       {% assign mod_date = doc.last_modified_at | default: doc.updated | default: doc.date | date: "%Y-%m-%d" %}
 
+      {% assign doc_tags = doc.tags | default: empty_arr %}
+      {% if site.data.tag_labels[dlang] %}{% capture doc_tags %}{% include tag-labels.html tags=doc_tags lang=dlang separator="|" %}{% endcapture %}{% assign doc_tags = doc_tags | split: "|" %}{% endif %}
+
       {% if emitted %},{% endif %}{% assign emitted = true %}
       {
         "id": {{ doc.content_id | default: doc.slug | jsonify }},
@@ -60,7 +63,8 @@
         "type_label": {{ tlabel | jsonify }},
         "category": {{ cat_slug | jsonify }},
         "category_label": {{ cat_label | jsonify }},
-        "tags": {{ doc.tags | default: empty_arr | jsonify }},
+        "tags": {{ doc_tags | jsonify }},{% if site.data.tag_labels[dlang] %}
+        "latin_terms": {{ doc.tags | join: " " | prepend: " " | prepend: doc.slug | replace: "-", " " | jsonify }},{% endif %}
         "disciplines": {{ doc.disciplines | default: doc.alpine_activities | default: empty_arr | jsonify }},
         "primary_activity": {{ doc.primary_activity | default: "" | jsonify }},
         "primary_activity_label": {{ pact_obj.name[dlang] | default: pact_obj.name.en | default: "" | jsonify }},

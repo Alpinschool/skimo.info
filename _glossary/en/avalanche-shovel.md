@@ -15,6 +15,8 @@ expert_review_notes: Verify reference to UIAA 156 voluntary avalanche rescue sho
 term_en: Avalanche shovel
 term_de: Lawinenschaufel
 term_fr: Pelle à neige / Pelle d'avalanche
+term_fa: بیل بهمن
+term_ar: مجرفة الانهيارات الثلجية
 alternate_names:
 - Snow shovel
 - Rescue shovel
