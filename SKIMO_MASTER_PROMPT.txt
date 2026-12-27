@@ -1260,13 +1260,19 @@ Status Vocabulary:
 2. Branding, Domain Independence & Footer Attribution
    Status: Implemented and verified
    Paths:  CNAME, _config.yml, _data/site/config.yml, _includes/header.html,
-           _includes/footer.html, assets/favicon.svg,
+           _includes/footer.html, assets/js/main.js, assets/favicon.svg,
            assets/images/skimo-wordmark.svg
    Notes:  Domain is https://skimo.info; zero references to skibergsteigen.ir
            in repository or built _site/; header and footer use ONLY the
            typographic "SKIMO" wordmark (all legacy custom logo PNGs removed);
            footer renders exact "© 2026 KavehRS.com" linking KavehRS.com to
            https://www.kavehrs.com/ across all content layouts.
+           Footer profile row (2026-12-27, EN/DE/FR) shows exactly Instagram,
+           Facebook, and WhatsApp; GitHub and LinkedIn remain in
+           Organization.sameAs only. WhatsApp is a button whose destination
+           is encoded in assets/js/main.js and decoded only on click; the
+           number is never written to markup, data, structured data, or docs
+           (obfuscation only: a client running the script can recover it).
 
 3. Three Independent Language Editions (/, /de/, /fr/; legacy /en/ redirects)
    Status: Implemented and verified

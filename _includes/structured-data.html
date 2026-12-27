@@ -29,7 +29,7 @@
 {% assign img_alt_key = "alt_" | append: current_lang %}
 
 {% comment %} Build Organization.sameAs from non-empty social URLs in _data/site/config.yml only {% endcomment %}
-{% capture org_same_as %}{% assign first_org_sa = true %}{% assign social_keys = "github,mastodon,instagram,youtube,linkedin" | split: "," %}{% for sk in social_keys %}{% assign sv = cfg.social[sk] | default: "" | strip %}{% if sv != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv | jsonify }}{% endif %}{% endfor %}{% if cfg.social.same_as %}{% for sv in cfg.social.same_as %}{% assign sv_clean = sv | default: "" | strip %}{% if sv_clean != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv_clean | jsonify }}{% endif %}{% endfor %}{% endif %}{% endcapture %}
+{% capture org_same_as %}{% assign first_org_sa = true %}{% assign social_keys = "github,mastodon,instagram,facebook,youtube,linkedin" | split: "," %}{% for sk in social_keys %}{% assign sv = cfg.social[sk] | default: "" | strip %}{% if sv != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv | jsonify }}{% endif %}{% endfor %}{% if cfg.social.same_as %}{% for sv in cfg.social.same_as %}{% assign sv_clean = sv | default: "" | strip %}{% if sv_clean != "" %}{% unless first_org_sa %},{% endunless %}{% assign first_org_sa = false %}{{ sv_clean | jsonify }}{% endif %}{% endfor %}{% endif %}{% endcapture %}
 {% assign org_same_as = org_same_as | strip %}
 
 {% assign org_email = op.email | default: "" | strip %}

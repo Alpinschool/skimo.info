@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Footer profile row: Instagram, Facebook, WhatsApp
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 Subsystem 2 (Branding, Domain Independence & Footer Attribution)
+- **Summary:** The footer profile row in every language edition now shows exactly Instagram, Facebook, and WhatsApp. GitHub and LinkedIn were removed from that row only and stay in `Organization.sameAs`. The Facebook URL already published in `social.same_as` moved to `social.facebook`. WhatsApp is a button whose destination is stored encoded in `assets/js/main.js` and decoded only on click; the number is not written in markup, data, structured data, or docs. This is obfuscation, not access control: a client that runs the script can recover the number.
+- **Reason for change:** Owner request for the footer row.
+- **Related implementation paths / commits:** `_includes/footer.html`, `_data/site/config.yml`, `_includes/structured-data.html`, `_sass/_layout.scss`, `assets/js/main.js`, `SKIMO_MASTER_PROMPT.txt`
+
 ## 2026-12-21 — 2027-11-01–30 scheduled article batch (30×EN/DE/FR)
 
 - **Change type:** Implementation status update

@@ -408,7 +408,8 @@
   margin-top: 1rem;
 }
 
-.footer-langs a {
+.footer-langs a,
+.footer-langs button:not([hidden]) {
   display: inline-block;
   padding: 0.28rem 0.65rem;
   border: 1px solid rgba(255, 255, 255, 0.22);
@@ -419,7 +420,13 @@
   font-weight: 600;
 }
 
-.footer-langs a:hover {
+.footer-langs button {
+  background: transparent;
+  cursor: pointer;
+}
+
+.footer-langs a:hover,
+.footer-langs button:hover {
   border-color: var(--glacier-bright);
   color: var(--glacier-bright);
 }
