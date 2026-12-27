@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la terminologie ANENA / ENSA / SLF (« secours en
 term_en: Companion rescue
 term_de: Kameradenrettung
 term_fr: Secours entre pratiquants (Auto-secours)
+term_fa: امداد و نجات همراهان
+term_ar: إنقاذ الرفاق
 alternate_names:
 - Auto-secours
 - Secours en autonomie

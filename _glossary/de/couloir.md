@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Couloir
 term_de: Couloir / Steilrinne
 term_fr: Couloir
+term_fa: دهلیز
+term_ar: أخدود
 definition: Steile, schmale, von Felswänden begrenzte Schnee- oder Eisrinne in einer Bergflanke, die im steilen Skibergsteigen häufig mit Steigeisen erstiegen und auf Skiern befahren wird.
 description: "Couloir im Skibergsteigen: steile, schmale Schnee- oder Eisrinne zwischen Felswänden, häufig mit Steigeisen erstiegen und auf Skiern befahren."
 usage_notes: Rinnen sammeln Triebschnee, Lockerschnee und Steinschlag und wirken im Lawinenfall als extreme Geländefalle.

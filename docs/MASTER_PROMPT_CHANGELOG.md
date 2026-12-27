@@ -38,6 +38,14 @@ Each entry must include:
 - **Reason for change:** Owner decision on the release order.
 - **Related implementation paths / commits:** `_data/site/languages.yml`, `_includes/live-links.html`, `_includes/live-nav.html`, `_includes/live-pages.html`, `_layouts/default.html`, `_layouts/home.html`, `scripts/editions.py`, `scripts/validate-editorial.py`, `scripts/validate-site-seo.py`
 
+## 2026-12-27 — Persian and Arabic reference items drafted (switched off)
+
+- **Change type:** Implementation status update
+- **Sections affected:** Header; Part B Section 28.1 Subsystem 3b
+- **Summary:** All 131 reference items are drafted in Persian and in Arabic, which completes the content of the first release of the two editions. None of this text has been through the six-pass review yet, and both editions stay switched off in production.
+- **Reason for change:** Third step towards the first release of the two editions.
+- **Related implementation paths / commits:** `_destinations/{fa,ar}/`, `_glossary/{fa,ar}/`, `_routes/{fa,ar}/`, `_guides/{fa,ar}/`, `_equipment/{fa,ar}/`, `_research/{fa,ar}/`, `_events/{fa,ar}/`, `_trip_reports/{fa,ar}/`, `term_fa`/`term_ar` in `_glossary/{en,de,fr}/`, `_data/tag_labels/`, `_includes/tag-labels.html`, `_sass/_pages.scss`
+
 ## 2026-12-27 — Persian and Arabic hub pages and UI strings drafted (switched off)
 
 - **Change type:** Both

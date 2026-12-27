@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Pin binding / Tech binding
 term_de: Pin-Bindung / Tech-Bindung
 term_fr: Fixation à inserts / Low Tech
+term_fa: فیکس پین
+term_ar: مثبتات دبوسية
 definition: Tourenbindungssystem, bei dem zwei gefederte Metallstifte im Vorderbacken direkt in die seitlichen Inserts des Tourenskischuhs greifen.
 usage_notes: In den 1980er-Jahren von Fritz Barthel entwickelt; ermöglicht deutlich geringeres Gewicht und ergonomischeres Gehen als Rahmenbindungen.
 related_terms:

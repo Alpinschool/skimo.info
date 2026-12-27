@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la présentation du BERA (Météo-France), du bul
 term_en: Avalanche bulletin / Avalanche forecast
 term_de: Lawinenlagebericht (LLB) / Lawinenbulletin
 term_fr: Bulletin d'avalanche / BERA
+term_fa: پیش‌بینی خطر بهمن
+term_ar: نشرة الانهيارات الثلجية
 alternate_names:
 - BERA
 - Bulletin d'Estimation du Risque d'Avalanche

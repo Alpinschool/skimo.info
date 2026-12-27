@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Vertical gain per hour (m/h, VAM)
 term_de: Höhenmeter pro Stunde (Hm/h)
 term_fr: Dénivelé horaire (m/h, D+/h)
+term_fa: ارتفاع‌گیری در ساعت
+term_ar: معدل الصعود في الساعة
 alternate_names:
 - Hm/h
 - Steigleistung

@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la correspondance exacte des 7 degrés CAS/SAC (F
 term_en: SAC ski touring scale
 term_de: SAC-Skitourenskala
 term_fr: Échelle CAS de ski de randonnée
+term_fa: مقیاس اسکی تورینگ SAC
+term_ar: مقياس SAC للتجوال بالزلاجات
 alternate_names:
 - Cotation CAS
 - Cotation SAC
