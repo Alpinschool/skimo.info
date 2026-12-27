@@ -69,9 +69,9 @@ editorial_sample_notice: مادة مرجعية أعدّها فريق التحر�
 
 # Safety & integrity notices
 safety_disclaimer_title: تنبيه السلامة الجبلية
-safety_disclaimer_body: "تسلق الجبال بالزلاجات رياضة محفوفة بالأخطار بطبيعتها: أخطار الجبال العالية والانهيارات الثلجية والأنهار الجليدية والطقس. ولا يغني ما تقرؤه على الإنترنت أبدًا عن التدريب على يد مدربين معتمدين، ولا عن التمرّن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية."
-route_disclaimer_title: معلومات تاريخية للاطلاع فقط
-route_disclaimer_body: تعرض صفحات المسارات معلومات جغرافية وتاريخية عامة، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. فلا تعتمد أبدًا في تحديد طريقك على وصف ثابت أو على مسار GPS لم يُتحقَّق منه.
+safety_disclaimer_body: "تسلق الجبال بالزلاجات رياضة محفوفة بالأخطار بطبيعتها: أخطار الجبال العالية والانهيارات الثلجية والأنهار الجليدية والطقس. ولا يغني ما تقرؤه على الإنترنت أبدًا عن التدريب الجبلي على يد مدربين معتمدين، ولا عن التمرّن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية."
+route_disclaimer_title: معلومات تاريخية عن المسارات، للاطلاع فقط
+route_disclaimer_body: معلومات المسارات هنا جغرافية وتاريخية عامة، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. فلا تعتمد أبدًا في تحديد طريقك على وصف ثابت أو على مسار GPS لم يُتحقَّق منه.
 ismf_disclaimer: SKIMO موقع مستقل لا يرتبط رسميًا بالاتحاد الدولي لتسلق الجبال بالزلاجات (ISMF) ولا بأي هيئة وطنية مشرفة على هذه الرياضة.
 no_gpx: لا يوجد ملف GPX متحقق منه
 gpx_download: تنزيل ملف GPX المتحقق منه
@@ -125,7 +125,7 @@ close_dialog: إغلاق
 # Discovery engine & wider alpine disciplines
 discover_beyond_eyebrow: ما وراء القمم الشهيرة
 discover_beyond_heading: مناطق جبلية ناشئة وإقليمية وأقل شهرة
-discover_beyond_lede: تعريف متوازن بوجهات من أنحاء العالم، من مراكز الألب المعروفة إلى مناطق ناشئة أو إقليمية أو قليلة التوثيق.
+discover_beyond_lede: تعريف متوازن بجبال العالم، يتجاوز الوجهات الكلاسيكية إلى مناطق ناشئة أو إقليمية أو قليلة التوثيق.
 where_disciplines_meet: حيث تلتقي الرياضات
 where_disciplines_meet_lede: كثيرًا ما تجمع الرحلة الجبلية الواحدة أكثر من رياضة، بين الاقتراب والصعود التقني وعبور الحافة المؤدية إلى القمة ثم النزول. نوضح فيما يلي أي رياضة تحكم كل مرحلة.
 discipline_cat_backcountry: تسلق الجبال بالزلاجات خارج المنحدرات المجهزة
@@ -165,7 +165,7 @@ route_country: البلد
 route_range: السلسلة الجبلية
 route_start: نقطة الانطلاق
 route_elevation: القمة / أعلى نقطة
-route_vertical: إجمالي الصعود
+route_vertical: مقدار الصعود
 route_distance: المسافة
 route_difficulty: الصعوبة
 route_grade: الدرجة التقنية
@@ -225,11 +225,11 @@ map_type_destinations: الوجهات فقط
 map_type_routes: المسارات فقط
 map_filter_range: السلسلة الجبلية
 map_filter_gpx_only: ملفات GPX المتحقق منها فقط
-map_fit_bounds: إظهار كل العلامات
+map_fit_bounds: ضبط العرض على العلامات الظاهرة
 map_layer_osm: OpenStreetMap
 map_layer_topo: OpenTopoMap (خطوط الكنتور)
 map_legend_destination: وجهة
-map_legend_route: مسار مرجعي
+map_legend_route: مسار للاطلاع
 map_coordinates: إحداثيات متحقق منها (WGS84)
 map_coordinates_source: مصدر الإحداثيات
 map_view_on_map: عرض على الخريطة العالمية
@@ -255,8 +255,8 @@ newsletter_topic_equipment: أدلة المعدات
 newsletter_topic_training: التدريب والفسيولوجيا والمنافسات
 newsletter_topic_journal: مختارات التحرير
 newsletter_doi_title: تأكيد إلزامي بخطوتين
-newsletter_doi_body: بعد إرسال النموذج يصلك رابط تأكيد بالبريد الإلكتروني. لا يُضاف عنوانك إلى القائمة إلا بعد تأكيدك الصريح.
-newsletter_gdpr_consent: أوافق على تلقي نشرة SKIMO في الموضوعات التي اخترتها بعد تأكيد اشتراكي عبر البريد الإلكتروني، وأعلم أن بإمكاني سحب موافقتي أو إلغاء الاشتراك في أي وقت.
+newsletter_doi_body: بعد إرسال النموذج يصلك رابط تأكيد بالبريد الإلكتروني. لا يُضاف عنوانك إلى قائمة النشرة العربية إلا بعد تأكيدك الصريح.
+newsletter_gdpr_consent: أوافق على تلقي نشرة SKIMO بالعربية في الموضوعات التي اخترتها بعد تأكيد اشتراكي عبر البريد الإلكتروني، وأعلم أن بإمكاني سحب موافقتي أو إلغاء الاشتراك في أي وقت.
 newsletter_unsubscribe_title: إلغاء الاشتراك وإدارة التفضيلات
 newsletter_unsubscribe_body: تجد في كل نشرة رابطًا لإلغاء الاشتراك بنقرة واحدة وخيارات لتعديل تفضيلاتك. ولا يخزن SKIMO أي بيانات للمشتركين في ملفات الموقع، لذلك تتولى خدمة البريد المرتبطة به أو فريق التحرير طلبات الإلغاء.
 newsletter_unsubscribe_btn: إدارة التفضيلات / إلغاء الاشتراك
@@ -321,7 +321,7 @@ meta_difficulty_extreme: شديد الصعوبة
 # Community & expansion hub
 section_community: المجتمع والموارد
 community_planned_badge: قسم مخطط له
-community_active_badge: متاح الآن
+community_active_badge: مفعّل
 community_resources_heading: موارد تعليمية للطباعة والتنزيل
 community_checklist_btn: طباعة قائمة التحقق
 community_contribute_heading: المساهمات ومراجعتها التحريرية
@@ -332,7 +332,7 @@ discovery_nav_title: ما وراء القمم الشهيرة
 discovery_home_eyebrow: اكتشاف تسلق الجبال بالزلاجات حول العالم
 discovery_home_heading: ما وراء القمم الشهيرة — اكتشف وجهتك الجبلية المقبلة
 discovery_home_title: ما وراء القمم الشهيرة — اكتشف وجهتك الجبلية المقبلة
-discovery_home_lede: مختارات متجددة من قارات العالم، تجمع مراكز الألب المعروفة ومناطق جبلية ناشئة أو نائية أو أقل شهرة.
+discovery_home_lede: مختارات متجددة من قارات العالم، تجمع وجهات معروفة ومناطق جبلية ناشئة أو نائية أو أقل شهرة.
 discovery_home_cta: استكشف ما وراء القمم الشهيرة
 discovery_explore_cta: استكشف ما وراء القمم الشهيرة
 discovery_all_destinations_cta: تصفح دليل الوجهات العالمي
@@ -385,7 +385,7 @@ where_disciplines_meet_heading: حيث تلتقي الرياضات
 alpine_tiers_heading: الرياضات المحيطة بتسلق الجبال بالزلاجات
 alpine_equip_matrix_heading: المعدات المشتركة بين الرياضات، ومتى لا يحل بعضها محل بعض
 alpine_equip_overlap_col: أين تتداخل المعدات
-alpine_equip_boundary_col: أين لا يصح استبدالها
+alpine_equip_boundary_col: أين لا يحل بعض المعدات محل بعض
 alpine_equip_family_col: فئة المعدات
 alpine_safety_framework_heading: أسس مشتركة للسلامة والمعرفة
 alpine_safety_framework_note: المواد التعليمية على SKIMO مرجع نظري يستند إلى الأدلة، لا أكثر. وهي لا تغني أبدًا عن التدريب الميداني المعتمد (IFMGA/UIAGM والأندية الجبلية الوطنية)، ولا عن التوقعات المحلية الآنية للانهيارات الثلجية والطقس.
