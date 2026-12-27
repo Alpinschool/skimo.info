@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import re
 
 try:
     import yaml
@@ -35,3 +36,33 @@ def published(editions: list[dict], preview: bool = False) -> list[dict]:
 def is_companion_article(url: str) -> bool:
     bare = url.split("://", 1)[-1].removeprefix("www.")
     return bare.startswith(COMPANION_ARTICLE_PREFIXES)
+
+
+def front_matter(path: Path) -> dict:
+    match = re.match(r"---\n(.*?)\n---", path.read_text(encoding="utf-8"), re.S)
+    data = yaml.safe_load(match.group(1)) if match else None
+    return data if isinstance(data, dict) else {}
+
+
+def edition_sources(lang: str, root: Path = ROOT) -> list[tuple[Path, str, dict]]:
+    """(file, URL path, front matter) of every page and collection item of one edition."""
+    found = []
+    for path in sorted((root / lang).rglob("*")):
+        if not path.is_file():
+            continue
+        data = front_matter(path)
+        rel = path.relative_to(root).as_posix()
+        if path.suffix in (".md", ".html"):
+            rel = rel.removesuffix(path.suffix).removesuffix("index").rstrip("/") + "/"
+        found.append((path, data.get("permalink") or f"/{rel}", data))
+    for folder in sorted(root.glob(f"_*/{lang}")):
+        collection = folder.parent.name.lstrip("_").replace("_", "-")
+        for path in sorted(folder.glob("*.md")):
+            data = front_matter(path)
+            found.append((path, data.get("permalink") or f"/{lang}/{collection}/{path.stem}/", data))
+    return found
+
+
+def is_live(data: dict) -> bool:
+    """Whether a page of a page-by-page edition may be public."""
+    return data.get("published") is True

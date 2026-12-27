@@ -9,7 +9,7 @@ layout: default
 {% assign mod_date = page.last_modified_at | default: page.updated %}
 {% assign reviewer_obj = nil %}
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
-{% include active-languages.html %}
+{% include glossary-term-langs.html tid=page.translation_id %}
 {% assign show_safety = page.safety_notice | default: page.show_safety_notice %}
 
 <article>
@@ -18,7 +18,7 @@ layout: default
       <p class="eyebrow">{{ t.section_glossary }}</p>
       <h1>{{ page.title }}</h1>
       <div class="glossary-langs">
-        {% for term_lang in active_langs %}
+        {% for term_lang in term_langs %}
           {% assign term_key = "term_" | append: term_lang.code %}
           {% if page[term_key] %}<span><strong>{{ term_lang.short }}</strong> <span lang="{{ term_lang.code }}">{{ page[term_key] }}</span></span>{% endif %}
         {% endfor %}

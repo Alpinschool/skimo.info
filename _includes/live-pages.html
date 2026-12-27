@@ -1,0 +1,8 @@
+{%- comment -%}
+  "|/fa/|/fa/safety/|..." for every page and document this build contains in the
+  editions that publish page by page (page_by_page in languages.yml). Use through
+  include_cached. Pages with published: false never reach site.pages or site.documents.
+{%- endcomment -%}
+{%- assign gated_codes = site.data.site.languages | where: "page_by_page", true | map: "code" -%}
+|{%- for item in site.pages -%}{%- if gated_codes contains item.lang -%}{{ item.url | replace: "index.html", "" }}|{%- endif -%}{%- endfor -%}
+{%- for item in site.documents -%}{%- if gated_codes contains item.lang -%}{{ item.url | replace: "index.html", "" }}|{%- endif -%}{%- endfor -%}

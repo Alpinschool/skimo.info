@@ -4,6 +4,12 @@
 {% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% include active-languages.html %}
+{% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
+{% assign search_langs = "" | split: "," %}
+{% for lang_item in active_langs %}
+  {% if lang_item.page_by_page %}{% unless live_pages contains lang_item.search_url %}{% continue %}{% endunless %}{% endif %}
+  {% assign search_langs = search_langs | push: lang_item %}
+{% endfor %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_guides = site.guides | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang %}
@@ -34,8 +40,8 @@
       <label for="skimo-search-scope">{{ t.search_filter_lang }}</label>
       <select id="skimo-search-scope" data-search-scope>
         <option value="lang">{{ t.search_lang_current }}</option>
-        <option value="all">{{ t.search_lang_all }} ({{ active_langs | map: "short" | join: " / " }})</option>
-        {% for lang_item in active_langs %}
+        <option value="all">{{ t.search_lang_all }} ({{ search_langs | map: "short" | join: " / " }})</option>
+        {% for lang_item in search_langs %}
         {% assign lang_key = "search_lang_" | append: lang_item.code %}
         {% capture lang_fallback %}{{ lang_item.label }} ({{ lang_item.short }}){% endcapture %}
         <option value="{{ lang_item.code }}">{{ t[lang_key] | default: lang_fallback }}</option>

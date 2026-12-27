@@ -10,7 +10,7 @@ Languages:         English (unprefixed /), German (/de/), French (/fr/);
                    Persian (/fa/) and Arabic (/ar/) approved, not yet public
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-27 (Persian and Arabic editions approved; groundwork built, switched off)
+Last Reviewed: 2026-12-27 (Persian and Arabic editions go live page by page after six reviews)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -386,11 +386,13 @@ Two further editions without a journal are owner-approved (2026-12-27):
 - Persian: /fa/ (right-to-left, Solar Hijri dates and Persian digits, matching
   https://www.kavehrs.com)
 - Arabic:  /ar/ (right-to-left)
-Their first public release contains the hub pages together with all 131
-reference items (destinations, routes, equipment, guides, research, events,
-trip reports, glossary) in both languages. Until that content is complete and
-reviewed, both editions stay switched off in production: no public pages,
-switcher entries, hreflang, or sitemap entries.
+They are published page by page (owner decision, 2026-12-27): each home page
+first, then every hub page and reference item (destinations, routes, equipment,
+guides, research, events, trip reports, glossary) as soon as all six reviews in
+its language (Section 6.5) are finished and applied. The two languages advance
+independently. A page that has not passed its reviews has no public URL and
+appears in no menu, link, language switcher, hreflang, sitemap, search index,
+or llms.txt, and a live page never links to one.
 
 English is the default edition: its canonical URLs have no /en/ prefix, and
 hreflang x-default points to the English (unprefixed) URL of each translation
@@ -436,6 +438,8 @@ Every language edition independently supports:
   The fa hreflang alternates that EN/DE/FR posts carry for their published
   companion notes (Section 6.5) are not affected.
 - Text direction, digits, and calendar follow the edition's language data.
+- Until a Persian or Arabic legal, policy, or contact page is live, the footer
+  links to the English page and says that it is in English.
 
 6.4 Localized Terminology and Discipline Accuracy Policy (DE / FR)
 - German (/de/): Titles, meta descriptions, and general touring copy use
@@ -1353,7 +1357,8 @@ Status Vocabulary:
            _includes/translation-urls.html, _includes/local-date.html,
            _includes/localize-digits.html, _includes/type-label.html,
            _sass/_rtl.scss, assets/fonts/vazirmatn-arabic.woff2,
-           scripts/editions.py
+           scripts/editions.py, _includes/live-links.html,
+           _includes/live-nav.html, _includes/live-pages.html
    Notes:  Technical groundwork only; both editions are switched off in
            production (enabled: false) and have no content in the repository.
            languages.yml now drives the switcher, footer, hreflang, sitemaps,
@@ -1365,6 +1370,13 @@ Status Vocabulary:
            edition without a journal links to a blog or feed, or if a Persian
            page links to a kavehrs.com article. Hub pages, UI strings, and the
            131 reference items per language are not written yet.
+           Publishing gate: with page_by_page: true, a page is built only when
+           it carries published: true and language_reviewed (the date the
+           sixth review was applied). _includes/live-links.html,
+           live-nav.html, and live-pages.html remove links to pages that are
+           not live. The validators fail on a published page without a review
+           date, an unreviewed page in the build, or a mention of a page that
+           is not live.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
