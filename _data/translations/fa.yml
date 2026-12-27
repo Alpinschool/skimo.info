@@ -1,5 +1,5 @@
 site_tagline: مرجع بین‌المللی اسکی کوهستان و دنیای زمستانی کوه
-site_footer_desc: SKIMO مرجع مستقل و بین‌المللی اسکی کوهستان است و از آموزش‌های کوهستان و زمستان، ایمنی، تجهیزات، مقصدها و مسیرهای جهان و علم کوهستان هم می‌نویسد.
+site_footer_desc: SKIMO مرجعی مستقل و بین‌المللی با محور اسکی کوهستان است و دربارهٔ آموزش و ایمنی در کوهستان و زمستان، تجهیزات، مقصدها و مسیرهای جهان و علم کوهستان هم می‌نویسد.
 skip_to_content: رفتن به محتوای اصلی
 home: خانه
 menu: منو
@@ -21,7 +21,7 @@ search_placeholder: جست‌وجو در راهنماها، تجهیزات، م�
 search_scope_lang: فقط فارسی
 search_scope_all: همهٔ زبان‌ها
 search_button: جست‌وجو
-search_no_results: نتیجه‌ای پیدا نشد. عبارت کلی‌تری را امتحان کنید.
+search_no_results: نتیجه‌ای پیدا نشد. عبارت کلی‌تری بنویسید یا فیلترها را پاک کنید.
 search_results_count: نتیجه
 search_loading: در حال بارگذاری فهرست جست‌وجو...
 
@@ -49,7 +49,7 @@ reviewed_by: بازبینی فنی
 category_label: دسته
 tags_label: برچسب‌ها
 toc_heading: فهرست مطالب
-key_takeaway: پاسخ کوتاه
+key_takeaway: خلاصه
 references_heading: منابع و مراجع
 related_heading: مطالب مرتبط
 author_bio_heading: دربارهٔ نویسنده
@@ -69,12 +69,12 @@ editorial_sample_notice: مطلب مرجع از تحریریهٔ SKIMO، نسخ�
 
 # Safety & integrity notices
 safety_disclaimer_title: هشدار ایمنی کوهستان
-safety_disclaimer_body: خطرهای کوهستان، بهمن، یخچال و هوا از اسکی کوهستان جداشدنی نیستند. مطالب مرجع اینترنتی هرگز جای آموزش کوهستان نزد مربی دارای گواهینامه، تمرین امداد و نجات همراهان یا پیش‌بینی رسمی خطر بهمن همان منطقه را نمی‌گیرد.
+safety_disclaimer_body: خطرهای کوهستان، بهمن، یخچال‌های طبیعی و هوا از اسکی کوهستان جداشدنی نیستند. مطالب مرجع در اینترنت، مثل نوشته‌های همین سایت، هرگز جای آموزش کوهستان نزد مربی دارای گواهینامه، تمرین امداد و نجات همراهان یا پیش‌بینی رسمی خطر بهمن برای منطقهٔ مقصدتان را نمی‌گیرد.
 route_disclaimer_title: پیشینهٔ مسیرها، فقط برای آشنایی
-route_disclaimer_body: این اطلاعات کلیاتی دربارهٔ جغرافیا و پیشینهٔ هر مسیر است و وضعیت لحظه‌ای برف، یخچال یا بهمن را نشان نمی‌دهد. هرگز برای مسیریابی به توضیح‌هایی که به‌روز نمی‌شوند یا ترک‌های GPS تأییدنشده تکیه نکنید.
+route_disclaimer_body: آنچه اینجا می‌خوانید کلیاتی دربارهٔ جغرافیا و پیشینهٔ هر مسیر است و وضعیت لحظه‌ای برف، یخچال طبیعی یا بهمن را نشان نمی‌دهد. برای مسیریابی هرگز به توضیح‌هایی که به‌روز نمی‌شوند یا به مسیرهای ضبط‌شدهٔ GPS (ترک) که تأیید نشده‌اند تکیه نکنید.
 ismf_disclaimer: SKIMO نشریه‌ای مستقل است و نه به فدراسیون بین‌المللی اسکی کوهستان (ISMF) وابستگی رسمی دارد و نه به هیچ فدراسیون یا نهاد ورزشی ملی.
 no_gpx: فایل GPX تأییدشده ندارد
-gpx_download: دریافت GPX تأییدشده
+gpx_download: دریافت فایل GPX تأییدشده
 
 # Collection labels
 section_discover: آشنایی با اسکی کوهستان
@@ -87,7 +87,7 @@ section_training: تمرین و آمادگی
 section_research: علم و پژوهش
 section_competitions: مسابقات
 section_travel: سفر و اکسپدیشن
-section_media: رسانه
+section_media: عکس‌ها
 section_glossary: واژه‌نامه
 section_blog: مجله
 type_labels:
@@ -102,8 +102,8 @@ type_labels:
   research: پژوهش
   event: رویداد
   events: رویداد
-  trip_report: گزارش برنامه
-  trip_reports: گزارش برنامه
+  trip_report: گزارش برنامهٔ کوهستان
+  trip_reports: گزارش برنامهٔ کوهستان
   glossary: واژه‌نامه
 
 # Filters & directory UI
@@ -127,7 +127,7 @@ discover_beyond_eyebrow: فراتر از قله‌های نامدار
 discover_beyond_heading: مقصدهای نوظهور، محلی و کمترشناخته‌شده
 discover_beyond_lede: مقصدهای سراسر جهان را متوازن معرفی می‌کنیم؛ از مراکز کلاسیک آلپ تا رشته‌کوه‌هایی که نوظهورند، شهرتشان محلی است یا کمتر دربارهٔ آن‌ها نوشته‌اند.
 where_disciplines_meet: جایی که رشته‌ها به هم می‌رسند
-where_disciplines_meet_lede: برنامه‌های کوهستان در عمل اغلب در یک رشته نمی‌مانند؛ از رسیدن به پای کوه و صعود فنی تا خط‌الرأس قله و فرود، پای رشته‌های گوناگون به میان می‌آید. در ادامه می‌بینید هر مرحله به کدام رشته تعلق دارد.
+where_disciplines_meet_lede: برنامه‌های کوهنوردی در عمل اغلب به یک رشتهٔ ورزشی محدود نمی‌مانند؛ از رسیدن به پای کوه و صعود فنی تا خط‌الرأس قله و فرود، پای رشته‌های گوناگون به میان می‌آید. در ادامه می‌بینید هر مرحله به کدام رشته تعلق دارد.
 discipline_cat_backcountry: هستهٔ اصلی اسکی کوهستان
 discipline_cat_competition: اسکی کوهستان رقابتی
 discipline_cat_closely_related: رشته‌های نزدیک در کوهستان و زمستان
@@ -158,7 +158,7 @@ glossary_pronunciation: کاربرد و نکته‌ها
 glossary_related_terms: واژه‌های مرتبط
 glossary_related_articles: برای مطالعهٔ بیشتر
 glossary_expert_review_pending: در انتظار بازبینی متخصص مستقل
-glossary_expert_review_note: این مدخل را بخش ایمنی کوهستان SKIMO بر پایهٔ استانداردهای شناخته‌شدهٔ بهمن و کوهستان گردآوری کرده و قرار است متخصصی مستقل آن را بازبینی کند.
+glossary_expert_review_note: این مطلب را بخش ایمنی کوهستان SKIMO بر پایهٔ استانداردهای شناخته‌شدهٔ ایمنی بهمن و کوهستان گردآوری کرده است و قرار است متخصصی مستقل آن را بازبینی کند.
 
 # Route metadata labels
 route_country: کشور
@@ -168,14 +168,14 @@ route_elevation: قله / بلندترین نقطه
 route_vertical: اختلاف ارتفاع صعود
 route_distance: مسافت
 route_difficulty: دشواری
-route_grade: درجهٔ فنی
+route_grade: درجهٔ دشواری فنی
 route_aspect: جهت غالب شیب
 route_season: فصل پیشنهادی
 route_equipment: تجهیزات لازم
 route_navigation: نکته‌های مسیریابی
 route_safety: نکته‌های ایمنی
 route_sources: منابع
-route_gpx: فایل GPX
+route_gpx: فایل مسیر (GPX)
 
 # Contact & newsletter
 contact_heading: تماس با SKIMO
@@ -219,13 +219,13 @@ not_found_body: صفحه‌ای با این نشانی در skimo.info نیست.
 section_map: نقشهٔ تعاملی
 map_title: نقشهٔ جهانی مقصدها و مسیرها
 map_subtitle: مقصدهای راستی‌آزمایی‌شده و مسیرهای مستند اسکی کوهستان را در اروپا، قفقاز، غرب، مرکز، جنوب و شرق آسیا، قارهٔ آمریکا، آفریقا و اقیانوسیه ببینید.
-map_filter_type: لایه
+map_filter_type: نمایش روی نقشه
 map_type_all: مقصدها و مسیرها
 map_type_destinations: فقط مقصدها
 map_type_routes: فقط مسیرها
 map_filter_range: رشته‌کوه
-map_filter_gpx_only: فقط GPX تأییدشده
-map_fit_bounds: تنظیم نقشه روی نشانگرها
+map_filter_gpx_only: فقط مسیرهای دارای فایل GPX تأییدشده
+map_fit_bounds: تنظیم نقشه روی نتیجه‌ها
 map_layer_osm: OpenStreetMap
 map_layer_topo: OpenTopoMap (خطوط تراز)
 map_legend_destination: مقصد
@@ -236,7 +236,7 @@ map_view_on_map: دیدن روی نقشه
 map_open_detail: خواندن شرح کامل
 map_showing_count: مکان روی نقشه
 map_no_results: هیچ مقصد یا مسیری با فیلترهای انتخابی نمی‌خواند.
-map_attribution_note: کاشی‌های نقشه از مشارکت‌کنندگان OpenStreetMap (ODbL) و OpenTopoMap (CC-BY-SA). موتور نقشه Leaflet (BSD-2-Clause).
+map_attribution_note: نقشهٔ زمینه از مشارکت‌کنندگان OpenStreetMap (ODbL) و OpenTopoMap (CC-BY-SA). نرم‌افزار نقشه Leaflet (BSD-2-Clause).
 map_no_js_notice: نقشهٔ تعاملی به JavaScript نیاز دارد. همهٔ مکان‌ها، مختصات و پیوندها در فهرست زیر هم در دسترس‌اند.
 map_minimap_heading: موقعیت جغرافیایی
 map_lazy_placeholder: به این بخش که برسید، نقشه خودش بارگذاری می‌شود.
@@ -258,12 +258,12 @@ newsletter_doi_title: تأیید از راه ایمیل الزامی است
 newsletter_doi_body: پس از ارسال فرم، پیوند تأیید به ایمیل شما فرستاده می‌شود. نشانی‌تان فقط وقتی به فهرست خبرنامهٔ فارسی اضافه می‌شود که خودتان آن را تأیید کنید.
 newsletter_gdpr_consent: موافقم که خبرنامهٔ فارسی SKIMO را دربارهٔ موضوع‌هایی که انتخاب کرده‌ام، پس از تأیید از راه ایمیل، دریافت کنم. می‌دانم هر زمان بخواهم می‌توانم موافقتم را پس بگیرم یا اشتراک را لغو کنم.
 newsletter_unsubscribe_title: لغو اشتراک و مدیریت تنظیمات
-newsletter_unsubscribe_body: در هر خبرنامه پیوندی هست که با یک کلیک اشتراکتان را لغو می‌کند؛ تنظیمات را هم از همان‌جا می‌توانید تغییر دهید. SKIMO هیچ اطلاعاتی از مشترکان را در فایل‌های سایت نگه نمی‌دارد و درخواست لغو را سرویس ایمیل متصل یا تحریریه انجام می‌دهد.
+newsletter_unsubscribe_body: در هر خبرنامه پیوندی هست که با یک کلیک اشتراکتان را لغو می‌کند؛ تنظیمات را هم از همان‌جا می‌توانید تغییر دهید. SKIMO هیچ اطلاعاتی از مشترکان را در فایل‌های سایت نگه نمی‌دارد و درخواست لغو را سرویس ارسال خبرنامه یا تحریریه انجام می‌دهد.
 newsletter_unsubscribe_btn: مدیریت تنظیمات / لغو اشتراک
 newsletter_submitting: در حال ارسال درخواست...
 newsletter_success_doi: یک قدم مانده است. صندوق ایمیل خود را ببینید و روی پیوند تأیید کلیک کنید.
 newsletter_error_email: لطفاً نشانی ایمیل معتبری وارد کنید.
-newsletter_error_consent: لطفاً پیش از اشتراک، موافقت خود را اعلام کنید.
+newsletter_error_consent: لطفاً پیش از اشتراک، گزینهٔ موافقت را علامت بزنید.
 newsletter_error_network: درخواست اشتراک انجام نشد. لطفاً بعداً دوباره امتحان کنید یا با تحریریه تماس بگیرید.
 newsletter_privacy_link: سیاست حریم خصوصی و کوکی
 federation_news_eyebrow: فدراسیون‌های بین‌المللی کوهستان
@@ -302,10 +302,10 @@ search_featured_heading: برگزیده‌های تحریریه
 search_recent_heading: تازه‌ها و به‌روزشده‌ها
 search_active_filters: فیلترهای فعال
 search_clear_all: پاک کردن همهٔ فیلترها
-search_type_trip_reports: گزارش برنامه‌ها
+search_type_trip_reports: گزارش برنامه‌های کوهستان
 
 # Editorial infrastructure & metadata
-meta_content_id: شناسهٔ محتوا
+meta_content_id: کد مطلب
 meta_status: وضعیت
 meta_status_published: منتشرشده
 meta_status_draft: پیش‌نویس
@@ -320,7 +320,7 @@ meta_difficulty_extreme: بسیار دشوار
 
 # Community & expansion hub
 section_community: مشارکت و منابع
-community_planned_badge: در برنامه
+community_planned_badge: برنامه‌ریزی‌شده
 community_active_badge: فعال
 community_resources_heading: منابع آموزشی برای چاپ و دریافت
 community_checklist_btn: چاپ چک‌لیست
@@ -343,18 +343,18 @@ discovery_filter_has_routes: مسیرهای مستند در SKIMO
 filter_routes_available: مسیرهای مستند
 filter_routes_yes: دارای مسیر مستند
 discovery_classification_note: رده‌بندی نشان می‌دهد هر مقصد در جهان چقدر شناخته‌شده و مستند است؛ از دشواری فنی آن یا ایمنی‌اش در برابر بهمن چیزی نمی‌گوید.
-discovery_categories_heading: دسته‌بندی تحریریه
+discovery_categories_heading: دسته‌بندی موضوعی
 discovery_continents_heading: مقصدها بر پایهٔ قاره و منطقهٔ کوهستانی
 discovery_classifications_heading: نظام رده‌بندی مقصدها
 discovery_backlog_heading: فهرست پژوهش‌های جاری (در دست راستی‌آزمایی)
-discovery_backlog_notice: مناطق زیر هنوز نامزدند و تحریریه دربارهٔ آن‌ها پژوهش می‌کند. تا زمانی که منابع محلی، ویژگی‌های برف و شرایط ایمنی آن‌ها راستی‌آزمایی نشود، مقصد تأییدشده به شمار نمی‌آیند.
-discovery_pipeline_heading: فرایند هشت‌مرحله‌ای تحریریه
+discovery_backlog_notice: تحریریه هنوز دربارهٔ مناطق زیر پژوهش می‌کند و نامشان فقط به‌عنوان گزینه آمده است. تا زمانی که منابع محلی، ویژگی‌های برف و شرایط ایمنی آن‌ها راستی‌آزمایی نشود، مقصد تأییدشده به شمار نمی‌آیند.
+discovery_pipeline_heading: فرایند هشت‌مرحله‌ای تحریریه برای معرفی مقصد
 dest_local_name: نام محلی یا نام دیگر
 dest_continent: قاره / منطقه
 dest_last_verified: آخرین راستی‌آزمایی
 dest_terrain: ویژگی‌های زمین
 dest_transport: حمل‌ونقل
-dest_accommodation: اقامت و راهنما
+dest_accommodation: اقامت و راهنمایان کوهستان
 dest_organizations: سازمان‌های محلی
 dest_local_orgs: سازمان‌های محلی
 dest_environment: ملاحظات محیط‌زیستی
@@ -375,17 +375,17 @@ discovery_hero_stat_neutral: نگاه برابر به همهٔ جهان · بر 
 
 # The wider alpine world
 section_alpine_world: دنیای گسترده‌تر کوهستان
-alpine_world_eyebrow: دامنهٔ گسترده‌تر · با محوریت اسکی کوهستان
+alpine_world_eyebrow: موضوع‌های گسترده‌تر · با محوریت اسکی کوهستان
 alpine_world_home_title: دنیای گسترده‌تر کوهستان — پیوند اسکی کوهستان و کوهنوردی
-alpine_world_home_lede: موضوع اصلی SKIMO همچنان اسکی کوهستان است. در کنار آن از رشته‌های نزدیکی هم می‌نویسیم که در کوهستان بلند با آن گره می‌خورند، از کوهنوردی آلپی، پیمایش یخچال و کوهنوردی زمستانی تا یخ‌نوردی و صعود میکس، و مرز هر رشته را روشن نگه می‌داریم.
+alpine_world_home_lede: موضوع اصلی SKIMO همچنان اسکی کوهستان است. در کنار آن از رشته‌های نزدیکی هم می‌نویسیم که در کوهستان بلند با آن گره می‌خورند، از کوهنوردی آلپی، پیمایش یخچال‌های طبیعی و کوهنوردی زمستانی تا یخ‌نوردی و صعود میکس (روی سنگ و یخ)، و مرز هر رشته را روشن نگه می‌داریم.
 alpine_world_home_cta: دنیای گسترده‌تر کوهستان
 alpine_world_principle_title: اصل تحریریه — مرزهای روشن، دانش به‌هم‌پیوسته
 alpine_world_principle_body: SKIMO صعود آلپی، صعود میکس یا یخ‌نوردی را «اسکی کوهستان» نمی‌نامد. هر رشته استانداردها، گواهی‌های تجهیزات و شیوهٔ نام‌گذاری مسیرهای خودش را دارد و ما توضیح می‌دهیم مهارت‌ها، زمین و چارچوب‌های ایمنی آن‌ها کجا واقعاً به هم می‌رسند.
 where_disciplines_meet_heading: جایی که رشته‌ها به هم می‌رسند
 alpine_tiers_heading: رشته‌های پیرامون اسکی کوهستان
-alpine_equip_matrix_heading: کدام تجهیزات مشترک است و کدام جای دیگری را نمی‌گیرد؟
+alpine_equip_matrix_heading: کدام تجهیزات میان رشته‌ها مشترک است و کدام را نمی‌شود به‌جای هم به کار برد؟
 alpine_equip_overlap_col: کجا مشترک است
-alpine_equip_boundary_col: کجا جای دیگری را نمی‌گیرد
+alpine_equip_boundary_col: کجا نمی‌شود به‌جای هم به کار برد
 alpine_equip_family_col: خانوادهٔ تجهیزات
 alpine_safety_framework_heading: چارچوب مشترک ایمنی و دانش
 alpine_safety_framework_note: مطالب آموزشی SKIMO بر پایهٔ شواهد نوشته می‌شود و فقط به فهم موضوع کمک می‌کند؛ هرگز جای آموزش میدانی نزد مربیان دارای گواهینامه (IFMGA/UIAGM، باشگاه‌های ملی کوهنوردی) یا پیش‌بینی به‌روز خطر بهمن و هوای منطقه را نمی‌گیرد.
@@ -393,6 +393,6 @@ alpine_tagged_content_heading: راهنماها، تجهیزات و مسیرها
 route_activity_label: فعالیت اصلی
 filter_activity: فعالیت / رشته
 dest_alpine_activities: فعالیت‌های کوهستانی فراتر از اسکی کوهستان
-dest_alpine_activities_note: فعالیت‌های زیر را جدا از مسیرهای اسکی کوهستان آورده‌ایم؛ مسیر صعود فنی یا یخچالی را، حتی اگر در منطقهٔ اسکی باشد، هرگز اسکی کوهستان نمی‌نامیم.
+dest_alpine_activities_note: فعالیت‌های زیر را جدا از مسیرهای اسکی کوهستان آورده‌ایم. مسیر صعود فنی یا پیمایش یخچال طبیعی را هرگز اسکی کوهستان نمی‌نامیم، حتی اگر در منطقهٔ اسکی باشد.
 related_disciplines_label: رشته‌های مرتبط
 social_profiles_label: صفحه‌های رسمی
