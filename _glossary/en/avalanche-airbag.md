@@ -15,6 +15,8 @@ expert_review_notes: Verify conservative description of inverse segregation mech
 term_en: Avalanche airbag / Airbag pack
 term_de: Lawinenairbag / Lawinenrucksack
 term_fr: Sac airbag d'avalanche
+term_fa: ایربگ بهمن
+term_ar: حقيبة الوسادة الهوائية
 alternate_names:
 - Airbag pack
 - Avalanche airbag backpack

@@ -15,6 +15,8 @@ expert_review_notes: Verify exact official EAWS 5-level danger scale labels acro
 term_en: Avalanche danger level (1–5)
 term_de: Lawinenwarnstufe / Gefahrenstufe (1–5)
 term_fr: Niveau de risque d'avalanche / Indice de risque (1–5)
+term_fa: درجهٔ خطر بهمن
+term_ar: درجة خطر الانهيارات الثلجية
 alternate_names:
 - Avalanche danger scale
 - Danger level

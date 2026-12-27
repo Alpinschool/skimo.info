@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Climbing skins
 term_de: Steigfelle
 term_fr: Peaux de phoque
+term_fa: پوست اسکی
+term_ar: جلود التسلق
 definition: Bandes textiles adhésives placées sous la semelle des skis de randonnée dont les poils orientés (mohair, nylon ou mixte) permettent de glisser vers l'avant tout en empêchant le recul à la montée.
 description: "Peaux de phoque : bandes textiles adhésives sous les skis de randonnée (mohair, nylon ou mixte) permettant la glisse avant et l'accroche en montée."
 usage_notes: L'appellation rappelle leur origine historique en peau de phoque ; aujourd'hui elles utilisent des fibres de mohair et/ou de nylon.

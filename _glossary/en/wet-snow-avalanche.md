@@ -15,6 +15,8 @@ expert_review_notes: Verify alignment with EAWS "Wet snow" avalanche problem def
 term_en: Wet snow avalanche / Wet snow problem
 term_de: Nassschneelawine / Nassschneeproblem
 term_fr: Avalanche de neige humide / Neige mouillée
+term_fa: بهمن برف خیس
+term_ar: انهيار الثلج الرطب
 alternate_names:
 - Wet snow problem
 - Wet slab avalanche

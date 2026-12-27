@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Slab avalanche
 term_de: Schneebrettlawine
 term_fr: Avalanche de plaque
+term_fa: بهمن تخته‌ای
+term_ar: انهيار لوحي
 definition: Lawinenart, bei der eine gebundene Schneeschicht (Brett) als geschlossene Fläche entlang einer darunter liegenden Schwachschicht abbricht — überwiegend in Hängen ab 30° Neigung.
 description: "Schneebrettlawine: Abbruch einer gebundenen Schneeschicht entlang einer Schwachschicht — die häufigste Lawinenart ab etwa 30° Hangneigung."
 usage_notes: Trockene Schneebrettlawinen sind für den weitaus größten Teil tödlicher Unfälle im Tourengelände verantwortlich.

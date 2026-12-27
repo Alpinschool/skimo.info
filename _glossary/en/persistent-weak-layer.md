@@ -15,6 +15,8 @@ expert_review_notes: Verify EAWS persistent weak layer phrasing, depth hoar / fa
 term_en: Persistent weak layer
 term_de: Altschneeproblem / Persistente Schwachschicht
 term_fr: Couche fragile persistante / Neige ancienne
+term_fa: لایهٔ ضعیف پایدار
+term_ar: طبقة ضعيفة مستديمة
 alternate_names:
 - Persistent slab
 - Deep persistent weak layer

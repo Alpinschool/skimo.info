@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Hybrid binding
 term_de: Hybridbindung
 term_fr: Fixation hybride
+term_fa: فیکس هیبریدی
+term_ar: مثبتات هجينة
 alternate_names:
 - Fixation de freerando hybride
 - Hybrid binding

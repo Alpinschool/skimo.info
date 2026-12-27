@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Cornice
 term_de: Wächte
 term_fr: Corniche
+term_fa: نقاب برفی
+term_ar: إفريز ثلجي
 definition: Überhängende, windgepresste Schneewechte auf der windabgewandten (Lee-)Seite eines Grates oder Kammes, die weit hinter der sichtbaren Kante abbrechen kann.
 usage_notes: Wächtenbrüche gefährden sowohl Gratbegeher direkt als auch Hänge darunter als enorme natürliche Lawinenauslöser.
 related_terms:

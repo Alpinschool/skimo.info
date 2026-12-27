@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la cohérence avec les protocoles ANENA / ENSA / 
 term_en: Avalanche probe
 term_de: Lawinensonde
 term_fr: Sonde d'avalanche
+term_fa: میل سونداژ
+term_ar: مسبار الانهيارات الثلجية
 alternate_names:
 - Sonde
 - Sonde à neige

@@ -1,0 +1,156 @@
+# Reader-facing names of tag slugs. Front matter keeps the slugs, which key the
+# Wikidata links in _data/entities/wikidata.yml.
+advanced: پیشرفته
+africa: آفریقا
+alborz: البرز
+alpine-hardware: ابزار آلپی
+altai: آلتای
+anatolia: آناتولی
+andes: آند
+argentina: آرژانتین
+armenia: ارمنستان
+armenian-highlands: فلات ارمنستان
+austria: اتریش
+avalanche-airbag: ایربگ بهمن
+avalanche-safety: ایمنی بهمن
+avalanche-training: آموزش بهمن
+avalanche-transceiver: ترنسیور بهمن
+azerbaijan: جمهوری آذربایجان
+azerbaijan-plateau: فلات آذربایجان
+backcountry-skiing: اسکی خارج از پیست
+backpack: کوله‌پشتی
+balkans: بالکان
+beginners: تازه‌کارها
+beyond-the-alps: فراتر از آلپ
+bindings: فیکس‌ها
+boot-sole-norms: استاندارد کف بوت
+boots: بوت
+bulgaria: بلغارستان
+canada: کانادا
+caucasus: قفقاز
+central-anatolia: آناتولی مرکزی
+central-asia: آسیای مرکزی
+climate-meteorology: اقلیم و هواشناسی
+climbing-skins: پوست اسکی
+columbia-mountains: کوه‌های کلمبیا
+compatibility: سازگاری
+competitions: مسابقات
+courses: دوره‌ها
+daisetsuzan: دایستسوزان
+destinations: مقصدها
+difficulty-scales: مقیاس‌های دشواری
+discover: آشنایی
+east-asia: شرق آسیا
+eastern-anatolia: شرق آناتولی
+eaws: EAWS
+education: آموزش و یادگیری
+elbrus: البروس
+emerging-destinations: مقصدهای نوظهور
+equipment: تجهیزات
+equipment-checklist: فهرست تجهیزات
+erzurum: ارزروم
+etiquette: آداب
+europe: اروپا
+events: رویدادها
+expeditions: اکسپدیشن‌ها
+france: فرانسه
+fundamentals: مبانی
+georgia: گرجستان
+glacier: یخچال
+glacier-safety: ایمنی یخچال
+global-continents: قاره‌های جهان
+glossary: واژه‌نامه
+guides: راهنماها
+gulmarg: گلمرگ
+hidden-destinations: مقصدهای کمترشناخته‌شده
+high-altitude: ارتفاع زیاد
+high-atlas: اطلس بلند
+himachal-pradesh: هیماچال پرادش
+himalaya: هیمالیا
+hokkaido: هوکایدو
+huts: پناهگاه‌ها
+india: هند
+intermediate: متوسط
+intermediate-advanced: متوسط تا پیشرفته
+iran: ایران
+iraq: عراق
+ismf: ISMF
+italy: ایتالیا
+japan: ژاپن
+karakoram: قراقروم
+karst: کارست
+kazakhstan: قزاقستان
+khumbu: خومبو
+kick-turns: کیک‌ترن
+kurdistan: کردستان
+kyrgyzstan: قرقیزستان
+lahaul: لاهول
+lake-van: دریاچهٔ وان
+layering: لایه‌بندی لباس
+learn: آموزش
+lebanon: لبنان
+lesser-caucasus: قفقاز کوچک
+lesser-known-routes: مسیرهای کمترشناخته‌شده
+levant: شام
+locomotion: سامانهٔ حرکت
+mera-peak: قلهٔ مرا
+mongolia: مغولستان
+morocco: مراکش
+mountain-ranges: رشته‌کوه‌ها
+mountaineering: کوهنوردی
+multi-day: چندروزه
+nepal: نپال
+new-zealand: نیوزیلند
+north-america: آمریکای شمالی
+norway: نروژ
+oceania: اقیانوسیه
+packing-list: فهرست وسایل
+pakistan: پاکستان
+pamir: پامیر
+patagonia: پاتاگونیا
+physiology: فیزیولوژی
+pin-bindings: فیکس پین
+pir-panjal: پیر پنجال
+planning: برنامه‌ریزی
+pontic-mountains: کوه‌های پونتوس
+progression: پیشرفت گام‌به‌گام
+remote-expeditions: اکسپدیشن‌های دورافتاده
+renting-vs-buying: کرایه یا خرید
+rescue: امداد و نجات
+research: پژوهش
+resort: پیست اسکی
+resort-skinning: صعود کنار پیست
+routes: مسیرها
+russia: روسیه
+safety: ایمنی
+second-hand-gear: تجهیزات دست‌دوم
+ski-crampons: کرامپون اسکی
+ski-touring: اسکی تورینگ
+ski-touring-setup: ست اسکی تورینگ
+skinning: صعود با پوست
+skins: پوست اسکی
+slovenia: اسلوونی
+snow-science: برف‌شناسی
+snowpack: تودهٔ برف
+south-america: آمریکای جنوبی
+south-asia: جنوب آسیا
+southern-alps: آلپ جنوبی
+tajikistan: تاجیکستان
+taurus: توروس
+technique: تکنیک
+terminology: اصطلاحات
+terrain: زمین کوهستان
+tian-shan: تیان‌شان
+touring-boots: بوت تورینگ
+touring-skis: اسکی‌های تورینگ
+training: تمرین
+transitions: تغییر وضعیت
+travel: سفر
+trip-reports: گزارش برنامه‌ها
+turkey: ترکیه
+uphill-skiing: صعود با اسکی
+uzbekistan: ازبکستان
+volcano: آتشفشان
+volcanoes: آتشفشان‌ها
+west-asia: غرب آسیا
+zagros: زاگرس

@@ -395,7 +395,16 @@ def main() -> int:
     id_to_lang = {fm.get("content_id"): fm.get("lang") for _, fm in records if fm.get("content_id")}
     dest_tids_all = {fm.get("translation_id") for rel, fm in records if rel.startswith("_destinations/")}
     route_tids_all = {fm.get("translation_id") for rel, fm in records if rel.startswith("_routes/")}
+    tag_labels = {
+        path.stem: yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        for path in (ROOT / "_data/tag_labels").glob("*.yml")
+    }
     for rel, fm in records:
+        labels = tag_labels.get(fm.get("lang"))
+        if labels is not None:
+            for tag in fm.get("tags") or []:
+                if tag not in labels:
+                    errors.append(f"{rel}: tag '{tag}' has no name in _data/tag_labels/{fm.get('lang')}.yml")
         if rel.startswith("_destinations/"):
             for kr in fm.get("known_routes") or []:
                 if kr not in route_tids_all:

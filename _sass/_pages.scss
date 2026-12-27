@@ -343,7 +343,16 @@
 }
 
 .article-prose {
+  min-width: 0;
   max-width: var(--measure);
+
+  // Wide tables scroll inside the article instead of widening the page
+  @media (max-width: 720px) {
+    table {
+      display: block;
+      overflow-x: auto;
+    }
+  }
 }
 
 .article-sidebar {

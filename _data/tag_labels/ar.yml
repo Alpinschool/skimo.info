@@ -1,0 +1,156 @@
+# Reader-facing names of tag slugs. Front matter keeps the slugs, which key the
+# Wikidata links in _data/entities/wikidata.yml.
+advanced: متقدم
+africa: أفريقيا
+alborz: ألبرز
+alpine-hardware: المعدات الجبلية
+altai: ألتاي
+anatolia: الأناضول
+andes: الأنديز
+argentina: الأرجنتين
+armenia: أرمينيا
+armenian-highlands: المرتفعات الأرمنية
+austria: النمسا
+avalanche-airbag: حقيبة الوسادة الهوائية
+avalanche-safety: السلامة من الانهيارات
+avalanche-training: التدريب على الانهيارات
+avalanche-transceiver: جهاز البحث عن المطمورين
+azerbaijan: أذربيجان
+azerbaijan-plateau: هضبة أذربيجان
+backcountry-skiing: التزلج خارج المسارات المجهزة
+backpack: حقيبة الظهر
+balkans: البلقان
+beginners: المبتدئون
+beyond-the-alps: ما وراء الألب
+bindings: المثبتات
+boot-sole-norms: معايير نعال الأحذية
+boots: الأحذية
+bulgaria: بلغاريا
+canada: كندا
+caucasus: القوقاز
+central-anatolia: وسط الأناضول
+central-asia: آسيا الوسطى
+climate-meteorology: المناخ والأرصاد الجوية
+climbing-skins: جلود التسلق
+columbia-mountains: جبال كولومبيا
+compatibility: التوافق
+competitions: المنافسات
+courses: الدورات
+daisetsuzan: دايسيتسوزان
+destinations: الوجهات
+difficulty-scales: مقاييس الصعوبة
+discover: تعرّف
+east-asia: شرق آسيا
+eastern-anatolia: شرق الأناضول
+eaws: EAWS
+education: التعليم
+elbrus: إلبروس
+emerging-destinations: وجهات ناشئة
+equipment: المعدات
+equipment-checklist: قائمة المعدات
+erzurum: أرضروم
+etiquette: الآداب
+europe: أوروبا
+events: الفعاليات
+expeditions: البعثات
+france: فرنسا
+fundamentals: الأساسيات
+georgia: جورجيا
+glacier: الأنهار الجليدية
+glacier-safety: السلامة على الأنهار الجليدية
+global-continents: قارات العالم
+glossary: المسرد
+guides: الأدلة
+gulmarg: غولمارغ
+hidden-destinations: وجهات أقل شهرة
+high-altitude: الارتفاعات العالية
+high-atlas: الأطلس الكبير
+himachal-pradesh: هيماشال براديش
+himalaya: الهيمالايا
+hokkaido: هوكايدو
+huts: الملاجئ
+india: الهند
+intermediate: متوسط
+intermediate-advanced: متوسط إلى متقدم
+iran: إيران
+iraq: العراق
+ismf: ISMF
+italy: إيطاليا
+japan: اليابان
+karakoram: قراقرم
+karst: الكارست
+kazakhstan: كازاخستان
+khumbu: خومبو
+kick-turns: انعطاف الركلة
+kurdistan: كردستان
+kyrgyzstan: قيرغيزستان
+lahaul: لاهول
+lake-van: بحيرة وان
+layering: طبقات الملابس
+learn: تعلّم
+lebanon: لبنان
+lesser-caucasus: القوقاز الصغرى
+lesser-known-routes: مسارات أقل شهرة
+levant: بلاد الشام
+locomotion: منظومة الحركة
+mera-peak: قمة ميرا
+mongolia: منغوليا
+morocco: المغرب
+mountain-ranges: السلاسل الجبلية
+mountaineering: تسلق الجبال
+multi-day: رحلات متعددة الأيام
+nepal: نيبال
+new-zealand: نيوزيلندا
+north-america: أمريكا الشمالية
+norway: النرويج
+oceania: أوقيانوسيا
+packing-list: قائمة الأمتعة
+pakistan: باكستان
+pamir: بامير
+patagonia: باتاغونيا
+physiology: الفسيولوجيا
+pin-bindings: مثبتات دبوسية
+pir-panjal: بير بنجال
+planning: التخطيط
+pontic-mountains: جبال بونتيك
+progression: التدرج
+remote-expeditions: بعثات نائية
+renting-vs-buying: الاستئجار أم الشراء
+rescue: الإنقاذ
+research: الأبحاث
+resort: منتجع التزلج
+resort-skinning: الصعود في المنتجعات
+routes: المسارات
+russia: روسيا
+safety: السلامة
+second-hand-gear: معدات مستعملة
+ski-crampons: كرامبون الزلاجات
+ski-touring: التجوال بالزلاجات
+ski-touring-setup: طقم التجوال بالزلاجات
+skinning: الصعود بالجلود
+skins: الجلود
+slovenia: سلوفينيا
+snow-science: علم الثلج
+snowpack: الغطاء الثلجي
+south-america: أمريكا الجنوبية
+south-asia: جنوب آسيا
+southern-alps: الألب الجنوبية
+tajikistan: طاجيكستان
+taurus: طوروس
+technique: التقنية
+terminology: المصطلحات
+terrain: التضاريس
+tian-shan: تيان شان
+touring-boots: أحذية التجوال
+touring-skis: زلاجات التجوال
+training: التدريب
+transitions: التحويل
+travel: السفر
+trip-reports: تقارير الرحلات
+turkey: تركيا
+uphill-skiing: الصعود بالزلاجات
+uzbekistan: أوزبكستان
+volcano: بركان
+volcanoes: البراكين
+west-asia: غرب آسيا
+zagros: زاغروس

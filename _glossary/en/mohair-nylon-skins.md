@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Mohair vs. nylon (mix) skins
 term_de: Mohair-, Mix- und Synthetikfelle
 term_fr: Peaux mohair, mixtes et synthétiques (nylon)
+term_fa: پوست موهر / نایلون / ترکیبی
+term_ar: جلود الموهير / النايلون / الخليط
 alternate_names:
 - Mohair skins
 - Mix skins

@@ -15,6 +15,8 @@ expert_review_notes: Verify conservative alpine guidance on glacier roping vs. a
 term_en: Rope team
 term_de: Seilschaft
 term_fr: Cordée
+term_fa: گروه طناب
+term_ar: فريق الحبل
 alternate_names:
 - Glacier rope team
 - Seilschaft

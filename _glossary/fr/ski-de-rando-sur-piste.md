@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Uphill skiing on piste / Resort skinning
 term_de: Pistentour / Pistenskitour
 term_fr: Ski de randonnée sur piste (Itinéraire balisé)
+term_fa: صعود با اسکی در پیست
+term_ar: الصعود على المسارات الممهدة
 alternate_names:
 - Ski de rando sur piste
 - Rando sur piste
