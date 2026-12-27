@@ -12,7 +12,7 @@ description: Galerie photographique éditoriale SKIMO, licences libres vérifié
 
 <div class="callout">
   <p class="callout__title">Exigence d'intégrité visuelle</p>
-  <p>Chaque photographie publiée sur SKIMO précise le lieu, le contexte saisonnier, l'auteur et la licence libre. Aucune image estivale n'est présentée comme une condition de neige hivernale. Consultez le registre complet sur <a href="{{ '/fr/photo-credits/' | relative_url }}">Crédits photo &amp; licences</a>.</p>
+  <p>Chaque photographie publiée sur SKIMO précise le lieu et la date lorsqu'ils sont connus, l'auteur et la licence libre. Aucune image estivale n'est présentée comme une condition de neige hivernale. Consultez le registre complet sur <a href="{{ '/fr/photo-credits/' | relative_url }}">Crédits photo &amp; licences</a>.</p>
 </div>
 
 ## Galerie de montagne &amp; attributions
