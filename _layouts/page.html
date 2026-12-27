@@ -20,6 +20,6 @@ layout: default
     <p class="callout__title">{{ t.safety_disclaimer_title }}</p>
     <p>{{ t.safety_disclaimer_body }}</p>
   </div>
-  {% endif %}
+  {% endif %}{% include expert-review-notice.html %}
   {{ content }}
 </div>
