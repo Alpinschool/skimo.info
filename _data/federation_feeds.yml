@@ -11,10 +11,14 @@ sources:
       en: International Ski Mountaineering Federation
       de: International Ski Mountaineering Federation
       fr: Fédération internationale de ski-alpinisme
+      fa: "فدراسیون بین‌المللی اسکی کوهستان"
+      ar: "الاتحاد الدولي لتسلق الجبال بالزلاجات"
     discipline:
       en: Ski mountaineering
       de: Skibergsteigen
       fr: Ski-alpinisme
+      fa: "اسکی کوهستان"
+      ar: "تسلق الجبال بالزلاجات"
     website: https://ismf-ski.com/
     feed: https://ismf-ski.com/feed/
     max_items: 4
@@ -25,10 +29,14 @@ sources:
       en: International Climbing and Mountaineering Federation
       de: Internationale Vereinigung der Bergsteigerverbände
       fr: Union internationale des associations d'alpinisme
+      fa: "فدراسیون بین‌المللی کوهنوردی و صعودهای ورزشی"
+      ar: "الاتحاد الدولي للتسلق وتسلق الجبال"
     discipline:
       en: Mountaineering & alpine climbing
       de: Alpinismus & Bergsteigen
       fr: Alpinisme & escalade alpine
+      fa: "کوهنوردی و صعود آلپی"
+      ar: "تسلق الجبال والتسلق الألبي"
     website: https://www.theuiaa.org/
     feed: https://www.theuiaa.org/feed/
     max_items: 4
@@ -39,10 +47,14 @@ sources:
       en: UIAA Ice Climbing
       de: UIAA Eisklettern
       fr: Escalade sur glace UIAA
+      fa: "یخ‌نوردی UIAA"
+      ar: "تسلق الجليد لدى UIAA"
     discipline:
       en: Competition ice climbing
       de: Wettkampf-Eisklettern
       fr: Escalade sur glace de compétition
+      fa: "یخ‌نوردی رقابتی"
+      ar: "تسلق الجليد التنافسي"
     website: https://iceclimbing.sport/
     feed: https://iceclimbing.sport/feed/
     max_items: 3
@@ -53,10 +65,14 @@ sources:
       en: International Ski and Snowboard Federation
       de: Internationaler Ski- und Snowboardverband
       fr: Fédération internationale de ski et de snowboard
+      fa: "فدراسیون بین‌المللی اسکی و اسنوبرد"
+      ar: "الاتحاد الدولي للتزلج والتزلج على اللوح"
     discipline:
       en: Alpine skiing & freeride
       de: Ski alpin & Freeride
       fr: Ski alpin & freeride
+      fa: "اسکی آلپاین و فری‌راید"
+      ar: "التزلج الألبي والتزلج الحر"
     website: https://www.fis-ski.com/
     news_url: https://www.fis-ski.com/
     feed: null
@@ -65,6 +81,8 @@ sources:
       en: No public RSS feed currently published; open the FIS newsroom for official updates.
       de: Derzeit kein öffentlicher RSS-Feed; aktuelle Meldungen über die FIS-Newsroom-Seite.
       fr: Aucun flux RSS public publié actuellement ; consulter la salle de presse FIS.
+      fa: "فعلاً خوراک RSS عمومی ندارد؛ برای خبرهای رسمی به بخش خبری FIS بروید."
+      ar: "لا تتوفر حاليًا خلاصة RSS عامة؛ افتح غرفة أخبار FIS للاطلاع على المستجدات الرسمية."
 
   - id: world-climbing
     name: World Climbing
@@ -72,10 +90,14 @@ sources:
       en: World Climbing (formerly IFSC)
       de: World Climbing (ehemals IFSC)
       fr: World Climbing (anciennement IFSC)
+      fa: "World Climbing (نام پیشین: IFSC)"
+      ar: "World Climbing (سابقًا IFSC)"
     discipline:
       en: Sport climbing
       de: Sportklettern
       fr: Escalade sportive
+      fa: "صعودهای ورزشی"
+      ar: "التسلق الرياضي"
     website: https://www.worldclimbing.com/
     news_url: https://www.worldclimbing.com/
     feed: null
@@ -84,6 +106,8 @@ sources:
       en: No public RSS feed currently published; open World Climbing for official updates.
       de: Derzeit kein öffentlicher RSS-Feed; aktuelle Meldungen über World Climbing.
       fr: Aucun flux RSS public publié actuellement ; consulter World Climbing.
+      fa: "فعلاً خوراک RSS عمومی ندارد؛ برای خبرهای رسمی به وب‌سایت World Climbing بروید."
+      ar: "لا تتوفر حاليًا خلاصة RSS عامة؛ افتح موقع World Climbing للاطلاع على المستجدات الرسمية."
 
   - id: ifmga
     name: IFMGA / UIAGM
@@ -91,10 +115,14 @@ sources:
       en: International Federation of Mountain Guides Associations
       de: Internationale Vereinigung der Bergführerverbände
       fr: Fédération internationale des associations de guides de montagne
+      fa: "فدراسیون بین‌المللی انجمن‌های راهنمایان کوهستان"
+      ar: "الاتحاد الدولي لجمعيات مرشدي الجبال"
     discipline:
       en: Mountain guiding standards
       de: Bergführer-Standards
       fr: Standards des guides de montagne
+      fa: "استانداردهای راهنمایی کوهستان"
+      ar: "معايير الإرشاد الجبلي"
     website: https://www.ifmga.net/
     feed: https://www.ifmga.net/news?format=feed
     max_items: 3
@@ -105,10 +133,14 @@ sources:
       en: Union of International Mountain Leader Associations
       de: Union of International Mountain Leader Associations
       fr: Union internationale des associations de leaders de montagne
+      fa: "اتحادیهٔ بین‌المللی انجمن‌های سرپرستان کوهستان"
+      ar: "اتحاد الجمعيات الدولية لقادة الجبال"
     discipline:
       en: Mountain leadership
       de: Bergführungsausbildung
       fr: Encadrement en montagne
+      fa: "سرپرستی در کوهستان"
+      ar: "القيادة الجبلية"
     website: https://www.uimla.org/
     feed: https://www.uimla.org/feed/
     max_items: 3
@@ -119,10 +151,14 @@ sources:
       en: International Commission for Alpine Rescue
       de: Internationale Kommission für Alpines Rettungswesen
       fr: Commission internationale de sauvetage alpin
+      fa: "کمیسیون بین‌المللی امداد کوهستان"
+      ar: "اللجنة الدولية للإنقاذ الجبلي"
     discipline:
       en: Mountain rescue
       de: Alpine Rettung
       fr: Secours en montagne
+      fa: "امداد کوهستان"
+      ar: "الإنقاذ الجبلي"
     website: https://www.alpine-rescue.org/
     news_url: https://www.alpine-rescue.org/
     feed: null
@@ -131,3 +167,5 @@ sources:
       en: No reliable public RSS feed currently available; open ICAR for recommendations and news.
       de: Derzeit kein zuverlässiger öffentlicher RSS-Feed; aktuelle Hinweise über die ICAR-Website.
       fr: Aucun flux RSS public fiable actuellement ; consulter ICAR pour les actualités et recommandations.
+      fa: "فعلاً خوراک RSS عمومی قابل اعتمادی ندارد؛ برای توصیه‌ها و خبرها به وب‌سایت ICAR بروید."
+      ar: "لا تتوفر حاليًا خلاصة RSS عامة موثوقة؛ افتح موقع ICAR للاطلاع على التوصيات والأخبار."

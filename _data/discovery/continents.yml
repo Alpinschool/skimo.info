@@ -5,77 +5,109 @@
     en: Europe
     de: Europa
     fr: Europe
+    fa: "اروپا"
+    ar: "أوروبا"
   ranges_summary:
     en: European Alps, Dolomites, Pyrenees, Scandinavian Mountains, Julian Alps, Balkans, Carpathians
     de: Alpen, Dolomiten, Pyrenäen, Skanden, Julische Alpen, Balkan, Karpaten
     fr: Alpes, Dolomites, Pyrénées, Alpes scandinaves, Alpes juliennes, Balkans, Carpates
+    fa: "آلپ، دولومیت، پیرنه، کوه‌های اسکاندیناوی، آلپ ژولین، بالکان، کارپات"
+    ar: "جبال الألب والدولوميت والبرانس والجبال الإسكندنافية وجبال الألب الجوليانية والبلقان والكاربات"
 
 - id: caucasus-west-asia
   label:
     en: Caucasus & West Asia
     de: Kaukasus & Westasien
     fr: Caucase & Asie occidentale
+    fa: "قفقاز و غرب آسیا"
+    ar: "القوقاز وغرب آسيا"
   ranges_summary:
     en: Greater & Lesser Caucasus, Pontic & Taurus Mountains, Alborz, Zagros, Armenian Highlands
     de: Großer & Kleiner Kaukasus, Pontisches Gebirge, Taurus, Alborz, Zagros, Armenisches Hochland
     fr: Grand & Petit Caucase, Alpes pontiques, Taurus, Elbourz, Zagros, Hauts plateaux arméniens
+    fa: "قفقاز بزرگ و کوچک، کوه‌های پونتیک و توروس، البرز، زاگرس، ارتفاعات ارمنستان"
+    ar: "القوقاز الكبرى والصغرى وجبال بونتيك وطوروس وألبرز وزاغروس والمرتفعات الأرمنية"
 
 - id: central-south-asia
   label:
     en: Central & South Asia
     de: Zentral- & Südasien
     fr: Asie centrale & du Sud
+    fa: "آسیای مرکزی و جنوبی"
+    ar: "آسيا الوسطى والجنوبية"
   ranges_summary:
     en: Tian Shan, Pamir, Altai, Himalaya, Karakoram, Hindu Kush
     de: Tienschan, Pamir, Altai, Himalaya, Karakorum, Hindukusch
     fr: Tian Shan, Pamir, Altaï, Himalaya, Karakoram, Hindou Kouch
+    fa: "تیان‌شان، پامیر، آلتای، هیمالیا، قراقروم، هندوکش"
+    ar: "تيان شان والبامير وألتاي والهيمالايا وقراقرم وهندوكوش"
 
 - id: east-asia
   label:
     en: East Asia
     de: Ostasien
     fr: Asie de l'Est
+    fa: "شرق آسیا"
+    ar: "شرق آسيا"
   ranges_summary:
     en: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Japanese Alps (Hida, Kiso, Akaishi), Tohoku volcanoes
     de: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Japanische Alpen (Hida, Kiso, Akaishi), Tohoku-Vulkane
     fr: Hokkaido (Daisetsuzan, Rishiri, Hidaka), Alpes japonaises (Hida, Kiso, Akaishi), volcans du Tohoku
+    fa: "هوکایدو (دایستسوزان، ریشیری، هیداکا)، آلپ ژاپن (هیدا، کیسو، آکایشی)، آتشفشان‌های توهوکو"
+    ar: "هوكايدو (دايسيتسوزان وريشيري وهيداكا) وجبال الألب اليابانية (هيدا وكيسو وأكايشي) وبراكين توهوكو"
 
 - id: north-america
   label:
     en: North America
     de: Nordamerika
     fr: Amérique du Nord
+    fa: "آمریکای شمالی"
+    ar: "أمريكا الشمالية"
   ranges_summary:
     en: Columbia & Selkirk Mountains, Canadian & American Rockies, Coast Mountains, Cascades, Sierra Nevada, Alaska Range
     de: Columbia- & Selkirk-Gebirge, Rocky Mountains, Coast Mountains, Kaskadenkette, Sierra Nevada, Alaskakette
     fr: Chaînes Columbia et Selkirk, Rocheuses, chaîne Côtière, Cascades, Sierra Nevada, chaîne d'Alaska
+    fa: "کوه‌های کلمبیا و سلکرک، راکی کانادا و آمریکا، کوه‌های ساحلی، کسکید، سیرانوادا، رشته‌کوه آلاسکا"
+    ar: "جبال كولومبيا وسيلكيرك وجبال الروكي الكندية والأمريكية والجبال الساحلية وكاسكيد وسييرا نيفادا وسلسلة ألاسكا"
 
 - id: south-america
   label:
     en: South America
     de: Südamerika
     fr: Amérique du Sud
+    fa: "آمریکای جنوبی"
+    ar: "أمريكا الجنوبية"
   ranges_summary:
     en: Patagonian Andes, Central Andes, Southern Andes, Cordillera Blanca & Real
     de: Patagonische Anden, Zentralanden, Südanden, Cordillera Blanca & Real
     fr: Andes de Patagonie, Andes centrales, Andes australes, Cordillères Blanche et Royale
+    fa: "آند پاتاگونیا، آند مرکزی، آند جنوبی، کوردیرا بلانکا و رئال"
+    ar: "جبال الأنديز في باتاغونيا والأنديز الوسطى والجنوبية وكورديليرا بلانكا وريال"
 
 - id: africa
   label:
     en: Africa
     de: Afrika
     fr: Afrique
+    fa: "آفریقا"
+    ar: "أفريقيا"
   ranges_summary:
     en: High Atlas (Morocco) and seasonal high-altitude massifs under verification
     de: Hoher Atlas (Marokko) sowie saisonale Hochgebirgsräume in Prüfung
     fr: Haut Atlas (Maroc) et massifs d'altitude saisonniers en cours d'évaluation
+    fa: "اطلس بلند (مراکش) و توده‌کوه‌های مرتفع با برف فصلی که در دست راستی‌آزمایی‌اند"
+    ar: "الأطلس الكبير (المغرب) وكتل جبلية مرتفعة موسمية الثلج قيد التحقق"
 
 - id: oceania
   label:
     en: Oceania
     de: Ozeanien
     fr: Océanie
+    fa: "اقیانوسیه"
+    ar: "أوقيانوسيا"
   ranges_summary:
     en: Southern Alps of New Zealand (Kā Tiritiri o te Moana) and Australian Alps
     de: Neuseeländische Alpen (Southern Alps) und Australische Alpen
     fr: Alpes du Sud (Nouvelle-Zélande) et Alpes australiennes
+    fa: "آلپ جنوبی نیوزیلند (Kā Tiritiri o te Moana) و آلپ استرالیا"
+    ar: "جبال الألب الجنوبية في نيوزيلندا (Kā Tiritiri o te Moana) وجبال الألب الأسترالية"

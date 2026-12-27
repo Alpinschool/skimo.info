@@ -1,0 +1,125 @@
+primary:
+- title: تعرّف
+  url: /ar/discover/
+  section: discover
+- title: تعلّم
+  url: /ar/learn/
+  section: learn
+- title: السلامة
+  url: /ar/safety/
+  section: safety
+- title: المعدات
+  url: /ar/equipment/
+  section: equipment
+- title: الوجهات
+  url: /ar/destinations/
+  section: destinations
+- title: ما وراء القمم
+  url: /ar/beyond-the-peaks/
+  section: discovery-engine
+- title: المسارات
+  url: /ar/routes/
+  section: routes
+secondary:
+- title: عالم الجبال الأوسع
+  url: /ar/alpine-world/
+  section: alpine-world
+- title: حيث تلتقي الرياضات
+  url: /ar/where-disciplines-meet/
+  section: where-disciplines-meet
+- title: الخريطة التفاعلية
+  url: /ar/map/
+  section: map
+- title: التدريب
+  url: /ar/training/
+  section: training
+- title: العلوم والأبحاث
+  url: /ar/research/
+  section: research
+- title: المنافسات
+  url: /ar/competitions/
+  section: competitions
+- title: السفر والبعثات
+  url: /ar/travel/
+  section: travel
+- title: الوسائط
+  url: /ar/media/
+  section: media
+- title: المسرد
+  url: /ar/glossary/
+  section: glossary
+- title: المجتمع
+  url: /ar/community/
+  section: community
+- title: أخبار الاتحادات
+  url: /feed/
+  section: feed
+footer:
+  knowledge:
+    heading: المعرفة
+    links:
+    - title: تعرّف على تسلق الجبال بالزلاجات
+      url: /ar/discover/
+    - title: مركز التعلّم
+      url: /ar/learn/
+    - title: السلامة الجبلية
+      url: /ar/safety/
+    - title: مرجع المعدات
+      url: /ar/equipment/
+    - title: التدريب والأداء
+      url: /ar/training/
+    - title: العلوم والأبحاث
+      url: /ar/research/
+    - title: عالم الجبال الأوسع
+      url: /ar/alpine-world/
+    - title: حيث تلتقي الرياضات
+      url: /ar/where-disciplines-meet/
+  explore:
+    heading: استكشف
+    links:
+    - title: ما وراء القمم الشهيرة
+      url: /ar/beyond-the-peaks/
+    - title: الخريطة التفاعلية
+      url: /ar/map/
+    - title: الوجهات
+      url: /ar/destinations/
+    - title: قاعدة المسارات
+      url: /ar/routes/
+    - title: المنافسات
+      url: /ar/competitions/
+    - title: السفر والبعثات
+      url: /ar/travel/
+    - title: الوسائط والمعارض
+      url: /ar/media/
+    - title: المسرد التقني
+      url: /ar/glossary/
+    - title: المجتمع والموارد
+      url: /ar/community/
+  editorial:
+    heading: البحث والأخبار
+    links:
+    - title: ابحث في SKIMO
+      url: /ar/search/
+    - title: أخبار الاتحادات
+      url: /feed/
+  governance:
+    heading: عن الموقع والسياسات
+    links:
+    - title: عن SKIMO
+      url: /ar/about/
+      fallback_url: /about/
+    - title: سياسة التحرير والمراجعة
+      url: /ar/editorial-policy/
+      fallback_url: /editorial-policy/
+    - title: حقوق الصور والرخص
+      url: /ar/photo-credits/
+      fallback_url: /photo-credits/
+    - title: سياسة الخصوصية وملفات تعريف الارتباط
+      url: /ar/privacy/
+      fallback_url: /privacy/
+    - title: شروط الاستخدام
+      url: /ar/terms/
+      fallback_url: /terms/
+    - title: اتصل بنا
+      url: /ar/contact/
+      fallback_url: /contact/
