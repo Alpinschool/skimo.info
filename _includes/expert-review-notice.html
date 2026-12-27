@@ -1,0 +1,8 @@
+{%- comment -%} Shown for languages with page_review_notice in _data/site/languages.yml. {%- endcomment -%}
+{%- assign notice_lang = site.data.site.languages | where: "code", current_lang | first -%}
+{%- if page.expert_review_status == "pending_external_review" and notice_lang.page_review_notice %}
+  <div class="callout">
+    <p class="callout__title">{{ t.glossary_expert_review_pending }}</p>
+    <p>{{ t.glossary_expert_review_note }}</p>
+  </div>
+{%- endif -%}

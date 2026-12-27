@@ -33,6 +33,10 @@ def published(editions: list[dict], preview: bool = False) -> list[dict]:
     return [entry for entry in editions if preview or entry.get("enabled") is True]
 
 
+def load_strings(code: str, root: Path = ROOT) -> dict:
+    return yaml.safe_load((root / f"_data/translations/{code}.yml").read_text(encoding="utf-8"))
+
+
 def is_companion_article(url: str) -> bool:
     bare = url.split("://", 1)[-1].removeprefix("www.")
     return bare.startswith(COMPANION_ARTICLE_PREFIXES)

@@ -8,6 +8,9 @@
 #   page_by_page true means a page goes live only when its front matter says
 #                published: true, which needs a language_reviewed date. Menus, links,
 #                switchers, hreflang, sitemaps, and search skip every other page.
+#   page_review_notice  true shows the "pending expert review" notice on hub pages and
+#                guides that carry expert_review_status: pending_external_review.
+#                Articles and glossary entries show it in every language.
 #   companions   data file listing off-site companion articles for this language.
 #   digits       digits 0-9 for dates and counters, when not 0123456789.
 #   calendar     "solar-hijri" converts displayed dates; <time datetime> stays ISO.
@@ -74,6 +77,7 @@
   enabled: false
   has_journal: false
   page_by_page: true
+  page_review_notice: true
   prefix: "/fa"
   home_url: "/fa/"
   search_url: "/fa/search/"
@@ -95,6 +99,7 @@
   enabled: false
   has_journal: false
   page_by_page: true
+  page_review_notice: true
   prefix: "/ar"
   home_url: "/ar/"
   search_url: "/ar/search/"
