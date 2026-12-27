@@ -9,48 +9,64 @@ core_topics:
       en: Ski mountaineering
       de: Skibergsteigen
       fr: Ski-alpinisme
+      fa: "اسکی کوهستان"
+      ar: "تسلق الجبال بالزلاجات"
   - qid: Q2446589
     uri: "https://www.wikidata.org/wiki/Q2446589"
     name:
       en: Ski touring
       de: Skitour
       fr: Ski de randonnée
+      fa: "اسکی تورینگ"
+      ar: "التجوال بالزلاجات"
   - qid: Q7935
     uri: "https://www.wikidata.org/wiki/Q7935"
     name:
       en: Avalanche
       de: Lawine
       fr: Avalanche
+      fa: "بهمن"
+      ar: "الانهيار الثلجي"
   - qid: Q35666
     uri: "https://www.wikidata.org/wiki/Q35666"
     name:
       en: Glacier
       de: Gletscher
       fr: Glacier
+      fa: "یخچال طبیعی"
+      ar: "النهر الجليدي"
   - qid: Q36908
     uri: "https://www.wikidata.org/wiki/Q36908"
     name:
       en: Mountaineering
       de: Bergsteigen
       fr: Alpinisme
+      fa: "کوهنوردی"
+      ar: "تسلق الجبال"
   - qid: Q1148495
     uri: "https://www.wikidata.org/wiki/Q1148495"
     name:
       en: Ice climbing
       de: Eisklettern
       fr: Escalade glaciaire
+      fa: "یخ‌نوردی"
+      ar: "تسلق الجليد"
   - qid: Q1940865
     uri: "https://www.wikidata.org/wiki/Q1940865"
     name:
       en: Mixed climbing
       de: Mixed-Klettern
       fr: Escalade mixte
+      fa: "صعود میکس"
+      ar: "التسلق المختلط"
   - qid: Q493109
     uri: "https://www.wikidata.org/wiki/Q493109"
     name:
       en: Cryosphere
       de: Kryosphäre
       fr: Cryosphère
+      fa: "یخ‌کره"
+      ar: "الغلاف الجليدي"
 
 # Exact verified Wikidata URI per translation_id (destinations, glossary terms, events, routes)
 by_translation_id:

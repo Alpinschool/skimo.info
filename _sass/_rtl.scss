@@ -2,7 +2,7 @@
 // properties in the other partials; this file holds what they cannot express.
 
 [dir="rtl"] {
-  --serif: "Vazirmatn", "Newsreader", Tahoma, serif;
+  --serif: "Vazirmatn", "Source Sans 3", Tahoma, Arial, sans-serif;
   --sans: "Vazirmatn", "Source Sans 3", Tahoma, Arial, sans-serif;
   --hero-scrim-angle: 252deg;
   line-height: 1.8;
@@ -20,6 +20,11 @@
   .card__title {
     line-height: 1.45;
     font-weight: 600;
+  }
+
+  .brand-wordmark,
+  .footer-brand span {
+    font-family: "Newsreader", Georgia, serif;
   }
 
   em,

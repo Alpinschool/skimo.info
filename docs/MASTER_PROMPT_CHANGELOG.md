@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic hub pages and UI strings drafted (switched off)
+
+- **Change type:** Both
+- **Sections affected:** Header; Part A Section 6.1; Part B Section 28.1 Subsystem 3b
+- **Summary:** Part A records the Arabic number and date conventions: Gregorian calendar, Western digits, and the month names يناير, فبراير and so on. Part B records the drafted UI strings, navigation, shared data strings, and 31 hub pages per language. None of this text has been through the six-pass review yet, and both editions stay switched off in production.
+- **Reason for change:** Approved Arabic conventions, and the second step towards the first release of the two editions.
+- **Related implementation paths / commits:** `fa/`, `ar/`, `_data/translations/{fa,ar}.yml`, `_data/navigation/{fa,ar}.yml`, `_data/discovery/`, `_data/disciplines/`, `_data/images.yml`, `_data/federation_feeds.yml`, `_data/expansion/registry.yml`, `_data/authors/authors.yml`, `_data/entities/wikidata.yml`
+
 ## 2026-12-27 — Persian and Arabic editions approved; technical groundwork (switched off)
 
 - **Change type:** Both

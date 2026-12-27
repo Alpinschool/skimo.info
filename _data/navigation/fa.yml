@@ -1,0 +1,119 @@
+primary:
+- title: آشنایی
+  url: /fa/discover/
+  section: discover
+- title: آموزش
+  url: /fa/learn/
+  section: learn
+- title: ایمنی
+  url: /fa/safety/
+  section: safety
+- title: تجهیزات
+  url: /fa/equipment/
+  section: equipment
+- title: مقصدها
+  url: /fa/destinations/
+  section: destinations
+- title: فراتر از قله‌ها
+  url: /fa/beyond-the-peaks/
+  section: discovery-engine
+- title: مسیرها
+  url: /fa/routes/
+  section: routes
+secondary:
+- title: دنیای گسترده‌تر کوهستان
+  url: /fa/alpine-world/
+  section: alpine-world
+- title: جایی که رشته‌ها به هم می‌رسند
+  url: /fa/where-disciplines-meet/
+  section: where-disciplines-meet
+- title: نقشهٔ تعاملی
+  url: /fa/map/
+  section: map
+- title: تمرین
+  url: /fa/training/
+  section: training
+- title: علم و پژوهش
+  url: /fa/research/
+  section: research
+- title: مسابقات
+  url: /fa/competitions/
+  section: competitions
+- title: سفر و اکسپدیشن
+  url: /fa/travel/
+  section: travel
+- title: رسانه
+  url: /fa/media/
+  section: media
+- title: واژه‌نامه
+  url: /fa/glossary/
+  section: glossary
+- title: جامعه
+  url: /fa/community/
+  section: community
+- title: خبرهای فدراسیون‌ها
+  url: /feed/
+  section: feed
+footer:
+  knowledge:
+    heading: دانش
+    links:
+    - title: آشنایی با اسکی کوهستان
+      url: /fa/discover/
+    - title: مرکز آموزش
+      url: /fa/learn/
+    - title: ایمنی کوهستان
+      url: /fa/safety/
+    - title: مرجع تجهیزات
+      url: /fa/equipment/
+    - title: تمرین و آمادگی
+      url: /fa/training/
+    - title: علم و پژوهش
+      url: /fa/research/
+    - title: دنیای گسترده‌تر کوهستان
+      url: /fa/alpine-world/
+    - title: جایی که رشته‌ها به هم می‌رسند
+      url: /fa/where-disciplines-meet/
+  explore:
+    heading: گشت‌وگذار
+    links:
+    - title: فراتر از قله‌های نامدار
+      url: /fa/beyond-the-peaks/
+    - title: نقشهٔ تعاملی
+      url: /fa/map/
+    - title: مقصدها
+      url: /fa/destinations/
+    - title: بانک مسیرها
+      url: /fa/routes/
+    - title: مسابقات
+      url: /fa/competitions/
+    - title: سفر و اکسپدیشن
+      url: /fa/travel/
+    - title: رسانه و نگارخانه
+      url: /fa/media/
+    - title: واژه‌نامهٔ فنی
+      url: /fa/glossary/
+    - title: جامعه و منابع
+      url: /fa/community/
+  editorial:
+    heading: جست‌وجو و خبر
+    links:
+    - title: جست‌وجو در SKIMO
+      url: /fa/search/
+    - title: خبرهای فدراسیون‌ها
+      url: /feed/
+  governance:
+    heading: دربارهٔ ما و قوانین
+    links:
+    - title: دربارهٔ SKIMO
+      url: /fa/about/
+    - title: سیاست تحریریه و بازبینی
+      url: /fa/editorial-policy/
+    - title: اعتبار عکس‌ها و مجوزها
+      url: /fa/photo-credits/
+    - title: سیاست حریم خصوصی و کوکی
+      url: /fa/privacy/
+    - title: شرایط استفاده
+      url: /fa/terms/
+    - title: تماس
+      url: /fa/contact/

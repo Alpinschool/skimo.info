@@ -8,48 +8,70 @@ pipeline_stages:
     en: Candidate identified
     de: Kandidat identifiziert
     fr: Candidat identifié
+    fa: "شناسایی نامزد"
+    ar: "تحديد المرشح"
   - id: 2
     key: initial_research
     en: Initial research
     de: Vorrecherche
     fr: Recherche initiale
+    fa: "پژوهش اولیه"
+    ar: "البحث الأولي"
   - id: 3
     key: source_verification
     en: Source verification
     de: Quellenprüfung
     fr: Vérification des sources
+    fa: "راستی‌آزمایی منابع"
+    ar: "التحقق من المصادر"
   - id: 4
     key: geographic_technical_review
     en: Geographic & technical review
     de: Geografische & fachliche Prüfung
     fr: Relecture géographique et technique
+    fa: "بازبینی جغرافیایی و فنی"
+    ar: "المراجعة الجغرافية والتقنية"
   - id: 5
     key: editorial_drafting
     en: Editorial drafting
     de: Redaktioneller Entwurf
     fr: Rédaction éditoriale
+    fa: "نگارش پیش‌نویس"
+    ar: "الصياغة التحريرية"
   - id: 6
     key: review_approval
     en: Review & approval
     de: Fachprüfung & Freigabe
     fr: Relecture et validation
+    fa: "بازبینی و تأیید"
+    ar: "المراجعة والاعتماد"
   - id: 7
     key: publication
     en: Publication
     de: Veröffentlichung
     fr: Publication
+    fa: "انتشار"
+    ar: "النشر"
   - id: 8
     key: periodic_review
     en: Periodic content review
     de: Regelmäßige Überprüfung
     fr: Révision périodique
+    fa: "بازبینی دوره‌ای محتوا"
+    ar: "المراجعة الدورية للمحتوى"
 
 candidates:
   - id: cand-rila-bulgaria
     name: Rila Mountains (Musala & Malyovitsa)
+    name_fa: "کوه‌های ریلا (موسالا و مالیوویتسا)"
+    name_ar: "جبال ريلا (موسالا وماليوفيتسا)"
     country: Bulgaria
+    country_fa: "بلغارستان"
+    country_ar: "بلغاريا"
     continent: europe
     mountain_range: Rila Mountains
+    mountain_range_fa: "کوه‌های ریلا"
+    mountain_range_ar: "جبال ريلا"
     target_classification: lesser_known
     stage: source_verification
     local_languages_needed: [bg, en, de]
@@ -57,12 +79,20 @@ candidates:
       en: Documented winter huts and classic alpine ski mountaineering lines around Malyovitsa and Musala; verifying Bulgarian Mountain Rescue Service (PSS) winter bulletin coverage.
       de: Dokumentierte Winterhütten und klassische Skitouren um Maljowiza und Musala; Prüfung der bulgarischen Bergrettungs- und Lawinenquellen (PSS).
       fr: Refuges hivernaux et itinéraires alpins documentés autour de Malyovitsa et Musala ; vérification des bulletins nivologiques bulgares (PSS).
+      fa: "پناهگاه‌های زمستانی و مسیرهای کلاسیک اسکی کوهستان پیرامون مالیوویتسا و موسالا مستند شده‌اند؛ پوشش پیش‌بینی‌های زمستانی سازمان امداد کوهستان بلغارستان (PSS) در دست راستی‌آزمایی است."
+      ar: "ملاجئ شتوية ومسارات كلاسيكية موثقة لتسلق الجبال بالزلاجات حول ماليوفيتسا وموسالا؛ ويجري التحقق من تغطية النشرات الشتوية لخدمة الإنقاذ الجبلي البلغارية (PSS)."
 
   - id: cand-fagaras-romania
     name: Făgăraș Mountains (Bâlea Lac)
+    name_fa: "کوه‌های فاگاراش (دریاچهٔ بلئا)"
+    name_ar: "جبال فاغاراش (بحيرة باليا)"
     country: Romania
+    country_fa: "رومانی"
+    country_ar: "رومانيا"
     continent: europe
     mountain_range: Southern Carpathians
+    mountain_range_fa: "کارپات جنوبی"
+    mountain_range_ar: "الكاربات الجنوبية"
     target_classification: lesser_known
     stage: source_verification
     local_languages_needed: [ro, en]
@@ -70,12 +100,20 @@ candidates:
       en: Active Romanian ski mountaineering and Salvamont snow-bulletin reporting around Bâlea Lac; verifying multi-season access and refuge constraints.
       de: Aktive rumänische Skibergsteiger-Szene und Salvamont-Lawinenberichte rund um Bâlea Lac; Prüfung der Winterzugänge und Hütten.
       fr: Pratique roumaine documentée et bulletins avalanche Salvamont autour de Bâlea Lac ; vérification des accès hivernaux.
+      fa: "اسکی کوهستان در رومانی فعال است و سازمان Salvamont پیرامون دریاچهٔ بلئا گزارش برف منتشر می‌کند؛ دسترسی در فصل‌های مختلف و محدودیت پناهگاه‌ها در دست راستی‌آزمایی است."
+      ar: "نشاط روماني في تسلق الجبال بالزلاجات وتقارير ثلجية من Salvamont حول بحيرة باليا؛ ويجري التحقق من الوصول في المواسم المختلفة وقيود الملاجئ."
 
   - id: cand-prokletije-balkans
     name: Prokletije / Accursed Mountains
+    name_fa: "پروکلتیه (کوه‌های نفرین‌شده)"
+    name_ar: "بروكليتيه (الجبال الملعونة)"
     country: Montenegro / Albania / Kosovo
+    country_fa: "مونته‌نگرو / آلبانی / کوزوو"
+    country_ar: "الجبل الأسود / ألبانيا / كوسوفو"
     continent: europe
     mountain_range: Dinaric Alps
+    mountain_range_fa: "آلپ دیناری"
+    mountain_range_ar: "جبال الألب الدينارية"
     target_classification: emerging
     stage: initial_research
     local_languages_needed: [sr, sq, en, de]
@@ -83,12 +121,20 @@ candidates:
       en: Steep karst massifs with growing cross-border ski touring documentation; evaluating reliable snowpack and avalanche rescue infrastructure.
       de: Steile Karstmassive mit wachsender grenzüberschreitender Skitouren-Dokumentation; Prüfung von Schneesicherheit und Rettungsstruktur.
       fr: Massifs karstiques escarpés à la documentation croissante ; évaluation de la fiabilité de l'enneigement et des secours.
+      fa: "توده‌کوه‌های کارستی و پرشیب با مستندات رو به رشد اسکی تورینگ فرامرزی؛ قابل اعتماد بودن پوشش برف و زیرساخت امداد بهمن در دست ارزیابی است."
+      ar: "كتل كارستية شديدة الانحدار مع توثيق متزايد للتجوال بالزلاجات عبر الحدود؛ ويجري تقييم موثوقية الغطاء الثلجي وبنية الإنقاذ من الانهيارات."
 
   - id: cand-cordillera-blanca-peru
     name: Cordillera Blanca
+    name_fa: "کوردیرا بلانکا"
+    name_ar: "كورديليرا بلانكا"
     country: Peru
+    country_fa: "پرو"
+    country_ar: "بيرو"
     continent: south-america
     mountain_range: Tropical Andes
+    mountain_range_fa: "آند گرمسیری"
+    mountain_range_ar: "الأنديز المدارية"
     target_classification: remote_expedition
     stage: initial_research
     local_languages_needed: [es, en, fr]
@@ -96,12 +142,20 @@ candidates:
       en: High-altitude glacial peaks (5,000–6,700 m) with selective ski mountaineering descents; documenting penitentes, tropical glacier shrinkage, and AGMP guide standards.
       de: Hochalpine Gletschergipfel (5.000–6.700 m) mit ausgewählten Skibefahrungen; Dokumentation von Büßerschnee, Gletscherrückgang und AGMP-Standards.
       fr: Sommets glaciaires de très haute altitude (5 000–6 700 m) avec descentes sélectives ; analyse des pénitents et des standards AGMP.
+      fa: "قله‌های یخچالی مرتفع (۵٬۰۰۰ تا ۶٬۷۰۰ متر) با فرودهای گزیدهٔ اسکی کوهستان؛ مستندسازی پنیتنته‌ها، کوچک شدن یخچال‌های گرمسیری و استانداردهای راهنمایان AGMP در جریان است."
+      ar: "قمم جليدية شاهقة (5,000 إلى 6,700 م) مع مسارات نزول منتقاة بالزلاجات؛ ويجري توثيق أشواك الثلج (penitentes) وتقلص الأنهار الجليدية المدارية ومعايير مرشدي AGMP."
 
   - id: cand-drakensberg-southern-africa
     name: Drakensberg / Maluti Highlands
+    name_fa: "دراکنزبرگ / ارتفاعات مالوتی"
+    name_ar: "دراكنزبرغ / مرتفعات مالوتي"
     country: South Africa / Lesotho
+    country_fa: "آفریقای جنوبی / لسوتو"
+    country_ar: "جنوب أفريقيا / ليسوتو"
     continent: africa
     mountain_range: Drakensberg
+    mountain_range_fa: "دراکنزبرگ"
+    mountain_range_ar: "دراكنزبرغ"
     target_classification: research_area
     stage: candidate_identified
     local_languages_needed: [en]
@@ -109,12 +163,20 @@ candidates:
       en: Research area only — episodic winter snowfalls allow occasional snow travel, not reliable multi-month ski mountaineering; requires strict factual scoping before any publication.
       de: Reines Forschungsgebiet — episodische Winterschneefälle ermöglichen nur gelegentliche Schneebegehungen, kein verlässliches Skitourengebiet; strenge Faktenprüfung erforderlich.
       fr: Zone de recherche uniquement — chutes de neige hivernales épisodiques ne constituant pas une saison de ski-alpinisme fiable ; cadrage factuel strict requis.
+      fa: "فقط منطقهٔ پژوهش — بارش‌های پراکندهٔ زمستانی گاهی حرکت روی برف را ممکن می‌کند، اما فصل چندماههٔ قابل اتکایی برای اسکی کوهستان نیست؛ پیش از هر انتشار باید دامنهٔ واقعیت‌ها با دقت مشخص شود."
+      ar: "منطقة بحث فقط — يسمح تساقط الثلج المتقطع شتاءً بالتنقل على الثلج أحيانًا، لا بموسم موثوق يمتد أشهرًا لتسلق الجبال بالزلاجات؛ ويلزم تحديد دقيق للوقائع قبل أي نشر."
 
   - id: cand-australian-alps
     name: Main Range (Kosciuszko / Australian Alps)
+    name_fa: "رشتهٔ اصلی (کوشیوسکو / آلپ استرالیا)"
+    name_ar: "السلسلة الرئيسية (كوسيوسكو / جبال الألب الأسترالية)"
     country: Australia
+    country_fa: "استرالیا"
+    country_ar: "أستراليا"
     continent: oceania
     mountain_range: Australian Alps
+    mountain_range_fa: "آلپ استرالیا"
+    mountain_range_ar: "جبال الألب الأسترالية"
     target_classification: regional
     stage: source_verification
     local_languages_needed: [en]
@@ -122,3 +184,5 @@ candidates:
       en: Documented winter/spring backcountry ski touring across the Kosciuszko Main Range; verifying National Parks winter safety & snow-reporting sources.
       de: Dokumentiertes Backcountry-Skitourengehen in der Kosciuszko Main Range; Prüfung nationaler Park- und Wetterquellen.
       fr: Pratique documentée du ski de randonnée sur la Main Range (Kosciuszko) ; vérification des bulletins et recommandations du parc national.
+      fa: "اسکی تورینگ زمستانی و بهاری خارج از پیست در رشتهٔ اصلی کوشیوسکو مستند است؛ منابع پارک‌های ملی دربارهٔ ایمنی زمستان و گزارش برف در دست راستی‌آزمایی است."
+      ar: "تجوال شتوي وربيعي موثق بالزلاجات عبر سلسلة كوسيوسكو الرئيسية؛ ويجري التحقق من مصادر المتنزهات الوطنية بشأن السلامة الشتوية وتقارير الثلج."
