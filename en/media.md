@@ -5,7 +5,7 @@ section: media
 translation_id: media
 title: Media & Editorial Photography
 eyebrow: Section K · Mountain Photography & Field Documentation
-lede: Licensed mountain photography with full Wikimedia Commons attribution, clear visual context, and transparent documentation of photography still needed.
+lede: Licensed mountain photography with full Wikimedia Commons attribution and clear visual context.
 permalink: /media/
 description: SKIMO editorial photography, alpine landscape galleries, verified photo licensing, and transparent field documentation.
 redirect_from:
