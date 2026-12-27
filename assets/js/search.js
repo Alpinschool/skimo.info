@@ -326,7 +326,7 @@
 
       renderChips();
       if (statusEl) {
-        statusEl.textContent = localizeDigits(totalMatched) + " " + countLabel;
+        statusEl.textContent = window.SKIMO.countText(totalMatched, countLabel);
       }
       if (!resultsEl) return;
 

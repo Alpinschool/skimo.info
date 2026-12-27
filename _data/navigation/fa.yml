@@ -1,5 +1,5 @@
 primary:
-- title: آشنایی
+- title: آشنایی با این رشته
   url: /fa/discover/
   section: discover
 - title: آموزش
@@ -48,10 +48,10 @@ secondary:
 - title: واژه‌نامه
   url: /fa/glossary/
   section: glossary
-- title: جامعه
+- title: مشارکت
   url: /fa/community/
   section: community
-- title: خبرهای فدراسیون‌ها
+- title: خبرهای فدراسیون‌ها (به انگلیسی)
   url: /feed/
   section: feed
 footer:
@@ -64,7 +64,7 @@ footer:
       url: /fa/learn/
     - title: ایمنی کوهستان
       url: /fa/safety/
-    - title: مرجع تجهیزات
+    - title: راهنمای تجهیزات
       url: /fa/equipment/
     - title: تمرین و آمادگی
       url: /fa/training/
@@ -93,14 +93,14 @@ footer:
       url: /fa/media/
     - title: واژه‌نامهٔ فنی
       url: /fa/glossary/
-    - title: جامعه و منابع
+    - title: مشارکت و منابع
       url: /fa/community/
   editorial:
     heading: جست‌وجو و خبر
     links:
     - title: جست‌وجو در SKIMO
       url: /fa/search/
-    - title: خبرهای فدراسیون‌ها
+    - title: خبرهای فدراسیون‌ها (به انگلیسی)
       url: /feed/
   governance:
     heading: دربارهٔ ما و قوانین
@@ -111,7 +111,7 @@ footer:
     - title: سیاست تحریریه و بازبینی
       url: /fa/editorial-policy/
       fallback_url: /editorial-policy/
-    - title: اعتبار عکس‌ها و مجوزها
+    - title: منبع و مجوز عکس‌ها
       url: /fa/photo-credits/
       fallback_url: /photo-credits/
     - title: سیاست حریم خصوصی و کوکی

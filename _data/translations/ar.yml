@@ -1,39 +1,39 @@
-site_tagline: المرجع الدولي لتسلق الجبال بالزلاجات ورياضات الجبال الشتوية
-site_footer_desc: منصة دولية مستقلة محورها تسلق الجبال بالزلاجات، وتشمل التعليم الجبلي والشتوي والسلامة والمعدات والوجهات والمسارات وعلوم الجبال.
+site_tagline: مرجع دولي في تسلق الجبال بالزلاجات ورياضات الجبال الشتوية
+site_footer_desc: منصة دولية مستقلة محورها تسلق الجبال بالزلاجات، وتتناول أيضًا تعليم رياضات الجبال والشتاء، والسلامة والمعدات، والوجهات والمسارات حول العالم، وعلوم الجبال.
 skip_to_content: الانتقال إلى المحتوى الرئيسي
 home: الرئيسية
 menu: القائمة
 more_sections: المزيد
 open_menu: فتح قائمة التنقل
 close_menu: إغلاق قائمة التنقل
-primary_nav: التنقل الرئيسي
+primary_nav: الأقسام الرئيسية
 secondary_nav: أقسام إضافية
 breadcrumb: مسار الصفحة
 language: اللغة
 in_english: بالإنجليزية
 switch_language: تغيير اللغة
-languages_available: متاح أيضًا بـ
-theme_toggle: تبديل نمط الألوان
+languages_available: هذه الصفحة بلغات أخرى
+theme_toggle: التبديل بين المظهر الفاتح والداكن
 theme_light: فاتح
 theme_dark: داكن
 search: بحث
-search_placeholder: ابحث في الأدلة والمعدات والوجهات والمسارات والمسرد...
+search_placeholder: ابحث في الأدلة والمعدات والوجهات والمسارات والمصطلحات...
 search_scope_lang: العربية فقط
 search_scope_all: كل اللغات
 search_button: بحث
-search_no_results: لا توجد نتائج مطابقة. جرّب كلمات أعم.
-search_results_count: نتيجة
+search_no_results: لا توجد نتائج مطابقة. جرّب كلمات أعم أو امسح عوامل التصفية.
+search_results_count: "عدد النتائج: {n}"
 search_loading: جارٍ تحميل فهرس البحث...
 
 # Editorial metadata
 blog_title: مجلة SKIMO
 blog_subtitle: لا تتضمن النسخة العربية مجلة.
 featured_article: مادة مختارة
-editor_picks: اختيارات التحرير
+editor_picks: اختيارات المحررين
 latest_articles: أحدث المواد
 all_articles: كل المواد
-categories: التصنيفات
-all_categories: كل التصنيفات
+categories: الفئات
+all_categories: كل الفئات
 tags: الوسوم
 authors: الكتّاب
 archives: الأرشيف
@@ -41,17 +41,17 @@ feed_subscribe: خلاصة Atom
 read_article: قراءة المادة
 read_guide: قراءة الدليل
 view_profile: عرض التفاصيل
-min_read: دقيقة قراءة
-published_on: نُشر
-updated_on: حُدّث
+min_read: د للقراءة
+published_on: تاريخ النشر
+updated_on: آخر تحديث
 written_by: الكاتب
-reviewed_by: المراجعة الفنية
-category_label: التصنيف
+reviewed_by: المراجعة التقنية
+category_label: الفئة
 tags_label: الوسوم
 toc_heading: المحتويات
-key_takeaway: الإجابة المباشرة والخلاصة
+key_takeaway: باختصار
 references_heading: المراجع والمصادر
-related_heading: محتوى ذو صلة
+related_heading: اقرأ أيضًا
 author_bio_heading: عن الكاتب
 previous_article: المادة السابقة
 next_article: المادة التالية
@@ -65,14 +65,14 @@ pagination_next: مواد أقدم
 pagination_page: صفحة
 pagination_of: من
 no_articles: لم تُنشر أي مواد في هذا القسم بعد.
-editorial_sample_notice: مادة مرجعية تحريرية — النسخة العربية المستقلة.
+editorial_sample_notice: مادة مرجعية أعدّها فريق التحرير — النسخة العربية المستقلة.
 
 # Safety & integrity notices
 safety_disclaimer_title: تنبيه السلامة الجبلية
-safety_disclaimer_body: ينطوي تسلق الجبال بالزلاجات على أخطار ملازمة تتصل بالجبال والانهيارات الثلجية والأنهار الجليدية والطقس. لا تغني المواد المنشورة على الإنترنت أبدًا عن التدريب لدى مدربين معتمدين، ولا عن التمرن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية.
-route_disclaimer_title: معلومات المسار مرجعية فقط
-route_disclaimer_body: تصف صفحات المسارات السياق الجغرافي والتاريخي العام، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. لا تعتمد أبدًا في الملاحة على أوصاف ثابتة أو مسارات GPS غير متحقق منها.
-ismf_disclaimer: SKIMO منشور مستقل، ولا يرتبط رسميًا بالاتحاد الدولي لتسلق الجبال بالزلاجات (ISMF) ولا بأي هيئة وطنية.
+safety_disclaimer_body: "تسلق الجبال بالزلاجات رياضة محفوفة بالأخطار بطبيعتها: أخطار الجبال العالية والانهيارات الثلجية والأنهار الجليدية والطقس. ولا يغني ما تقرؤه على الإنترنت أبدًا عن التدريب الجبلي على يد مدربين معتمدين، ولا عن التمرن على إنقاذ الرفاق، ولا عن النشرات المحلية الرسمية للانهيارات الثلجية."
+route_disclaimer_title: معلومات تاريخية عن المسارات، للاطلاع فقط
+route_disclaimer_body: معلومات المسارات هنا جغرافية وتاريخية عامة، وليست تقارير آنية عن حالة الثلج أو الأنهار الجليدية أو الانهيارات الثلجية. فلا تعتمد أبدًا في تحديد طريقك على وصف مكتوب لا يتغير بتغير الأحوال، ولا على مسار GPS لم يُتحقَّق منه.
+ismf_disclaimer: SKIMO موقع مستقل لا يرتبط رسميًا بالاتحاد الدولي لتسلق الجبال بالزلاجات (ISMF) ولا بأي هيئة وطنية مشرفة على هذه الرياضة.
 no_gpx: لا يوجد ملف GPX متحقق منه
 gpx_download: تنزيل ملف GPX المتحقق منه
 
@@ -82,13 +82,13 @@ section_learn: مركز التعلّم
 section_equipment: المعدات
 section_safety: السلامة الجبلية
 section_destinations: الوجهات
-section_routes: قاعدة المسارات
+section_routes: قاعدة بيانات المسارات
 section_training: التدريب والأداء
 section_research: العلوم والأبحاث
 section_competitions: المنافسات
-section_travel: السفر والبعثات
-section_media: الوسائط
-section_glossary: المسرد
+section_travel: السفر والبعثات الجبلية
+section_media: الصور
+section_glossary: مسرد المصطلحات
 section_blog: المجلة
 type_labels:
   article: مقال
@@ -99,9 +99,9 @@ type_labels:
   destinations: وجهة
   route: مسار
   routes: مسار
-  research: بحث
-  event: حدث
-  events: حدث
+  research: ملخص بحثي
+  event: فعالية
+  events: فعالية
   trip_report: تقرير رحلة
   trip_reports: تقرير رحلة
   glossary: مصطلح
@@ -111,10 +111,10 @@ filter_all: الكل
 filter_continent: القارة / المنطقة
 filter_country: البلد / المنطقة
 filter_classification: التصنيف
-filter_difficulty: الطابع / الصعوبة
+filter_difficulty: مستوى الصعوبة
 filter_season: الموسم
 filter_category: الفئة
-filter_search: تصفية القائمة...
+filter_search: ابحث ضمن هذه القائمة...
 reset_filters: مسح عوامل التصفية
 at_a_glance: لمحة سريعة
 photo_by: تصوير
@@ -125,18 +125,18 @@ close_dialog: إغلاق
 # Discovery engine & wider alpine disciplines
 discover_beyond_eyebrow: ما وراء القمم الشهيرة
 discover_beyond_heading: مناطق جبلية ناشئة وإقليمية وأقل شهرة
-discover_beyond_lede: تعريف متوازن بالوجهات حول العالم، من المراكز الألبية المعروفة إلى السلاسل الناشئة والإقليمية وقليلة التوثيق.
+discover_beyond_lede: تعريف متوازن بجبال العالم، يتجاوز الوجهات الكلاسيكية إلى مناطق ناشئة أو إقليمية أو قليلة التوثيق.
 where_disciplines_meet: حيث تلتقي الرياضات
-where_disciplines_meet_lede: كثيرًا ما تتجاوز الأهداف الجبلية الفعلية حدود رياضة واحدة بين الاقتراب والصعود التقني وحافة القمة والنزول. نوضح فيما يلي الرياضة التي تحكم كل مرحلة.
-discipline_cat_backcountry: جوهر تسلق الجبال بالزلاجات
+where_disciplines_meet_lede: كثيرًا ما تجمع الرحلة الجبلية الواحدة أكثر من رياضة، بين الاقتراب من الجبل والصعود التقني وعبور الحافة المؤدية إلى القمة ثم النزول. نوضح فيما يلي إلى أي رياضة تنتمي كل مرحلة.
+discipline_cat_backcountry: تسلق الجبال بالزلاجات خارج المنحدرات المجهزة
 discipline_cat_competition: تسلق الجبال بالزلاجات التنافسي
 discipline_cat_closely_related: رياضات جبلية وشتوية وثيقة الصلة
-discipline_cat_wider_related: رياضات جبلية أوسع
+discipline_cat_wider_related: رياضات جبلية أخرى
 
 # Destination, equipment & event metadata labels
 dest_elevation: الارتفاع
 dest_season: الموسم المعتاد
-dest_difficulty: الطابع
+dest_difficulty: الطابع العام
 dest_huts: الملاجئ الجبلية
 dest_access: الوصول
 dest_classification: التصنيف
@@ -148,50 +148,50 @@ equip_compatibility: التوافق
 equip_maintenance: الصيانة
 event_period: الفترة
 event_location: المكان
-event_format: الصيغة
+event_format: نوع المنافسة
 
 # Glossary
 glossary_en: الإنجليزية
 glossary_de: الألمانية
 glossary_fr: الفرنسية
-glossary_pronunciation: الاستخدام وملاحظات
+glossary_pronunciation: ملاحظات حول الاستخدام
 glossary_related_terms: مصطلحات ذات صلة
 glossary_related_articles: قراءات ذات صلة
 glossary_expert_review_pending: بانتظار مراجعة مختص مستقل
-glossary_expert_review_note: أعدّ مكتب السلامة الجبلية في SKIMO هذه المادة استنادًا إلى معايير راسخة في مجال الانهيارات الثلجية والجبال، ومن المقرر أن يراجعها مختص خارجي مستقل.
+glossary_expert_review_note: أعدّ قسم السلامة الجبلية في SKIMO هذه المادة استنادًا إلى معايير راسخة في مجال الانهيارات الثلجية والجبال، ومن المقرر أن يراجعها مختص خارجي مستقل.
 
 # Route metadata labels
 route_country: البلد
 route_range: السلسلة الجبلية
 route_start: نقطة الانطلاق
 route_elevation: القمة / أعلى نقطة
-route_vertical: فرق ارتفاع الصعود
+route_vertical: مقدار الصعود
 route_distance: المسافة
 route_difficulty: الصعوبة
-route_grade: الدرجة التقنية
+route_grade: درجة الصعوبة التقنية
 route_aspect: اتجاه المنحدر الغالب
 route_season: الموسم الموصى به
 route_equipment: المعدات المطلوبة
-route_navigation: ملاحظات الملاحة
+route_navigation: ملاحظات عن تحديد الطريق
 route_safety: ملاحظات السلامة
 route_sources: المصادر
-route_gpx: ملف GPX
+route_gpx: ملف المسار (GPX)
 
 # Contact & newsletter
-contact_heading: تواصل مع SKIMO
+contact_heading: اتصل بـ SKIMO
 contact_email_label: بريد التحرير
-contact_form_unconfigured: لا يجمع هذا الموقع الثابت أي نماذج ولا يخزنها ما لم تُربط به خدمة لاستقبالها. للتواصل مع التحرير، اكتب إلى عنوان البريد الإلكتروني المنشور أعلاه.
-newsletter_heading: النشرة التحريرية
-newsletter_intro: لم تُربط النشرة بخدمة إرسال بعد. بعد تفعيلها، لا يتم الاشتراك إلا بتأكيد مزدوج صريح.
+contact_form_unconfigured: نموذج المراسلة غير مفعّل بعد، فالموقع لا يستقبل الرسائل المكتوبة فيه ولا يخزنها. لمراسلة التحرير، اكتب إلى البريد الإلكتروني المنشور أعلاه.
+newsletter_heading: نشرة SKIMO البريدية
+newsletter_intro: لم نبدأ إرسال النشرة بعد. وحين نبدأ، لن يُسجَّل اشتراكك إلا بعد أن تؤكده صراحةً من بريدك الإلكتروني.
 newsletter_email_label: البريد الإلكتروني
-newsletter_consent: أوافق على تلقي الأخبار التحريرية وفق سياسة الخصوصية.
+newsletter_consent: أوافق على تلقي رسائل التحرير وفق سياسة الخصوصية.
 newsletter_button: اشتراك
-newsletter_unconfigured: إرسال النشرة غير مفعّل بعد. لم يُخزَّن أو يُرسل أي عنوان بريد.
+newsletter_unconfigured: لم يبدأ إرسال النشرة بعد، ولم يُخزَّن أي عنوان بريد إلكتروني ولم يُرسَل إلى أي جهة.
 form_name: الاسم الكامل
 form_email: البريد الإلكتروني
 form_subject: الموضوع
 form_message: الرسالة
-form_privacy_consent: قرأت سياسة الخصوصية وأعرف كيف تُعالج رسالتي.
+form_privacy_consent: قرأت سياسة الخصوصية وأعرف كيف تُعالَج رسالتي.
 privacy_link_label: الخصوصية
 form_send: إرسال الرسالة
 form_error_required: يرجى ملء جميع الحقول المطلوبة بمعلومات صحيحة.
@@ -213,68 +213,68 @@ months:
 
 # 404
 not_found_title: الصفحة غير موجودة
-not_found_body: العنوان المطلوب غير موجود على skimo.info. تابع من الصفحة الرئيسية العربية.
+not_found_body: لا توجد صفحة بهذا العنوان على skimo.info. يمكنك البدء من الصفحة الرئيسية للنسخة العربية.
 
 # Interactive Global Map
-section_map: الخريطة التفاعلية
+section_map: الخريطة العالمية
 map_title: الخريطة العالمية للوجهات والمسارات
-map_subtitle: استكشف وجهات متحققًا منها ومسارات موثقة لتسلق الجبال بالزلاجات في أوروبا والقوقاز وغرب آسيا ووسطها وجنوبها وشرقها والأمريكتين وأفريقيا وأوقيانوسيا.
-map_filter_type: الطبقة
+map_subtitle: "استكشف وجهات تحققنا منها ومسارات موثقة لتسلق الجبال بالزلاجات في أنحاء العالم: أوروبا والقوقاز، وغرب آسيا ووسطها وجنوبها وشرقها، والأمريكتين، وأفريقيا وأوقيانوسيا."
+map_filter_type: المعروض على الخريطة
 map_type_all: الوجهات والمسارات
 map_type_destinations: الوجهات فقط
 map_type_routes: المسارات فقط
 map_filter_range: السلسلة الجبلية
-map_filter_gpx_only: ملفات GPX المتحقق منها فقط
-map_fit_bounds: إظهار كل العلامات
+map_filter_gpx_only: مسارات لها ملف GPX متحقق منه فقط
+map_fit_bounds: توجيه الخريطة إلى المواقع المعروضة
 map_layer_osm: OpenStreetMap
 map_layer_topo: OpenTopoMap (خطوط الكنتور)
-map_legend_destination: منطقة وجهة
-map_legend_route: مسار مرجعي
+map_legend_destination: وجهة
+map_legend_route: مسار للاطلاع
 map_coordinates: إحداثيات متحقق منها (WGS84)
 map_coordinates_source: مصدر الإحداثيات
-map_view_on_map: عرض على الخريطة التفاعلية
+map_view_on_map: عرض على الخريطة العالمية
 map_open_detail: عرض التفاصيل كاملة
-map_showing_count: موقع معروض
+map_showing_count: "المواقع المعروضة: {n}"
 map_no_results: لا توجد وجهات أو مسارات تطابق عوامل التصفية المختارة.
-map_attribution_note: بلاطات الخريطة من مساهمي OpenStreetMap ‏(ODbL) وOpenTopoMap ‏(CC-BY-SA). محرك الخريطة Leaflet ‏(BSD-2-Clause).
-map_no_js_notice: تتطلب الخريطة التفاعلية JavaScript. تبقى كل المواقع والإحداثيات والروابط متاحة في القائمة أدناه.
+map_attribution_note: خرائط الخلفية من مساهمي OpenStreetMap ‏(ODbL) وOpenTopoMap ‏(CC-BY-SA). محرك الخريطة Leaflet ‏(BSD-2-Clause).
+map_no_js_notice: لا تعمل الخريطة التفاعلية من دون JavaScript، لكنك تجد كل المواقع والإحداثيات والروابط في القائمة أدناه.
 map_minimap_heading: الموقع الجغرافي
 map_lazy_placeholder: تُحمَّل الخريطة تلقائيًا عند الوصول إليها.
 
 # Newsletter & feeds
 section_newsletter: النشرة البريدية
-section_feed: أخبار الاتحادات
-newsletter_page_title: نشرة SKIMO متعددة اللغات
-newsletter_page_lede: نشرة عن تسلق الجبال بالزلاجات مع اختيار الموضوعات وتأكيد مزدوج إلزامي وأولوية للخصوصية.
+section_feed: أخبار الاتحادات الدولية (بالإنجليزية)
+newsletter_page_title: نشرة SKIMO بعدة لغات
+newsletter_page_lede: "نشرة عن تسلق الجبال بالزلاجات تراعي خصوصيتك: تختار موضوعاتها بنفسك، ولا يبدأ اشتراكك فيها إلا بعد أن تؤكده."
 newsletter_segment_badge: النسخة العربية (AR)
 newsletter_name_label: الاسم الأول (اختياري)
 newsletter_topics_heading: الموضوعات المفضلة (اختياري)
 newsletter_topic_safety: السلامة الجبلية والانهيارات الثلجية وعلوم الثلج
 newsletter_topic_routes: الوجهات والسلاسل الجبلية والمسارات
 newsletter_topic_equipment: أدلة المعدات
-newsletter_topic_training: التدريب وعلم وظائف الأعضاء والمنافسات
+newsletter_topic_training: التدريب والفسيولوجيا والمنافسات
 newsletter_topic_journal: مختارات التحرير
-newsletter_doi_title: تأكيد مزدوج إلزامي
-newsletter_doi_body: بعد إرسال النموذج يصلك رابط تأكيد بالبريد الإلكتروني. لا يُضاف عنوانك إلى القائمة إلا بعد تأكيدك الصريح.
-newsletter_gdpr_consent: أوافق على تلقي نشرة SKIMO حول الموضوعات التي اخترتها عبر التأكيد المزدوج، وأعلم أن بإمكاني سحب موافقتي أو إلغاء الاشتراك في أي وقت.
+newsletter_doi_title: تأكيد إلزامي بخطوتين
+newsletter_doi_body: بعد إرسال النموذج يصلك رابط تأكيد بالبريد الإلكتروني. لا يُضاف عنوانك إلى قائمة النشرة العربية إلا بعد تأكيدك الصريح.
+newsletter_gdpr_consent: أوافق على تلقي نشرة SKIMO بالعربية في الموضوعات التي اخترتها بعد تأكيد اشتراكي عبر البريد الإلكتروني، وأعلم أن بإمكاني سحب موافقتي أو إلغاء الاشتراك في أي وقت.
 newsletter_unsubscribe_title: إلغاء الاشتراك وإدارة التفضيلات
-newsletter_unsubscribe_body: تتضمن كل نشرة رابطًا لإلغاء الاشتراك بنقرة واحدة. لا يخزن SKIMO أي بيانات مشتركين في ملفات الموقع، وتتولى خدمة البريد المرتبطة أو التحرير طلبات الإلغاء.
+newsletter_unsubscribe_body: تجد في كل نشرة رابطًا لإلغاء الاشتراك بنقرة واحدة وخيارات لتعديل تفضيلاتك. ولا يخزن SKIMO أي بيانات للمشتركين في ملفات الموقع، لذلك تتولى خدمة البريد المرتبطة به أو فريق التحرير طلبات الإلغاء.
 newsletter_unsubscribe_btn: إدارة التفضيلات / إلغاء الاشتراك
 newsletter_submitting: جارٍ إرسال طلبك...
 newsletter_success_doi: بقيت خطوة واحدة — افتح بريدك الإلكتروني وانقر رابط التأكيد.
 newsletter_error_email: يرجى إدخال عنوان بريد إلكتروني صحيح.
-newsletter_error_consent: يرجى تأكيد موافقتك قبل الاشتراك.
+newsletter_error_consent: يرجى وضع علامة في خانة الموافقة قبل الاشتراك.
 newsletter_error_network: تعذّر إتمام طلب الاشتراك. يرجى المحاولة لاحقًا أو التواصل مع التحرير.
 newsletter_privacy_link: سياسة الخصوصية وملفات تعريف الارتباط
 federation_news_eyebrow: الاتحادات الجبلية الدولية
-federation_news_heading: أخبار الاتحادات
-federation_news_intro: عناوين أخبار الاتحادات والمؤسسات العالمية المرتبطة بتسلق الجبال بالزلاجات والرياضات الجبلية المجاورة لها.
+federation_news_heading: أخبار الاتحادات الدولية
+federation_news_intro: عناوين من أخبار الاتحادات والمؤسسات العالمية المعنية بتسلق الجبال بالزلاجات وبالرياضات الجبلية التي تُمارَس إلى جانبه.
 federation_news_independence_title: استقلالية التحرير
-federation_news_independence_body: تُجلب العناوين من الخلاصات العامة للاتحادات. SKIMO مستقل ولا يرتبط بهذه المنظمات.
+federation_news_independence_body: نأخذ عناوين الأخبار من خلاصات RSS العامة التي تنشرها الاتحادات، ونعرضها للاطلاع. وSKIMO موقع مستقل لا يرتبط بهذه المنظمات.
 federation_news_updated_label: آخر تحديث للأخبار
-federation_news_empty: عناوين الاتحادات غير متاحة مؤقتًا. زر مواقع الاتحادات أدناه أو عد بعد التحديث المقبل للموقع.
+federation_news_empty: يتعذّر مؤقتًا عرض عناوين الأخبار. يمكنك زيارة مواقع الاتحادات أدناه، أو العودة بعد التحديث المقبل للموقع.
 federation_news_sources_heading: المصادر حسب الاتحاد
-federation_news_live_badge: RSS مباشر
+federation_news_live_badge: خلاصة RSS
 federation_news_portal_badge: بوابة إخبارية
 federation_news_visit_source: فتح المصدر الرسمي
 
@@ -295,17 +295,17 @@ search_filter_range: السلسلة الجبلية
 search_filter_equipment: نوع المعدات
 search_filter_difficulty: الصعوبة
 search_sort_label: الترتيب حسب
-search_sort_relevance: الصلة
+search_sort_relevance: الأكثر صلة
 search_sort_recent: الأحدث
 search_sort_title: العنوان (أبجديًا)
-search_featured_heading: مختارات التحرير
-search_recent_heading: نُشر وحُدّث حديثًا
-search_active_filters: عوامل التصفية النشطة
+search_featured_heading: مواد مختارة
+search_recent_heading: أحدث ما نُشر وحُدّث
+search_active_filters: عوامل التصفية المختارة
 search_clear_all: مسح كل عوامل التصفية
 search_type_trip_reports: تقارير الرحلات
 
 # Editorial infrastructure & metadata
-meta_content_id: معرّف المحتوى
+meta_content_id: الرمز المرجعي
 meta_status: الحالة
 meta_status_published: منشور
 meta_status_draft: مسودة
@@ -321,78 +321,78 @@ meta_difficulty_extreme: شديد الصعوبة
 # Community & expansion hub
 section_community: المجتمع والموارد
 community_planned_badge: قسم مخطط له
-community_active_badge: مسار عمل نشط
+community_active_badge: مفعّل
 community_resources_heading: موارد تعليمية للطباعة والتنزيل
 community_checklist_btn: طباعة قائمة التحقق
-community_contribute_heading: المساهمة عبر المراجعة التحريرية
+community_contribute_heading: المساهمات ومراجعتها التحريرية
 
 # Global ski mountaineering discovery engine
 section_discovery_engine: ما وراء القمم الشهيرة
 discovery_nav_title: ما وراء القمم الشهيرة
 discovery_home_eyebrow: اكتشاف تسلق الجبال بالزلاجات حول العالم
-discovery_home_heading: ما وراء القمم الشهيرة — اكتشف منطقتك الجبلية المقبلة
-discovery_home_title: ما وراء القمم الشهيرة — اكتشف منطقتك الجبلية المقبلة
-discovery_home_lede: مختارات متجددة من كل القارات تصل المراكز الألبية المعروفة بسلاسل جبلية ناشئة وأقل شهرة ونائية.
+discovery_home_heading: ما وراء القمم الشهيرة — اكتشف وجهتك الجبلية المقبلة
+discovery_home_title: ما وراء القمم الشهيرة — اكتشف وجهتك الجبلية المقبلة
+discovery_home_lede: مختارات متجددة من قارات العالم، تجمع وجهات معروفة ومناطق جبلية ناشئة أو نائية أو أقل شهرة.
 discovery_home_cta: استكشف ما وراء القمم الشهيرة
 discovery_explore_cta: استكشف ما وراء القمم الشهيرة
-discovery_all_destinations_cta: تصفح دليل الوجهات العالمي
+discovery_all_destinations_cta: تصفّح دليل الوجهات العالمي
 discovery_filter_continent: القارة / المنطقة
 discovery_filter_classification: التصنيف
 discovery_filter_season: موسم الثلج
 discovery_filter_has_routes: مسارات موثقة على SKIMO
 filter_routes_available: المسارات الموثقة
 filter_routes_yes: لها مسارات موثقة
-discovery_classification_note: يعكس التصنيف مدى الشهرة الدولية وحالة التوثيق، لا الصعوبة التقنية ولا السلامة من الانهيارات الثلجية.
-discovery_categories_heading: فئات الاكتشاف التحريرية
+discovery_classification_note: يعكس التصنيف مدى شهرة الوجهة دوليًا وحالة توثيقها، لا صعوبتها التقنية ولا السلامة فيها من الانهيارات الثلجية.
+discovery_categories_heading: فئات اختارها التحرير
 discovery_continents_heading: استكشف حسب القارة والمنطقة الجبلية
 discovery_classifications_heading: نظام تصنيف الوجهات
-discovery_backlog_heading: قائمة الأبحاث الجارية (قيد التحقق)
-discovery_backlog_notice: المناطق أدناه مرشحة لبحث تحريري داخلي، ولا تُعد وجهات مؤكدة قبل التحقق من المصادر المحلية وخصائص الثلج وسياق السلامة.
-discovery_pipeline_heading: مسار تحريري من ثماني مراحل
+discovery_backlog_heading: مناطق قيد البحث والتحقق
+discovery_backlog_notice: يدرس فريق التحرير المناطق أدناه، ولا نعدّها وجهات مؤكدة قبل التحقق من المصادر المحلية وخصائص الثلج وظروف السلامة.
+discovery_pipeline_heading: ثماني مراحل تحريرية لدراسة كل وجهة
 dest_local_name: الاسم المحلي / البديل
 dest_continent: القارة / المنطقة
 dest_last_verified: آخر تحقق
 dest_terrain: خصائص التضاريس
 dest_transport: النقل
-dest_accommodation: الإقامة والإرشاد
+dest_accommodation: الإقامة والمرشدون
 dest_organizations: المنظمات المحلية
 dest_local_orgs: المنظمات المحلية
-dest_environment: اعتبارات بيئية
-dest_safety: اعتبارات السلامة
-dest_avalanche_resources: مصادر الطقس والانهيارات الثلجية
-dest_weather_avalanche: مصادر الطقس والانهيارات الثلجية
+dest_environment: ملاحظات بيئية
+dest_safety: ملاحظات السلامة
+dest_avalanche_resources: مصادر معلومات الطقس والانهيارات الثلجية
+dest_weather_avalanche: مصادر معلومات الطقس والانهيارات الثلجية
 dest_references: المراجع والمصادر
 dest_known_routes: المسارات الموثقة في هذه المنطقة
-dest_similar_heading: وجهات مقترحة ذات صلة
-dest_recommendations: وجهات مقترحة ذات صلة
+dest_similar_heading: وجهات أخرى قد تهمك
+dest_recommendations: وجهات أخرى قد تهمك
 dest_similar_lede: استكشف تضاريس مشابهة وسلاسل جبلية مجاورة ومناطق أخرى لتسلق الجبال بالزلاجات حول العالم.
-dest_status_verified: تعريف تحريري متحقق منه
+dest_status_verified: معلومات تحقق منها التحرير
 dest_status_partial: متحقق منه جزئيًا — البحث مستمر
-dest_not_verified_short: لم يُتحقق منه بشكل مستقل بعد
-discovery_hero_stat_continents: قارات مشمولة
+dest_not_verified_short: لم يخضع لتحقق مستقل بعد
+discovery_hero_stat_continents: قارات
 discovery_hero_stat_languages: نسخ لغوية مستقلة
-discovery_hero_stat_neutral: حياد عالمي · قائم على الأدلة
+discovery_hero_stat_neutral: لا ينحاز إلى منطقة · يستند إلى الأدلة
 
 # The wider alpine world
 section_alpine_world: عالم الجبال الأوسع
-alpine_world_eyebrow: نطاق تحريري موسّع · محوره تسلق الجبال بالزلاجات
+alpine_world_eyebrow: موضوعات أوسع · محورها تسلق الجبال بالزلاجات
 alpine_world_home_title: عالم الجبال الأوسع — حيث يلتقي تسلق الجبال بالزلاجات بتسلق الجبال
-alpine_world_home_lede: يبقى تسلق الجبال بالزلاجات محور SKIMO الأساسي. وإلى جانبه نوثق رياضات الجبال والأنهار الجليدية والشتاء والجليد والتسلق المختلط الوثيقة الصلة به في الجبال العالية، مع إبقاء كل رياضة متميزة بوضوح.
+alpine_world_home_lede: يبقى تسلق الجبال بالزلاجات محور SKIMO الأساسي. لكنه يلتقي في الجبال العالية برياضات قريبة منه، من التسلق الألبي والتنقل على الأنهار الجليدية إلى تسلق الجليد والتسلق المختلط ورياضات الشتاء، فنكتب عنها أيضًا مع إبقاء الحدود بينها واضحة.
 alpine_world_home_cta: استكشف عالم الجبال الأوسع
 alpine_world_principle_title: مبدأ تحريري — حدود واضحة ومعرفة مترابطة
 alpine_world_principle_body: لا يطلق SKIMO اسم تسلق الجبال بالزلاجات على التسلق الألبي أو المختلط أو تسلق الجليد. لكل رياضة معاييرها وشهادات معداتها وتسميات مساراتها، ونحن نوضح أين تلتقي المهارات والتضاريس وأطر السلامة فعلًا.
 where_disciplines_meet_heading: حيث تلتقي الرياضات
-alpine_tiers_heading: بنية الرياضات حول تسلق الجبال بالزلاجات
-alpine_equip_matrix_heading: تداخل المعدات بين الرياضات وحدود استبدالها
-alpine_equip_overlap_col: حيث تتداخل المعدات
-alpine_equip_boundary_col: حيث لا يمكن استبدال المعدات
-alpine_equip_family_col: عائلة المعدات
-alpine_safety_framework_heading: إطار مشترك للسلامة والمعرفة
-alpine_safety_framework_note: المواد التعليمية على SKIMO مرجع مفهومي قائم على الأدلة فحسب، ولا تغني أبدًا عن التدريب الميداني المعتمد (IFMGA/UIAGM والأندية الجبلية الوطنية) ولا عن التوقعات المحلية الآنية للانهيارات الثلجية والطقس.
+alpine_tiers_heading: الرياضات المحيطة بتسلق الجبال بالزلاجات
+alpine_equip_matrix_heading: المعدات المشتركة بين الرياضات، ومتى لا يحل بعضها محل بعض
+alpine_equip_overlap_col: أين تتداخل المعدات
+alpine_equip_boundary_col: أين لا يحل بعض المعدات محل بعض
+alpine_equip_family_col: فئة المعدات
+alpine_safety_framework_heading: أسس مشتركة للسلامة والمعرفة
+alpine_safety_framework_note: المواد التعليمية على SKIMO مرجع نظري يستند إلى الأدلة، لا أكثر. وهي لا تغني أبدًا عن التدريب الميداني المعتمد (IFMGA/UIAGM والأندية الجبلية الوطنية)، ولا عن التوقعات المحلية الآنية للانهيارات الثلجية والطقس.
 alpine_tagged_content_heading: أدلة ومعدات ومسارات مشتركة بين الرياضات
 route_activity_label: النشاط الأساسي
 filter_activity: النشاط / الرياضة
 dest_alpine_activities: أنشطة جبلية إلى جانب تسلق الجبال بالزلاجات
-dest_alpine_activities_note: تُوثَّق الأنشطة أدناه منفصلة عن مسارات تسلق الجبال بالزلاجات؛ فلا يُصنَّف مسار تسلق أو مسار جليدي في منطقة تزلج خطأً على أنه تسلق جبال بالزلاجات.
+dest_alpine_activities_note: نوثق الأنشطة أدناه منفصلةً عن مسارات تسلق الجبال بالزلاجات، فلا يُصنَّف خطأً مسار تسلق أو مسار على نهر جليدي في منطقة تزلج على أنه تسلق جبال بالزلاجات.
 related_disciplines_label: رياضات ذات صلة
 social_profiles_label: الحسابات الرسمية

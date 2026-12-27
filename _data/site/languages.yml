@@ -74,7 +74,7 @@
 - code: fa
   label: فارسی
   short: FA
-  enabled: false
+  enabled: true
   has_journal: false
   page_by_page: true
   page_review_notice: true
@@ -96,7 +96,7 @@
 - code: ar
   label: العربية
   short: AR
-  enabled: false
+  enabled: true
   has_journal: false
   page_by_page: true
   page_review_notice: true
