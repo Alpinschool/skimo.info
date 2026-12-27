@@ -51,7 +51,7 @@ secondary:
 - title: مشارکت
   url: /fa/community/
   section: community
-- title: خبرهای فدراسیون‌ها
+- title: خبرهای فدراسیون‌ها (به انگلیسی)
   url: /feed/
   section: feed
 footer:
@@ -100,7 +100,7 @@ footer:
     links:
     - title: جست‌وجو در SKIMO
       url: /fa/search/
-    - title: خبرهای فدراسیون‌ها
+    - title: خبرهای فدراسیون‌ها (به انگلیسی)
       url: /feed/
   governance:
     heading: دربارهٔ ما و قوانین
