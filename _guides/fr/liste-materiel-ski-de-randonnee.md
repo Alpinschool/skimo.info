@@ -16,6 +16,7 @@ guide_section: equipment
 order: 1
 level: Tous niveaux
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - liste-materiel
   - check-list

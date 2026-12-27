@@ -24,6 +24,7 @@ lede: Wie anspruchsvolle Winter- und Frühjahrstouren etappenweise zwischen Skiz
 summary: Etappenweiser Leitfaden für kombinierte Hochgebirgstouren an der Schnittstelle von Skibergsteigen, Gletscherbegehung, Steilschnee- und Mixed-Klettern.
 direct_answer: Eine kombinierte Hochtour macht Mixed-Klettern oder Gletscherbegehung nicht zu Skibergsteigen. Jede Etappe folgt ihrer eigenen Disziplin, ihren eigenen Sicherheitsreserven und normgerechter Ausrüstung.
 safety_notice: true
+expert_review_status: pending_external_review
 permalink: /de/guides/where-disciplines-meet-skimo-mixed-glacier/
 references:
 - title: IFMGA / UIAGM International Mountain Guide Standards

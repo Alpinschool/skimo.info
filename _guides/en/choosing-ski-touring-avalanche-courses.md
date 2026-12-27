@@ -16,6 +16,7 @@ guide_section: discover
 order: 2
 level: Beginner to Intermediate
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - courses
   - education

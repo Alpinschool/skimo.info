@@ -24,6 +24,7 @@ lede: Comment les grandes courses hivernales et printanières enchaînent approc
 summary: Guide par étapes des courses alpines combinant ski-alpinisme, progression glaciaire, escalade technique sur neige, escalade mixte et approches à ski.
 direct_answer: 'Une course combinée ne transforme pas l''escalade mixte ni le glacier en ski-alpinisme : chaque étape obéit à sa propre discipline, à ses marges de sécurité et à ses normes d''équipement.'
 safety_notice: true
+expert_review_status: pending_external_review
 permalink: /fr/guides/where-disciplines-meet-skimo-mixed-glacier/
 references:
 - title: IFMGA / UIAGM International Mountain Guide Standards

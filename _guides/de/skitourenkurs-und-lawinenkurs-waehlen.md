@@ -16,6 +16,7 @@ guide_section: discover
 order: 2
 level: Einsteiger bis Fortgeschrittene
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - skitourenkurs
   - lawinenkurs
