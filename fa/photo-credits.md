@@ -4,10 +4,10 @@ lang: fa
 section: media
 translation_id: photo-credits
 title: "منبع و مجوز عکس‌ها"
-eyebrow: "عکس‌ها از کیست"
+eyebrow: "عکس‌ها کار چه کسانی است"
 lede: "نام عکاس، منبع و مجوز همهٔ عکس‌هایی که در SKIMO منتشر شده‌اند."
 permalink: /fa/photo-credits/
-description: "منبع کامل عکس‌های ویکی‌مدیا کامنز در SKIMO و مجوز آن‌ها."
+description: "منبع کامل و مجوز عکس‌های SKIMO که از ویکی‌مدیا کامنز آمده‌اند."
 last_modified_at: 2026-12-27
 published: false
 ---

@@ -60,7 +60,7 @@
     de: Erstellt fundierte Bildungsübersichten auf Basis etablierter Standards der Lawinensicherheit (etwa EAWS-Gefahrenstufen und Kameradenrettung). Online-Dokumentation ersetzt keine zertifizierte Ausbildung im Gelände.
     fr: Élabore des synthèses pédagogiques fondées sur les référentiels reconnus de sécurité avalanche (échelle européenne EAWS, protocoles de secours en autonomie). Ces contenus ne remplacent jamais une formation encadrée sur le terrain.
     fa: "خلاصه‌های آموزشی را بر پایهٔ چارچوب‌های شناخته‌شدهٔ ایمنی بهمن، مثل مقیاس اروپایی خطر بهمن (EAWS) و روش‌های استاندارد امداد و نجات همراهان، گردآوری می‌کند. مطالب اینترنتی هرگز جای آموزش میدانی نزد مربی دارای گواهینامه را نمی‌گیرد."
-    ar: "يُعدّ ملخصات تعليمية تستند إلى قواعد راسخة في السلامة من الانهيارات الثلجية (مثل المقياس الأوروبي لخطر الانهيارات (EAWS) والخطوات المعتمدة لإنقاذ الرفاق). ولا تغني المواد المنشورة على الإنترنت أبدًا عن التعليم الميداني المعتمد."
+    ar: "يُعدّ ملخصات تعليمية تستند إلى قواعد راسخة في السلامة من الانهيارات الثلجية (مثل المقياس الأوروبي لخطر الانهيارات (EAWS) والخطوات القياسية لإنقاذ الرفاق). ولا تغني المواد المنشورة على الإنترنت أبدًا عن التعليم الميداني المعتمد في الجبال."
   languages: [en, de, fr]
 
 - id: science-desk
@@ -77,7 +77,7 @@
     de: Übersetzt etablierte Konzepte aus Ausdauerphysiologie, alpiner Biomechanik, Gebirgsmeteorologie und Kryosphärenforschung in verständliche, sorgfältig abgegrenzte Fachübersichten.
     fr: Synthétise les principes établis en physiologie d'endurance, biomécanique alpine, météorologie de montagne et étude de la cryosphère sous forme de références techniques claires et rigoureuses.
     fa: "یافته‌های داوری‌شدهٔ فیزیولوژی استقامت، بیومکانیک کوهستان، هواشناسی کوهستان و پژوهش یخ‌کره را به مطالبی فنی، فهمیدنی و با دامنهٔ روشن تبدیل می‌کند."
-    ar: "يبسّط نتائج الأبحاث المحكّمة في فسيولوجيا التحمل والميكانيكا الحيوية للحركة في الجبال وطقس الجبال والغلاف الجليدي، في مراجع تقنية سهلة الفهم لا تتجاوز ما تقوله الأبحاث."
+    ar: "يبسّط نتائج الأبحاث المحكّمة في فسيولوجيا التحمل والميكانيكا الحيوية للحركة في الجبال وطقس الجبال والغلاف الجليدي، في مراجع تقنية سهلة الفهم ومحددة النطاق بعناية."
   languages: [en, de, fr]
 
 - id: alpine-geography-desk
