@@ -10,7 +10,7 @@ Languages:         English (unprefixed /), German (/de/), French (/fr/);
                    Persian (/fa/) and Arabic (/ar/) approved, not yet public
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-27 (Persian and Arabic hub pages and UI strings drafted; editions switched off)
+Last Reviewed: 2026-12-27 (Persian and Arabic hub pages and reference items drafted; editions switched off)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1355,12 +1355,18 @@ Status Vocabulary:
            _includes/localize-digits.html, _includes/type-label.html,
            _sass/_rtl.scss, assets/fonts/vazirmatn-arabic.woff2,
            scripts/editions.py, fa/, ar/, _data/translations/{fa,ar}.yml,
-           _data/navigation/{fa,ar}.yml, fa/ar keys in the shared _data files
+           _data/navigation/{fa,ar}.yml, _data/tag_labels/{fa,ar}.yml,
+           _includes/tag-labels.html, fa/ar keys in the shared _data files,
+           fa/ and ar/ folders of all eight reference collections
    Notes:  Both editions are switched off in production (enabled: false).
            Written as unreviewed drafts: UI strings, navigation, shared data
            strings (disciplines, map regions, federations, photo captions and
-           alt text), and all 31 hub pages per language. Links that point to
-           journal articles in the English hubs point to reference items here.
+           alt text), all 31 hub pages, and all 131 reference items per
+           language (41 destinations, 41 glossary terms, 21 routes, 14 guides,
+           7 equipment pages, 3 research summaries, 3 events, 1 trip report).
+           Links to journal articles in the English source point to reference
+           items or hubs here. Reference items keep the source's safety notices
+           and pending external review flags.
            languages.yml now drives the switcher, footer, hreflang, sitemaps,
            structured data, search scopes, 404 page, and validators.
            has_journal: false removes blog and feed links and article
@@ -1368,10 +1374,8 @@ Status Vocabulary:
            Persian digits, and Solar Hijri dates are in place. The validators
            fail if a switched-off edition is built or referenced, if an
            edition without a journal links to a blog or feed, or if a Persian
-           page links to a kavehrs.com article. Still missing: the 131
-           reference items per language, and the six-pass review (Section 6.5)
-           of everything drafted. Hub links to reference items stay broken in
-           a local preview until those items exist.
+           page links to a kavehrs.com article. Still missing: the six-pass
+           review (Section 6.5) of everything drafted, in both languages.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified

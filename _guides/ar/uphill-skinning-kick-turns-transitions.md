@@ -11,6 +11,7 @@ date: '2026-12-27'
 last_modified_at: '2026-12-27'
 author: skimo-editorial
 guide_section: learn
+category_label: تعلّم
 order: 1
 level: مبتدئ إلى متوسط
 tags:

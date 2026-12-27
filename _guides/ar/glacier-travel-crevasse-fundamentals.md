@@ -12,6 +12,7 @@ last_modified_at: '2026-12-27'
 author: skimo-editorial
 reviewer: safety-review-desk
 guide_section: safety
+category_label: السلامة
 level: متوسط إلى متقدم
 tags:
 - guides

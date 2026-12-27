@@ -10,6 +10,7 @@ author: skimo-editorial
 reviewer: safety-review-desk
 category: alpine-hardware
 equipment_category: تجهیزات فنی میان‌رشته‌ای
+category_label: تجهیزات فنی میان‌رشته‌ای
 interdisciplinary: true
 order: 7
 disciplines:

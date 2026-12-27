@@ -140,7 +140,7 @@
   function scoreItem(item, tokens) {
     var title = foldText(item.title || "");
     var summary = foldText(item.summary || "");
-    var tagsStr = foldText(Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "");
+    var tagsStr = foldText(Array.isArray(item.tags) ? item.tags.join(" ") : item.tags || "") + " " + foldText(item.latin_terms || "");
     var discStr = foldText((Array.isArray(item.disciplines) ? item.disciplines.join(" ") : "") + " " + (item.primary_activity || "") + " " + (item.primary_activity_label || ""));
     var geoStr = foldText((item.continent_label || "") + " " + (item.classification_label || "") + " " + (item.country || "") + " " + (item.mountain_range || ""));
     var catStr = foldText((item.category || "") + " " + (item.category_label || "") + " " + (item.equipment_label || ""));

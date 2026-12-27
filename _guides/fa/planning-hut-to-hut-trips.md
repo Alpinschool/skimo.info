@@ -11,6 +11,7 @@ date: '2026-12-27'
 last_modified_at: '2026-12-27'
 author: alpine-geography-desk
 guide_section: travel
+category_label: سفر و اکسپدیشن
 level: متوسط
 tags:
 - guides
