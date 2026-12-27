@@ -6,12 +6,13 @@ image registry links, author/reviewer IDs, related_ids integrity, and
 forbidden domain references.
 """
 
+from datetime import date
 from pathlib import Path
 import re
 import sys
 import yaml
 
-from editions import codes, is_companion_article, load_editions, published
+from editions import codes, edition_sources, is_companion_article, is_live, load_editions, published
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -120,10 +121,32 @@ def validate_edition_config(errors: list[str]) -> None:
         errors.append("_config.yml: preview_editions belongs in _config_preview.yml only")
 
 
+def validate_page_by_page(errors: list[str]) -> None:
+    """Every page of a page-by-page edition says whether it is public, and a public one is reviewed."""
+    for edition in EDITIONS:
+        if not edition.get("page_by_page"):
+            continue
+        lang = edition["code"]
+        live = {}
+        for path, url, data in edition_sources(lang):
+            rel = path.relative_to(ROOT).as_posix()
+            live[url] = is_live(data)
+            if not isinstance(data.get("published"), bool):
+                errors.append(f"{rel}: set 'published: false', or 'published: true' once all six language reviews are applied")
+            elif live[url] and path.suffix != ".json" and not isinstance(data.get("language_reviewed"), date):
+                errors.append(f"{rel}: published without a 'language_reviewed' date (YYYY-MM-DD)")
+        if lang in ENABLED_LANGS and not live.get(edition["home_url"]):
+            errors.append(f"_data/site/languages.yml: edition '{lang}' is enabled but its home page is not published")
+        for index_key, page_url in (("search_index_url", edition["search_url"]), ("map_data_url", f"/{lang}/map/")):
+            if live.get(edition[index_key]) != live.get(page_url):
+                errors.append(f"{edition[index_key]}: 'published' must match {page_url}")
+
+
 def main() -> int:
     errors = []
     warnings = []
     validate_edition_config(errors)
+    validate_page_by_page(errors)
 
     authors_data = yaml.safe_load((ROOT / "_data/authors/authors.yml").read_text(encoding="utf-8"))
     if isinstance(authors_data, list):

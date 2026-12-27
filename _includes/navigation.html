@@ -2,7 +2,8 @@
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign nav = site.data.navigation[current_lang] %}
 <nav class="primary-nav" aria-label="{{ t.primary_nav }}">
-  {% for item in nav.primary %}
+  {% include live-nav.html items=nav.primary %}
+  {% for item in nav_items %}
     <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.section %} aria-current="page"{% endif %}>{{ item.title }}</a>
   {% endfor %}
 </nav>

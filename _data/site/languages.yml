@@ -5,6 +5,9 @@
 #                hreflang, and the build (its folders are excluded in _config.yml).
 #                _config_preview.yml builds disabled editions locally.
 #   has_journal  false means no posts, blog pages, Atom feed, or article sections.
+#   page_by_page true means a page goes live only when its front matter says
+#                published: true, which needs a language_reviewed date. Menus, links,
+#                switchers, hreflang, sitemaps, and search skip every other page.
 #   companions   data file listing off-site companion articles for this language.
 #   digits       digits 0-9 for dates and counters, when not 0123456789.
 #   calendar     "solar-hijri" converts displayed dates; <time datetime> stays ISO.
@@ -70,6 +73,7 @@
   short: FA
   enabled: false
   has_journal: false
+  page_by_page: true
   prefix: "/fa"
   home_url: "/fa/"
   search_url: "/fa/search/"
@@ -90,6 +94,7 @@
   short: AR
   enabled: false
   has_journal: false
+  page_by_page: true
   prefix: "/ar"
   home_url: "/ar/"
   search_url: "/ar/search/"
