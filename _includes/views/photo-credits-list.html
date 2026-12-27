@@ -21,16 +21,16 @@
       <figcaption style="display:block;">
         <strong>{{ cap }}</strong><br>
         <span>{{ loc }}</span> &middot;
-        <span>{{ t.photo_by }} {{ img.photographer }}</span> &middot;
+        <span>{{ t.photo_by }} <bdi>{{ img.photographer }}</bdi></span> &middot;
         {% if img.license_url and img.license_url != "" %}
-          <a href="{{ img.license_url }}" rel="noopener">{{ img.license }}</a>
+          <a href="{{ img.license_url }}" rel="noopener"><bdi>{{ img.license }}</bdi></a>
         {% else %}
-          <span>{{ img.license }}</span>
+          <span><bdi>{{ img.license }}</bdi></span>
         {% endif %}
         {% if img.source_url and img.source_url != "" %}
-          &middot; <a href="{{ img.source_url }}" rel="noopener">{{ img.source_name | default: "Wikimedia Commons" }}</a>
+          &middot; <a href="{{ img.source_url }}" rel="noopener"><bdi>{{ img.source_name | default: "Wikimedia Commons" }}</bdi></a>
         {% elsif img.source_name and img.source_name != "" %}
-          &middot; <span>{{ img.source_name }}</span>
+          &middot; <span><bdi>{{ img.source_name }}</bdi></span>
         {% endif %}
       </figcaption>
     </figure>
