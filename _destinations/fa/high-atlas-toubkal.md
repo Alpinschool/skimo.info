@@ -76,6 +76,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: بلندترین توده‌کوه زمستانی شمال آفریقا؛ صعود با کرامپون و کلنگ به جبل توبقال (۴٬۱۶۷ متر) و اوانوکریم، گاهی آبراههٔ میکس زمستانی و یال‌های سنگی آلپی.
 hero_image_id: high-atlas-toubkal
+published: false
 ---
 
 ## اسکی کوهستان مستند در آفریقا، با نگاهی واقع‌بینانه به برف

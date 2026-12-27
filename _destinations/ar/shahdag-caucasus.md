@@ -74,6 +74,7 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: مركز دولي سريع النمو لسباقات ISMF إلى جانب تسلق جيري مذهل صيفًا وشتاء على شاهداغ وبازاردوزو.
+published: false
 ---
 
 ## الطابع الجغرافي ومركز منافسات ISMF

@@ -75,6 +75,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: کوهنوردی کلاسیک زمستانی خط‌الرأس در بالکان (تیغهٔ مرمری کونچتو و جبههٔ شمالی ویهرن)، مسیرهای محدود یخ و میکس زمستانی و سنگ‌نوردی تابستانی روی مرمر.
 hero_image_id: pirin-vihren-winter
+published: false
 ---
 
 ## چرا پیرین شایستهٔ توجه بین‌المللی است

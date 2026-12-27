@@ -68,6 +68,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: همتای دریایی پری‌البروسیه با برف عمیق در ارتفاع متوسط و بدون کم‌اکسیژنی شدید.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی تورینگ

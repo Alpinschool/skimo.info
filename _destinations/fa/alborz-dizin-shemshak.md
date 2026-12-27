@@ -71,6 +71,7 @@ alpine_activities:
 - winter-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: کریدور اصلی تمرین و هم‌هوایی زمستانی اسکی‌بازان کوهستان ایران برای دماوند، علم‌کوه و مسابقهٔ ISMF.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

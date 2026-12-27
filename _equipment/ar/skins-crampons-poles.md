@@ -41,6 +41,7 @@ disciplines:
 - ski-touring
 - snowfield-travel
 hero_image_id: ski-crampons-harscheisen
+published: false
 ---
 
 ## الموهير أم الخليط أم النايلون

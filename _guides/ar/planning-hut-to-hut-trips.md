@@ -31,6 +31,7 @@ references:
 related_ids:
 - guide-ar-ski-touring-equipment-checklist
 - guide-ar-glacier-travel-crevasse-fundamentals
+published: false
 ---
 
 ## لماذا تحتاج الجولة بين الملاجئ إلى خطة مختلفة

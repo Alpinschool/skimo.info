@@ -38,6 +38,7 @@ references:
   url: https://www.theuiaa.org/
   note: استانداردهای بررسی منسوجات باربر، کلاه ایمنی و ابزار آلپی.
 hero_image_id: touring-boot-inserts
+published: false
 ---
 
 ## کرایه، خرید نو یا دست‌دوم؛ اصول تصمیم‌گیری

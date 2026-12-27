@@ -41,6 +41,7 @@ disciplines:
 - ski-touring
 - winter-mountaineering
 hero_image_id: touring-boot-crampons
+published: false
 ---
 
 ## لباس اسکی تورینگ؛ سامانهٔ سه‌لایهٔ تنفس‌پذیر

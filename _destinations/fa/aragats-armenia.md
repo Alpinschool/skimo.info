@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: تور کلاسیک آتشفشان ۴٬۰۰۰ متری قفقاز که اغلب با آتشفشان‌های رشتهٔ گغام (آژداهاک ۳٬۵۹۷ متر) و کوه هاتیس همراه می‌شود.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

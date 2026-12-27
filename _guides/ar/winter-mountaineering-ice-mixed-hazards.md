@@ -42,6 +42,7 @@ hero_image_id: ice-climbing-winter
 related_ids:
 - guide-ar-glacier-travel-crevasse-fundamentals
 - guide-ar-rope-systems-rescue-awareness
+published: false
 ---
 
 ## الأخطار المشتركة بين تسلق الجبال بالزلاجات والتسلق الشتوي

@@ -77,6 +77,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: پهنهٔ مهم کوهنوردی نیمکرهٔ جنوبی؛ قله‌های فنی و پریخچال (آئوراکی یا Mount Cook با ۳٬۷۲۴ متر و Mount Tasman)، جبهه‌های یخی و یال‌های میکس زیر فرمان هوای دریایی.
 hero_image_id: southern-alps-aoraki
+published: false
 ---
 
 ## کوهنوردی یخچالی نیمکرهٔ جنوبی

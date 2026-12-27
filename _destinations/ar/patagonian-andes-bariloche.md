@@ -76,6 +76,7 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: تسلق الأبراج الغرانيتية حول Refugio Frey (مسارات كلاسيكية متعددة المراحل وصخرية ومختلطة شتاء) إلى جانب التسلق الجليدي على ترونادور.
 hero_image_id: bariloche-cerro-catedral
+published: false
 ---
 
 ## تجوال بين الغرانيت وغابات اللنغا في نصف الكرة الجنوبي

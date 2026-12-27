@@ -72,6 +72,7 @@ alpine_activities:
 - expedition-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: وثقتها بعثات زلاجات بقيادة IFMGA (مثل Jagged Globe) بصعود خويتن ونايرامدال ومالتشين عبر نهر بوتانين الجليدي.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق البعثات بالزلاجات

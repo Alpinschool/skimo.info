@@ -36,6 +36,7 @@ tags:
 - terminology
 - fundamentals
 hero_image_id: alpine-skimo-hero
+published: false
 ---
 
 برای آشنایی بیشتر، از صفحهٔ [آموزش]({{ '/fa/learn/' | relative_url }}) شروع کنید. تفاوت کاربرد «اسکی تورینگ» و گام‌های نخست را در [اسکی تورینگ برای تازه‌کارها]({{ '/fa/guides/ski-touring-for-beginners/' | relative_url }}) بخوانید.

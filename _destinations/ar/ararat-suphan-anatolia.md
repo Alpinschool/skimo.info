@@ -74,6 +74,7 @@ alpine_activities:
 - glacier-travel
 - winter-mountaineering
 wider_alpine_notes: مسار التأقلم الكلاسيكي في الأناضول الشرقي، يتدرج من أرتوس وسوبهان إلى أرارات 5,137 م.
+published: false
 ---
 
 ## الطابع الجغرافي والمسار البركاني

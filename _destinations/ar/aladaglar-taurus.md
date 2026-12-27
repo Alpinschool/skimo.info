@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-rock-climbing
 - snowfield-travel
 wider_alpine_notes: أبرز سلسلة للتسلق الجبلي في تركيا، تشتهر بجدران جيرية متعددة المراحل ومسارات شتوية مختلطة وهضاب كارستية عالية.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

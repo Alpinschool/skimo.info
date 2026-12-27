@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: تتطلب ظروف التسلق الشتوي شبه القطبي فوق خط الأشجار في أساهيداكه وكوروداكه وتوكاتشيداكه طبقات كاملة للبرد وتقييم الألواح الريحية والملاحة عند انعدام الرؤية.
+published: false
 ---
 
 ## الطابع الجغرافي

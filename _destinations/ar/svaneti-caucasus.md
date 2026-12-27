@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: مركز كبير لتسلق الجبال في القوقاز الكبرى، بقمم جليدية (تيتنولدي ولايلا) وأيقونات تقنية غرانيتية ومختلطة (أوشبا وشخارا) ولوجستيات بعثات شتوية.
 hero_image_id: svaneti-mount-ushba
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

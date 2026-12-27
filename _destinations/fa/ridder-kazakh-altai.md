@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: معیار تور آغاز فصل در جنگل و خط‌الرأس آسیای مرکزی که با تیان‌شان بلند و یخچالی تفاوت آشکار دارد.
+published: false
 ---
 
 ## ویژگی جغرافیایی و برف آغاز فصل

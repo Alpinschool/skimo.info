@@ -67,6 +67,7 @@ alpine_activities:
 - technical-ridge-climbing
 - snowfield-travel
 wider_alpine_notes: تراورس بلند خط‌الرأس آهکی ۴٬۰۰۰ متری با بیش از ۴۰ قله، دهلیزهای تند برفی زمستان و کوهنوردی زمستانی چندروزه در زاگرس بلند.
+published: false
 ---
 
 ## مرور جغرافیایی

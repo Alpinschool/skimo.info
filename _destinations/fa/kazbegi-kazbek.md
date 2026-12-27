@@ -74,6 +74,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: مرکز مهم کوهنوردی گرجستان؛ مسیرهای یخچالی کازبک، برج‌های آهکی چائوخی و آبشارهای یخی زمستان در دره‌های اسنو و تروسو.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

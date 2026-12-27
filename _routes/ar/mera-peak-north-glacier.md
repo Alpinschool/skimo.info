@@ -61,6 +61,7 @@ secondary_activities:
 related_ids:
 - destination-ar-mera-peak-hinku
 - route-ar-gulmarg-apharwat-ridge
+published: false
 ---
 
 ## نظرة على المسار

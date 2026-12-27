@@ -42,6 +42,7 @@ references:
   url: https://www.slf.ch/
   note: استانداردهای آماده‌سازی سه‌گانهٔ الزامی نجات.
 hero_image_id: touring-skis-pack
+published: false
 ---
 
 ## چگونه از این فهرست ماژولی استفاده کنیم

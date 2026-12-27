@@ -74,6 +74,7 @@ alpine_activities:
 - glacier-travel
 - winter-mountaineering
 wider_alpine_notes: مسیر کلاسیک هم‌هوایی آناتولی شرقی که از آرتوس و سوپان به آرارات ۵٬۱۳۷ متری می‌رسد.
+published: false
 ---
 
 ## ویژگی جغرافیایی و مسیر آتشفشانی

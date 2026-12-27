@@ -51,6 +51,7 @@ disciplines:
 - ski-touring
 - snowfield-travel
 hero_image_id: mont-buet-winter
+published: false
 ---
 
 ## الطابع التاريخي للمسار

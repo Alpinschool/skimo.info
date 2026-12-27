@@ -57,6 +57,7 @@ secondary_activities:
 related_ids:
 - destination-fa-gulmarg-pir-panjal
 - route-fa-mera-peak-north-glacier
+published: false
 ---
 
 ## مرور مسیر

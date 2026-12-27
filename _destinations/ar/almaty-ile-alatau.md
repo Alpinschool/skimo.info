@@ -72,6 +72,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: مركز تاريخي لتسلق الجبال في آسيا الوسطى، بجدران غرانيتية ومسارات مختلطة وتسلق جليد وتسلق أنهار جليدية حول تويوك سو.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

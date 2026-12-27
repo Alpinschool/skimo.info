@@ -74,6 +74,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - glacier-travel
 wider_alpine_notes: خانهٔ مؤسسهٔ ملی کوهنوردی هند (ABVIMAS)؛ تونل آتال لاهول را به یکی از در دسترس‌ترین کریدورهای زمستان تا بهار هیمالیا برای اسکی کوهستان تبدیل کرد.
+published: false
 ---
 
 ## ویژگی جغرافیایی و کریدور تونل آتال

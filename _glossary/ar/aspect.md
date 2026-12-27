@@ -47,6 +47,7 @@ tags:
 - terminology
 - avalanche-safety
 - terrain
+published: false
 ---
 
 لتحديد اتجاه المنحدر، قف عليه وانظر مباشرة إلى أسفل الوادي مع خط الانحدار. الجهة التي تواجهها هي اتجاه المنحدر.

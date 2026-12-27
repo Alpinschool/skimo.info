@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: تجوال ساحلي فريد في شرق المتوسط يطل على البحر؛ وأصبح لبنان عضوًا كاملًا في ISMF عام 2025.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

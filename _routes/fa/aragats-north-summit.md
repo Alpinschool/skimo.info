@@ -47,6 +47,7 @@ disciplines:
 - ski-mountaineering
 - winter-mountaineering
 - snowfield-travel
+published: false
 ---
 
 ## مرور تاریخی مسیر

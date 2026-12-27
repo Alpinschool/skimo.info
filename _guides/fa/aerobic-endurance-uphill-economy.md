@@ -30,6 +30,7 @@ references:
 - title: UIAA Medical Commission — Nutrition & hydration in the mountains
   url: https://www.theuiaa.org/mountain-medicine/medical-advice/
   note: چارچوب پزشکی کوهستان برای سرما، ارتفاع و مدیریت آب و انرژی.
+published: false
 ---
 
 ## صرفه‌جویی انرژی در صعود برای اسکی تورینگ یعنی چه؟

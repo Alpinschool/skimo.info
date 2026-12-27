@@ -66,6 +66,7 @@ alpine_activities:
 - glacier-travel
 wider_alpine_notes: یال‌های آلپی قطبی از دریا تا قله (Jiehkkevárri، Store Lenangstind)، آبشارهای یخی دریایی و دهلیزهای فنی زمستان که مهارت یخ‌نوردی و یخچال می‌خواهند.
 hero_image_id: lyngen-alps-fjord
+published: false
 ---
 
 ## ویژگی جغرافیایی

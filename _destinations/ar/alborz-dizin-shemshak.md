@@ -71,6 +71,7 @@ alpine_activities:
 - winter-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: الممر الشتوي الرئيسي لتدريب متسلقي الجبال الإيرانيين بالزلاجات وتأقلمهم استعدادًا لدماوند وعلم كوه ومنافسات ISMF.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

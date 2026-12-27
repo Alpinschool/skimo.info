@@ -28,6 +28,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: south-tyrol-avalanche
+published: false
 ---
 
 لفهم أعمق للجانب الفيزيائي اقرأ [صفحة السلامة الجبلية]({{ '/ar/safety/' | relative_url }}) و[تحوّل الغطاء الثلجي]({{ '/ar/research/snowpack-metamorphism-weak-layers/' | relative_url }}).

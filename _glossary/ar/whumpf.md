@@ -46,6 +46,7 @@ tags:
 - terminology
 - avalanche-safety
 - snowpack
+published: false
 ---
 
 يعد هذا الصوت، مع الانهيارات الحديثة والتشققات المنتشرة، من أوضح علامات الخطر في الميدان. فهو يدل على أن الغطاء الثلجي مهيأ لانتشار الكسر، وكثيرًا ما يشير إلى [طبقة ضعيفة مستديمة]({{ '/ar/glossary/persistent-weak-layer/' | relative_url }}) نشطة.

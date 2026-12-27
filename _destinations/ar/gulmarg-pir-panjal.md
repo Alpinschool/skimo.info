@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: أشهر تضاريس الثلج العميق لتسلق الجبال بالزلاجات في جنوب آسيا؛ تتطلب انضباطًا صارمًا رغم قربها من المصاعد.
+published: false
 ---
 
 ## الطابع الجغرافي وغطاء الهيمالايا الثلجي

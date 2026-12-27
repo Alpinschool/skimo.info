@@ -41,6 +41,7 @@ references:
   url: https://www.slf.ch/
   note: پیش‌بینی رسمی خطر بهمن و مبانی خطرهای کوهستان زمستانی.
 hero_image_id: lahngangkogel-skitour
+published: false
 ---
 
 ## اسکی تورینگ چیست و چه ربطی به اسکی کوهستان دارد؟

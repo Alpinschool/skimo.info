@@ -39,6 +39,7 @@ references:
 - title: German Alpine Club (DAV) — 10 Rules for Resort Ski Touring
   url: https://www.alpenverein.de/
   note: نموذج أوروبي واسع الاعتماد للصعود الآمن داخل المنتجع.
+published: false
 ---
 
 ## لماذا يعد الصعود في المنتجع نقطة بداية مثالية

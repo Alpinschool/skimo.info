@@ -56,6 +56,7 @@ sources:
   url: https://www.chamoniarde.com/
 permalink: /fa/routes/chamonix-cosmiques-arete-alpine-mixed/
 hero_image_id: cosmiques-arete
+published: false
 ---
 
 ## مرز رشته‌ها؛ صعود میکس در منطقهٔ اسکیمو

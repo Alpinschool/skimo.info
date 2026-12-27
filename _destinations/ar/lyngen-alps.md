@@ -66,6 +66,7 @@ alpine_activities:
 - glacier-travel
 wider_alpine_notes: حواف جبلية قطبية من البحر إلى القمة (Jiehkkevárri وStore Lenangstind) وشلالات بحرية متجمدة وأخاديد شتوية تقنية تتطلب مهارات الجليد والأنهار الجليدية.
 hero_image_id: lyngen-alps-fjord
+published: false
 ---
 
 ## الطابع الجغرافي

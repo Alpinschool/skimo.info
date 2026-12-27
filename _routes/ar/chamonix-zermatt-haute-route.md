@@ -54,6 +54,7 @@ disciplines:
 - glacier-travel
 - alpine-mountaineering
 hero_image_id: haute-route-vignettes
+published: false
 ---
 
 ## نظرة تاريخية على المسار

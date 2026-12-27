@@ -42,6 +42,7 @@ disciplines:
 - winter-mountaineering
 - technical-rescue-safety
 hero_image_id: avalanche-transceiver
+published: false
 ---
 
 <div class="callout callout--safety">

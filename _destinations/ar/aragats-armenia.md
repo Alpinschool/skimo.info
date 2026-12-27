@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: جولة كلاسيكية على بركان قوقازي بعلو 4,000 م، تُجمع غالبًا مع براكين سلسلة غيغام (أجداهاك 3,597 م) وجبل هاتيس.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

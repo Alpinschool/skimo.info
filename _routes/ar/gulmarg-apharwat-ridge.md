@@ -57,6 +57,7 @@ secondary_activities:
 related_ids:
 - destination-ar-gulmarg-pir-panjal
 - route-ar-mera-peak-north-glacier
+published: false
 ---
 
 ## نظرة على المسار

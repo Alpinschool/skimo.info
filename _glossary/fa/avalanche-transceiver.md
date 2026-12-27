@@ -25,6 +25,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: avalanche-transceiver
+published: false
 ---
 
 تجهیزات الزامی و نکته‌های مربوط به تداخل را در [ترنسیور، بیل و میل سونداژ بهمن]({{ '/fa/equipment/avalanche-rescue-trio/' | relative_url }}) بخوانید.

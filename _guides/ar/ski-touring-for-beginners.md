@@ -41,6 +41,7 @@ references:
   url: https://www.slf.ch/
   note: النشرات الرسمية وأساسيات أخطار الجبل شتاء.
 hero_image_id: lahngangkogel-skitour
+published: false
 ---
 
 ## ما هو التجوال بالزلاجات وما علاقته بتسلق الجبال بالزلاجات؟

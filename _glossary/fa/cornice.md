@@ -26,6 +26,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: snow-cornice-ridge
+published: false
 ---
 
 از نقاب‌های خط‌الرأس با فاصلهٔ زیاد و از سمت بادگیر عبور کنید، به‌ویژه در بعدازظهرهای گرم یا هنگام دید کم.

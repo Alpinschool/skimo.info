@@ -23,6 +23,7 @@ related_ids:
 - event-fa-pierra-menta
 - event-fa-patrouille-des-glaciers
 hero_image_id: ortler-group-winter
+published: false
 ---
 
 ## اهمیت تاریخی

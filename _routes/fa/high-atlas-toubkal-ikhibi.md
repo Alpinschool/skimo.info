@@ -45,6 +45,7 @@ disciplines:
 - winter-mountaineering
 - snowfield-travel
 hero_image_id: high-atlas-toubkal
+published: false
 ---
 
 ## مرور تاریخی مسیر

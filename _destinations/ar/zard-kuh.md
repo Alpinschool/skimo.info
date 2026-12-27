@@ -68,6 +68,7 @@ alpine_activities:
 - snowfield-travel
 - mountain-navigation
 wider_alpine_notes: تسلق شتوي ناءٍ وعبور متعدد الأيام لحقول الثلج عبر أودية زاغروس، ببنية تحتية قليلة ودورات عواصف شتوية شديدة.
+published: false
 ---
 
 ## نظرة جغرافية

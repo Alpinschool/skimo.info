@@ -24,6 +24,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 شبنم یخ‌زده اگر سالم مدفون شود، ممکن است روزها یا هفته‌ها سطحی آماده برای شکستن باقی بماند.

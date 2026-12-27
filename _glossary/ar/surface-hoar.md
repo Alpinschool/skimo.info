@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 إذا طُمر الصقيع السطحي سليمًا فقد يبقى سطحًا قابلًا للكسر أيامًا أو أسابيع.

@@ -74,6 +74,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - glacier-travel
 wider_alpine_notes: موطن المعهد الوطني الهندي لتسلق الجبال (ABVIMAS)؛ وحوّل نفق أتال لاهول إلى أحد أسهل ممرات الهيمالايا وصولًا لتسلق الجبال بالزلاجات من الشتاء إلى الربيع.
+published: false
 ---
 
 ## الطابع الجغرافي وممر نفق أتال

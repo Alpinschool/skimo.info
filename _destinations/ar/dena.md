@@ -67,6 +67,7 @@ alpine_activities:
 - technical-ridge-climbing
 - snowfield-travel
 wider_alpine_notes: عبور طويل لحافة جيرية بعلو 4,000 م عبر أكثر من 40 قمة، وأخاديد ثلجية شتوية شديدة، وتسلق شتوي متعدد الأيام في أعالي زاغروس.
+published: false
 ---
 
 ## نظرة جغرافية

@@ -74,6 +74,7 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: کانون رو به رشد مسابقه‌های بین‌المللی ISMF در کنار کوهنوردی چشمگیر تابستانی و زمستانی روی آهک شاه‌داغ و بازاردوزو.
+published: false
 ---
 
 ## ویژگی جغرافیایی و کانون مسابقهٔ ISMF

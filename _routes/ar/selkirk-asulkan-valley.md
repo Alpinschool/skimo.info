@@ -45,6 +45,7 @@ disciplines:
 - glacier-travel
 - ski-touring
 hero_image_id: asulkan-hut-selkirks
+published: false
 ---
 
 ## نظرة تاريخية على المسار

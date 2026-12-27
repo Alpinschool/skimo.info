@@ -70,6 +70,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: برخلاف قفقاز بزرگ یخچالی، تور پودر دریایی و مطالعهٔ تودهٔ برف زمستانی بدون خطر یخچال.
+published: false
 ---
 
 ## ویژگی جغرافیایی و توان اسکی تورینگ

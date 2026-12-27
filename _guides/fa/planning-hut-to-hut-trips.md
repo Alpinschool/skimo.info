@@ -31,6 +31,7 @@ references:
 related_ids:
 - guide-fa-ski-touring-equipment-checklist
 - guide-fa-glacier-travel-crevasse-fundamentals
+published: false
 ---
 
 ## چرا تور کلبه‌به‌کلبه برنامهٔ دیگری می‌خواهد

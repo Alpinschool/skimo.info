@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 تمرین کیک‌ترن تمیز در شیب‌های ملایم، از خستگی و از دست دادن تعادل در تراورس‌های پرخطر جلوگیری می‌کند. شیوهٔ اجرا را در [صعود با پوست، کیک‌ترن و تغییر وضعیت]({{ '/fa/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}) بخوانید.

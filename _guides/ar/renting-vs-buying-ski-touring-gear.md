@@ -38,6 +38,7 @@ references:
   url: https://www.theuiaa.org/
   note: معايير فحص الأنسجة الحاملة للأحمال والخوذ والمعدات الجبلية.
 hero_image_id: touring-boot-inserts
+published: false
 ---
 
 ## الاستئجار أو الجديد أو المستعمل: مبادئ القرار

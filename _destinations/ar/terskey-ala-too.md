@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: قمم كلاسيكية جليدية ومختلطة في تيان شان (قمة كاراكول 5,216 م وجيغيت 5,170 م) للبعثات الجبلية والتجوال الشتوي النائي.
 hero_image_id: tian-shan-terskey-alatau
+published: false
 ---
 
 ## تجوال قاري في تيان شان بعيدًا عن الألب

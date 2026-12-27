@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: میراث غنی صعود آهکی؛ دیواره‌های بزرگ چندطوله (جبههٔ شمالی تریگلاو)، آبراهه‌های میکس زمستانی و یخ‌نوردی Tamar و Logarska Dolina، جدا از تور اسکی.
 hero_image_id: julian-alps-triglav
+published: false
 ---
 
 ## چرا آلپ ژولین برای اسکی کوهستان مهم است

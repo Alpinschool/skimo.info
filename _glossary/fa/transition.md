@@ -26,6 +26,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: storebjorn-transition
+published: false
 ---
 
 داشتن ترتیبی ثابت برای تغییر وضعیت نمی‌گذارد باد قله پوست را ببرد یا بدن در لباس مرطوب صعود سرد شود.

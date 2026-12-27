@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: یال‌های گرانیتی پیرامون کاچکار (۳٬۹۳۷ متر)، آبراهه‌های تند برف و میکس زمستانی و کوهنوردی دورافتادهٔ زمستان دریای سیاه.
 hero_image_id: kackar-winter
+published: false
 ---
 
 ## دو اقلیم در یک رشته‌کوه

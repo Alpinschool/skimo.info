@@ -40,6 +40,7 @@ disciplines:
 - ski-touring
 - technical-snow-climbing
 hero_image_id: touring-boot-inserts
+published: false
 ---
 
 ## بوت تورینگ در برابر بوت پیست آلپاین

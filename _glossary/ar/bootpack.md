@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 تدرب على تثبيت الزلاجات قطريًا على حقيبتك بسرعة وإحكام قبل أن تواجه الصعود الربيعي الشديد.

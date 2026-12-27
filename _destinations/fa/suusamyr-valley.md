@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: مکمل ترسکی آلاتو در شرق قرقیزستان (جیرگالان و کاراکول)، با دسترسی سریع‌تر از بیشکک و فلات پهن و بی‌درخت.
+published: false
 ---
 
 ## ویژگی جغرافیایی و توان اسکی تورینگ

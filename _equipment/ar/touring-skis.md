@@ -39,6 +39,7 @@ disciplines:
 - ski-mountaineering
 - ski-touring
 hero_image_id: touring-skis-pack
+published: false
 ---
 
 ## كيف تختار عرض خصر زلاجات التجوال

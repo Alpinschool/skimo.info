@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: حواف غرانيتية حول كاتشكار (3,937 م) وأخاديد شتوية شديدة من الثلج والمختلط وتسلق شتوي ناءٍ على البحر الأسود.
 hero_image_id: kackar-winter
+published: false
 ---
 
 ## مناخان على سلسلة واحدة

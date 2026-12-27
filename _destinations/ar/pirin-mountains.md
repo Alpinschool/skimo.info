@@ -75,6 +75,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: تسلق شتوي كلاسيكي للحواف في البلقان (حافة كونتشيتو الرخامية الحادة والواجهة الشمالية لفيهرن) وخطوط محدودة من الجليد والمختلط شتاء وتسلق صخور رخامية صيفًا.
 hero_image_id: pirin-vihren-winter
+published: false
 ---
 
 ## لماذا تستحق بيرين اهتمامًا دوليًا

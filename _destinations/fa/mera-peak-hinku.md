@@ -78,6 +78,7 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: نخستین صعود و فرود ثبت‌شده با اسکی در American Alpine Journal سال ۱۹۹۲؛ پژوهش داوری‌شدهٔ IFMGA نپال آن را هدف اصلی ۶٬۰۰۰ متری اسکی کوهستان نپال می‌داند.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان ۶٬۰۰۰ متری

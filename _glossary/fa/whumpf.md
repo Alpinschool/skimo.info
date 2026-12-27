@@ -46,6 +46,7 @@ tags:
 - terminology
 - avalanche-safety
 - snowpack
+published: false
 ---
 
 وومف در کنار بهمن‌های تازه و ترک‌های دونده، از روشن‌ترین نشانه‌های خطر در میدان است. این صدا نشان می‌دهد که تودهٔ برف آمادهٔ پیشروی شکستگی است و اغلب از [لایهٔ ضعیف پایدار]({{ '/fa/glossary/persistent-weak-layer/' | relative_url }}) فعال خبر می‌دهد.

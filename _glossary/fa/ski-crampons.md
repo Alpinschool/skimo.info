@@ -27,6 +27,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: ski-crampons-harscheisen
+published: false
 ---
 
 کرامپون اسکی را همیشه پیش از ورود به شیب تند و سفتِ یخ‌زده نصب کنید؛ جایی که سر خوردن ممکن است به سقوطی مهارنشدنی بینجامد.

@@ -47,6 +47,7 @@ disciplines:
 - ski-mountaineering
 - high-altitude-mountaineering
 - glacier-travel
+published: false
 ---
 
 ## مرور تاریخی مسیر

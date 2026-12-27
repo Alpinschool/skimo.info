@@ -48,6 +48,7 @@ tags:
 - rescue
 - equipment
 hero_image_id: avalanche-probe-training
+published: false
 ---
 
 المسبار ذو التدريج الواضح بالسنتيمتر يُظهر عمق الطمر فورًا، وهذا العمق يحدد نقطة بدء خندق الحفر من أسفل المنحدر في الحفر المنظم.

@@ -43,6 +43,7 @@ references:
   url: https://www.avalanches.org/
   note: چارچوب اروپایی پیش‌بینی خطر بهمن و اطلاع‌رسانی خطر.
 hero_image_id: avalanche-rescue-training
+published: false
 ---
 
 ## چرا آموزش رسمی بهتر از آزمون و خطاست

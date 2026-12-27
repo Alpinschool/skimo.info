@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: کانون مهم کوهنوردی قفقاز بزرگ؛ قله‌های یخچالی (تتنولدی، لایلا)، نمادهای فنی گرانیت و میکس (اوشبا، شخارا) و اکسپدیشن زمستانی.
 hero_image_id: svaneti-mount-ushba
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

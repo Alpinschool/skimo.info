@@ -76,6 +76,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: أعلى كتلة للتسلق الشتوي في شمال إفريقيا، بصعود بالكرامبون وفأس الجليد إلى توبقال (4,167 م) وأوانوكريم وأخاديد مختلطة شتوية أحيانًا وحواف صخرية جبلية.
 hero_image_id: high-atlas-toubkal
+published: false
 ---
 
 ## تسلق جبال موثق بالزلاجات في إفريقيا، مع واقعية بشأن الثلج

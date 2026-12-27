@@ -36,6 +36,7 @@ references:
   url: https://www.sac-cas.ch/
   note: راهنمای ساختن رد و صرفه‌جویی انرژی.
 hero_image_id: snowbird-glacier-skinning
+published: false
 ---
 
 ## ۱. گام لغزان و پخش وزن

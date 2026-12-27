@@ -24,6 +24,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: couloir-casserousse-winter
+published: false
 ---
 
 قبل دخول الأخدود يجب تقييم استقرار الثلج في داخله والأخطار فوقه، كالأفاريز الثلجية وتسخين الشمس للجدران الصخرية المحيطة.

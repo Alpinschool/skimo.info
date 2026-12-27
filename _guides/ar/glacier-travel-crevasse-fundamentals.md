@@ -34,6 +34,7 @@ references:
 related_ids:
 - guide-ar-rope-systems-rescue-awareness
 - guide-ar-winter-ice-mixed-hazards
+published: false
 ---
 
 ## كيف تغير الأنهار الجليدية جولة التزلج

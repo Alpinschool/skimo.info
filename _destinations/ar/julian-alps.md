@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: تراث جيري غني، بجدران كبرى متعددة المراحل (الواجهة الشمالية لتريغلاف) وأخاديد شتوية مختلطة وتسلق جليد في Tamar وLogarska Dolina، منفصل عن جولات الزلاجات.
 hero_image_id: julian-alps-triglav
+published: false
 ---
 
 ## لماذا تهم الألب الجوليانية تسلق الجبال بالزلاجات

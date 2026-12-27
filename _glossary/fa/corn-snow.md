@@ -23,6 +23,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: colchuck-spring-tour
+published: false
 ---
 
 وقتی گرما بیش از لایهٔ نازک سطحی را نرم کند، بازهٔ مناسب فرود گذشته است و خطر [بهمن برف خیس]({{ '/fa/glossary/wet-snow-avalanche/' | relative_url }}) بیشتر می‌شود.

@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: قله‌های کلاسیک یخچالی و میکس تیان‌شان (قلهٔ کاراکول ۵٬۲۱۶ متر، جیگیت ۵٬۱۷۰ متر) برای اکسپدیشن آلپی و تور دورافتادهٔ زمستانی.
 hero_image_id: tian-shan-terskey-alatau
+published: false
 ---
 
 ## تور قاره‌ای تیان‌شان فراتر از آلپ

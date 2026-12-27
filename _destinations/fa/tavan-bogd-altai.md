@@ -72,6 +72,7 @@ alpine_activities:
 - expedition-mountaineering
 - high-altitude-mountaineering
 wider_alpine_notes: ثبت‌شده در اکسپدیشن‌های اسکی با راهنمای IFMGA (مانند Jagged Globe) با صعود خویتن، نایرامدال و مالچین از یخچال پوتانین.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان اکسپدیشنی

@@ -68,6 +68,7 @@ alpine_activities:
 - snowfield-travel
 - mountain-navigation
 wider_alpine_notes: کوهنوردی دورافتادهٔ زمستانی و عبور چندروزه از برف‌زار دره‌های زاگرس با زیرساخت اندک و چرخهٔ سنگین توفان زمستان.
+published: false
 ---
 
 ## مرور جغرافیایی

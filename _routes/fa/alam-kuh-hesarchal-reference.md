@@ -55,6 +55,7 @@ sources:
   url: https://skimo.info/destinations/alam-kuh/
 - title: Iran Mountaineering Federation (IMSF)
   url: https://msfi.ir/
+published: false
 ---
 
 ## مرور تاریخی مسیر

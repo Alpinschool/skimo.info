@@ -55,6 +55,7 @@ sources:
   url: https://skitour.fr/topos/2954
 - title: Peakbagger — Kackar Dagi
   url: https://www.peakbagger.com/peak.aspx?pid=10441
+published: false
 ---
 
 ## نظرة تاريخية على المسار

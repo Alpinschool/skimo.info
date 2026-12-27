@@ -42,6 +42,7 @@ hero_image_id: ice-climbing-winter
 related_ids:
 - guide-fa-glacier-travel-crevasse-fundamentals
 - guide-fa-rope-systems-rescue-awareness
+published: false
 ---
 
 ## خطرهای مشترک اسکی کوهستان و کوهنوردی زمستانی

@@ -75,6 +75,7 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: انضمت باكستان إلى ISMF عضوًا كاملًا عام 2025 (اتحاد الرياضات الشتوية في باكستان)؛ وشيمشال موطن أقوى مجتمع محلي للتسلق العالي وتسلق الجبال بالزلاجات في باكستان.
+published: false
 ---
 
 ## الطابع الجغرافي ومستويا التزلج في قراقرم

@@ -74,6 +74,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: سومین کوه بلند ایران؛ در گذشته میزبان جشنوارهٔ بین‌المللی اسکیموی سبلان بوده و برای هم‌هوایی به‌خوبی با سهند همراه می‌شود.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

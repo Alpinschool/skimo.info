@@ -51,6 +51,7 @@ disciplines:
 - glacier-travel
 - technical-snow-climbing
 hero_image_id: oetztal-wildspitze
+published: false
 ---
 
 ## الطابع التاريخي للمسار

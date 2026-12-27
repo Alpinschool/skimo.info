@@ -26,6 +26,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 پوستی که درست بریده شده باشد، در هر دو طرف اسکی حدود ۲ میلی‌متر از لبهٔ فولادی را آزاد می‌گذارد تا لبه در تراورس‌های سفت گیر کند. صفحهٔ [پوست اسکی، کرامپون اسکی و باتوم]({{ '/fa/equipment/skins-crampons-poles/' | relative_url }}) را هم ببینید.

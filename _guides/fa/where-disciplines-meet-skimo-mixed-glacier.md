@@ -33,6 +33,7 @@ references:
 - title: UIAA Mountaineering & Safety Commission Resources
   url: https://www.theuiaa.org/safety/
 hero_image_id: cosmiques-arete
+published: false
 ---
 
 ## چرا مرز رشته‌ها در هدف‌های ترکیبی مهم است

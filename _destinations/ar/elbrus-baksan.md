@@ -71,6 +71,7 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: مركز تاريخي لتسلق الجبال وتسلقها بالزلاجات في روسيا، يشمل واجهات غرانيتية وجليدية تقنية في أديل سو والمقتربات الشمالية لأوشبا إلى جانب إلبروس.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

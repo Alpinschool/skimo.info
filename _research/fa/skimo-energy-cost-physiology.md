@@ -24,6 +24,7 @@ references:
 - title: International Journal of Sports Physiology and Performance (Endurance & Winter Sports Literature)
   url: https://journals.humankinetics.com/view/journals/ijspp/ijspp-overview.xml
 hero_image_id: skimo-world-cup-race
+published: false
 ---
 
 ## هزینهٔ متابولیک وزن دور از مرکز بدن

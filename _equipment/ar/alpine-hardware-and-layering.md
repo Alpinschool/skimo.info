@@ -41,6 +41,7 @@ disciplines:
 - ski-touring
 - winter-mountaineering
 hero_image_id: touring-boot-crampons
+published: false
 ---
 
 ## كيف تلبس للتجوال بالزلاجات: نظام الطبقات الثلاث

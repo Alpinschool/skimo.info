@@ -36,6 +36,7 @@ references:
   url: https://www.sac-cas.ch/
   note: إرشادات شق المسار وتوفير الطاقة.
 hero_image_id: snowbird-glacier-skinning
+published: false
 ---
 
 ## 1. خطوة الانزلاق وتوزيع الوزن

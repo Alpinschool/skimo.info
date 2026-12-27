@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - alpine-mountaineering
 wider_alpine_notes: ازبکستان در ۲۰۲۵ عضو کامل ISMF شد؛ چیمگان و بلدرسای تور یک‌روزهٔ در دسترس را با دهلیزهای تند چیمگان بزرگ همراه می‌کنند.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

@@ -40,6 +40,7 @@ disciplines:
 - ski-mountaineering
 - ski-touring
 hero_image_id: pin-binding-closeup
+published: false
 ---
 
 ## فیکس پین، هیبریدی و فریمی

@@ -22,6 +22,7 @@ related_ids:
 - event-fa-milano-cortina-2026-skimo-debut
 - research-fa-skimo-energy-cost-physiology
 hero_image_id: pierra-menta-winter
+published: false
 ---
 
 ## ویژگی مسابقه

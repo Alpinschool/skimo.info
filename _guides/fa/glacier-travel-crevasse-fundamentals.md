@@ -34,6 +34,7 @@ references:
 related_ids:
 - guide-fa-rope-systems-rescue-awareness
 - guide-fa-winter-ice-mixed-hazards
+published: false
 ---
 
 ## یخچال چه چیزی را در اسکی تورینگ عوض می‌کند

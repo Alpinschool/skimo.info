@@ -72,6 +72,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: مرکز تاریخی کوهنوردی آسیای مرکزی؛ دیواره‌های گرانیتی، مسیرهای میکس، یخ‌نوردی و کوهنوردی یخچالی پیرامون تویوک‌سو.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

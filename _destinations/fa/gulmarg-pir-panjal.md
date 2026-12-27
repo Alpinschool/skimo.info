@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: شناخته‌شده‌ترین زمین برف عمیق جنوب آسیا برای اسکی کوهستان؛ با وجود نزدیکی بالابر، انضباط جدی خارج از پیست می‌خواهد.
+published: false
 ---
 
 ## ویژگی جغرافیایی و تودهٔ برف هیمالیا

@@ -74,6 +74,7 @@ alpine_activities:
 - alpine-expedition-climbing
 - expedition-mountaineering
 wider_alpine_notes: موثقة في Alpine Journal وأرشيفات Mount Everest Foundation (مثل بعثات Transpamirs وفانج وAkademii Nauk بالزلاجات).
+published: false
 ---
 
 ## الطابع الجغرافي وواقع البعثة

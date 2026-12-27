@@ -26,6 +26,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: pin-binding-closeup
+published: false
 ---
 
 دربارهٔ انواع فیکس و تنظیم رهاسازی در [صفحهٔ فیکس پین]({{ '/fa/equipment/pin-bindings/' | relative_url }}) بیشتر بخوانید.

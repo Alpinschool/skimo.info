@@ -24,6 +24,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: couloir-casserousse-winter
+published: false
 ---
 
 پیش از ورود به دهلیز، هم پایداری برف درون آن را بسنجید و هم خطرهای بالای سر را؛ مانند نقاب برفی و گرم شدن دیواره‌های سنگی کناری در آفتاب.

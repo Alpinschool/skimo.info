@@ -71,6 +71,7 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: مرکز پرآوازهٔ صعود آلپی؛ مسیرهای کلاسیک یخچال (مون‌بلان، درهٔ سفید)، یال‌های میکس (Arête des Cosmiques)، دیواره‌های بزرگ گرانیتی (Grand Capucin و Dru) و یخ آبشار آرژانتیر، همگی جدا از فرود اسکی کوهستان.
 hero_image_id: chamonix-mont-blanc-winter
+published: false
 ---
 
 ## ویژگی جغرافیایی

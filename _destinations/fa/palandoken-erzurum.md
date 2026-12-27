@@ -69,6 +69,7 @@ alpine_activities:
 - winter-mountaineering
 - ice-climbing
 wider_alpine_notes: کانون مهم زمستانی آناتولی شرقی با آموزش اسکیموی TDF، مسابقهٔ Ejder SkiMo و یخ‌نوردی زمستانی نزدیک در اوزوندره.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

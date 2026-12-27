@@ -40,6 +40,7 @@ disciplines:
 - ski-touring
 - technical-snow-climbing
 hero_image_id: touring-boot-inserts
+published: false
 ---
 
 ## أحذية التجوال مقابل أحذية المنتجع الألبية

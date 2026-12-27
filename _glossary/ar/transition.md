@@ -29,6 +29,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: storebjorn-transition
+published: false
 ---
 
 يحميك الترتيب الثابت لخطوات التحويل من ضياع الجلود في رياح القمة ومن البرد بسبب ملابس الصعود الرطبة.

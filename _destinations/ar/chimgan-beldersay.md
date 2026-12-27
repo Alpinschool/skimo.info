@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - alpine-mountaineering
 wider_alpine_notes: نالت أوزبكستان العضوية الكاملة في ISMF عام 2025؛ ويجمع تشيمغان وبيلديرساي جولات يومية سهلة الوصول مع أخاديد شديدة على تشيمغان الكبرى.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

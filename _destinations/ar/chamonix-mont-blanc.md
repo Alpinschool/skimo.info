@@ -71,6 +71,7 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: مركز عالمي للتسلق الجبلي، بمسارات جليدية كلاسيكية (مون بلان، الوادي الأبيض) وحواف مختلطة (Arête des Cosmiques) وجدران غرانيتية كبرى (Grand Capucin وDru) وشلالات أرجنتيير المتجمدة، وكلها منفصلة عن النزول بالزلاجات.
 hero_image_id: chamonix-mont-blanc-winter
+published: false
 ---
 
 ## الطابع الجغرافي

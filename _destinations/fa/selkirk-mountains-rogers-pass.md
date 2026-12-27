@@ -76,6 +76,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: مرکز تاریخی صعود آلپی آمریکای شمالی (Mount Sir Donald، Uto Peak، Illecillewaet Névé) با کوهنوردی یخچالی، یال‌های کوارتزیتی تابستان و طول‌های یخ و میکس زمستان.
 hero_image_id: rogers-pass-selkirks
+published: false
 ---
 
 ## معیار اسکی کوهستان آمریکای شمالی

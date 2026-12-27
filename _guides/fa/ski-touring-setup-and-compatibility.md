@@ -41,6 +41,7 @@ references:
   url: https://www.iso.org/
   note: استاندارد ایمنی و آزمون رهاسازی مکانیکی فیکس تورینگ.
 hero_image_id: pin-binding-closeup
+published: false
 ---
 
 ## چرا سازگاری سامانه مهم است

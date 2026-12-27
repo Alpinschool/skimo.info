@@ -30,6 +30,7 @@ references:
 - title: UIAA Medical Commission — Nutrition & hydration in the mountains
   url: https://www.theuiaa.org/mountain-medicine/medical-advice/
   note: إطار طب الجبال للبرد والارتفاع وإدارة السوائل والطاقة.
+published: false
 ---
 
 ## ما معنى «كفاءة الصعود» في التجوال بالزلاجات؟

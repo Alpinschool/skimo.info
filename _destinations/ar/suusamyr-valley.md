@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: يكمل تيرسكي ألاتو في شرق قيرغيزستان (جيرغالان وكاراكول)، بوصول أسرع من بيشكيك وهضبة عالية واسعة بلا أشجار.
+published: false
 ---
 
 ## الطابع الجغرافي وإمكانات التجوال

@@ -69,6 +69,7 @@ alpine_activities:
 - winter-mountaineering
 - ice-climbing
 wider_alpine_notes: مركز شتوي رئيسي في الأناضول الشرقي يجمع تعليم السكيمو لدى TDF وسباقات Ejder SkiMo وتسلق الجليد الشتوي القريب في أوزونديره.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: مرجع لتجوال بداية الموسم في غابات آسيا الوسطى وحوافها، ويتباين بوضوح مع تيان شان العالية الجليدية.
+published: false
 ---
 
 ## الطابع الجغرافي وثلج بداية الموسم

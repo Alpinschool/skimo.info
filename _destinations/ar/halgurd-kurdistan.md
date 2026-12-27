@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-expedition-climbing
 - mountain-navigation
 wider_alpine_notes: موقع أول نزول كامل بالزلاجات لهلكورد موثق في AAJ (2011) ومبادرات سنوية مثل مهرجان جومان الشتوي وIraq Ski Rally.
+published: false
 ---
 
 ## الطابع الجغرافي والنشاط الموثق

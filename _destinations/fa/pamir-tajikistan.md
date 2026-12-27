@@ -74,6 +74,7 @@ alpine_activities:
 - alpine-expedition-climbing
 - expedition-mountaineering
 wider_alpine_notes: ثبت‌شده در Alpine Journal و آرشیو Mount Everest Foundation (مانند اکسپدیشن‌های Transpamirs و ونج و Akademii Nauk).
+published: false
 ---
 
 ## ویژگی جغرافیایی و واقعیت اکسپدیشن

@@ -71,6 +71,7 @@ alpine_activities:
 - winter-mountaineering
 - technical-snow-climbing
 wider_alpine_notes: محل مسابقهٔ تأییدشدهٔ ISMF و میزبان قهرمانی ملی اسکی کوهستان ترکیه، در کنار صعودهای کلاسیک زمستانی.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

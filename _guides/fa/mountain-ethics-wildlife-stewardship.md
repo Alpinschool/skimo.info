@@ -34,6 +34,7 @@ references:
 - title: Leave No Trace — Winter recreation principles
   url: https://lnt.org/
   note: اصول زباله، شب‌مانی و پرهیز از مزاحمت برای حیات‌وحش، متناسب با سفر روی برف.
+published: false
 ---
 
 ## چرا اخلاق زمستانی در تور اسکی مهم است

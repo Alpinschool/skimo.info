@@ -21,6 +21,7 @@ related_ids:
 - event-ar-pierra-menta
 - route-ar-chamonix-zermatt-haute-route
 hero_image_id: patrouille-des-glaciers
+published: false
 ---
 
 ## طابع السباق

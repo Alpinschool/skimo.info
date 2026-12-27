@@ -74,6 +74,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: ثالث أعلى جبل في إيران؛ استضاف سابقًا مهرجان سبلان الدولي للسكيمو، ويناسب جمعه مع جبل سهند للتأقلم.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

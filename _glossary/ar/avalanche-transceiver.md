@@ -26,6 +26,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: avalanche-transceiver
+published: false
 ---
 
 راجع المعدات الإلزامية واحتياطات التداخل في [جهاز البحث والمجرفة والمسبار]({{ '/ar/equipment/avalanche-rescue-trio/' | relative_url }}).

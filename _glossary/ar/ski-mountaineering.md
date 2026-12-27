@@ -35,6 +35,7 @@ tags:
 - terminology
 - fundamentals
 hero_image_id: alpine-skimo-hero
+published: false
 ---
 
 للتعرف إلى الرياضة ابدأ بصفحة [التعلم]({{ '/ar/learn/' | relative_url }}). ولفهم الفرق في الاستخدام والخطوات الأولى اقرأ [التجوال بالزلاجات للمبتدئين]({{ '/ar/guides/ski-touring-for-beginners/' | relative_url }}).

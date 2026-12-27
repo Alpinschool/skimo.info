@@ -71,6 +71,7 @@ alpine_activities:
 - alpine-mountaineering
 - winter-mountaineering
 wider_alpine_notes: مرکز تاریخی کوهنوردی و اسکی کوهستان روسیه؛ جبهه‌های فنی گرانیت و یخ آدیل‌سو و مسیرهای شمالی اوشبا در کنار البروس.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

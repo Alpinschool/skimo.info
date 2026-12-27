@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 الجلود المقصوصة جيدًا تترك نحو 2 مم من الحافة الفولاذية مكشوفة على جانبي الزلاجة كي تثبت الحافة عند العبور الجانبي على الثلج الصلب. راجع أيضًا صفحة [جلود التسلق وكرامبون الزلاجات والعصي]({{ '/ar/equipment/skins-crampons-poles/' | relative_url }}).

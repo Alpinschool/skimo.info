@@ -72,6 +72,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: کوهنوردی آتشفشان در ارتفاع زیاد تا ۵٬۶۰۹ متر، نیازمند هم‌هوایی زمستانی، مدیریت سرمای باد و صعود با کرامپون و کلنگ روی برف یخ‌زدهٔ آتشفشانی.
+published: false
 ---
 
 ## مرور جغرافیایی و نکته‌ای دربارهٔ ارتفاع

@@ -34,6 +34,7 @@ references:
 - title: Leave No Trace — Winter recreation principles
   url: https://lnt.org/
   note: مبادئ النفايات والتخييم وعدم إزعاج الحياة البرية مكيّفة للتنقل على الثلج.
+published: false
 ---
 
 ## لماذا تهم الأخلاقيات الشتوية في جولات التزلج

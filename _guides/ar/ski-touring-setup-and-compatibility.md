@@ -41,6 +41,7 @@ references:
   url: https://www.iso.org/
   note: معيار السلامة واختبار التحرير الميكانيكي لمثبتات التجوال.
 hero_image_id: pin-binding-closeup
+published: false
 ---
 
 ## لماذا يهم توافق النظام

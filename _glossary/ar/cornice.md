@@ -27,6 +27,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: snow-cornice-ridge
+published: false
 ---
 
 اترك مسافة واسعة من الأفاريز وسر على الجانب المعرض للريح، ولا سيما في فترات ما بعد الظهر الدافئة أو عند ضعف الرؤية.

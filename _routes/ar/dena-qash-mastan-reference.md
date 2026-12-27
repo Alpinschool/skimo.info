@@ -54,6 +54,7 @@ sources:
   url: https://skimo.info/destinations/dena/
 - title: IMSF
   url: https://msfi.ir/
+published: false
 ---
 
 ## نظرة تاريخية على المسار

@@ -70,6 +70,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: 'تختلف بوضوح عن القوقاز الكبرى الجليدية: تجوال على ثلج بحري بودري ودراسة للغطاء الشتوي بلا مخاطر جليدية.'
+published: false
 ---
 
 ## الطابع الجغرافي وإمكانات التجوال

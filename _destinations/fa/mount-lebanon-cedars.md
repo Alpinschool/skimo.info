@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: اسکی تورینگ کم‌نظیر ساحلی شرق مدیترانه با چشم‌انداز دریا؛ لبنان در ۲۰۲۵ عضو کامل ISMF شد.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

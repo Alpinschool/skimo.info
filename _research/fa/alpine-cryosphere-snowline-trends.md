@@ -27,6 +27,7 @@ references:
 - title: World Meteorological Organization (WMO) — Cryosphere & Mountain Weather
   url: https://wmo.int/
 hero_image_id: aletsch-glacier-cryosphere
+published: false
 ---
 
 ## اثر مستقیم بر زمین اسکی کوهستان

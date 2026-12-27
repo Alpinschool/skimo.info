@@ -77,6 +77,7 @@ alpine_activities:
 - alpine-expedition-climbing
 wider_alpine_notes: ساحة كبرى لتسلق الجبال في نصف الكرة الجنوبي، بقمم تقنية كثيفة الجليد (أوراكي أو Mount Cook بارتفاع 3,724 م وMount Tasman) وواجهات جليدية وحواف مختلطة يحكمها طقس بحري.
 hero_image_id: southern-alps-aoraki
+published: false
 ---
 
 ## تسلق جليدي في نصف الكرة الجنوبي

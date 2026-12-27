@@ -58,6 +58,7 @@ sources:
   url: https://peakbagger.com/peak.aspx?pid=10465
 - title: SKIMO Sabalan destination profile
   url: https://skimo.info/destinations/sabalan-iran/
+published: false
 ---
 
 ## مرور تاریخی مسیر

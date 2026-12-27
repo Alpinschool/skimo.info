@@ -39,6 +39,7 @@ references:
 - title: German Alpine Club (DAV) — 10 Rules for Resort Ski Touring
   url: https://www.alpenverein.de/
   note: الگوی رایج اروپایی برای صعود ایمن در پیست.
+published: false
 ---
 
 ## چرا صعود در پیست نقطهٔ شروع خوبی است

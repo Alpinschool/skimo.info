@@ -72,6 +72,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: تسلق بركاني عالٍ حتى 5,609 م يتطلب تأقلمًا شتويًا وإدارة لبرودة الريح وصعودًا بالكرامبون وفأس الجليد على حقول ثلج بركانية متجمدة.
+published: false
 ---
 
 ## نظرة جغرافية وملاحظة عن الارتفاع

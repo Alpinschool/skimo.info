@@ -40,6 +40,7 @@ related_ids:
 - guide-fa-ski-touring-setup-and-compatibility
 permalink: /fa/equipment/ice-axes-crampons-technical-protection/
 hero_image_id: crampons-glacier
+published: false
 ---
 
 ## ابزار ویژهٔ هر رشته و تجهیزات مشترک

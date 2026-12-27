@@ -22,6 +22,7 @@ related_ids:
 - event-ar-milano-cortina-2026-skimo-debut
 - research-ar-skimo-energy-cost-physiology
 hero_image_id: pierra-menta-winter
+published: false
 ---
 
 ## طابع السباق

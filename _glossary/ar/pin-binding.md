@@ -25,6 +25,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: pin-binding-closeup
+published: false
 ---
 
 اقرأ المزيد عن فئات المثبتات وإعدادات التحرير في [صفحة المثبتات الدبوسية]({{ '/ar/equipment/pin-bindings/' | relative_url }}).

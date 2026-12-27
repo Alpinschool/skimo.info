@@ -71,6 +71,7 @@ alpine_activities:
 - winter-mountaineering
 - technical-snow-climbing
 wider_alpine_notes: موقع منافسات معتمد من ISMF يستضيف البطولة الوطنية التركية لتسلق الجبال بالزلاجات إلى جانب صعودات شتوية كلاسيكية.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

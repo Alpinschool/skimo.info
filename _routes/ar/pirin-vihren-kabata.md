@@ -56,6 +56,7 @@ sources:
   url: https://www.pss-bg.bg/
 - title: SKIMO Pirin destination
   url: https://skimo.info/destinations/pirin-mountains/
+published: false
 ---
 
 ## نظرة تاريخية على المسار

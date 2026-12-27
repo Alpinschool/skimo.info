@@ -43,6 +43,7 @@ references:
   url: https://www.avalanches.org/
   note: الإطار الأوروبي لنشرات الانهيارات والتواصل بشأن المخاطر.
 hero_image_id: avalanche-rescue-training
+published: false
 ---
 
 ## لماذا يتفوق التعليم المنظم على التجربة والخطأ

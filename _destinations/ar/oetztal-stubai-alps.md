@@ -65,6 +65,7 @@ alpine_activities:
 - winter-mountaineering
 wider_alpine_notes: تسلق جليدي واسع (فيلدشبيتسه وفايسكوغل) وتسلق جليد شتوي في واديي شتوباي وبيتستال وعبور كلاسيكي للحواف إلى جانب تسلق الجبال بالزلاجات.
 hero_image_id: oetztal-wildspitze
+published: false
 ---
 
 ## الطابع الجغرافي

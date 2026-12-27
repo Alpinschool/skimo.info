@@ -73,6 +73,7 @@ alpine_activities:
 - alpine-expedition-climbing
 - mountain-navigation
 wider_alpine_notes: محل نخستین فرود کامل ثبت‌شدهٔ هلگورد با اسکی در AAJ (۲۰۱۱) و برنامه‌های سالانهٔ جشنوارهٔ زمستانی چومان و Iraq Ski Rally.
+published: false
 ---
 
 ## ویژگی جغرافیایی و فعالیت مستند

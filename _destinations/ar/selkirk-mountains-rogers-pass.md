@@ -76,6 +76,7 @@ alpine_activities:
 - alpine-rock-climbing
 wider_alpine_notes: مركز تاريخي للتسلق الجبلي في أمريكا الشمالية (Mount Sir Donald وUto Peak وIllecillewaet Névé) يجمع تسلق الأنهار الجليدية وحواف الكوارتزيت الصيفية ومراحل الجليد والمختلط شتاء.
 hero_image_id: rogers-pass-selkirks
+published: false
 ---
 
 ## مرجع تسلق الجبال بالزلاجات في أمريكا الشمالية

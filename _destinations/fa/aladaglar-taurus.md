@@ -72,6 +72,7 @@ alpine_activities:
 - alpine-rock-climbing
 - snowfield-travel
 wider_alpine_notes: شاخص‌ترین منطقهٔ صعود آلپی ترکیه با دیواره‌های آهکی چندطوله، مسیرهای میکس زمستانی و فلات‌های بلند کارستی.
+published: false
 ---
 
 ## ویژگی جغرافیایی و اسکی کوهستان

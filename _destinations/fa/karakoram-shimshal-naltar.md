@@ -75,6 +75,7 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: پاکستان در ۲۰۲۵ عضو کامل ISMF شد (فدراسیون ورزش‌های زمستانی پاکستان)؛ شیمشال خانهٔ نیرومندترین جامعهٔ بومی صعود ارتفاع بالا و اسکی کوهستان پاکستان است.
+published: false
 ---
 
 ## ویژگی جغرافیایی و دو تراز اسکی قراقروم

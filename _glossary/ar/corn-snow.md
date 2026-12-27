@@ -25,6 +25,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: colchuck-spring-tour
+published: false
 ---
 
 عندما يلين الثلج أعمق من الطبقة السطحية الرقيقة يكون الوقت المناسب للنزول قد فات، ويزداد خطر [انهيار الثلج الرطب]({{ '/ar/glossary/wet-snow-avalanche/' | relative_url }}).

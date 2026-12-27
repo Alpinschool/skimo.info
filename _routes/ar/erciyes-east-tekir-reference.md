@@ -55,6 +55,7 @@ sources:
   url: https://www.peakbagger.com/peak.aspx?pid=10442
 - title: SKIMO Erciyes destination
   url: https://skimo.info/destinations/erciyes-anatolia/
+published: false
 ---
 
 ## نظرة تاريخية على المسار

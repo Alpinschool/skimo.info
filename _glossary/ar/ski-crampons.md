@@ -26,6 +26,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: ski-crampons-harscheisen
+published: false
 ---
 
 ركّب كرامبون الزلاجات دائمًا قبل دخول المنحدرات الشديدة المتجمدة، حيث قد يؤدي فقدان الثبات إلى انزلاق لا يمكن إيقافه.

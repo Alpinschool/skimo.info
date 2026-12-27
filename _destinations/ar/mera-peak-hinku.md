@@ -78,6 +78,7 @@ alpine_activities:
 - expedition-mountaineering
 - alpine-expedition-climbing
 wider_alpine_notes: أول صعود ونزول موثق بالزلاجات في American Alpine Journal لعام 1992، ويبرزه بحث نيبالي محكّم من IFMGA هدفًا رئيسيًا بعلو 6,000 م في نيبال.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات على 6,000 م

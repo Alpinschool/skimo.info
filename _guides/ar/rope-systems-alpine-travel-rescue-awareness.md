@@ -38,6 +38,7 @@ hero_image_id: crevasse-rescue-pulley
 related_ids:
 - guide-ar-glacier-travel-crevasse-fundamentals
 - guide-ar-winter-ice-mixed-hazards
+published: false
 ---
 
 ## الحبل المناسب للتضاريس

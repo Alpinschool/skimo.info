@@ -53,6 +53,7 @@ disciplines:
 - high-altitude-mountaineering
 - winter-mountaineering
 hero_image_id: damavand-polour
+published: false
 ---
 
 ## نظرة تاريخية على المسار

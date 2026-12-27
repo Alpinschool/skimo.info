@@ -42,6 +42,7 @@ references:
   url: https://www.slf.ch/
   note: معايير تجهيز ثلاثي الإنقاذ الإلزامي.
 hero_image_id: touring-skis-pack
+published: false
 ---
 
 ## كيف تستخدم هذه القائمة

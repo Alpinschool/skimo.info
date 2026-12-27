@@ -18,6 +18,7 @@ tags:
 - expeditions
 show_safety_notice: true
 hero_image_id: storebjorn-transition
+published: false
 ---
 
 ## چرا SKIMO گزارش میدانی را از معرفی مسیر جدا می‌کند

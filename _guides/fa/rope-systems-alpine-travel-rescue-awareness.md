@@ -38,6 +38,7 @@ hero_image_id: crevasse-rescue-pulley
 related_ids:
 - guide-fa-glacier-travel-crevasse-fundamentals
 - guide-fa-winter-ice-mixed-hazards
+published: false
 ---
 
 ## طناب متناسب با زمین

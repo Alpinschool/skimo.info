@@ -74,6 +74,7 @@ alpine_activities:
 - high-altitude-mountaineering
 - mixed-climbing
 wider_alpine_notes: مركز كبير لتسلق الجبال في جورجيا، بمسارات كازبيك الجليدية وأبراج تشاوخي الجيرية وشلالات الجليد الشتوية في واديي سنو وتروسو.
+published: false
 ---
 
 ## الطابع الجغرافي وتسلق الجبال بالزلاجات

@@ -27,6 +27,7 @@ tags:
 - glossary
 - terminology
 hero_image_id: south-tyrol-avalanche
+published: false
 ---
 
 برای شناخت بیشتر سازوکار فیزیکی، [صفحهٔ ایمنی کوهستان]({{ '/fa/safety/' | relative_url }}) و [دگرگونی تودهٔ برف]({{ '/fa/research/snowpack-metamorphism-weak-layers/' | relative_url }}) را بخوانید.

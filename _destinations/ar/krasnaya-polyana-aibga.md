@@ -68,6 +68,7 @@ alpine_activities:
 - winter-mountaineering
 - mountain-navigation
 wider_alpine_notes: نظير بحري لبريإلبروسيه، بثلوج عميقة على ارتفاعات معتدلة ومن دون نقص شديد في الأكسجين.
+published: false
 ---
 
 ## الطابع الجغرافي والتجوال بالزلاجات

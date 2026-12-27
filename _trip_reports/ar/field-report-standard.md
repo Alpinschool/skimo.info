@@ -18,6 +18,7 @@ tags:
 - expeditions
 show_safety_notice: true
 hero_image_id: storebjorn-transition
+published: false
 ---
 
 ## لماذا يفصل SKIMO التقارير الميدانية عن ملفات المسارات

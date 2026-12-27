@@ -76,6 +76,7 @@ alpine_activities:
 - multi-pitch-alpine
 wider_alpine_notes: صعود برج‌های گرانیتی پیرامون Refugio Frey (مسیرهای کلاسیک چندطوله و سنگ و میکس زمستانی) در کنار کوهنوردی یخچالی ترونادور.
 hero_image_id: bariloche-cerro-catedral
+published: false
 ---
 
 ## تور گرانیت و جنگل لنگا در نیمکرهٔ جنوبی

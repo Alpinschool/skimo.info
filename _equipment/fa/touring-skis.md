@@ -39,6 +39,7 @@ disciplines:
 - ski-mountaineering
 - ski-touring
 hero_image_id: touring-skis-pack
+published: false
 ---
 
 ## چگونه پهنای کمر اسکی تورینگ را انتخاب کنیم

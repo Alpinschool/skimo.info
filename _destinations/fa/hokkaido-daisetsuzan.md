@@ -73,6 +73,7 @@ alpine_activities:
 - winter-mountaineering
 - snowfield-travel
 wider_alpine_notes: شرایط نیمه‌قطبی کوهنوردی زمستانی بالای مرز درخت در آساهیداکه، کوروداکه و توکاچیداکه، لایه‌بندی کامل سرما، سنجش تختهٔ بادی و ناوبری در سپیدکوری می‌خواهد.
+published: false
 ---
 
 ## ویژگی جغرافیایی

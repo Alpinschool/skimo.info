@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 پیش از رفتن سراغ صعودهای تند بهاری، بستن سریع و محکم اسکی به صورت مورب روی کولهٔ تور را تمرین کنید.

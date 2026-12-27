@@ -25,6 +25,7 @@ related_terms:
 tags:
 - glossary
 - terminology
+published: false
 ---
 
 التدرب على انعطاف نظيف على منحدرات معتدلة يقي من الإرهاق وفقدان التوازن في العبور المكشوف. تجد الطريقة في [الصعود بالجلود وانعطاف الركلة والتحويل]({{ '/ar/guides/uphill-skinning-kick-turns-transitions/' | relative_url }}).

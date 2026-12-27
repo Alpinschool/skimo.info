@@ -56,6 +56,7 @@ sources:
   url: https://www.chamoniarde.com/
 permalink: /ar/routes/chamonix-cosmiques-arete-alpine-mixed/
 hero_image_id: cosmiques-arete
+published: false
 ---
 
 ## حدود التخصص: تسلق مختلط في قطاع للسكيمو

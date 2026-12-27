@@ -65,6 +65,7 @@ alpine_activities:
 - winter-mountaineering
 wider_alpine_notes: کوهنوردی گستردهٔ یخچالی (ویلداشپیتسه، وایس‌کوگل)، یخ‌نوردی زمستانی دره‌های اشتوبای و پیتس‌تال و تراورس کلاسیک یال در کنار اسکی کوهستان.
 hero_image_id: oetztal-wildspitze
+published: false
 ---
 
 ## ویژگی جغرافیایی
