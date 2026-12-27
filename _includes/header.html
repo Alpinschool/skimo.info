@@ -19,7 +19,7 @@
 
     <div class="header-tools">
       {% if page.layout != "landing" %}
-      <a class="icon-btn" href="{{ lang_prefix | append: '/search/' | relative_url }}" aria-label="{{ t.search }}">
+      <a class="icon-btn"{% if lang_obj.page_by_page %} data-cta{% endif %} href="{{ lang_prefix | append: '/search/' | relative_url }}" aria-label="{{ t.search }}">
         <span aria-hidden="true">&#128269;</span>
         <span class="search-label">{{ t.search }}</span>
       </a>
@@ -41,11 +41,13 @@
   </div>
 
   {% if nav and nav.secondary %}
+  {% include live-nav.html items=nav.secondary %}
+  {% if nav_items.size > 0 %}
   <div class="secondary-strip">
     <div class="wrap">
       <nav aria-label="{{ t.secondary_nav }}">
         <ul class="secondary-strip__list">
-          {% for item in nav.secondary %}
+          {% for item in nav_items %}
           <li>
             <a href="{{ item.url | relative_url }}"{% if page.url == item.url or page.section == item.section %} aria-current="page"{% endif %}>{{ item.title }}</a>
           </li>
@@ -55,26 +57,33 @@
     </div>
   </div>
   {% endif %}
+  {% endif %}
 
   {% if nav %}
   <div id="mobile-nav-drawer" class="mobile-drawer" data-nav-drawer>
     <div class="wrap">
+      {% include live-nav.html items=nav.primary %}
+      {% if nav_items.size > 0 %}
       <div class="mobile-drawer__group">
         <p class="mobile-drawer__label">{{ t.primary_nav }}</p>
         <ul>
-          {% for item in nav.primary %}
+          {% for item in nav_items %}
           <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
           {% endfor %}
         </ul>
       </div>
+      {% endif %}
+      {% include live-nav.html items=nav.secondary %}
+      {% if nav_items.size > 0 %}
       <div class="mobile-drawer__group">
         <p class="mobile-drawer__label">{{ t.secondary_nav }}</p>
         <ul>
-          {% for item in nav.secondary %}
+          {% for item in nav_items %}
           <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
           {% endfor %}
         </ul>
       </div>
+      {% endif %}
     </div>
   </div>
   {% endif %}

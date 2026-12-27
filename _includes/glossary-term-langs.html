@@ -1,0 +1,14 @@
+{%- comment -%}
+  Sets term_langs to the editions whose name for this glossary entry may be shown:
+  an edition that publishes page by page shows it once its own entry is live.
+{%- endcomment -%}
+{%- include active-languages.html -%}
+{%- capture entry_index -%}{%- include_cached translation-index.html -%}{%- endcapture -%}
+{%- assign term_langs = "" | split: "," -%}
+{%- for entry_lang in active_langs -%}
+  {%- if entry_lang.page_by_page -%}
+    {%- capture entry_token -%}<<{{ include.tid }}>>{{ entry_lang.code }}|{%- endcapture -%}
+    {%- unless entry_index contains entry_token -%}{%- continue -%}{%- endunless -%}
+  {%- endif -%}
+  {%- assign term_langs = term_langs | push: entry_lang -%}
+{%- endfor -%}
