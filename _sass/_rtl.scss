@@ -62,6 +62,14 @@
   }
 }
 
+@media (max-width: 640px) {
+  [dir="rtl"] th,
+  [dir="rtl"] td {
+    padding: 0.6rem 0.4rem;
+    font-size: 0.9rem;
+  }
+}
+
 // :where() keeps the specificity of a bare "ol", so lists that hide their markers still do
 :where(:lang(fa)) ol {
   list-style-type: persian;
