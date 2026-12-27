@@ -67,7 +67,7 @@
         "continent": {{ doc.continent | default: "" | jsonify }},
         "continent_label": {{ cont_obj.label[dlang] | default: doc.continent | default: "" | jsonify }},
         "classification": {{ doc.classification | default: "" | jsonify }},
-        "classification_label": {{ cls_obj.label[dlang] | default: "" | jsonify }},
+        "classification_label": {{ cls_obj.label[dlang] | default: cls_obj.label.en | default: "" | jsonify }},
         "discovery_categories": {{ doc.discovery_categories | default: empty_arr | jsonify }},
         "country": {{ doc.country | default: "" | jsonify }},
         "mountain_range": {{ doc.range | default: doc.mountain_range | default: "" | jsonify }},

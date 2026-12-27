@@ -1,0 +1,5 @@
+{%- assign tl_t = site.data.translations[include.lang] -%}
+{%- assign tl_key = include.item.content_type | default: include.item.collection -%}
+{%- if include.collection_only -%}{%- assign tl_key = include.item.collection -%}{%- endif -%}
+{%- assign tl_text = tl_key | replace: "_", " " -%}
+{{- tl_t.type_labels[tl_key] | default: tl_text -}}

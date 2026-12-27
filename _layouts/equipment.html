@@ -41,10 +41,10 @@ layout: default
           <div class="fact-item"><span class="fact-item__label">{{ sp.label }}</span><span class="fact-item__value">{{ sp.value }}</span></div>
           {% endfor %}
         {% else %}
-          {% if page.use_case %}<div class="fact-item"><span class="fact-item__label">Use Case</span><span class="fact-item__value">{{ page.use_case }}</span></div>{% endif %}
-          {% if page.typical_weight_class %}<div class="fact-item"><span class="fact-item__label">Weight Class</span><span class="fact-item__value">{{ page.typical_weight_class }}</span></div>{% endif %}
-          {% if page.compatibility %}<div class="fact-item"><span class="fact-item__label">Compatibility</span><span class="fact-item__value">{{ page.compatibility }}</span></div>{% endif %}
-          {% if page.maintenance %}<div class="fact-item"><span class="fact-item__label">Maintenance</span><span class="fact-item__value">{{ page.maintenance }}</span></div>{% endif %}
+          {% if page.use_case %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_use_case }}</span><span class="fact-item__value">{{ page.use_case }}</span></div>{% endif %}
+          {% if page.typical_weight_class %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_weight }}</span><span class="fact-item__value">{{ page.typical_weight_class }}</span></div>{% endif %}
+          {% if page.compatibility %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_compatibility }}</span><span class="fact-item__value">{{ page.compatibility }}</span></div>{% endif %}
+          {% if page.maintenance %}<div class="fact-item"><span class="fact-item__label">{{ t.equip_maintenance }}</span><span class="fact-item__value">{{ page.maintenance }}</span></div>{% endif %}
         {% endif %}
       </div>
 

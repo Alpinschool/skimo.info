@@ -132,7 +132,7 @@
       <article class="card">
         <div class="card__body">
           <div class="card__meta">
-            <span class="badge">{{ doc.content_type | default: doc.collection }}</span>
+            <span class="badge">{% include type-label.html item=doc lang=current_lang %}</span>
             {% if doc.primary_activity %}
               {% assign pact = aw.disciplines | where: "id", doc.primary_activity | first %}
               {% if pact %}<span class="badge {{ pact.badge_style }}">{{ pact.name[current_lang] | default: pact.name.en }}</span>{% endif %}

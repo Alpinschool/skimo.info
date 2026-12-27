@@ -41,6 +41,15 @@ bundle exec jekyll serve --config _config.yml,_config_dev.yml
 
 Open `http://127.0.0.1:4000/`. Drafts and future-dated content are enabled via `_config_dev.yml`.
 
+To preview editions that are still switched off in production (Persian, Arabic):
+
+```bash
+bundle exec jekyll serve --config _config.yml,_config_preview.yml
+python3 scripts/validate-site-seo.py --preview-editions
+```
+
+`_config_preview.yml` repeats the `exclude` list from `_config.yml` without the edition folders, because Jekyll replaces lists instead of merging them.
+
 ## 4. Production build (matches GitHub Pages)
 
 ```bash

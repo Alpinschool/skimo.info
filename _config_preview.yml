@@ -1,0 +1,23 @@
+# Local preview of editions that are still switched off in production.
+# Usage: bundle exec jekyll serve --config _config.yml,_config_preview.yml
+# "exclude" replaces the production list, so it repeats every entry except the
+# switched-off edition folders. scripts/validate-editorial.py checks that they match.
+
+preview_editions: true
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - README.md
+  - SKIMO_MASTER_PROMPT.txt
+  - docs
+  - scripts
+  - lighthouserc.json
+  - _config_dev.yml
+  - assets/gpx/README.md
+  - assets/fonts/NOTICE.txt
+  - assets/fonts/NEWSREADER-OFL.txt
+  - assets/fonts/SOURCE-SANS-3-OFL.txt
+  - assets/fonts/VAZIRMATN-OFL.txt

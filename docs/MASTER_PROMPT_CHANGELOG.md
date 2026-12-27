@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic editions approved; technical groundwork (switched off)
+
+- **Change type:** Both
+- **Sections affected:** Header; Part A Sections 6.1, 6.2, 6.3, 6.5, 7, 22 (edition governance wording), 23.1, 27.2; Part B Section 28.1 Subsystems 1, 3 (new 3b), 4, 23
+- **Summary:** Recorded the two approved editions `/fa/` and `/ar/`, which have no journal and whose first release contains the hub pages together with all 131 reference items per language. The Persian edition does not link to articles on kavehrs.com. Part B records the groundwork: language data drives templates, hreflang, sitemaps, and validators; right-to-left styles; self-hosted Vazirmatn; Persian digits and Solar Hijri dates. Both editions stay switched off in production.
+- **Reason for change:** Owner approval of the Persian and Arabic editions, their scope, and the no-journal amendment to Sections 6.2 and 7.
+- **Related implementation paths / commits:** `_data/site/languages.yml`, `_config.yml`, `_config_preview.yml`, `_includes/translation-index.html`, `_includes/translation-urls.html`, `_includes/active-languages.html`, `_sass/_rtl.scss`, `scripts/editions.py`, `scripts/validate-site-seo.py`, `scripts/validate-editorial.py`
+
 ## 2026-12-27 — Footer profile row: Instagram, Facebook, WhatsApp
 
 - **Change type:** Implementation status update

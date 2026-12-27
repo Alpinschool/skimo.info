@@ -8,7 +8,7 @@
     <figure class="editorial-figure{% if include.class %} {{ include.class }}{% endif %}">
       {% include picture.html id=fig_id loading="eager" fetchpriority="high" sizes=fig_sizes %}
       <figcaption>
-        <span>{% if current_lang == "de" %}{{ fig_img.caption_de }}{% elsif current_lang == "fr" %}{{ fig_img.caption_fr }}{% else %}{{ fig_img.caption_en }}{% endif %}</span>
+        <span>{% assign cap_key = "caption_" | append: current_lang %}{{ fig_img[cap_key] | default: fig_img.caption_en }}</span>
         <span>{{ t.photo_by }} {{ fig_img.photographer }}{% if fig_img.license_url and fig_img.license_url != "" %} (<a href="{{ fig_img.license_url }}" rel="noopener">{{ fig_img.license }}</a>){% elsif fig_img.license and fig_img.license != "" %} ({{ fig_img.license }}){% endif %}</span>
       </figcaption>
     </figure>

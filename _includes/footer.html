@@ -13,7 +13,8 @@
       </div>
       <p class="footer-desc">{{ t.site_footer_desc }}</p>
       <div class="footer-langs" aria-label="{{ t.language }}">
-        {% for lang_item in site.data.site.languages %}
+        {% include active-languages.html %}
+        {% for lang_item in active_langs %}
           <a href="{{ lang_item.home_url | relative_url }}" lang="{{ lang_item.code }}" hreflang="{{ lang_item.code }}">{{ lang_item.label }}</a>
         {% endfor %}
       </div>

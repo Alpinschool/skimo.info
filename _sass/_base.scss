@@ -68,7 +68,7 @@ a:hover {
 .skip-link {
   position: fixed;
   top: 0.5rem;
-  left: 0.75rem;
+  inset-inline-start: 0.75rem;
   z-index: 200;
   padding: 0.65rem 1rem;
   background: var(--alpine);
@@ -140,7 +140,7 @@ p {
 ul,
 ol {
   margin: 0 0 1.25rem;
-  padding-left: 1.35rem;
+  padding-inline-start: 1.35rem;
 }
 
 li {
@@ -150,7 +150,7 @@ li {
 blockquote {
   margin: 1.75rem 0;
   padding: 1rem 1.35rem;
-  border-left: 3px solid var(--glacier);
+  border-inline-start: 3px solid var(--glacier);
   background: var(--paper);
   font-family: var(--serif);
   font-size: 1.12rem;
@@ -232,7 +232,7 @@ table {
 th,
 td {
   padding: 0.75rem 0.95rem;
-  text-align: left;
+  text-align: start;
   border-bottom: 1px solid var(--line);
   vertical-align: top;
 }

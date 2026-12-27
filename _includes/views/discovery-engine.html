@@ -123,7 +123,7 @@
       <article class="card">
         <div class="card__body">
           <div class="card__meta">
-            <span class="badge tabular">{{ c_dests.size }} {{ t.section_destinations }}</span>
+            <span class="badge tabular">{% include localize-digits.html value=c_dests.size lang=current_lang %} {{ t.section_destinations }}</span>
           </div>
           <h3 class="card__title">{{ cont.label[current_lang] | default: cont.label.en }}</h3>
           <p class="card__excerpt">{{ cont.ranges_summary[current_lang] | default: cont.ranges_summary.en }}</p>
@@ -149,7 +149,7 @@
         <div class="card__body">
           <div class="card__meta">
             <span class="badge {{ cls.badge_style }}">{{ cls.label[current_lang] | default: cls.label.en }}</span>
-            <span class="tabular">{{ cls_dests.size }}</span>
+            <span class="tabular">{% include localize-digits.html value=cls_dests.size lang=current_lang %}</span>
           </div>
           <h3 class="card__title">{{ cls.full_title[current_lang] | default: cls.full_title.en }}</h3>
           <p class="card__excerpt">{{ cls.description[current_lang] | default: cls.description.en }}</p>

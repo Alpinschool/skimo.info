@@ -1,6 +1,18 @@
+# Language editions. Templates, hreflang, sitemaps, and validators all read this
+# list, so an edition is added or switched on here (see docs/CONTENT-AUTHORING.md).
+#
+#   enabled      false keeps the edition out of the switcher, footer, sitemaps,
+#                hreflang, and the build (its folders are excluded in _config.yml).
+#                _config_preview.yml builds disabled editions locally.
+#   has_journal  false means no posts, blog pages, Atom feed, or article sections.
+#   companions   data file listing off-site companion articles for this language.
+#   digits       digits 0-9 for dates and counters, when not 0123456789.
+#   calendar     "solar-hijri" converts displayed dates; <time datetime> stays ISO.
 - code: en
   label: English
   short: EN
+  enabled: true
+  has_journal: true
   prefix: ""
   home_url: "/"
   blog_url: "/blog/"
@@ -8,6 +20,8 @@
   search_url: "/search/"
   search_index_url: "/en/search.json"
   map_data_url: "/map-data.json"
+  discovery_url: "/beyond-the-peaks/"
+  alpine_world_url: "/alpine-world/"
   og_locale: "en_US"
   html_lang: "en"
   direction: "ltr"
@@ -16,6 +30,8 @@
 - code: de
   label: Deutsch
   short: DE
+  enabled: true
+  has_journal: true
   prefix: "/de"
   home_url: "/de/"
   blog_url: "/de/blog/"
@@ -23,6 +39,8 @@
   search_url: "/de/search/"
   search_index_url: "/de/search.json"
   map_data_url: "/de/map-data.json"
+  discovery_url: "/de/jenseits-der-bekannten-gipfel/"
+  alpine_world_url: "/de/alpine-welt/"
   og_locale: "de_DE"
   html_lang: "de"
   direction: "ltr"
@@ -31,6 +49,8 @@
 - code: fr
   label: Français
   short: FR
+  enabled: true
+  has_journal: true
   prefix: "/fr"
   home_url: "/fr/"
   blog_url: "/fr/blog/"
@@ -38,7 +58,46 @@
   search_url: "/fr/search/"
   search_index_url: "/fr/search.json"
   map_data_url: "/fr/map-data.json"
+  discovery_url: "/fr/au-dela-des-sommets-celebres/"
+  alpine_world_url: "/fr/monde-alpin/"
   og_locale: "fr_FR"
   html_lang: "fr"
   direction: "ltr"
+  default: false
+
+- code: fa
+  label: فارسی
+  short: FA
+  enabled: false
+  has_journal: false
+  prefix: "/fa"
+  home_url: "/fa/"
+  search_url: "/fa/search/"
+  search_index_url: "/fa/search.json"
+  map_data_url: "/fa/map-data.json"
+  discovery_url: "/fa/beyond-the-peaks/"
+  alpine_world_url: "/fa/alpine-world/"
+  og_locale: "fa_IR"
+  html_lang: "fa"
+  direction: "rtl"
+  default: false
+  companions: persian_companions
+  digits: "۰۱۲۳۴۵۶۷۸۹"
+  calendar: solar-hijri
+
+- code: ar
+  label: العربية
+  short: AR
+  enabled: false
+  has_journal: false
+  prefix: "/ar"
+  home_url: "/ar/"
+  search_url: "/ar/search/"
+  search_index_url: "/ar/search.json"
+  map_data_url: "/ar/map-data.json"
+  discovery_url: "/ar/beyond-the-peaks/"
+  alpine_world_url: "/ar/alpine-world/"
+  og_locale: "ar_AR"
+  html_lang: "ar"
+  direction: "rtl"
   default: false

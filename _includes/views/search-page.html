@@ -3,6 +3,7 @@
 {% assign lang_prefix = lang_obj.prefix %}
 {% assign lang_home_url = lang_obj.home_url | default: "/" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% include active-languages.html %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_guides = site.guides | where: "lang", current_lang %}
 {% assign lang_dests = site.destinations | where: "lang", current_lang %}
@@ -33,10 +34,12 @@
       <label for="skimo-search-scope">{{ t.search_filter_lang }}</label>
       <select id="skimo-search-scope" data-search-scope>
         <option value="lang">{{ t.search_lang_current }}</option>
-        <option value="all">{{ t.search_lang_all }}</option>
-        <option value="en">{{ t.search_lang_en }}</option>
-        <option value="de">{{ t.search_lang_de }}</option>
-        <option value="fr">{{ t.search_lang_fr }}</option>
+        <option value="all">{{ t.search_lang_all }} ({{ active_langs | map: "short" | join: " / " }})</option>
+        {% for lang_item in active_langs %}
+        {% assign lang_key = "search_lang_" | append: lang_item.code %}
+        {% capture lang_fallback %}{{ lang_item.label }} ({{ lang_item.short }}){% endcapture %}
+        <option value="{{ lang_item.code }}">{{ t[lang_key] | default: lang_fallback }}</option>
+        {% endfor %}
       </select>
     </div>
 
@@ -44,7 +47,7 @@
       <label for="skimo-search-type">{{ t.search_filter_type }}</label>
       <select id="skimo-search-type" data-search-type>
         <option value="all">{{ t.filter_all }}</option>
-        <option value="posts">{{ t.section_blog }}</option>
+        {% if lang_obj.has_journal %}<option value="posts">{{ t.section_blog }}</option>{% endif %}
         <option value="guides">{{ t.section_learn }}</option>
         <option value="equipment">{{ t.section_equipment }}</option>
         <option value="destinations">{{ t.section_destinations }}</option>
@@ -142,7 +145,7 @@
           <article class="card">
             <div class="card__body">
               <div class="card__meta">
-                <span class="badge">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+                <span class="badge">{% include type-label.html item=item lang=current_lang %}</span>
                 {% if item.country %}<span>{{ item.country }}</span>{% elsif item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
               </div>
               <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>
@@ -157,14 +160,14 @@
 </section>
 
 <section class="section" style="padding-top: 0;" aria-labelledby="discovery-recent-heading">
-  <p class="eyebrow">{{ t.latest_articles }}</p>
+  {% if lang_obj.has_journal %}<p class="eyebrow">{{ t.latest_articles }}</p>{% endif %}
   <h2 id="discovery-recent-heading">{{ t.search_recent_heading }}</h2>
   <div class="grid grid--3">
     {% for item in recent_docs limit: 6 %}
       <article class="card">
         <div class="card__body">
           <div class="card__meta">
-            <span class="badge badge--neutral">{{ item.content_type | default: item.collection | replace: "_", " " }}</span>
+            <span class="badge badge--neutral">{% include type-label.html item=item lang=current_lang %}</span>
             {% if item.date %}<span>{% include local-date.html date=item.date lang=current_lang %}</span>{% endif %}
           </div>
           <h3 class="card__title"><a href="{{ item.url | relative_url }}">{{ item.title }}</a></h3>

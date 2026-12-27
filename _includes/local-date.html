@@ -1,15 +1,47 @@
 {% assign current_lang = include.lang | default: page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign date_lang = site.data.site.languages | where: "code", current_lang | first %}
 {% assign d = include.date %}
 {% if d %}
   {% assign m_idx = d | date: "%-m" | minus: 1 %}
-  {% assign month_name = t.months[m_idx] %}
   {% assign day_num = d | date: "%-d" %}
   {% assign year_num = d | date: "%Y" %}
+  {% if date_lang.calendar == "solar-hijri" %}
+    {% comment %} Gregorian to Solar Hijri day count (33-year cycle of 12053 days, 4-year cycle of 1461); exact for 1800-2100. {% endcomment %}
+    {% assign days_before_month = "0,31,59,90,120,151,181,212,243,273,304,334" | split: "," %}
+    {% assign leap_year = year_num | plus: 0 %}
+    {% if m_idx > 1 %}{% assign leap_year = leap_year | plus: 1 %}{% endif %}
+    {% assign leap_4 = leap_year | plus: 3 | divided_by: 4 %}
+    {% assign leap_100 = leap_year | plus: 99 | divided_by: 100 %}
+    {% assign leap_400 = leap_year | plus: 399 | divided_by: 400 %}
+    {% assign day_count = year_num | times: 365 | plus: 355666 | plus: leap_4 | minus: leap_100 | plus: leap_400 | plus: day_num | plus: days_before_month[m_idx] %}
+    {% assign cycles_33 = day_count | divided_by: 12053 | times: 33 %}
+    {% assign day_count = day_count | modulo: 12053 %}
+    {% assign cycles_4 = day_count | divided_by: 1461 | times: 4 %}
+    {% assign day_count = day_count | modulo: 1461 %}
+    {% assign year_num = cycles_33 | plus: cycles_4 | minus: 1595 %}
+    {% if day_count > 365 %}
+      {% assign day_count = day_count | minus: 1 %}
+      {% assign extra_years = day_count | divided_by: 365 %}
+      {% assign year_num = year_num | plus: extra_years %}
+      {% assign day_count = day_count | modulo: 365 %}
+    {% endif %}
+    {% if day_count < 186 %}
+      {% assign m_idx = day_count | divided_by: 31 %}
+      {% assign day_num = day_count | modulo: 31 | plus: 1 %}
+    {% else %}
+      {% assign day_count = day_count | minus: 186 %}
+      {% assign m_idx = day_count | divided_by: 30 | plus: 6 %}
+      {% assign day_num = day_count | modulo: 30 | plus: 1 %}
+    {% endif %}
+  {% endif %}
+  {% assign month_name = t.months[m_idx] %}
+  {% if date_lang.digits %}
+    {% capture day_num %}{% include localize-digits.html value=day_num lang=current_lang %}{% endcapture %}
+    {% capture year_num %}{% include localize-digits.html value=year_num lang=current_lang %}{% endcapture %}
+  {% endif %}
   {% if current_lang == "de" %}
     <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }}. {{ month_name }} {{ year_num }}</time>
-  {% elsif current_lang == "fr" %}
-    <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }} {{ month_name }} {{ year_num }}</time>
   {% else %}
     <time datetime="{{ d | date: '%Y-%m-%d' }}" class="tabular">{{ day_num }} {{ month_name }} {{ year_num }}</time>
   {% endif %}

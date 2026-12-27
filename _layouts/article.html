@@ -47,7 +47,7 @@ layout: default
     <div class="wrap">
       <div class="card__meta">
         {% if cat_name %}
-          <a class="badge" href="{{ base_blog | append: 'category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>
+          {% if lang_obj.has_journal %}<a class="badge" href="{{ base_blog | append: 'category/#' | append: cat_slug | relative_url }}">{{ cat_name }}</a>{% else %}<span class="badge">{{ cat_name }}</span>{% endif %}
         {% endif %}
         <span class="badge badge--neutral">{{ current_lang | upcase }}</span>
         {% if page.status and page.status != "published" %}
@@ -64,7 +64,7 @@ layout: default
 
       <div class="page-header__meta">
         {% if author_obj %}
-          <span><strong>{{ t.written_by }}:</strong> <a href="{{ base_blog | append: 'author/#' | append: author_obj.id | relative_url }}">{{ author_obj.name }}</a></span>
+          <span><strong>{{ t.written_by }}:</strong> {% if lang_obj.has_journal %}<a href="{{ base_blog | append: 'author/#' | append: author_obj.id | relative_url }}">{{ author_obj.name }}</a>{% else %}{{ author_obj.name }}{% endif %}</span>
         {% endif %}
         {% if reviewer_obj %}
           <span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>
@@ -177,7 +177,7 @@ layout: default
       <div class="callout">
         <p class="callout__title">{{ t.blog_title }}</p>
         <p style="font-size:0.88rem;">{{ t.editorial_sample_notice }}</p>
-        <p style="margin-top:0.65rem;"><a href="{{ base_blog | relative_url }}">{{ t.all_articles }} &rarr;</a></p>
+        {% if lang_obj.has_journal %}<p style="margin-top:0.65rem;"><a href="{{ base_blog | relative_url }}">{{ t.all_articles }} &rarr;</a></p>{% endif %}
         <p style="margin-top:0.35rem;"><a href="{{ '/feed/' | relative_url }}">{{ t.section_feed }} &rarr;</a></p>
       </div>
     </aside>

@@ -1,0 +1,7 @@
+{%- assign ld_lang = site.data.site.languages | where: "code", include.lang | first -%}
+{%- assign ld_out = include.value | append: "" -%}
+{%- if ld_lang.digits -%}
+  {%- assign ld_digits = ld_lang.digits | split: "" -%}
+  {%- for ld_digit in ld_digits -%}{%- assign ld_ascii = forloop.index0 | append: "" -%}{%- assign ld_out = ld_out | replace: ld_ascii, ld_digit -%}{%- endfor -%}
+{%- endif -%}
+{{- ld_out -}}

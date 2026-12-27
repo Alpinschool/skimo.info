@@ -9,6 +9,7 @@ layout: default
 {% assign mod_date = page.last_modified_at | default: page.updated %}
 {% assign reviewer_obj = nil %}
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
+{% include active-languages.html %}
 {% assign show_safety = page.safety_notice | default: page.show_safety_notice %}
 
 <article>
@@ -17,9 +18,10 @@ layout: default
       <p class="eyebrow">{{ t.section_glossary }}</p>
       <h1>{{ page.title }}</h1>
       <div class="glossary-langs">
-        <span><strong>EN</strong> {{ page.term_en }}</span>
-        <span><strong>DE</strong> {{ page.term_de }}</span>
-        <span><strong>FR</strong> {{ page.term_fr }}</span>
+        {% for term_lang in active_langs %}
+          {% assign term_key = "term_" | append: term_lang.code %}
+          {% if page[term_key] %}<span><strong>{{ term_lang.short }}</strong> <span lang="{{ term_lang.code }}">{{ page[term_key] }}</span></span>{% endif %}
+        {% endfor %}
       </div>
       {% if reviewer_obj or mod_date or page.expert_review_status == "pending_external_review" %}
       <div class="page-header__meta">

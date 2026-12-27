@@ -1,0 +1,34 @@
+{%- comment -%}
+  Published versions of one translation_id, as "code|absolute_url|kind;" records in
+  the order of _data/site/languages.yml. Use through include_cached with:
+    tid   translation_id
+    mode  "all" (every version, for switchers), "seo" (indexable versions), or
+          "sitemap" (versions listed in the sitemaps)
+  kind is "site", or "companion" for an off-site companion article. A companion is
+  only used when the language has no version of its own on this site.
+{%- endcomment -%}
+{%- include active-languages.html -%}
+{%- capture tid_token -%}<<{{ include.tid }}>>{%- endcapture -%}
+{%- capture index -%}{%- include_cached translation-index.html -%}{%- endcapture -%}
+{%- assign chunks = index | split: tid_token -%}
+{%- for lang_item in site.data.site.languages -%}
+  {%- assign found = nil -%}
+  {%- assign lang_active = active_langs | where: "code", lang_item.code | first -%}
+  {%- if lang_active -%}
+    {%- for chunk in chunks offset: 1 -%}
+      {%- assign rec = chunk | split: "<<" | first | strip | split: "|" -%}
+      {%- if rec[0] == lang_item.code -%}
+        {%- case include.mode -%}
+          {%- when "all" -%}{%- assign found = rec[1] -%}
+          {%- when "seo" -%}{%- if rec[2] == "1" -%}{%- assign found = rec[1] -%}{%- endif -%}
+          {%- when "sitemap" -%}{%- if rec[3] == "1" -%}{%- assign found = rec[1] -%}{%- endif -%}
+        {%- endcase -%}
+      {%- endif -%}
+    {%- endfor -%}
+  {%- endif -%}
+  {%- if found -%}{{ lang_item.code }}|{{ found | absolute_url }}|site;
+  {%- elsif lang_item.companions and include.mode != "all" -%}
+    {%- capture _discard -%}{%- include persian-companion-url.html translation_id=include.tid -%}{%- endcapture -%}
+    {%- if persian_companion_url -%}{{ lang_item.code }}|{{ persian_companion_url }}|companion;{%- endif -%}
+  {%- endif -%}
+{%- endfor -%}

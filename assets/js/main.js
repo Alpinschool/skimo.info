@@ -1,6 +1,31 @@
 (function () {
   "use strict";
 
+  // Shared with search.js and map.js, which load after this file.
+  var editionDigits = Array.from(document.documentElement.getAttribute("data-digits") || "");
+  window.SKIMO = {
+    // Makes Persian and Arabic spellings of the same word match: letter variants,
+    // short vowels, half-spaces, and local digits.
+    foldText: function (value) {
+      return String(value || "")
+        .toLowerCase()
+        .replace(/[\u064B-\u065F\u0670\u0640]/g, "")
+        .replace(/[\u0622\u0623\u0625]/g, "\u0627")
+        .replace(/[\u064A\u0649]/g, "\u06CC")
+        .replace(/\u0643/g, "\u06A9")
+        .replace(/[\u0629\u06C0]/g, "\u0647")
+        .replace(/\u200C/g, " ")
+        .replace(/[\u0660-\u0669\u06F0-\u06F9]/g, function (d) {
+          return String(d.charCodeAt(0) & 15);
+        });
+    },
+    localizeDigits: function (value) {
+      return String(value).replace(/[0-9]/g, function (d) {
+        return editionDigits[d] || d;
+      });
+    }
+  };
+
   // 1. Color theme toggle (light / dark)
   var root = document.documentElement;
   var themeBtn = document.querySelector("[data-theme-toggle]");
@@ -184,7 +209,7 @@
     var activeKeyed = {};
 
     function runFilter() {
-      var q = textInput ? textInput.value.trim().toLowerCase() : "";
+      var q = textInput ? window.SKIMO.foldText(textInput.value).trim() : "";
       var visible = 0;
       items.forEach(function (item) {
         var match = true;
@@ -210,7 +235,7 @@
           }
         });
         if (match && q) {
-          var hay = (item.getAttribute("data-search") || item.textContent || "").toLowerCase();
+          var hay = window.SKIMO.foldText(item.getAttribute("data-search") || item.textContent);
           if (hay.indexOf(q) === -1) match = false;
         }
         item.hidden = !match;

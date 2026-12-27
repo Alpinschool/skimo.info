@@ -9,7 +9,7 @@ Every published item across all 9 collections (`_posts`, `_guides`, `_equipment`
 | Field | Required | Description |
 | --- | --- | --- |
 | `content_id` | Yes | Globally unique immutable identifier (e.g., `en-dest-damavand`, `de-route-wildspitze`). |
-| `lang` | Yes | Language code: `en`, `de`, or `fr`. |
+| `lang` | Yes | Language code from `_data/site/languages.yml`. Posts: `en`, `de`, or `fr` only. |
 | `content_type` | Yes | One of `article`, `guide`, `equipment`, `destination`, `route`, `research`, `trip_report`, `event`, `glossary`. |
 | `status` | Yes | Lifecycle state: `draft`, `review`, `scheduled`, `published`, or `archived`. |
 | `author` | Yes | Author ID defined in `_data/authors/authors.yml`. |

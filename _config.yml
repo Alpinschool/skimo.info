@@ -28,8 +28,9 @@ kramdown:
 
 # GitHub Pages whitelisted plugins only.
 # Multilingual SEO, hreflang, structured data, sitemaps, and per-language Atom
-# feeds are implemented directly in Liquid for complete 3-language precision.
+# feeds are implemented directly in Liquid from _data/site/languages.yml.
 plugins:
+  - jekyll-include-cache
   - jekyll-redirect-from
 
 # Pagination setting used by our language-scoped Liquid blog layouts
@@ -71,6 +72,14 @@ defaults:
       path: "fr"
     values:
       lang: fr
+  - scope:
+      path: "fa"
+    values:
+      lang: fa
+  - scope:
+      path: "ar"
+    values:
+      lang: ar
 
   # Independent language blogs
   - scope:
@@ -135,6 +144,26 @@ defaults:
       content_type: guide
       status: published
       permalink: /fr/guides/:name/
+  - scope:
+      path: "_guides/fa"
+      type: guides
+    values:
+      lang: fa
+      layout: guide
+      section: learn
+      content_type: guide
+      status: published
+      permalink: /fa/guides/:name/
+  - scope:
+      path: "_guides/ar"
+      type: guides
+    values:
+      lang: ar
+      layout: guide
+      section: learn
+      content_type: guide
+      status: published
+      permalink: /ar/guides/:name/
 
   # Destinations
   - scope:
@@ -170,6 +199,28 @@ defaults:
       status: published
       needs_map_js: lazy
       permalink: /fr/destinations/:name/
+  - scope:
+      path: "_destinations/fa"
+      type: destinations
+    values:
+      lang: fa
+      layout: destination
+      section: destinations
+      content_type: destination
+      status: published
+      needs_map_js: lazy
+      permalink: /fa/destinations/:name/
+  - scope:
+      path: "_destinations/ar"
+      type: destinations
+    values:
+      lang: ar
+      layout: destination
+      section: destinations
+      content_type: destination
+      status: published
+      needs_map_js: lazy
+      permalink: /ar/destinations/:name/
 
   # Routes
   - scope:
@@ -205,6 +256,28 @@ defaults:
       status: published
       needs_map_js: lazy
       permalink: /fr/routes/:name/
+  - scope:
+      path: "_routes/fa"
+      type: routes
+    values:
+      lang: fa
+      layout: route
+      section: routes
+      content_type: route
+      status: published
+      needs_map_js: lazy
+      permalink: /fa/routes/:name/
+  - scope:
+      path: "_routes/ar"
+      type: routes
+    values:
+      lang: ar
+      layout: route
+      section: routes
+      content_type: route
+      status: published
+      needs_map_js: lazy
+      permalink: /ar/routes/:name/
 
   # Equipment
   - scope:
@@ -237,6 +310,26 @@ defaults:
       content_type: equipment
       status: published
       permalink: /fr/equipment/:name/
+  - scope:
+      path: "_equipment/fa"
+      type: equipment
+    values:
+      lang: fa
+      layout: equipment
+      section: equipment
+      content_type: equipment
+      status: published
+      permalink: /fa/equipment/:name/
+  - scope:
+      path: "_equipment/ar"
+      type: equipment
+    values:
+      lang: ar
+      layout: equipment
+      section: equipment
+      content_type: equipment
+      status: published
+      permalink: /ar/equipment/:name/
 
   # Research
   - scope:
@@ -269,6 +362,26 @@ defaults:
       content_type: research
       status: published
       permalink: /fr/research/:name/
+  - scope:
+      path: "_research/fa"
+      type: research
+    values:
+      lang: fa
+      layout: research
+      section: research
+      content_type: research
+      status: published
+      permalink: /fa/research/:name/
+  - scope:
+      path: "_research/ar"
+      type: research
+    values:
+      lang: ar
+      layout: research
+      section: research
+      content_type: research
+      status: published
+      permalink: /ar/research/:name/
 
   # Trip Reports
   - scope:
@@ -301,6 +414,26 @@ defaults:
       content_type: trip_report
       status: published
       permalink: /fr/trip-reports/:name/
+  - scope:
+      path: "_trip_reports/fa"
+      type: trip_reports
+    values:
+      lang: fa
+      layout: article
+      section: travel
+      content_type: trip_report
+      status: published
+      permalink: /fa/trip-reports/:name/
+  - scope:
+      path: "_trip_reports/ar"
+      type: trip_reports
+    values:
+      lang: ar
+      layout: article
+      section: travel
+      content_type: trip_report
+      status: published
+      permalink: /ar/trip-reports/:name/
 
   # Events
   - scope:
@@ -333,6 +466,26 @@ defaults:
       content_type: event
       status: published
       permalink: /fr/events/:name/
+  - scope:
+      path: "_events/fa"
+      type: events
+    values:
+      lang: fa
+      layout: event
+      section: competitions
+      content_type: event
+      status: published
+      permalink: /fa/events/:name/
+  - scope:
+      path: "_events/ar"
+      type: events
+    values:
+      lang: ar
+      layout: event
+      section: competitions
+      content_type: event
+      status: published
+      permalink: /ar/events/:name/
 
   # Glossary
   - scope:
@@ -365,6 +518,26 @@ defaults:
       content_type: glossary
       status: published
       permalink: /fr/glossary/:name/
+  - scope:
+      path: "_glossary/fa"
+      type: glossary
+    values:
+      lang: fa
+      layout: glossary
+      section: glossary
+      content_type: glossary
+      status: published
+      permalink: /fa/glossary/:name/
+  - scope:
+      path: "_glossary/ar"
+      type: glossary
+    values:
+      lang: ar
+      layout: glossary
+      section: glossary
+      content_type: glossary
+      status: published
+      permalink: /ar/glossary/:name/
 
 logo: /assets/images/skimo-wordmark.svg
 image: /assets/images/hero/alpine-skimo-france-1800.webp
@@ -415,6 +588,13 @@ exclude:
   - assets/fonts/NOTICE.txt
   - assets/fonts/NEWSREADER-OFL.txt
   - assets/fonts/SOURCE-SANS-3-OFL.txt
+  - assets/fonts/VAZIRMATN-OFL.txt
+  # Editions switched off in _data/site/languages.yml (enabled: false).
+  # Remove an edition's lines here when switching it on.
+  - fa/
+  - _*/fa/*
+  - ar/
+  - _*/ar/*
 
 sass:
   sass_dir: _sass

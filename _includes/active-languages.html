@@ -1,0 +1,2 @@
+{%- assign active_langs = site.data.site.languages -%}
+{%- unless site.preview_editions -%}{%- assign active_langs = active_langs | where: "enabled", true -%}{%- endunless -%}

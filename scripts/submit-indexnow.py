@@ -30,6 +30,9 @@ try:
 except ImportError:  # pragma: no cover - PyYAML is installed in CI
     yaml = None
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from editions import load_editions  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 POST_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(.+)$")
 ZERO_SHA = "0" * 40
@@ -65,6 +68,13 @@ _ikey = _load_indexnow_key_mod()
 get_indexnow_key = _ikey.get_indexnow_key
 validate_key = _ikey.validate_key
 ensure_key_file_in_site = _ikey.ensure_key_file_in_site
+
+
+def switched_off_editions() -> list[str]:
+    if yaml is None:
+        return []
+    editions = load_editions(ROOT)
+    return [entry["code"] for entry in editions if entry.get("enabled") is not True]
 
 
 def parse_front_matter(text: str) -> dict | None:
@@ -297,7 +307,10 @@ def cmd_collect_urls(args: argparse.Namespace) -> int:
             urls.add(url)
 
     prefix = f"https://{host}/"
-    sorted_urls = sorted(u for u in urls if u.startswith(prefix))
+    # Deleted and renamed sources skip the sitemap check above, so drop editions
+    # that were never public.
+    hidden = tuple(f"{prefix}{code}/" for code in switched_off_editions())
+    sorted_urls = sorted(u for u in urls if u.startswith(prefix) and not u.startswith(hidden))
     payload = {"host": host, "urls": sorted_urls}
 
     out_path = Path(args.output)

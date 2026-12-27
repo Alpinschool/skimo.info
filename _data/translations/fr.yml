@@ -176,6 +176,7 @@ form_email: Adresse e-mail
 form_subject: Objet
 form_message: Message
 form_privacy_consent: J'ai pris connaissance de la Politique de confidentialité et des modalités de traitement de ma demande.
+privacy_link_label: Confidentialité
 form_send: Envoyer le message
 form_error_required: Veuillez renseigner correctement l'ensemble des champs obligatoires.
 
@@ -196,7 +197,7 @@ months:
 
 # 404
 not_found_title: Page introuvable
-not_found_body: L'adresse demandée n'existe pas sur skimo.info. Choisissez une édition linguistique ci-dessous ou lancez une recherche.
+not_found_body: L'adresse demandée n'existe pas sur skimo.info. Accédez à l'édition française ou effectuez une recherche.
 
 # Interactive Global Map
 section_map: Carte interactive
@@ -264,7 +265,7 @@ federation_news_visit_source: Ouvrir la source officielle
 # Advanced Content Discovery
 search_filter_lang: Langue
 search_lang_current: Français (actuel)
-search_lang_all: Toutes les langues (EN / DE / FR)
+search_lang_all: Toutes les langues
 search_lang_en: Anglais (EN)
 search_lang_de: Allemand (DE)
 search_lang_fr: Français (FR)

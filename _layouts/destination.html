@@ -16,8 +16,7 @@ layout: default
 {% if page.reviewer %}{% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}{% endif %}
 {% assign cls_obj = site.data.discovery.classifications | where: "id", page.classification | first %}
 {% assign cont_obj = site.data.discovery.continents | where: "id", page.continent | first %}
-{% assign discovery_url = "/beyond-the-peaks/" %}
-{% if current_lang == "de" %}{% assign discovery_url = "/de/jenseits-der-bekannten-gipfel/" %}{% elsif current_lang == "fr" %}{% assign discovery_url = "/fr/au-dela-des-sommets-celebres/" %}{% endif %}
+{% assign discovery_url = lang_obj.discovery_url %}
 
 <article>
   <header class="page-header">
@@ -203,16 +202,10 @@ layout: default
             {% assign gid = g.id | default: g %}
             {% assign gimg = site.data.images | where: "id", gid | first %}
             {% if gimg %}
-              {% if current_lang == "de" %}
-                {% assign gcap = gimg.caption_de %}
-                {% assign galt = gimg.alt_de %}
-              {% elsif current_lang == "fr" %}
-                {% assign gcap = gimg.caption_fr %}
-                {% assign galt = gimg.alt_fr %}
-              {% else %}
-                {% assign gcap = gimg.caption_en %}
-                {% assign galt = gimg.alt_en %}
-              {% endif %}
+              {% assign cap_key = "caption_" | append: current_lang %}
+              {% assign alt_key = "alt_" | append: current_lang %}
+              {% assign gcap = gimg[cap_key] | default: gimg.caption_en %}
+              {% assign galt = gimg[alt_key] | default: gimg.alt_en %}
               <figure class="editorial-figure" style="margin:0;">
                 <button type="button" class="gallery-btn"
                   data-lightbox-src="{{ gimg.src | relative_url }}"

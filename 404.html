@@ -9,39 +9,19 @@ description: The requested page does not exist on skimo.info.
 ---
 
 <div class="grid grid--3">
-  <article class="card" lang="en">
+  {% include active-languages.html %}
+  {% for lang_item in active_langs %}
+  {% assign nf = site.data.translations[lang_item.code] %}
+  <article class="card" lang="{{ lang_item.code }}" dir="{{ lang_item.direction }}">
     <div class="card__body">
-      <p class="eyebrow">EN &middot; English</p>
-      <h2 class="card__title">Page not found</h2>
-      <p class="card__excerpt">The requested address does not exist on skimo.info. Explore the English edition or search across all sections.</p>
+      <p class="eyebrow">{{ lang_item.short }} &middot; {{ lang_item.label }}</p>
+      <h2 class="card__title">{{ nf.not_found_title }}</h2>
+      <p class="card__excerpt">{{ nf.not_found_body }}</p>
       <div class="card__footer">
-        <a href="{{ '/' | relative_url }}">English Home</a>
-        <a href="{{ '/search/' | relative_url }}">Search &rarr;</a>
+        <a href="{{ lang_item.home_url | relative_url }}">{{ nf.home }} ({{ lang_item.short }})</a>
+        <a href="{{ lang_item.search_url | relative_url }}">{{ nf.search }} {% if lang_item.direction == "rtl" %}&larr;{% else %}&rarr;{% endif %}</a>
       </div>
     </div>
   </article>
-
-  <article class="card" lang="de">
-    <div class="card__body">
-      <p class="eyebrow">DE &middot; Deutsch</p>
-      <h2 class="card__title">Seite nicht gefunden</h2>
-      <p class="card__excerpt">Die aufgerufene Adresse existiert auf skimo.info nicht. Wechseln Sie zur deutschen Startseite oder nutzen Sie die Suche.</p>
-      <div class="card__footer">
-        <a href="{{ '/de/' | relative_url }}">Startseite (DE)</a>
-        <a href="{{ '/de/search/' | relative_url }}">Suche &rarr;</a>
-      </div>
-    </div>
-  </article>
-
-  <article class="card" lang="fr">
-    <div class="card__body">
-      <p class="eyebrow">FR &middot; Français</p>
-      <h2 class="card__title">Page introuvable</h2>
-      <p class="card__excerpt">L'adresse demandée n'existe pas sur skimo.info. Accédez à l'édition française ou effectuez une recherche.</p>
-      <div class="card__footer">
-        <a href="{{ '/fr/' | relative_url }}">Accueil (FR)</a>
-        <a href="{{ '/fr/search/' | relative_url }}">Rechercher &rarr;</a>
-      </div>
-    </div>
-  </article>
+  {% endfor %}
 </div>
