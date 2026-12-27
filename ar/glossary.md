@@ -4,7 +4,7 @@ lang: ar
 section: glossary
 translation_id: glossary
 title: "مسرد تسلق الجبال بالزلاجات"
-eyebrow: "القسم L · مصطلحات بمقابلاتها EN · DE · FR"
+eyebrow: "مصطلحات بمقابلاتها EN · DE · FR"
 lede: "تعريفات تقنية للمصطلحات الأساسية في تسلق الجبال بالزلاجات وعلوم الثلج والانهيارات والعتاد الجبلي، مع مقابلاتها بالإنجليزية والألمانية والفرنسية."
 permalink: /ar/glossary/
 is_collection_page: true

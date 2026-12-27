@@ -4,7 +4,7 @@ lang: fa
 section: equipment
 translation_id: equipment
 title: "تجهیزات اسکی تورینگ و اسکی کوهستان"
-eyebrow: "بخش C · سخت‌افزار، سازگاری و نگهداری"
+eyebrow: "سخت‌افزار، سازگاری و نگهداری"
 lede: "راهنمای مرجع و اصول‌محور تجهیزات اسکی تورینگ و اسکی کوهستان: اسکی، فیکس، کفش، پوست، ابزار امداد بهمن و چک‌لیست‌ها؛ بدون امتیاز یا قیمت ساختگی."
 permalink: /fa/equipment/
 is_collection_page: true

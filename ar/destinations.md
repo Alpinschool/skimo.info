@@ -4,7 +4,7 @@ lang: ar
 section: destinations
 translation_id: destinations
 title: "وجهات تسلق الجبال بالزلاجات حول العالم"
-eyebrow: "القسم E · سلاسل جبال العالم واكتشاف الوجهات"
+eyebrow: "سلاسل جبال العالم واكتشاف الوجهات"
 lede: "ملفات جغرافية منظمة عبر ست قارات تجمع وجهات الألب الكلاسيكية ومناطق ناشئة وإقليمية وأقل شهرة لتسلق الجبال بالزلاجات."
 permalink: /ar/destinations/
 is_collection_page: true

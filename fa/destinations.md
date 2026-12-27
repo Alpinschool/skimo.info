@@ -4,7 +4,7 @@ lang: fa
 section: destinations
 translation_id: destinations
 title: "مقصدهای اسکی کوهستان در جهان"
-eyebrow: "بخش E · رشته‌کوه‌های جهان و کشف مقصد"
+eyebrow: "رشته‌کوه‌های جهان و کشف مقصد"
 lede: "معرفی منظم جغرافیایی در شش قاره؛ از مقصدهای کلاسیک آلپ تا کوهستان‌های نوظهور، منطقه‌ای و کمترشناختهٔ اسکی کوهستان."
 permalink: /fa/destinations/
 is_collection_page: true
