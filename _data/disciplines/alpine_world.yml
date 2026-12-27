@@ -77,7 +77,7 @@ disciplines:
       en: Multi-terrain high-mountain ascents combining rock, snow, ice, and glacier travel—sharing route-finding, objective-hazard assessment, and rope craft with alpine SkiMo.
       de: Hochgebirgstouren über Fels, Schnee, Eis und Gletscher — eng verbunden mit dem Skibergsteigen durch Routenfindung, Gefahrenbeurteilung und Seiltechnik.
       fr: Ascensions en haute montagne mêlant rocher, neige, glace et glacier — partageant lecture du terrain, gestion des dangers objectifs et techniques de corde avec le ski-alpinisme.
-      fa: "صعود در کوهستان بلند با عبور از سنگ، برف، یخ و یخچال؛ مسیریابی، ارزیابی خطرهای عینی و کار با طناب در آن با اسکی کوهستان مشترک است."
+      fa: "صعود در کوهستان بلند با عبور از سنگ، برف، یخ و یخچال؛ مسیریابی، ارزیابی خطرهای طبیعی و کار با طناب در آن با اسکی کوهستان مشترک است."
       ar: "صعود في الجبال العالية عبر الصخر والثلج والجليد والأنهار الجليدية، يشترك مع تسلق الجبال بالزلاجات في إيجاد الطريق وتقدير الأخطار الموضوعية والعمل بالحبال."
 
   - id: mixed-climbing
@@ -141,7 +141,7 @@ disciplines:
       en: Efficient footwork, crampon technique, self-arrest, and slope-stability reading across steep firn slopes and seasonal snowfields.
       de: Effiziente Gehtechnik, Steigeisenführung, Sturzbremsen mit dem Pickel und Stabilitätsbeurteilung in steilen Firnflanken.
       fr: Cramponnage, arrêt en glissade au piolet et évaluation des pentes de neige et névés raides.
-      fa: "گام برداشتن درست، کار با کرامپون، توقف با کلنگ و تشخیص پایداری شیب روی یخ‌برف تند و برفچال‌های فصلی."
+      fa: "گام برداشتن درست، کار با کرامپون، ترمز با کلنگ و تشخیص پایداری شیب روی یخ‌برف تند و برفچال‌های فصلی."
       ar: "خطوات فعالة وتقنية الكرامبون وإيقاف الانزلاق بالفأس وقراءة استقرار المنحدرات على الثلج المتماسك الشديد وحقول الثلج الموسمية."
 
   - id: ski-touring
@@ -189,7 +189,7 @@ disciplines:
       en: Front-pointing, dual-tool movement, and snow-anchor protection on 45°–65° couloirs and alpine faces—frequently the ascent method before a steep ski descent.
       de: Frontalzackentechnik, zwei Eisgeräte und Schneesicherungen in 45°–65° steilen Rinnen und Flanken — oft die Aufstiegsmethode vor Steilwandabfahrten.
       fr: Progression en pointes avant, double piolet et ancrages neigeux dans des couloirs de 45° à 65° — souvent la méthode d'ascension précédant une descente raide.
-      fa: "حرکت با نوک جلوی کرامپون و دو تبر یخ، با حمایت از کارگاه برفی، در دهلیزها و دیواره‌های ۴۵ تا ۶۵ درجه؛ پیش از فرود با اسکی در شیب تند، اغلب همین‌طور بالا می‌روند."
+      fa: "حرکت با نیش‌های جلوی کرامپون و دو تبر یخ، با حمایت از کارگاه برفی، در دهلیزها و دیواره‌های ۴۵ تا ۶۵ درجه؛ پیش از فرود با اسکی در شیب تند، اغلب همین‌طور بالا می‌روند."
       ar: "تقدم بالأشواك الأمامية وأداتين وحماية بمثبتات ثلجية في أخاديد وواجهات بميل 45° إلى 65°، وكثيرًا ما يكون طريقة الصعود قبل نزول شديد بالزلاجات."
 
   - id: ice-climbing
@@ -412,7 +412,7 @@ where_disciplines_meet:
       en: "Stage 1 (Technical Snow Climbing): Bootpack and front-point ascent of a 45°–55° couloir with skis on the pack, inspecting snow bonding and ice bulges directly. Stage 2 (SkiMo): Controlled steep ski descent once solar aspect and snow stability align."
       de: "Etappe 1 (Steilschneeklettern): Aufstieg mit Ski am Rucksack, Steigeisen und Pickel durch eine 45°–55°-Rinne inklusive direkter Schneedecken- und Eiskontrolle. Etappe 2 (SkiMo): Kontrollierte Steilwandabfahrt im passenden Zeitfenster."
       fr: "Étape 1 (Escalade technique sur neige) : Remontée en crampons et piolet d'un couloir à 45°–55° skis sur le sac, permettant de sonder neige et passages en glace. Étape 2 (SkiMo) : Descente raide contrôlée dans le bon créneau."
-      fa: "مرحلهٔ ۱ (صعود فنی برف): صعود پیاده با اسکی روی کوله و با نوک جلوی کرامپون در دهلیز ۴۵ تا ۵۵ درجه و بررسی پیوند برف و برآمدگی‌های یخی از نزدیک. مرحلهٔ ۲ (اسکی کوهستان): فرود کنترل‌شده در شیب تند، وقتی هم تابش خورشید بر آن جبهه مناسب است و هم پایداری برف."
+      fa: "مرحلهٔ ۱ (صعود فنی برف): صعود پیاده با اسکی روی کوله و با نیش‌های جلوی کرامپون در دهلیز ۴۵ تا ۵۵ درجه و بررسی پیوند برف و برآمدگی‌های یخی از نزدیک. مرحلهٔ ۲ (اسکی کوهستان): فرود کنترل‌شده در شیب تند، وقتی هم تابش خورشید بر آن جبهه مناسب است و هم پایداری برف."
       ar: "المرحلة 1 (التسلق التقني على الثلج): صعود سيرًا وبالأشواك الأمامية في أخدود بميل 45° إلى 55° مع حمل الزلاجات على الحقيبة، وفحص تماسك الثلج والنتوءات الجليدية مباشرة. المرحلة 2 (تسلق الجبال بالزلاجات): نزول شديد متحكم فيه حين يتوافق تعرض المنحدر للشمس مع استقرار الثلج."
 
   - id: ski-approach-alpine-rock
@@ -457,7 +457,7 @@ where_disciplines_meet:
       en: "Stage 1 (SkiMo): Skiing steep upper snowfields to a rocky choke, bergschrund, or ice band. Stage 2 (Rope Systems): Constructing verified snow, ice (Abalakov/V-thread), or rock anchors to rappel past unskiable obstacles. Stage 3 (SkiMo): Transitioning cleanly back onto skis below the crux."
       de: "Etappe 1 (SkiMo): Befahrung steiler Schneeflanken bis zu Engstellen, Bergschrund oder Eisband. Etappe 2 (Seiltechnik): Einrichtung belastbarer Schnee-, Eis- (Sanduhr/Abalakov) oder Felsanker zum Abseilen über unbefahrbare Abschnitte. Etappe 3 (SkiMo): Weiterfahrt unterhalb der Schlüsselstelle."
       fr: "Étape 1 (SkiMo) : Descente de pentes raides jusqu'à un ressaut rocheux, une rimaye ou un verrou en glace. Étape 2 (Techniques de corde) : Relais sur neige, lunule de glace (Abalakov) ou rocher pour franchir l'obstacle en rappel. Étape 3 (SkiMo) : Reprise de la descente sous le passage clé."
-      fa: "مرحلهٔ ۱ (اسکی کوهستان): اسکی روی برف‌های تند بالا تا رسیدن به تنگنای سنگی، شکاف کنارهٔ یخچال (برگشروند) یا نوار یخی. مرحلهٔ ۲ (سیستم‌های طناب): ساختن کارگاه مطمئن برفی، یخی (آبالاکوف / V-thread) یا سنگی برای فرود با طناب از مانعی که نمی‌شود روی آن اسکی کرد. مرحلهٔ ۳ (اسکی کوهستان): پوشیدن دوبارهٔ اسکی‌ها پایین‌تر از بخش کلیدی مسیر."
+      fa: "مرحلهٔ ۱ (اسکی کوهستان): اسکی روی برف‌های تند بالا تا رسیدن به تنگنای سنگی، یخ‌چاک (برگشروند) یا نوار یخی. مرحلهٔ ۲ (سیستم‌های طناب): ساختن کارگاه مطمئن برفی، یخی (آبالاکوف / V-thread) یا سنگی برای فرود با طناب از مانعی که نمی‌شود روی آن اسکی کرد. مرحلهٔ ۳ (اسکی کوهستان): پوشیدن دوبارهٔ اسکی‌ها پایین‌تر از بخش کلیدی مسیر."
       ar: "المرحلة 1 (تسلق الجبال بالزلاجات): التزلج على حقول الثلج العليا الشديدة حتى مضيق صخري أو شق البرغشروند أو شريط جليدي. المرحلة 2 (أنظمة الحبال): بناء مثبتات متحقق منها في الثلج أو الجليد (أبالاكوف / V-thread) أو الصخر للنزول بالحبل متجاوزين العوائق غير القابلة للتزلج. المرحلة 3 (تسلق الجبال بالزلاجات): العودة إلى الزلاجات أسفل المقطع الأصعب."
 
 equipment_overlap:
@@ -471,7 +471,7 @@ equipment_overlap:
       en: Lightweight straight-shaft axes (EN 13089 Type 1 / B) suffice for classic ski-mountaineering bootpacks and snow self-arrest.
       de: Leichte Pickel mit geradem Schaft (EN 13089 Typ 1 / B) genügen für klassische SkiMo-Tragepassagen und Sturzbremsen im Schnee.
       fr: Les piolets légers droits (EN 13089 Type 1 / B) suffisent pour les portages classiques et l'arrêt en neige.
-      fa: "کلنگ سبک با دستهٔ صاف (EN 13089 Type 1 / B) برای صعود پیادهٔ معمول در اسکی کوهستان و توقف روی برف کافی است."
+      fa: "کلنگ سبک با دستهٔ صاف (EN 13089 Type 1 / B) برای صعود پیادهٔ معمول در اسکی کوهستان و ترمز روی برف کافی است."
       ar: "تكفي الفؤوس الخفيفة ذات المقبض المستقيم (EN 13089 Type 1 / B) لمقاطع السير المعتادة في تسلق الجبال بالزلاجات ولإيقاف الانزلاق على الثلج."
     boundary:
       en: NOT interchangeable with technical Type 2 (T) curved steel ice tools required for vertical water ice, steep hard nevé, or mixed climbing.
@@ -639,7 +639,7 @@ shared_safety_pillars:
       en: Thermal ice-structure changes, falling rock/ice, wind-chill and hypothermia prevention, synoptic weather reading, and conservative turn-around triggers.
       de: Temperaturbedingte Eisveränderungen, Stein-/Eisschlag, Hypothermie-Prävention, Bergwetterprognosen und konservative Umkehrentscheidungen.
       fr: Évolution thermique de la glace, chutes de pierres/glace, prévention de l'hypothermie, prévisions météo alpines et critères de renoncement.
-      fa: "تغییر ساختار یخ با دما، ریزش سنگ و یخ، پیشگیری از سرمای باد و هیپوترمی، خواندن نقشه‌های هواشناسی و معیارهای محتاطانه برای برگشتن."
+      fa: "تغییر ساختار یخ با دما، ریزش سنگ و یخ، پیشگیری از سوزباد و هیپوترمی، خواندن نقشه‌های هواشناسی و معیارهای محتاطانه برای برگشتن."
       ar: "تغيرات بنية الجليد مع الحرارة وتساقط الصخور والجليد والوقاية من برودة الرياح وانخفاض حرارة الجسم وقراءة خرائط الطقس ومعايير متحفظة للعودة."
     link_path: /guides/winter-mountaineering-ice-mixed-hazards/
   - id: rope-navigation-expedition

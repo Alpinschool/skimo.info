@@ -15,7 +15,7 @@ term_fa: فیکس هیبریدی
 term_ar: مثبتات هجينة
 alternate_names:
 - فیکس تورینگ هیبریدی
-- فیکس فری‌راید تورینگ
+- فیکس تورینگ فری‌راید
 - Hybrid binding
 autolink_terms:
 - فیکس هیبریدی
