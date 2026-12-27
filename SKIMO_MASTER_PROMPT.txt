@@ -1747,9 +1747,10 @@ Status Vocabulary:
             destination, guide, equipment, route, research, event, glossary,
             and editorial hub pages), lazy directory card media, accessible
             modal lightbox, unified rights-aware manifest supporting both
-            `open_license` and future `owner_supplied` entries, automated
-            rights/disk validation in `scripts/validate-editorial.py`, and
-            international wanted-photos list are live and verified.
+            `open_license` and future `owner_supplied` entries, and automated
+            rights/disk validation in `scripts/validate-editorial.py` are live
+            and verified. `_data/wanted_photos.yml` is an internal working list;
+            no page shows it.
             `_data/images.yml` now holds 63 verified openly licensed
             photographs (all CC0, Public domain, CC BY, or CC BY-SA from
             Wikimedia Commons; 0 owner-supplied photos yet). After the

@@ -81,7 +81,7 @@ _data/
   disciplines/              SkiMo & competition discipline taxonomy
   authors/                  Editorial desks & contributors
   images.yml                Verified Wikimedia Commons image manifest (EN/DE/FR)
-  wanted_photos.yml         Transparent list of needed winter photography
+  wanted_photos.yml         Internal list of needed winter photography
 _layouts/                   default, landing, home, page, blog, article, guide, destination, route, equipment, research, event, glossary
 _includes/                  SEO, JSON-LD, header, footer, language switcher, cards, TOC, search, pagination, feeds, sitemaps
 _sass/ & assets/            Design tokens, editorial SCSS, vanilla JS, self-hosted fonts, WebP imagery
