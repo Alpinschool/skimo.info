@@ -60,7 +60,7 @@
     de: Erstellt fundierte Bildungsübersichten auf Basis etablierter Standards der Lawinensicherheit (etwa EAWS-Gefahrenstufen und Kameradenrettung). Online-Dokumentation ersetzt keine zertifizierte Ausbildung im Gelände.
     fr: Élabore des synthèses pédagogiques fondées sur les référentiels reconnus de sécurité avalanche (échelle européenne EAWS, protocoles de secours en autonomie). Ces contenus ne remplacent jamais une formation encadrée sur le terrain.
     fa: "خلاصه‌های آموزشی را بر پایهٔ چارچوب‌های شناخته‌شدهٔ ایمنی بهمن، مثل مقیاس اروپایی خطر بهمن (EAWS) و روش‌های استاندارد امداد و نجات همراهان، گردآوری می‌کند. مطالب اینترنتی هرگز جای آموزش میدانی نزد مربی دارای گواهینامه را نمی‌گیرد."
-    ar: "يُعدّ ملخصات تعليمية تستند إلى قواعد راسخة في السلامة من الانهيارات الثلجية (مثل المقياس الأوروبي لخطر الانهيارات (EAWS) والخطوات القياسية لإنقاذ الرفاق). ولا تغني المواد المنشورة على الإنترنت أبدًا عن التعليم الميداني المعتمد في الجبال."
+    ar: "يُعدّ ملخصات تعليمية تستند إلى قواعد راسخة في السلامة من الانهيارات الثلجية (مثل مقياس EAWS الأوروبي لخطر الانهيارات، والخطوات القياسية لإنقاذ الرفاق). ولا تغني المواد المنشورة على الإنترنت أبدًا عن التعليم الميداني المعتمد في الجبال."
   languages: [en, de, fr]
 
 - id: science-desk
@@ -128,5 +128,5 @@
     de: Softwareentwickler, Bergsteiger und Herausgeber von SKIMO (skimo.info) mit Sitz in Teheran. Veröffentlicht persönliche Bergsport- und Open-Source-Beiträge auf kavehrs.com.
     fr: Ingénieur logiciel, alpiniste et éditeur de SKIMO (skimo.info), basé à Téhéran. Publie ses notes d'alpinisme, d'escalade et de logiciels libres sur kavehrs.com.
     fa: "مهندس نرم‌افزار، کوهنورد و ناشر SKIMO (skimo.info)، ساکن تهران. یادداشت‌های شخصی‌اش را دربارهٔ کوهنوردی، سنگ‌نوردی و فناوری متن‌باز در kavehrs.com منتشر می‌کند."
-    ar: "مهندس برمجيات ومتسلق جبال وناشر SKIMO (skimo.info)، مقيم في طهران. ينشر ملاحظاته الشخصية عن تسلق الجبال وتسلق الصخور والتقنيات مفتوحة المصدر على kavehrs.com."
+    ar: "مهندس برمجيات ومتسلق جبال وناشر SKIMO (skimo.info)، مقيم في طهران. ينشر ملاحظاته الشخصية عن تسلق الجبال وتسلق الصخور والتقنيات المفتوحة المصدر على kavehrs.com."
   languages: [en, de, fr]

@@ -249,7 +249,7 @@ disciplines:
       de: Alpine Mehrseillängen
       fr: Grandes voies alpines
       fa: "صعود چندطولی کوهستان"
-      ar: "التسلق الجبلي متعدد الأطوال"
+      ar: "التسلق الجبلي المتعدد الأطوال"
     summary:
       en: Multi-pitch rope management, belay-station construction, and efficient retreat systems applicable to technical alpine objectives and ski-mountaineering rappels.
       de: Seilmanagement über mehrere Seillängen, Standplatzbau und Rückzugssysteme mit Bezug zu technischen Alpin- und Abseilpassagen beim Skibergsteigen.
@@ -491,13 +491,13 @@ equipment_overlap:
       de: 10-zackige Aluminium-Steigeisen sparen Gewicht auf Frühjahrsfirn und Gletscherübergängen.
       fr: Les crampons aluminium 10 pointes allègent les ascensions sur névé printanier et glacier.
       fa: "کرامپون آلومینیومی ۱۰ شاخه بارتان را روی یخ‌برف بهاری و هنگام عبور از یخچال در مسیر صعود سبک‌تر می‌کند."
-      ar: "كرامبون الألومنيوم بعشر أسنان أخف وزنًا، ويناسب الثلج الربيعي الصلب والانتقال من مسار جلود التسلق على الأنهار الجليدية."
+      ar: "كرامبون الألمنيوم بعشر أسنان أخف وزنًا، ويناسب الثلج الربيعي الصلب والانتقال من مسار جلود التسلق على الأنهار الجليدية."
     boundary:
       en: NOT interchangeable with steel 12-point or vertical front-point crampons on blue glacier ice, rocky mixed ground, or ice pitches—aluminum dulls and bends rapidly on rock and hard ice.
       de: NICHT austauschbar gegen 12-zackige Stahl- oder Vertikalzacken-Steigeisen auf Blankeis, Fels oder Mixed-Passagen — Aluminium verbiegt und stumpft auf Fels und hartem Eis rasch ab.
       fr: NON interchangeables avec des crampons acier 12 pointes ou monopointes sur glace vive, rocher ou mixte — l'aluminium s'émousse et se déforme rapidement.
       fa: "روی یخ کبود یخچال، زمین سنگی و میکس یا طول‌های یخی، جای کرامپون فولادی ۱۲ شاخه یا نوک‌عمودی را نمی‌گیرد؛ آلومینیوم روی سنگ و یخ سخت زود کند و خم می‌شود."
-      ar: "لا يحل محل الكرامبون الفولاذي ذي 12 سنًا أو ذي الأسنان الأمامية العمودية على الجليد الأزرق للأنهار الجليدية أو الأرض الصخرية المختلطة أو أطوال الجليد؛ فالألومنيوم يفقد حدته وينثني سريعًا على الصخر والجليد الصلب."
+      ar: "لا يحل محل الكرامبون الفولاذي ذي 12 سنًا أو ذي الأسنان الأمامية العمودية على الجليد الأزرق للأنهار الجليدية أو الأرض الصخرية المختلطة أو أطوال الجليد؛ فالألمنيوم يفقد حدته وينثني سريعًا على الصخر والجليد الصلب."
 
   - item:
       en: SkiMo Boots vs. Mountaineering Boots
@@ -554,7 +554,7 @@ equipment_overlap:
       de: Aluminium-Eisschrauben stoßen in kaltem Hart-Eis an Grenzen; Klemmkeile, Friends und Felshaken sind kletterspezifisch und erfordern fundierte Standplatz- und Legeschulung.
       fr: Les broches aluminium montrent vite leurs limites en glace froide ; coinceurs, friends et pitons relèvent spécifiquement de l'escalade et exigent une formation dédiée.
       fa: "پیچ یخ آلومینیومی در یخ سرد و سخت دوام کمتری دارد؛ فرند، کیل و میخ سنگ ابزار ویژهٔ صعودند و کار گذاشتنشان به آموزش صعود چندطولی نیاز دارد."
-      ar: "براغي الجليد المصنوعة من الألومنيوم أقل متانة في الجليد البارد الصلب؛ أما أدوات الكام (cams) والأسافين المعدنية (nuts) والأوتاد الصخرية فهي أدوات حماية خاصة بالتسلق، وتتطلب تدريبًا على وضعها في المسارات متعددة الأطوال."
+      ar: "براغي الجليد المصنوعة من الألمنيوم أقل متانة في الجليد البارد الصلب؛ أما أدوات الكام (cams) والأسافين المعدنية (nuts) والأوتاد الصخرية فهي أدوات حماية خاصة بالتسلق، وتتطلب تدريبًا على وضعها في المسارات المتعددة الأطوال."
 
   - item:
       en: Avalanche Safety Equipment
@@ -586,7 +586,7 @@ equipment_overlap:
       de: Topografische Karten, Kompass, Barometer-Höhenmesser, Offline-GPS, atmungsaktive Schichten und Biwak-/Standplatz-Isolationsjacken gelten direkt für SkiMo und Winterbergsteigen.
       fr: Cartes topographiques, boussole, altimètre barométrique, GPS hors-ligne, système multicouche et doudoune de relais servent directement au ski-alpinisme et à l'alpinisme hivernal.
       fa: "نقشهٔ توپوگرافی، قطب‌نما، ارتفاع‌سنج فشاری، GPS آفلاین، لایه‌های نفس‌کش و کاپشن گرم برای توقف در کارگاه، در اسکی کوهستان و کوهنوردی زمستانی به یک اندازه به کار می‌آیند."
-      ar: "تصلح هذه المعدات كما هي لتسلق الجبال بالزلاجات ولتسلق الجبال الشتوي: الخرائط الطبوغرافية، والبوصلة، ومقياس الارتفاع البارومتري، وGPS الذي يعمل من دون اتصال، والملابس المتنفسة متعددة الطبقات، والسترات الدافئة التي تُلبس عند الوقوف للتأمين."
+      ar: "تصلح هذه المعدات كما هي لتسلق الجبال بالزلاجات ولتسلق الجبال الشتوي: الخرائط الطبوغرافية، والبوصلة، ومقياس الارتفاع البارومتري، وGPS الذي يعمل من دون اتصال، والملابس المتنفسة المتعددة الطبقات، والسترات الدافئة التي تُلبس عند الوقوف للتأمين."
     boundary:
       en: High-output uphill SkiMo shells prioritize vapor permeability over abrasion resistance; technical mixed/ice climbing demands reinforced cuffs, gauntlet gloves, and belay insulation sized for static sub-zero stances.
       de: Schweißtreibende SkiMo-Aufstiegsschichten priorisieren Dampfdurchlässigkeit; Mixed-/Eisklettern verlangt abriebfeste Verstärkungen, dichte Stulpenhandschuhe und warme Standplatz-Isolation.
