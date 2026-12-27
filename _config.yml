@@ -589,12 +589,6 @@ exclude:
   - assets/fonts/NEWSREADER-OFL.txt
   - assets/fonts/SOURCE-SANS-3-OFL.txt
   - assets/fonts/VAZIRMATN-OFL.txt
-  # Editions switched off in _data/site/languages.yml (enabled: false).
-  # Remove an edition's lines here when switching it on.
-  - fa/
-  - _*/fa/*
-  - ar/
-  - _*/ar/*
 
 sass:
   sass_dir: _sass

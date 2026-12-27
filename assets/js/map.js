@@ -3,7 +3,6 @@
 
   if (typeof window.L === "undefined") return;
   var L = window.L;
-  var localizeDigits = window.SKIMO.localizeDigits;
   var forwardArrow = document.documentElement.dir === "rtl" ? "&larr;" : "&rarr;";
 
   function escapeHtml(str) {
@@ -273,7 +272,7 @@
       });
 
       if (statusEl) {
-        statusEl.textContent = localizeDigits(filtered.length) + " " + labels.count;
+        statusEl.textContent = window.SKIMO.countText(filtered.length, labels.count);
       }
 
       if (listEl) {
