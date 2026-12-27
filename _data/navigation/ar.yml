@@ -1,5 +1,5 @@
 primary:
-- title: عن الرياضة
+- title: عن هذه الرياضة
   url: /ar/discover/
   section: discover
 - title: التعلّم
@@ -51,7 +51,7 @@ secondary:
 - title: المجتمع
   url: /ar/community/
   section: community
-- title: أخبار الاتحادات الدولية
+- title: أخبار الاتحادات الدولية (بالإنجليزية)
   url: /feed/
   section: feed
 footer:
@@ -96,11 +96,11 @@ footer:
     - title: المجتمع والموارد
       url: /ar/community/
   editorial:
-    heading: البحث والأخبار
+    heading: الأخبار والبحث في الموقع
     links:
     - title: ابحث في SKIMO
       url: /ar/search/
-    - title: أخبار الاتحادات الدولية
+    - title: أخبار الاتحادات الدولية (بالإنجليزية)
       url: /feed/
   governance:
     heading: الموقع وسياساته
