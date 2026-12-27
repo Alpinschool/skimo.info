@@ -21,6 +21,7 @@ hub_answer_body: "تستضيف سفانيتي العليا (ميستيا–أو�
 hub_destinations_heading: "وجهات جورجيا"
 hub_routes_heading: "مسارات مرجعية في جورجيا"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

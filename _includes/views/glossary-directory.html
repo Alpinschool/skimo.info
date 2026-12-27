@@ -1,7 +1,6 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
 {% assign items = site.glossary | where: "lang", current_lang | sort: "title" %}
-{% include active-languages.html %}
 
 <div data-filter-root>
   <div class="filter-bar">
@@ -14,11 +13,12 @@
 
   <div class="grid grid--2">
     {% for term in items %}
+    {% include glossary-term-langs.html tid=term.translation_id %}
     <article class="glossary-card" data-filter-item
-      data-search="{{ term.title | escape }} {% for term_lang in active_langs %}{% assign term_key = "term_" | append: term_lang.code %}{{ term[term_key] | escape }} {% endfor %}{% if term.alternate_names %}{{ term.alternate_names | join: ' ' | escape }} {% endif %}{{ term.definition | escape }}">
+      data-search="{{ term.title | escape }} {% for term_lang in term_langs %}{% assign term_key = "term_" | append: term_lang.code %}{{ term[term_key] | escape }} {% endfor %}{% if term.alternate_names %}{{ term.alternate_names | join: ' ' | escape }} {% endif %}{{ term.definition | escape }}">
       <h2 class="card__title" style="margin-bottom:0.35rem;"><a href="{{ term.url | relative_url }}">{{ term.title }}</a></h2>
       <div class="glossary-langs">
-        {% for term_lang in active_langs %}
+        {% for term_lang in term_langs %}
           {% assign term_key = "term_" | append: term_lang.code %}
           {% if term[term_key] %}<span><strong>{{ term_lang.short }}</strong> <span lang="{{ term_lang.code }}">{{ term[term_key] }}</span></span>{% endif %}
         {% endfor %}

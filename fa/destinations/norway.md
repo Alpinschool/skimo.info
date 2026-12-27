@@ -19,6 +19,7 @@ hub_answer_body: "از پایان زمستان تا بهار (اغلب مارس 
 hub_destinations_heading: "مقصدهای نروژ"
 hub_routes_heading: "مسیرهای مرجع نروژ"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

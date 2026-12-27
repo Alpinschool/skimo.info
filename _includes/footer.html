@@ -1,5 +1,6 @@
 {% assign current_lang = page.lang | default: "en" %}
 {% assign t = site.data.translations[current_lang] | default: site.data.translations.en %}
+{% assign lang_obj = site.data.site.languages | where: "code", current_lang | first %}
 {% assign nav = site.data.navigation[current_lang] | default: site.data.navigation.en %}
 {% assign cfg = site.data.site.config %}
 {% assign s_instagram = cfg.social.instagram | default: "" | strip %}
@@ -25,41 +26,58 @@
       </div>
     </div>
 
+    {% include live-nav.html items=nav.footer.knowledge.links %}
+    {% if nav_items.size > 0 %}
     <div class="footer-col">
       <h2>{{ nav.footer.knowledge.heading }}</h2>
       <ul>
-        {% for link in nav.footer.knowledge.links %}
+        {% for link in nav_items %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
+    {% endif %}
 
+    {% include live-nav.html items=nav.footer.explore.links %}
+    {% if nav_items.size > 0 %}
     <div class="footer-col">
       <h2>{{ nav.footer.explore.heading }}</h2>
       <ul>
-        {% for link in nav.footer.explore.links %}
+        {% for link in nav_items %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
+    {% endif %}
 
+    {% include live-nav.html items=nav.footer.editorial.links %}
+    {% if nav_items.size > 0 %}
     <div class="footer-col">
       <h2>{{ nav.footer.editorial.heading }}</h2>
       <ul>
-        {% for link in nav.footer.editorial.links %}
+        {% for link in nav_items %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
+    {% endif %}
 
+    {% include live-nav.html items=nav.footer.governance.links %}
+    {% if nav_items.size > 0 %}
     <div class="footer-col">
       <h2>{{ nav.footer.governance.heading }}</h2>
       <ul>
-        {% for link in nav.footer.governance.links %}
+        {% for link in nav_items %}
+          {% assign link_token = "|" | append: link.url | append: "|" %}
+          {% if link.fallback_url and lang_obj.page_by_page %}{% unless live_pages contains link_token %}
+          <li><a href="{{ link.fallback_url | relative_url }}" hreflang="en">{{ link.title }} ({{ t.in_english }})</a></li>
+          {% continue %}
+          {% endunless %}{% endif %}
           <li><a href="{{ link.url | relative_url }}">{{ link.title }}</a></li>
         {% endfor %}
       </ul>
     </div>
+    {% endif %}
   </div>
 
   <div class="footer-bottom">

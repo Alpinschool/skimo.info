@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "حيث يلتقي تسلق الجبال بالزلاجات بالتسلق الألبي والمختلط والأنهار الجليدية والحواف الشتوية وتسلق الجليد ولوجستيات البعثات."
 hero_image_id: ice-climbing-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

@@ -18,6 +18,7 @@ hub_answer_body: "گروه آتشفشانی دایستسوزان در مرکز �
 hub_destinations_heading: "مقصدهای ژاپن"
 hub_routes_heading: "مسیرهای مرجع ژاپن"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

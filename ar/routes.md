@@ -11,6 +11,7 @@ is_collection_page: true
 description: "مسارات تزلج كلاسيكية مع الارتفاع ودرجات الصعوبة وملاحظات السلامة؛ مرجع تاريخي فقط لا أحوال آنية."
 hero_image_id: haute-route-vignettes
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

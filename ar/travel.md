@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "رحلات التجوال وتسلق الجبال بالزلاجات: الملاجئ ومرشدو IFMGA ولوجستيات البعثات متعددة الأيام ومعايير تقارير الرحلات في SKIMO."
 hero_image_id: konstanzer-winterraum
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

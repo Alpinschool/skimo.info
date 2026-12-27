@@ -9,6 +9,7 @@ lede: "برای اصلاح فنی، مشارکت چندزبانه، پرسش د�
 permalink: /fa/contact/
 description: "تماس با تحریریهٔ مرجع بین‌المللی اسکی کوهستان SKIMO برای اصلاح خطا، مشارکت و پرسش‌های عمومی."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/contact-form.html %}

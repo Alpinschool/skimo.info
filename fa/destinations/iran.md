@@ -24,6 +24,7 @@ hub_answer_body: "بله. در البرز (دماوند، علم‌کوه، دی
 hub_destinations_heading: "مقصدهای ایران"
 hub_routes_heading: "مسیرهای مرجع ایران"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

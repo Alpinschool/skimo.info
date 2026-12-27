@@ -11,6 +11,7 @@ is_collection_page: true
 description: "راهنمای انتخاب تجهیزات اسکی تورینگ و اسکی کوهستان: پهنای اسکی، فیکس، کفش، پوست و سه‌گانهٔ نجات بهمن؛ بدون امتیاز و قیمت ساختگی."
 hero_image_id: pin-binding-closeup
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

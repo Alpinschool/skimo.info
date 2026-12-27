@@ -9,6 +9,7 @@ lede: "قائمة كاملة بنسبة كل صورة مرخصة منشورة ف
 permalink: /ar/photo-credits/
 description: "نسبة كاملة لصور ويكيميديا كومنز والرخص وقائمة الصور المطلوبة في SKIMO."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/photo-credits-list.html %}

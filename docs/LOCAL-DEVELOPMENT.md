@@ -41,7 +41,7 @@ bundle exec jekyll serve --config _config.yml,_config_dev.yml
 
 Open `http://127.0.0.1:4000/`. Drafts and future-dated content are enabled via `_config_dev.yml`.
 
-To preview editions that are still switched off in production (Persian, Arabic):
+To preview editions that are switched off in production, and pages that are not published yet (Persian, Arabic):
 
 ```bash
 bundle exec jekyll serve --config _config.yml,_config_preview.yml

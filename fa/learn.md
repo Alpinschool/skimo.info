@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "راهنمای یادگیری اسکی تورینگ و اسکی کوهستان: مسیر مبتدی‌ها، تمرین صعود در پیست، تکنیک صعود با پوست و انتخاب دورهٔ آموزشی."
 hero_image_id: snowbird-glacier-skinning
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

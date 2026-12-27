@@ -107,13 +107,21 @@ footer:
     links:
     - title: عن SKIMO
       url: /ar/about/
+      fallback_url: /about/
     - title: سياسة التحرير والمراجعة
       url: /ar/editorial-policy/
+      fallback_url: /editorial-policy/
     - title: حقوق الصور والرخص
       url: /ar/photo-credits/
+      fallback_url: /photo-credits/
     - title: سياسة الخصوصية وملفات تعريف الارتباط
       url: /ar/privacy/
+      fallback_url: /privacy/
     - title: شروط الاستخدام
       url: /ar/terms/
+      fallback_url: /terms/
     - title: اتصل بنا
       url: /ar/contact/
+      fallback_url: /contact/
+    - title: البيانات القانونية (بالإنجليزية)
+      url: /legal-notice/

@@ -11,6 +11,7 @@ is_collection_page: true
 description: "علم اسکی کوهستان: برف‌شناسی، پژوهش بهمن، هواشناسی کوهستان، فیزیولوژی استقامت، بیومکانیک و اقلیم."
 hero_image_id: aletsch-glacier-cryosphere
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

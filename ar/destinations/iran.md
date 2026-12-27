@@ -24,6 +24,7 @@ hub_answer_body: "نعم. توجد ممرات ربيعية موثقة في أل�
 hub_destinations_heading: "وجهات إيران"
 hub_routes_heading: "مسارات مرجعية في إيران"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

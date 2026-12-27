@@ -6,6 +6,15 @@
 {% assign cfg = site.data.site.config %}
 {% include active-languages.html %}
 {% assign edition_codes = active_langs | map: "code" %}
+{% assign has_search_page = true %}{% assign has_parent = false %}{% if page.parent_title and page.parent_url %}{% assign has_parent = true %}{% endif %}
+{% capture people_url %}/{{ current_lang }}/{% if lang_obj.has_journal %}blog/author{% else %}about{% endif %}/{% endcapture %}
+{% if lang_obj.page_by_page %}
+  {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
+  {% unless live_pages contains lang_obj.search_url %}{% assign has_search_page = false %}{% endunless %}
+  {% unless live_pages contains people_url %}{% assign people_url = "/en/blog/author/" %}{% endunless %}
+  {% capture parent_token %}|{{ page.parent_url }}|{% endcapture %}
+  {% unless live_pages contains parent_token %}{% assign has_parent = false %}{% endunless %}
+{% endif %}
 {% assign op = cfg.operator %}
 {% assign wd = site.data.entities.wikidata %}
 {% assign canonical_url = page.url | replace: "index.html", "" | absolute_url %}
@@ -197,12 +206,12 @@
       "description": {{ site.description | jsonify }},
       "inLanguage": {{ edition_codes | jsonify }},
       "publisher": { "@id": "{{ site.url }}/#organization" },
-      "copyrightHolder": {% if org_founder_obj and org_founder_obj.type == "person" %}{ "@id": "{{ site.url }}/{{ current_lang }}/{% if lang_obj.has_journal %}blog/author{% else %}about{% endif %}/#{{ org_founder_id }}" }{% else %}{
+      "copyrightHolder": {% if org_founder_obj and org_founder_obj.type == "person" %}{ "@id": "{{ site.url }}{{ people_url }}#{{ org_founder_id }}" }{% else %}{
         "@type": "Organization",
         "name": {{ cfg.copyright_holder | default: site.title | jsonify }}{% if cfg.copyright_url and cfg.copyright_url != "" %},
         "url": {{ cfg.copyright_url | jsonify }}{% endif %}
       }{% endif %},
-      "copyrightYear": {{ cfg.copyright_year | default: "2026" | jsonify }},
+      "copyrightYear": {{ cfg.copyright_year | default: "2026" | jsonify }}{% if has_search_page %},
       "potentialAction": {
         "@type": "SearchAction",
         "target": {
@@ -210,7 +219,7 @@
           "urlTemplate": "{{ site.url }}/{{ current_lang }}/search/?q={search_term_string}"
         },
         "query-input": "required name=search_term_string"
-      }
+      }{% endif %}
     },
     {
       "@type": "ImageObject",
@@ -239,7 +248,7 @@
           "position": 1,
           "name": {{ t.home | jsonify }},
           "item": {{ home_url | jsonify }}
-        }{% if page.parent_title and page.parent_url %},
+        }{% if has_parent %},
         {
           "@type": "ListItem",
           "position": 2,
@@ -411,7 +420,7 @@
     {% elsif page.layout == "glossary" %}
       {% assign gloss_wd = wd.by_translation_id[page.translation_id] %}
       {% assign seen_alts = "|" | append: page_title | downcase | append: "|" %}
-      {% capture gloss_alts %}{% assign first_ga = true %}{% if page.alternate_names %}{% for an in page.alternate_names %}{% assign an_trim = an | default: "" | strip %}{% if an_trim != "" %}{% assign tok = "|" | append: an_trim | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: an_trim | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ an_trim | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endif %}{% for term_lang in active_langs %}{% assign term_key = "term_" | append: term_lang.code %}{% assign term_val = page[term_key] | default: "" %}{% if term_val != "" %}{% assign tok = "|" | append: term_val | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: term_val | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ term_val | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
+      {% capture gloss_alts %}{% assign first_ga = true %}{% if page.alternate_names %}{% for an in page.alternate_names %}{% assign an_trim = an | default: "" | strip %}{% if an_trim != "" %}{% assign tok = "|" | append: an_trim | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: an_trim | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ an_trim | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endif %}{% include glossary-term-langs.html tid=page.translation_id %}{% for term_lang in term_langs %}{% assign term_key = "term_" | append: term_lang.code %}{% assign term_val = page[term_key] | default: "" %}{% if term_val != "" %}{% assign tok = "|" | append: term_val | downcase | append: "|" %}{% unless seen_alts contains tok %}{% assign seen_alts = seen_alts | append: term_val | downcase | append: "|" %}{% unless first_ga %},{% endunless %}{% assign first_ga = false %}{{ term_val | jsonify }}{% endunless %}{% endif %}{% endfor %}{% endcapture %}
       {% assign gloss_alts = gloss_alts | strip %}
     ,{
       "@type": "DefinedTerm",

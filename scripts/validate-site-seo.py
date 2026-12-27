@@ -12,6 +12,8 @@ Audits the generated `_site/` directory for:
 5. Language editions from `_data/site/languages.yml`: switched-off editions leave no
    pages or references, editions without a journal have no blog or feed links, and
    `dir` matches the edition's text direction.
+6. Editions that publish page by page: the build contains exactly the pages marked
+   `published: true`, and no built file mentions a page that is not live.
 """
 
 from __future__ import annotations
@@ -25,7 +27,7 @@ import sys
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
-from editions import codes, is_companion_article, load_editions, published
+from editions import codes, edition_sources, is_companion_article, is_live, load_editions, published
 
 SITE_ORIGIN = "https://skimo.info"
 KAVEHRS_ORIGIN = "https://www.kavehrs.com"
@@ -261,6 +263,35 @@ def validate_edition_page(
                 errors.append(f"{rel}: edition '{hp.html_lang}' has no journal but <{tag}> links to {href}")
 
 
+def validate_live_pages(site_dir: Path, editions: list[dict], active_codes: list[str], preview: bool, errors: list[str]) -> None:
+    gated = [entry["code"] for entry in editions if entry.get("page_by_page")]
+    if not gated:
+        return
+    for code in gated:
+        if code not in active_codes:
+            continue
+        allowed = {url for _, url, data in edition_sources(code) if preview or is_live(data)}
+        built = set()
+        for path in (site_dir / code).rglob("*"):
+            if path.is_file():
+                built.add("/" + path.relative_to(site_dir).as_posix().removesuffix("index.html"))
+        for url in sorted(built - allowed):
+            errors.append(f"{url}: built, but its source is not marked 'published: true'")
+        for url in sorted(allowed - built):
+            errors.append(f"{url}: marked 'published: true' but missing from the build")
+
+    mention = re.compile(
+        rf"(?:{re.escape(SITE_ORIGIN)}|(?<![\w.:/-]))(/(?:{'|'.join(gated)})/[^\s\"'<>()\\?#&,;|]*)"
+    )
+    for path in sorted(site_dir.rglob("*")):
+        if path.suffix not in (".html", ".xml", ".json", ".txt"):
+            continue
+        text = path.read_text(encoding="utf-8", errors="replace")
+        for url in sorted(set(mention.findall(text))):
+            if url_to_site_file(site_dir, SITE_ORIGIN + url) is None:
+                errors.append(f"{path.relative_to(site_dir).as_posix()}: mentions {url}, which is not live")
+
+
 def validate_xml_and_json_files(
     site_dir: Path, editions: list[dict], preview: bool, errors: list[str]
 ) -> tuple[int, int]:
@@ -269,9 +300,13 @@ def validate_xml_and_json_files(
     json_checked = 0
     json_files = {"search.json": True, "map-data.json": True}
     for code in codes(active):
-        # A previewed edition may still have no reference items.
-        json_files[f"{code}/search.json"] = code in enabled_codes
-        json_files[f"{code}/map-data.json"] = code in enabled_codes
+        entry = next(item for item in editions if item["code"] == code)
+        live = {url for _, url, data in edition_sources(code) if is_live(data)} if entry.get("page_by_page") else None
+        for name in ("search.json", "map-data.json"):
+            if live is None:
+                json_files[f"{code}/{name}"] = code in enabled_codes
+            elif f"/{code}/{name}" in live:
+                json_files[f"{code}/{name}"] = False
     for jrel, must_have_items in json_files.items():
         jpath = site_dir / jrel
         if not jpath.is_file():
@@ -384,6 +419,7 @@ def main() -> int:
     for code in codes(editions):
         if code not in active_codes and (site_dir / code).exists():
             errors.append(f"{code}/: edition is switched off in languages.yml but was built")
+    validate_live_pages(site_dir, editions, active_codes, args.preview_editions, errors)
 
     html_files = sorted(site_dir.rglob("*.html"))
     if not html_files:

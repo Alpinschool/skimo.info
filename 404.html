@@ -10,7 +10,10 @@ description: The requested page does not exist on skimo.info.
 
 <div class="grid grid--3">
   {% include active-languages.html %}
+  {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
   {% for lang_item in active_langs %}
+  {% assign has_search_page = true %}
+  {% if lang_item.page_by_page %}{% unless live_pages contains lang_item.search_url %}{% assign has_search_page = false %}{% endunless %}{% endif %}
   {% assign nf = site.data.translations[lang_item.code] %}
   <article class="card" lang="{{ lang_item.code }}" dir="{{ lang_item.direction }}">
     <div class="card__body">
@@ -19,7 +22,7 @@ description: The requested page does not exist on skimo.info.
       <p class="card__excerpt">{{ nf.not_found_body }}</p>
       <div class="card__footer">
         <a href="{{ lang_item.home_url | relative_url }}">{{ nf.home }} ({{ lang_item.short }})</a>
-        <a href="{{ lang_item.search_url | relative_url }}">{{ nf.search }} {% if lang_item.direction == "rtl" %}&larr;{% else %}&rarr;{% endif %}</a>
+        {% if has_search_page %}<a href="{{ lang_item.search_url | relative_url }}">{{ nf.search }} {% if lang_item.direction == "rtl" %}&larr;{% else %}&rarr;{% endif %}</a>{% endif %}
       </div>
     </div>
   </article>

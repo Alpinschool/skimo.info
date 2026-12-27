@@ -2,5 +2,6 @@
 layout: null
 sitemap: false
 permalink: /fa/map-data.json
+published: false
 ---
 {% include map-data.json lang="fa" %}

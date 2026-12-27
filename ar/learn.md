@@ -11,6 +11,7 @@ show_safety_notice: true
 description: "أدلة لتعلم التجوال وتسلق الجبال بالزلاجات: مسار المبتدئين والتدرب في المنتجعات وتقنية الصعود بجلود التسلق واختيار الدورة."
 hero_image_id: snowbird-glacier-skinning
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

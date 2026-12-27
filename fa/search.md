@@ -11,6 +11,7 @@ needs_search_js: true
 noindex: true
 description: "جست‌وجو در مرجع بین‌المللی اسکی کوهستان SKIMO به فارسی یا در همهٔ زبان‌ها."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/search-page.html %}

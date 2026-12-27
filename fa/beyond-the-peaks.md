@@ -10,6 +10,7 @@ permalink: /fa/beyond-the-peaks/
 description: "مقصدهای شناخته‌شده، منطقه‌ای، نوظهور، کمترشناخته و دورافتادهٔ اسکی کوهستان در شش قاره را در SKIMO کشف کنید."
 hero_image_id: svaneti-mount-ushba
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/discovery-engine.html %}

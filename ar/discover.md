@@ -10,6 +10,7 @@ permalink: /ar/discover/
 description: "تعرّف على التجوال بالزلاجات وتسلق الجبال بالزلاجات: التعريفات والمقارنات ومسار المبتدئين وتاريخ الرياضة وأخلاقيات الجبال."
 hero_image_id: kackar-winter
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

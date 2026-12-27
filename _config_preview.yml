@@ -1,9 +1,11 @@
-# Local preview of editions that are still switched off in production.
+# Local preview of editions that are switched off in production, and of their pages
+# that are not published yet (published: false).
 # Usage: bundle exec jekyll serve --config _config.yml,_config_preview.yml
 # "exclude" replaces the production list, so it repeats every entry except the
 # switched-off edition folders. scripts/validate-editorial.py checks that they match.
 
 preview_editions: true
+unpublished: true
 
 exclude:
   - Gemfile

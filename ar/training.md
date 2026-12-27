@@ -10,6 +10,7 @@ permalink: /ar/training/
 description: "مبادئ التدريب لتسلق الجبال بالزلاجات: القاعدة الهوائية والقوة واقتصاد الصعود وتحمل النزول والتغذية والتعافي."
 hero_image_id: pollux-glacier-skimo
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

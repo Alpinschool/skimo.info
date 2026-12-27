@@ -20,6 +20,7 @@ hub_answer_body: "يعرّف SKIMO حاليًا بكتلة مون بلان (شا
 hub_destinations_heading: "وجهات الألب"
 hub_routes_heading: "مسارات مرجعية في الألب"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

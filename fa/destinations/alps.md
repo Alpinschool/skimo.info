@@ -20,6 +20,7 @@ hub_answer_body: "SKIMO اکنون توده‌کوه مون‌بلان (شامو
 hub_destinations_heading: "مقصدهای آلپ"
 hub_routes_heading: "مسیرهای مرجع آلپ"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

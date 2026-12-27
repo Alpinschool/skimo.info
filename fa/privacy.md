@@ -9,6 +9,7 @@ lede: "SKIMO چگونه با حریم خصوصی بازدیدکننده، آما
 permalink: /fa/privacy/
 description: "سیاست حریم خصوصی و کوکی SKIMO: بدون کوکی ردیابی، آمار بدون کوکی Cloudflare، ذخیرهٔ محلی حالت نمایش، حقوق GDPR و اطلاعات میزبانی."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 ## اصل کمینه‌سازی داده

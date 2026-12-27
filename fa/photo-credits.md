@@ -9,6 +9,7 @@ lede: "فهرست کامل منبع همهٔ عکس‌های دارای مجوز
 permalink: /fa/photo-credits/
 description: "منبع کامل عکس‌های ویکی‌مدیا کامنز، مجوزها و فهرست عکس‌های مورد نیاز SKIMO."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/photo-credits-list.html %}

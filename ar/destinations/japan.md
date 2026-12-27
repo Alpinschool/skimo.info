@@ -18,6 +18,7 @@ hub_answer_body: "مجموعة دايسيتسوزان البركانية في و
 hub_destinations_heading: "وجهات اليابان"
 hub_routes_heading: "مسارات مرجعية في اليابان"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

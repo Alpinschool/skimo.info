@@ -1,0 +1,17 @@
+{%- comment -%}
+  Sets nav_items to the entries of include.items whose page is live. Editions that
+  do not publish page by page keep every entry.
+{%- endcomment -%}
+{%- assign nav_lang = site.data.site.languages | where: "code", page.lang | first -%}
+{%- if nav_lang.page_by_page -%}
+  {%- capture live_pages -%}{%- include_cached live-pages.html -%}{%- endcapture -%}
+  {%- assign nav_prefix = nav_lang.prefix | append: "/" -%}
+  {%- assign nav_items = "" | split: "," -%}
+  {%- for nav_entry in include.items -%}
+    {%- assign nav_head = nav_entry.url | slice: 0, nav_prefix.size -%}
+    {%- assign nav_token = "|" | append: nav_entry.url | append: "|" -%}
+    {%- if nav_head != nav_prefix or live_pages contains nav_token or nav_entry.fallback_url -%}{%- assign nav_items = nav_items | push: nav_entry -%}{%- endif -%}
+  {%- endfor -%}
+{%- else -%}
+  {%- assign nav_items = include.items -%}
+{%- endif -%}

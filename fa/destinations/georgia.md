@@ -21,6 +21,7 @@ hub_answer_body: "سوانتی بالا (مستیا–اوشگولی)، مسیر
 hub_destinations_heading: "مقصدهای گرجستان"
 hub_routes_heading: "مسیرهای مرجع گرجستان"
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/geo-hub-directory.html %}

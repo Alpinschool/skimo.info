@@ -9,6 +9,7 @@ lede: "عکس‌های کوهستان با مجوز روشن، ذکر کامل �
 permalink: /fa/media/
 description: "عکس‌های تحریریهٔ SKIMO، نگارخانهٔ چشم‌اندازهای کوهستان، مجوز راستی‌آزمایی‌شدهٔ عکس‌ها و مستندسازی شفاف میدانی."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout">

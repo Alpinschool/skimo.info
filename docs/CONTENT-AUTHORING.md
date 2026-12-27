@@ -61,11 +61,21 @@ Each language blog displays 5 posts per page (`blog_posts_per_page: 5` in `_conf
 - `has_journal: false` (Persian, Arabic): no posts, blog pages, or feed. Do not add `_posts/fa/` or `_posts/ar/`, or link to a blog from their pages. Persian pages must not link to articles on kavehrs.com.
 - `enabled: false`: the edition is not built or referenced in production. Preview it with `_config_preview.yml` (see `docs/LOCAL-DEVELOPMENT.md`).
 
-To publish an edition, once its content is complete and reviewed:
+- `page_by_page: true` (Persian, Arabic): every page and item carries `published: false` until all six language reviews are finished and applied. A page that is not published is not built, and menus, links, language switchers, hreflang, sitemaps, and search skip it. Do not add it to `llms.txt`.
 
-1. Set `enabled: true` in `_data/site/languages.yml`.
-2. Remove its two `exclude` lines (`xx/` and `_*/xx/*`) from `_config.yml`.
-3. Run `python3 scripts/validate-editorial.py`. It checks that both settings agree and that UI strings and image texts exist for the edition.
+To publish a page of such an edition:
+
+1. Set `published: true` and `language_reviewed: YYYY-MM-DD`, the day the last review was applied. `fa/search.json` follows the search page, and `fa/map-data.json` follows the map page (the same for `ar`).
+2. Run `python3 scripts/validate-editorial.py`, build, and run `python3 scripts/validate-site-seo.py`. They fail if a published page has no review date, if an unpublished page is in the build, or if anything still mentions a page that is not live.
+
+Dead links are handled in `_includes/live-links.html`: in running text the words stay and the link goes; buttons and other calls to action disappear. Add `data-cta` to a link without an arrow that should disappear too. In footer menus, `fallback_url` shows an English page until the edition has its own.
+
+To switch on an edition:
+
+1. Publish its home page. An edition with `page_by_page` needs no other page; any other edition needs complete, reviewed content.
+2. Set `enabled: true` in `_data/site/languages.yml`.
+3. Remove its two `exclude` lines (`xx/` and `_*/xx/*`) from `_config.yml`.
+4. Run `python3 scripts/validate-editorial.py`. It checks that both settings agree and that UI strings and image texts exist for the edition.
 
 ---
 

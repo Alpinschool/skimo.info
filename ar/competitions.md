@@ -11,6 +11,7 @@ is_collection_page: true
 description: "صيغ منافسات تسلق الجبال بالزلاجات والسباقات الألبية الكلاسيكية والظهور الأولمبي الأول في ميلانو كورتينا 2026؛ عرض تحريري مستقل."
 hero_image_id: skimo-world-cup-race
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout">

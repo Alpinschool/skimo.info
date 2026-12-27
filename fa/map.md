@@ -11,6 +11,7 @@ needs_map_js: true
 is_collection_page: true
 description: "نقشهٔ تعاملی جهانی اسکی تورینگ و اسکی کوهستان: مقصدها و مسیرهای راستی‌آزمایی‌شده روی Leaflet/OpenStreetMap با فیلتر."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 {% include views/global-map.html %}

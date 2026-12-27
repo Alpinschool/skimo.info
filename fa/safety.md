@@ -12,6 +12,7 @@ expert_review_status: pending_external_review
 description: "ایمنی کوهستان در اسکی تورینگ: خواندن پیش‌بینی خطر بهمن، درجه‌های خطر، پنج مشکل بهمن و تمرین امداد و نجات همراهان؛ بدون گزارش زندهٔ شرایط."
 hero_image_id: avalanche-rescue-training
 last_modified_at: 2026-12-27
+published: false
 ---
 
 <div class="callout callout--answer">

@@ -9,6 +9,7 @@ lede: "كيف يتعامل SKIMO مع خصوصية الزوار والإحصاء
 permalink: /ar/privacy/
 description: "سياسة خصوصية SKIMO: لا ملفات تعريف ارتباط للتتبع، وإحصاءات Cloudflare من دونها، وتخزين محلي للمظهر، وحقوق GDPR، ومعلومات الاستضافة."
 last_modified_at: 2026-12-27
+published: false
 ---
 
 ## مبدأ تقليل البيانات
