@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Walk mode / Ski-walk mechanism
 term_de: Gehmodus / Ski-Walk-Mechanismus
 term_fr: Mode marche / Débrayage ski-marche
+term_fa: حالت راه رفتن
+term_ar: وضع المشي
 alternate_names:
 - Débrayage ski-marche
 - Levier ski-marche

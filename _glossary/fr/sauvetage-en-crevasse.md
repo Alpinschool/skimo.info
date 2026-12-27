@@ -15,6 +15,8 @@ expert_review_notes: Vérifier la présentation prudente des étapes (enrayage d
 term_en: Crevasse rescue
 term_de: Spaltenbergung
 term_fr: Sauvetage en crevasse
+term_fa: نجات از شکاف
+term_ar: الإنقاذ من الشقوق الجليدية
 alternate_names:
 - Secours en crevasse
 - Mouflage en crevasse

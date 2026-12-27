@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Ski mountaineering
 term_de: Skibergsteigen
 term_fr: Ski-alpinisme
+term_fa: اسکی کوهستان
+term_ar: تسلق الجبال بالزلاجات
 alternate_names:
 - skimo
 - SkiMo

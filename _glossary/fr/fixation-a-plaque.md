@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Frame binding
 term_de: Rahmenbindung
 term_fr: Fixation à plaque / Fixation à châssis
+term_fa: فیکس فریمی
+term_ar: مثبتات إطارية
 alternate_names:
 - Fixation à châssis
 - Fixation à cadre

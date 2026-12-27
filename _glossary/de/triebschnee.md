@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung auf Übereinstimmung mit den aktuellen EAWS-De
 term_en: Wind slab / Wind-drifted snow
 term_de: Triebschnee / Triebschneeproblem
 term_fr: Plaque à vent / Neige ventée
+term_fa: تختهٔ بادی
+term_ar: لوح ريحي
 alternate_names:
 - Triebschnee
 - Triebschneeproblem

@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Ski depot
 term_de: Skidepot
 term_fr: Dépôt de skis
+term_fa: دپوی اسکی
+term_ar: موضع ترك الزلاجات
 alternate_names:
 - Ski depot
 - Skidepot

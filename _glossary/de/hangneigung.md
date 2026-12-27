@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung der konservativen Darstellung der 30-Grad-Schw
 term_en: Slope angle / Slope steepness
 term_de: Hangneigung (Steilheit)
 term_fr: Inclinaison de la pente (Pente en degrés)
+term_fa: زاویهٔ شیب
+term_ar: زاوية المنحدر
 alternate_names:
 - Hangneigung
 - Hangsteilheit

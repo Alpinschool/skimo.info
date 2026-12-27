@@ -15,6 +15,8 @@ expert_review_notes: Fachprüfung der konservativen Darstellung von Wirkprinzip 
 term_en: Avalanche airbag / Airbag pack
 term_de: Lawinenairbag / Lawinenrucksack
 term_fr: Sac airbag d'avalanche
+term_fa: ایربگ بهمن
+term_ar: حقيبة الوسادة الهوائية
 alternate_names:
 - Lawinenairbag
 - Lawinenrucksack

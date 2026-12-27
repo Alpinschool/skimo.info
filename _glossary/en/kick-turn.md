@@ -11,6 +11,8 @@ author: skimo-editorial
 term_en: Kick turn
 term_de: Spitzkehre
 term_fr: Conversion
+term_fa: کیک‌ترن / پیچ پا
+term_ar: انعطاف الركلة
 definition: A stationary uphill direction-change maneuver on steep snow in which the skier pivots the uphill ski 180° onto a new climbing line, transfers weight, and swings the downhill ski around into parallel alignment.
 description: "Kick-turn in ski mountaineering: stationary 180° uphill direction change on steep slopes by pivoting the uphill ski first and swinging the downhill ski."
 usage_notes: Fundamental uphill skill on terrain steeper than ~20° where sweeping switchbacks are impractical or unsafe.
