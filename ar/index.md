@@ -34,7 +34,7 @@ published: false
   <h2 id="pillars-heading">ماذا تجد في SKIMO؟</h2>
   {% assign all_sections = site.data.navigation.ar.primary | concat: site.data.navigation.ar.secondary %}
   {% include live-nav.html items=all_sections %}
-  {% if nav_items.size < all_sections.size %}<p>انطلقت النسخة العربية حديثًا، وننشر أقسامها تباعًا. والقسم الذي لا يظهر له رابط أدناه لم يُنشر بالعربية بعد، ويمكنك قراءته الآن <a href="{{ '/' | relative_url }}" hreflang="en">بالإنجليزية</a> أو <a href="{{ '/de/' | relative_url }}" hreflang="de">الألمانية</a> أو <a href="{{ '/fr/' | relative_url }}" hreflang="fr">الفرنسية</a>.</p>{% endif %}
+  {% if nav_items.size < all_sections.size %}<p>انطلقت النسخة العربية حديثًا، وننشر أقسامها تباعًا. وأي قسم تراه أدناه بلا رابط لم يُنشر بالعربية بعد، ويمكنك قراءته الآن <a href="{{ '/' | relative_url }}" hreflang="en">بالإنجليزية</a> أو <a href="{{ '/de/' | relative_url }}" hreflang="de">الألمانية</a> أو <a href="{{ '/fr/' | relative_url }}" hreflang="fr">الفرنسية</a>.</p>{% endif %}
   <div class="grid grid--3">
   <article class="card">
     <div class="card__body">
