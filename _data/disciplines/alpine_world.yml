@@ -42,7 +42,7 @@ tiers:
       en: Selectively documented technical mountain activities, navigation methods, and rescue systems that directly inform ski mountaineers operating in complex terrain.
       de: Gezielt dokumentierte technische Bergaktivitäten, Navigationsmethoden und Rettungssysteme mit direktem Praxisbezug für anspruchsvolles Skibergsteigen.
       fr: Activités alpines techniques, méthodes de navigation et systèmes de secours documentés de façon sélective pour leur lien direct avec la pratique du ski-alpinisme.
-      fa: "گزیده‌ای از فعالیت‌های فنی کوهستان، روش‌های مسیریابی و سیستم‌های امداد که مستقیماً به کار کوهنورد با اسکی در زمین پیچیده می‌آید."
+      fa: "گزیده‌ای از فعالیت‌های فنی کوهستان، روش‌های مسیریابی و سیستم‌های امداد که در زمین پیچیدهٔ اسکی کوهستان مستقیماً به کار می‌آید."
       ar: "مختارات من الأنشطة الجبلية التقنية وطرق تحديد الطريق وأنظمة الإنقاذ، تفيد مباشرةً متسلقي الجبال بالزلاجات في التضاريس المعقدة."
 
 disciplines:
@@ -142,7 +142,7 @@ disciplines:
       de: Effiziente Gehtechnik, Steigeisenführung, Sturzbremsen mit dem Pickel und Stabilitätsbeurteilung in steilen Firnflanken.
       fr: Cramponnage, arrêt en glissade au piolet et évaluation des pentes de neige et névés raides.
       fa: "گام برداشتن درست، کار با کرامپون، ترمز با کلنگ و تشخیص پایداری شیب روی یخ‌برف تند (برف کهنه و سفت) و برفچال‌های فصلی."
-      ar: "خطوات فعالة، واستخدام الكرامبون، وإيقاف الانزلاق بالفأس، وقراءة استقرار المنحدرات، على منحدرات الثلج الصلب الشديدة وحقول الثلج الموسمية."
+      ar: "خطوات فعالة، واستخدام الكرامبون، وإيقاف الانزلاق بالفأس، وتقدير استقرار المنحدرات، على منحدرات الثلج الصلب الشديدة وحقول الثلج الموسمية."
 
   - id: ski-touring
     tier: closely_related
@@ -221,7 +221,7 @@ disciplines:
       en: Traditional and mixed-protection rock ascents in high-mountain environments—frequently approached on touring skis in spring to reach remote granite or limestone walls.
       de: Alpin abgesichertes Felsklettern im Hochgebirge — im Frühjahr häufig mit Tourenski angegangen, um abgelegene Granit- oder Kalkwände zu erreichen.
       fr: Escalade rocheuse en terrain d'aventure en haute montagne — fréquemment approchée à ski de randonnée au printemps vers des parois isolées.
-      fa: "صعود سنگی با حمایت سنتی (ابزاری که صعودکننده خودش در سنگ می‌گذارد) یا ترکیبی، در کوهستان بلند؛ در بهار اغلب با اسکی تورینگ خود را به پای دیواره‌های دورافتادهٔ گرانیتی یا آهکی می‌رسانند."
+      fa: "صعود سنگی در کوهستان بلند با حمایت ترکیبی یا سنتی (ابزاری که صعودکننده خودش در سنگ کار می‌گذارد)؛ در بهار اغلب با اسکی تورینگ به پای دیواره‌های دورافتادهٔ گرانیتی یا آهکی می‌رسند."
       ar: "تسلق الصخور في الجبال العالية بأدوات حماية يضعها المتسلق بنفسه، وحدها أو مع نقاط ثابتة في الصخر. وكثيرًا ما يصل المتسلقون ربيعًا بزلاجات التجوال إلى جدران نائية من الغرانيت أو الحجر الجيري."
 
   - id: alpine-expedition-climbing
@@ -254,7 +254,7 @@ disciplines:
       en: Multi-pitch rope management, belay-station construction, and efficient retreat systems applicable to technical alpine objectives and ski-mountaineering rappels.
       de: Seilmanagement über mehrere Seillängen, Standplatzbau und Rückzugssysteme mit Bezug zu technischen Alpin- und Abseilpassagen beim Skibergsteigen.
       fr: Gestion de corde en grande voie, construction de relais et réchappe, utiles aux objectifs alpins techniques et aux rappels en ski-alpinisme.
-      fa: "کار با طناب در مسیرهایی بلندتر از یک طول طناب، زدن کارگاه حمایت (نقطهٔ اتکای طناب) و روش‌های کارآمد عقب‌نشینی که هم در صعودهای فنی کوهستان به کار می‌آید و هم در فرود با طناب در اسکی کوهستان."
+      fa: "کار با طناب در مسیرهایی بلندتر از یک طول طناب، زدن کارگاه حمایت و روش‌های کارآمد عقب‌نشینی که هم در صعودهای فنی کوهستان به کار می‌آید و هم در فرود با طناب در اسکی کوهستان."
       ar: "إدارة الحبل على عدة أطوال (الطول هو المسافة بين محطتي تأمين)، وبناء محطات التأمين، والانسحاب بكفاءة. مهارات تفيدك في الأهداف الجبلية التقنية وعند النزول بالحبل في تسلق الجبال بالزلاجات."
 
   - id: alpine-big-wall
@@ -457,7 +457,7 @@ where_disciplines_meet:
       en: "Stage 1 (SkiMo): Skiing steep upper snowfields to a rocky choke, bergschrund, or ice band. Stage 2 (Rope Systems): Constructing verified snow, ice (Abalakov/V-thread), or rock anchors to rappel past unskiable obstacles. Stage 3 (SkiMo): Transitioning cleanly back onto skis below the crux."
       de: "Etappe 1 (SkiMo): Befahrung steiler Schneeflanken bis zu Engstellen, Bergschrund oder Eisband. Etappe 2 (Seiltechnik): Einrichtung belastbarer Schnee-, Eis- (Sanduhr/Abalakov) oder Felsanker zum Abseilen über unbefahrbare Abschnitte. Etappe 3 (SkiMo): Weiterfahrt unterhalb der Schlüsselstelle."
       fr: "Étape 1 (SkiMo) : Descente de pentes raides jusqu'à un ressaut rocheux, une rimaye ou un verrou en glace. Étape 2 (Techniques de corde) : Relais sur neige, lunule de glace (Abalakov) ou rocher pour franchir l'obstacle en rappel. Étape 3 (SkiMo) : Reprise de la descente sous le passage clé."
-      fa: "مرحلهٔ ۱ (اسکی کوهستان): اسکی روی برف‌های تند بالا تا رسیدن به تنگنای سنگی، یخ‌چاک (برگشروند؛ شکاف بزرگی در بالادست یخچال، میان یخی که حرکت می‌کند و یخی که به کوه چسبیده است) یا نوار یخی. مرحلهٔ ۲ (سیستم‌های طناب): ساختن کارگاه (نقطهٔ اتکای طناب) مطمئن برفی، یخی (آبالاکوف / V-thread) یا سنگی برای فرود با طناب از مانعی که نمی‌شود روی آن اسکی کرد. مرحلهٔ ۳ (اسکی کوهستان): پوشیدن دوبارهٔ اسکی‌ها پایین‌تر از بخش کلیدی مسیر."
+      fa: "مرحلهٔ ۱ (اسکی کوهستان): اسکی روی برف‌های تند بالا تا رسیدن به تنگنای سنگی، یخ‌چاک (برگشروند؛ شکاف بزرگ میان یخچالِ در حرکت و یخِ چسبیده به کوه) یا نوار یخی. مرحلهٔ ۲ (سیستم‌های طناب): ساختن کارگاهی مطمئن (نقطهٔ اتکای طناب) در برف، یخ (آبالاکوف / V-thread) یا سنگ برای فرود با طناب از مانعی که نمی‌شود روی آن اسکی کرد. مرحلهٔ ۳ (اسکی کوهستان): پوشیدن دوبارهٔ اسکی‌ها پایین‌تر از بخش کلیدی مسیر."
       ar: "المرحلة 1 (تسلق الجبال بالزلاجات): التزلج على حقول الثلج العليا الشديدة الانحدار حتى مضيق صخري أو شق البرغشروند (الشق الفاصل في أعلى النهر الجليدي) أو شريط من الجليد. المرحلة 2 (أنظمة الحبال): بناء نقاط تثبيت متحقق منها في الثلج أو الجليد (أبالاكوف / V-thread) أو الصخر، ثم النزول بالحبل لتجاوز ما لا يمكن التزلج عليه. المرحلة 3 (تسلق الجبال بالزلاجات): العودة إلى الزلاجات بسلاسة أسفل المقطع الأصعب."
 
 equipment_overlap:
@@ -566,7 +566,7 @@ equipment_overlap:
       en: Transceiver (457 kHz), metal shovel, and probe are mandatory across SkiMo, Ski Touring, Winter Mountaineering, Ice Climbing approaches, and snowy Mixed routes.
       de: LVS-Gerät (457 kHz), Metallschaufel und Sonde sind Pflicht bei SkiMo, Skitouren, Winterbergsteigen sowie schneebedeckten Eis- und Mixed-Zustiegen.
       fr: DVA (457 kHz), pelle métallique et sonde sont indispensables en ski-alpinisme, randonnée, alpinisme hivernal et approches de cascades ou voies mixtes enneigées.
-      fa: "ترنسیور بهمن (۴۵۷ کیلوهرتز)، بیل فلزی و میل سونداژ در اسکی کوهستان، اسکی تورینگ، کوهنوردی زمستانی، راه دسترسی به یخ‌نوردی و مسیرهای میکس برفی الزامی است."
+      fa: "ترنسیور بهمن (۴۵۷ کیلوهرتز)، بیل فلزی و میل سونداژ در اسکی کوهستان، اسکی تورینگ، کوهنوردی زمستانی، راه رسیدن به محل یخ‌نوردی و مسیرهای میکس برفی الزامی است."
       ar: "جهاز البحث عن المطمورين (457 كيلوهرتز) والمجرفة المعدنية والمسبار إلزامية في تسلق الجبال بالزلاجات والتجوال بالزلاجات وتسلق الجبال الشتوي، وفي الطريق إلى مسارات تسلق الجليد، وعلى المسارات المختلطة الثلجية."
     boundary:
       en: Never substitutes for glacier-rescue hardware (pulleys, progress-capture devices, prusiks, screws) when crossing crevassed terrain—glaciated winter routes require BOTH kits.
@@ -607,7 +607,7 @@ shared_safety_pillars:
       de: Lagebericht-Auswertung (EAWS), Hangneigungsfilter, Schwachschichterkennung und Kameradenrettung — gültig für Skitouren wie Winterkletterzustiege.
       fr: Lecture des bulletins (EAWS), filtrage des pentes, identification des couches fragiles et secours autonome — commun au ski et aux approches hivernales.
       fa: "خواندن پیش‌بینی خطر بهمن (مقیاس اروپایی EAWS و مقیاس آمریکای شمالی)، انتخاب زمین بر پایهٔ زاویهٔ شیب، شناسایی لایهٔ ضعیف و تمرین امداد و نجات همراهان؛ هم در اسکی به کار می‌آید و هم در راه دسترسی به صعودهای زمستانی."
-      ar: "قراءة النشرات (مقياسا EAWS وأمريكا الشمالية)، واستبعاد المنحدرات بحسب ميلها، وتحديد الطبقات الضعيفة، والتدرب على إنقاذ الرفاق. وهي مهارات يحتاج إليها المتزلج والمتسلق في طريقه إلى التسلق الشتوي."
+      ar: "قراءة النشرات (مقياسا EAWS وأمريكا الشمالية)، واستبعاد المنحدرات بحسب ميلها، وتحديد الطبقات الضعيفة، والتدرب على إنقاذ الرفاق. وهي مهارات مشتركة بين المتزلجين والمتسلقين في طريقهم إلى مسارات التسلق الشتوي."
     link_path: /safety/
   - id: glacier-crevasse-awareness
     title:
@@ -620,8 +620,8 @@ shared_safety_pillars:
       en: Reading snow bridges, roping decisions on skis vs. on foot, anchor mechanics, and haul-system principles—complementing certified field courses.
       de: Beurteilung von Schneebrücken, Anseilentscheidungen auf Ski vs. zu Fuß, Ankermechanik und Flaschenzug-Grundlagen — ergänzend zu Praxiskursen.
       fr: Lecture des ponts de neige, choix d'encordement à ski ou à pied, ancrages et mouflages — en complément de stages encadrés sur le terrain.
-      fa: "ارزیابی پل‌های برفی، تصمیم برای هم‌طناب شدن با اسکی یا پیاده، رفتار کارگاه (نقطهٔ اتکای طناب) زیر بار و اصول سیستم بالاکشی؛ مکمل دوره‌های میدانی نزد مربیان دارای گواهینامه."
-      ar: "قراءة الجسور الثلجية، ومتى يُستخدم الحبل على الزلاجات ومتى على الأقدام، وكيف تعمل نقاط التثبيت، ومبادئ أنظمة سحب من يسقط في الشق. وهي تكمّل الدورات الميدانية المعتمدة."
+      fa: "ارزیابی پل‌های برفی، تصمیم برای هم‌طناب شدن با اسکی یا پیاده، رفتار کارگاه زیر بار و اصول سیستم بالاکشی؛ مکمل دوره‌های میدانی نزد مربیان دارای گواهینامه."
+      ar: "تقدير متانة الجسور الثلجية، ومتى يُستخدم الحبل على الزلاجات ومتى على الأقدام، وكيف تعمل نقاط التثبيت، ومبادئ أنظمة سحب من يسقط في الشق. وهي تكمّل الدورات الميدانية المعتمدة."
     link_paths:
       en: /guides/glacier-travel-crevasse-fundamentals/
       de: /guides/gletscherbegehung-spaltenrisiko/

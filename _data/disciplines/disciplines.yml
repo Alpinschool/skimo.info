@@ -40,7 +40,7 @@
     en: Descents of sustained slopes, couloirs, and exposed faces requiring rappels, snow-anchor skills, precise jump turns, and strict snowpack timing.
     de: Befahrungen anhaltend steiler Hänge, Rinnen und exponierter Flanken, die Abseilen, Verankerungen, präzise Umsprungtechnik und exaktes Schneedecken-Timing verlangen.
     fr: Descente de pentes soutenues, couloirs et faces exposées exigeant rappels, maîtrise des ancrages, virages sautés précis et choix rigoureux des conditions de neige.
-    fa: "فرود از شیب‌های تند پیوسته، دهلیزها و دیواره‌های پرتگاهی؛ فرود با طناب، کارگاه برفی و پیچ پرشی دقیق می‌خواهد و زمان آن را باید سخت‌گیرانه با وضعیت برف تنظیم کرد."
+    fa: "فرود از شیب‌های تند پیوسته، دهلیزها و دیواره‌های پرتگاهی؛ به مهارت در فرود با طناب، ساختن کارگاه برفی و پیچ پرشی دقیق نیاز دارد و زمان آن را باید سخت‌گیرانه بر پایهٔ وضعیت برف انتخاب کرد."
     ar: "نزول على منحدرات شديدة طويلة وأخاديد وواجهات مكشوفة. يتطلب النزول بالحبل، وإعداد نقاط في الثلج يُثبَّت بها الحبل، وانعطافات قفز دقيقة، وتوقيتًا صارمًا بحسب حالة الغطاء الثلجي."
 
 - id: freeride-touring
@@ -86,7 +86,7 @@
     de: Reines Aufstiegsrennen im Massenstart auf Fellen mit durchgehendem Anstieg (typisch 500–700 Höhenmeter) ohne gezeitete Abfahrt oder Fellabziehen.
     fr: Course exclusivement en montée avec départ en masse sur peaux (généralement 500 à 700 m de dénivelé positif), sans descente chronométrée ni transition.
     fa: "مسابقه‌ای سراسر صعود با شروع گروهی: یک صعود پیوسته با پوست (معمولاً ۵۰۰ تا ۷۰۰ متر اختلاف ارتفاع)، بدون فرود زمان‌دار و بدون توقف برای جدا کردن پوست از اسکی."
-    ar: "سباق صعود فقط على جلود التسلق، ينطلق فيه الجميع معًا في صعود واحد متواصل (مقدار الصعود عادةً 500 إلى 700 م)، من دون نزول محسوب الزمن ومن دون تحويل لنزع الجلود."
+    ar: "سباق في الصعود وحده بجلود التسلق، ينطلق فيه المتسابقون معًا على مسار صاعد واحد متواصل (مقدار الصعود عادةً 500 إلى 700 م)، من دون نزول محسوب الزمن ومن دون تحويل لنزع الجلود."
 
 - id: individual
   category: competition
@@ -101,7 +101,7 @@
     de: Traditionelles Ausdauerrennen im Skibergsteigen mit mehreren Anstiegen, Tragepassagen, Gratüberquerungen und Abfahrten im freien alpinen Gelände.
     fr: Course d'endurance traditionnelle enchaînant plusieurs montées, portages, traversées d'arêtes et descentes en terrain alpin naturel.
     fa: "مسابقهٔ سنتی و استقامتی اسکی کوهستان در زمین طبیعی: چند صعود، بخش‌های پیاده با اسکی روی کوله، تراورس خط‌الرأس و فرود خارج از پیست."
-    ar: "سباق التحمل التقليدي في تسلق الجبال بالزلاجات. يصعد فيه المتسابق أكثر من مرة، ويسير حاملًا زلاجاته، ويعبر الحواف، وينزل خارج المنحدرات المجهزة في جبال طبيعية."
+    ar: "سباق التحمل التقليدي في تسلق الجبال بالزلاجات. يصعد فيه المتسابق أكثر من مرة، ويسير حاملًا زلاجاته، ويعبر الحواف، وينزل خارج المنحدرات المجهزة في تضاريس جبلية طبيعية."
 
 - id: mixed-relay
   category: competition
@@ -175,7 +175,7 @@
     en: Roped movement across crevassed glaciers, serac zones, and firm spring snowfields—requiring crevasse-rescue readiness, self-arrest skills, and disciplined timing around freeze-thaw cycles.
     de: Angeseilte Fortbewegung über spaltenreiche Gletscher, Serac-Zonen und harte Firnhänge — einschließlich Spaltenbergung, Bremsen mit dem Pickel und tageszeitlicher Zeitplanung.
     fr: Déplacement encordé sur glaciers crevassés, zones de séracs et névés durs, exigeant maîtrise du secours en crevasse, arrêt au piolet et gestion horaire du regel.
-    fa: "حرکت هم‌طناب روی یخچال‌های پرشکاف، محدودهٔ سراک‌ها (برج‌های یخی) و برفچال‌های سفت بهاری؛ باید برای نجات از شکاف آماده باشید، ترمز با کلنگ را بلد باشید و زمان حرکت را با دقت با یخ زدن و آب شدن برف تنظیم کنید."
+    fa: "حرکت هم‌طناب روی یخچال‌های پرشکاف، محدودهٔ سراک‌ها (برج‌های یخی) و برفچال‌های سفت بهاری؛ باید برای نجات از شکاف آماده باشید، ترمز با کلنگ را بلد باشید و زمان حرکت را به‌دقت با یخ زدن و آب شدن برف تنظیم کنید."
     ar: "التنقل مع الارتباط بالحبل على أنهار جليدية متشققة، وفي مناطق السيراك (كتل جليدية ضخمة قد تنهار)، وعلى حقول ثلج ربيعية صلبة. يتطلب الاستعداد للإنقاذ من الشقوق، ومهارة إيقاف الانزلاق بالفأس، وتوقيتًا منضبطًا بحسب تجمد الثلج وذوبانه."
 
 - id: technical-snow-ice
@@ -235,5 +235,5 @@
     en: Topographic navigation in whiteouts, avalanche companion rescue, crevasse hauling systems, improvised bivouacs, and structured group risk management across all winter and alpine disciplines.
     de: Karten- und Geländenavigation bei schlechter Sicht, Lawinenkameradenrettung, Spaltenbergungssysteme, Notbiwaks und strukturiertes Risikomanagement über alle alpinen Disziplinen hinweg.
     fr: Orientation topographique par visibilité réduite, secours en avalanche, mouflage en crevasse, bivouac d'urgence et gestion collective du risque dans l'ensemble des disciplines alpines.
-    fa: "مسیریابی با نقشه در سپیدکوری، امداد و نجات همراهان در بهمن، سیستم‌های بالاکشی از شکاف، شب‌مانی اضطراری و مدیریت منظم خطر در گروه؛ در همهٔ رشته‌های کوهستان و زمستان."
+    fa: "مسیریابی با نقشه در سپیدکوری، امداد و نجات همراهان در بهمن، سیستم‌های بالاکشی از شکاف، شب‌مانی اضطراری و مدیریت منظم خطر در گروه؛ مهارت‌هایی مشترک میان همهٔ رشته‌های کوهستانی و زمستانی."
     ar: "تحديد الطريق بالخريطة عند انعدام الرؤية، وإنقاذ الرفاق من الانهيارات الثلجية، وأنظمة سحب من يسقط في الشقوق، والمبيت الاضطراري في العراء، وإدارة مخاطر المجموعة بطريقة منظمة في كل رياضات الجبل والشتاء."

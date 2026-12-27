@@ -152,7 +152,7 @@ modules:
       de: Sachliche, ungesponserte Referenzprofile zu Bindungs- und Schuhnormen (z. B. ISO 9523), technischen Entwicklungen und Reparaturprogrammen.
       fr: Fiches de référence factuelles et non sponsorisées sur les normes chaussures/fixations (ex. ISO 9523), innovations techniques et réparabilité.
       fa: "معرفی سازندگان بر پایهٔ واقعیت‌ها و بدون حمایت مالی آن‌ها: استانداردهای فیکس و بوت (مثل ISO 9523)، نوآوری‌های فنی و برنامه‌های تعمیر محصول."
-      ar: "صفحات مرجعية تلتزم بالحقائق ولا يرعاها أحد، توثق معايير المثبتات والأحذية (مثل ISO 9523) والابتكارات التقنية وبرامج الإصلاح."
+      ar: "صفحات مرجعية تلتزم بالحقائق ولا ترعاها أي جهة، توثق معايير المثبتات والأحذية (مثل ISO 9523) والابتكارات التقنية وبرامج الإصلاح."
     required_fields: [content_id, name, headquarters_country, equipment_categories, disclosure_policy]
     backend_required: false
 

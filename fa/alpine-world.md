@@ -10,7 +10,8 @@ permalink: /fa/alpine-world/
 description: "اسکی کوهستان چه پیوندی با کوهنوردی آلپی، پیمایش یخچال، صعود میکس، یخ‌نوردی و کوهنوردی زمستانی دارد و مرز تجهیزات آن‌ها کجاست."
 hero_image_id: cosmiques-arete
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 {% include views/alpine-world.html %}

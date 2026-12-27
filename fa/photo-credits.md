@@ -9,7 +9,8 @@ lede: "نام عکاس، منبع و مجوز استفادهٔ همهٔ عکس�
 permalink: /fa/photo-credits/
 description: "منبع کامل و مجوز استفادهٔ عکس‌های SKIMO که از ویکی‌مدیا کامنز آمده‌اند."
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 {% include views/photo-credits-list.html %}

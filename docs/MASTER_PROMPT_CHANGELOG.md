@@ -30,6 +30,16 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic hub pages published
+
+- **Change type:** Implementation status update
+- **Sections affected:** Header, Part B Section 28.1 (3b. Persian and Arabic Editions)
+- **Summary:** Fifteen hub pages per language are public after their six reviews: safety, learn, discover, training, travel, community, media, alpine world, where disciplines meet, about, editorial policy, privacy, terms, contact, and photo credits. The safety pages use the current EAWS wording for the danger scale and show the pending external review notice. Hub pages leave out the heading of a guide or trip report list that has no live items yet. Schema and collection names no longer show on the Persian and Arabic community pages. Lists on Persian pages use Persian digits, and tables in both editions are more compact on phones.
+- **Reason for change:** Owner decision to publish every Persian and Arabic page as soon as it is ready.
+- **Related implementation paths / commits:** `{fa,ar}/*.md`, `_data/site/languages.yml`, `_data/navigation/{fa,ar}.yml`, `_data/disciplines/`, `_includes/views/{alpine-world,community-hub}.html`, `_sass/_rtl.scss`
+
+---
+
 ## 2026-12-27 — Photo needs list no longer promised on public pages
 
 - **Change type:** Implementation status update

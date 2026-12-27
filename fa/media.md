@@ -3,13 +3,14 @@ layout: page
 lang: fa
 section: media
 translation_id: media
-title: "رسانه و نگارخانه"
-eyebrow: "عکاسی کوهستان و مستندسازی میدانی"
+title: "عکس‌های کوهستان"
+eyebrow: "چشم‌اندازها و کار میدانی"
 lede: "عکس‌هایی از کوهستان با مجوز استفادهٔ مشخص و توضیح روشن، همراه با منبع کامل هر عکس در ویکی‌مدیا کامنز."
 permalink: /fa/media/
-description: "عکس‌های SKIMO، نگارخانهٔ چشم‌اندازهای کوهستان با مجوز راستی‌آزمایی‌شده و مستندسازی شفاف میدانی."
+description: "عکس‌های SKIMO از چشم‌اندازهای کوهستان و کار میدانی، با منبع روشن و مجوز راستی‌آزمایی‌شده."
 last_modified_at: 2026-12-27
-published: false
+published: true
+language_reviewed: 2026-12-27
 ---
 
 <div class="callout">

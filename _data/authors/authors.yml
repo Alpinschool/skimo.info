@@ -43,7 +43,7 @@
     de: Die SKIMO-Redaktion recherchiert, verfasst und pflegt unabhängige Fachbeiträge zu Grundlagen des Skibergsteigens, Ausrüstungsprinzipien, Gebirgsgeografie und Wettkampfformaten auf Deutsch, Englisch und Französisch.
     fr: La rédaction de SKIMO recherche, rédige et tient à jour des ressources indépendantes sur les fondamentaux du ski-alpinisme, les principes d'équipement, la géographie de montagne et les formats de compétition en français, anglais et allemand.
     fa: "تحریریهٔ SKIMO دربارهٔ مبانی اسکی کوهستان، اصول تجهیزات، جغرافیای کوهستان و ماده‌های مسابقه پژوهش می‌کند، مطالب مرجع مستقل می‌نویسد و آن‌ها را به‌روز نگه می‌دارد."
-    ar: "يُعدّ فريق تحرير SKIMO مواد مرجعية مستقلة ويبحث فيها ويحدّثها، وتتناول أساسيات تسلق الجبال بالزلاجات ومبادئ المعدات وجغرافيا الجبال وأنواع السباقات."
+    ar: "يُعدّ فريق تحرير SKIMO مواد مرجعية مستقلة، بحثًا وكتابةً وتحديثًا، عن أساسيات تسلق الجبال بالزلاجات ومبادئ المعدات وجغرافيا الجبال وأنواع السباقات."
   languages: [en, de, fr]
 
 - id: safety-review-desk
@@ -76,7 +76,7 @@
     en: Translates peer-reviewed concepts in endurance physiology, alpine biomechanics, mountain meteorology, and cryosphere research into accessible, carefully scoped technical references.
     de: Übersetzt etablierte Konzepte aus Ausdauerphysiologie, alpiner Biomechanik, Gebirgsmeteorologie und Kryosphärenforschung in verständliche, sorgfältig abgegrenzte Fachübersichten.
     fr: Synthétise les principes établis en physiologie d'endurance, biomécanique alpine, météorologie de montagne et étude de la cryosphère sous forme de références techniques claires et rigoureuses.
-    fa: "یافته‌های داوری‌شدهٔ فیزیولوژی استقامت، بیومکانیک کوهستان، هواشناسی کوهستان و پژوهش یخ‌کره را به مطالبی فنی، فهمیدنی و با دامنهٔ روشن تبدیل می‌کند."
+    fa: "یافته‌های داوری‌شدهٔ فیزیولوژی استقامت، بیومکانیک کوهستان، هواشناسی کوهستان و پژوهش یخ‌کره را به مطالبی فنی اما فهمیدنی تبدیل می‌کند که دامنه‌شان روشن است."
     ar: "يبسّط نتائج الأبحاث المحكّمة عن عمل الجسم في الجهد الطويل، وآلية حركته في الجبال، وطقس الجبال، والثلج والجليد على سطح الأرض. ويقدّمها في مراجع تقنية سهلة الفهم، يحدد بعناية ما تتناوله."
   languages: [en, de, fr]
 

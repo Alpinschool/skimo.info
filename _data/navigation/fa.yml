@@ -1,5 +1,5 @@
 primary:
-- title: آشنایی با این رشته
+- title: آشنایی با اسکی کوهستان
   url: /fa/discover/
   section: discover
 - title: آموزش
@@ -42,7 +42,7 @@ secondary:
 - title: سفر و اکسپدیشن
   url: /fa/travel/
   section: travel
-- title: رسانه
+- title: عکس‌ها
   url: /fa/media/
   section: media
 - title: واژه‌نامه
@@ -89,7 +89,7 @@ footer:
       url: /fa/competitions/
     - title: سفر و اکسپدیشن
       url: /fa/travel/
-    - title: رسانه و نگارخانه
+    - title: عکس‌ها
       url: /fa/media/
     - title: واژه‌نامهٔ فنی
       url: /fa/glossary/
