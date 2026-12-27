@@ -203,6 +203,7 @@ layout: default
       </div>
     </div>
 
+    {% if aw_featured.size > 0 %}
     <div class="grid grid--3">
       {% for item in aw_featured limit: 3 %}
         {% assign act_obj = nil %}
@@ -224,6 +225,7 @@ layout: default
       </article>
       {% endfor %}
     </div>
+    {% endif %}
   </div>
 </section>
 {% endif %}
