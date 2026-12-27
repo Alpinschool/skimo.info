@@ -5,7 +5,7 @@ section: media
 translation_id: media
 title: Medien & Redaktionelle Fotografie
 eyebrow: Bereich K · Gebirgsfotografie & Felddokumentation
-lede: Frei lizenzierte Gebirgsfotografie mit vollständiger Wikimedia-Commons-Quellenangabe, eindeutigem saisonalem Kontext und offener Liste noch gesuchter Winteraufnahmen.
+lede: Frei lizenzierte Gebirgsfotografie mit vollständiger Wikimedia-Commons-Quellenangabe und eindeutigem saisonalem Kontext.
 permalink: /de/media/
 description: Redaktionelle Gebirgsfotografie, geprüfte Bildlizenzen und transparente Felddokumentation auf SKIMO.
 ---

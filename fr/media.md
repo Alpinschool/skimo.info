@@ -5,7 +5,7 @@ section: media
 translation_id: media
 title: Médias & Photographie éditoriale
 eyebrow: Section K · Photographie de montagne & Documentation
-lede: Photographies alpines sous licences libres avec attribution Wikimedia Commons complète, contexte saisonnier explicite et liste ouverte des sujets nécessitant des vues hivernales vérifiées.
+lede: Photographies alpines sous licences libres avec attribution Wikimedia Commons complète et contexte saisonnier explicite.
 permalink: /fr/media/
 description: Galerie photographique éditoriale SKIMO, licences libres vérifiées et documentation visuelle transparente.
 ---
