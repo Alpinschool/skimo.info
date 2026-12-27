@@ -55,6 +55,10 @@ published: false
 
 يختلف المعدل الذي يمكن الاستمرار عليه بحسب اللياقة ووزن الحقيبة والثلج والارتفاع. استخدم أي رقم للتخطيط فقط، ولا تجعله هدفًا ملزمًا. راجع [معدل الصعود في الساعة]({{ '/ar/glossary/vertical-per-hour/' | relative_url }}).
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "training" %}
+{% if section_guides.size > 0 %}
+
 ## أدلة التدريب
 
 {% include views/guides-by-section.html section="training" %}
+{% endif %}

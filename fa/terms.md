@@ -26,7 +26,7 @@ published: false
 
 ## مالکیت فکری و حق نشر
 
-حق نشر متن‌های تحریریه، طراحی و ساختار `https://skimo.info` متعلق به [KavehRS.com](https://www.kavehrs.com/) است، © 2026. عکس‌های دیگران همچنان تابع مجوز Creative Commons یا مالکیت عمومی خودشان است؛ جزئیات در صفحهٔ [منبع و مجوز عکس‌ها]({{ '/fa/photo-credits/' | relative_url }}) آمده است.
+حق نشر متن‌های تحریریه، طراحی و ساختار `https://skimo.info` متعلق به [KavehRS.com](https://www.kavehrs.com/) است (© ۲۰۲۶). عکس‌های دیگران همچنان تابع مجوز Creative Commons یا مالکیت عمومی خودشان است؛ جزئیات در صفحهٔ [منبع و مجوز عکس‌ها]({{ '/fa/photo-credits/' | relative_url }}) آمده است.
 
 ## پیوندهای بیرونی و استقلال SKIMO
 

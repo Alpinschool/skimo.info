@@ -48,10 +48,15 @@ published: false
   </article>
 </div>
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "learn" %}
+{% if section_guides.size > 0 %}
+
 ## روابط سريعة للبداية والمعدات
 
 - **البداية:** [التجوال بالزلاجات للمبتدئين]({{ '/ar/guides/ski-touring-for-beginners/' | relative_url }}) · [اختيار دورة في التجوال والانهيارات الثلجية]({{ '/ar/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) · [الصعود بالزلاجات في المنتجعات]({{ '/ar/guides/uphill-skiing-at-resorts/' | relative_url }})
 - **أساسيات المعدات:** [القائمة الكاملة لمعدات التجوال]({{ '/ar/guides/ski-touring-equipment-checklist/' | relative_url }}) · [ضبط معدات التجوال وتوافقها]({{ '/ar/guides/ski-touring-setup-and-compatibility/' | relative_url }}) · [استئجار المعدات أم شراؤها]({{ '/ar/guides/renting-vs-buying-ski-touring-gear/' | relative_url }})
+
+{% endif %}
 
 ## ما المستوى المطلوب كي تبدأ؟
 
@@ -61,6 +66,10 @@ published: false
 
 في [مسارات الصعود]({{ '/ar/guides/uphill-skiing-at-resorts/' | relative_url }}) المخصصة في منتجعات التزلج يمكنك التدرب على جلود التسلق وانعطاف الركلة والتحويل بعيدًا عن التضاريس المعرضة للانهيارات الثلجية، مع الالتزام بقواعد المنتجع وأوقات إغلاقه.
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "learn" %}
+{% if section_guides.size > 0 %}
+
 ## الأدلة التعليمية
 
 {% include views/guides-by-section.html section="learn" %}
+{% endif %}

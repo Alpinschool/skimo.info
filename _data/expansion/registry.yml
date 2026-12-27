@@ -19,7 +19,7 @@ modules:
       de: Offener Git-Pull-Request- und E-Mail-Einreichungsprozess für Fachartikel, Routenaktualisierungen, Glossareinträge und frei lizenzierte Bergfotografie.
       fr: Processus ouvert par Pull Request Git ou courriel pour les articles, mises à jour d'itinéraires, entrées du glossaire et photographies alpines sous licence libre.
       fa: "راه ارسال باز است: مقاله، به‌روزرسانی مسیر، مدخل واژه‌نامه و عکس کوهستان با مجوز آزاد را با ایمیل بفرستید یا، اگر با Git کار می‌کنید، از راه Pull Request."
-      ar: "أرسل مقالًا أو تحديثًا لمسار أو مدخلًا لمسرد المصطلحات أو صورة جبلية ذات رخصة مفتوحة، عبر Pull Request في Git أو بالبريد الإلكتروني."
+      ar: "أرسل مقالًا أو تحديثًا لمسار أو مدخلًا لمسرد المصطلحات أو صورة جبلية ذات رخصة مفتوحة، بالبريد الإلكتروني، أو عبر Pull Request إن كنت تستخدم Git."
     required_fields: [content_id, lang, content_type, status, author, sources]
     backend_required: false
 
@@ -76,7 +76,7 @@ modules:
       de: Ausführliche Fachgespräche mit Schneeforschenden, Bergführerinnen und Bergführern, Sportphysiologen und Athleten mit optionaler translation_id-Verknüpfung.
       fr: Entretiens approfondis avec des nivologues, guides de haute montagne, physiologistes et athlètes, avec liaison multilingue optionnelle via translation_id.
       fa: "متن کامل گفت‌وگو با برف‌شناسان، راهنمایان کوهستان، فیزیولوژیست‌های استقامت و ورزشکاران، با امکان انتشار به چند زبان."
-      ar: "مقابلات مطولة، سؤال وجواب، مع علماء الثلج ومرشدي الجبال واختصاصيي فسيولوجيا التحمل والرياضيين. ويمكن نشرها بلغات متعددة عبر translation_id."
+      ar: "مقابلات مطولة، سؤال وجواب، مع علماء الثلج ومرشدي الجبال واختصاصيي فسيولوجيا التحمل والرياضيين. ويمكن نشرها بلغات متعددة مع ربط النسخ بعضها ببعض."
     required_fields: [content_id, lang, interviewee, affiliation_verified, interview_date, transcript_reviewed]
     backend_required: false
 

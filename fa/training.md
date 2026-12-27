@@ -55,6 +55,10 @@ published: false
 
 سرعتی که بتوانید حفظ کنید به آمادگی بدنی، وزن کوله، برف و ارتفاع بستگی دارد. هر عددی فقط کمکی برای برنامه‌ریزی است، نه سهمیه‌ای که باید به آن برسید. مدخل [ارتفاع‌گیری در ساعت]({{ '/fa/glossary/vertical-per-hour/' | relative_url }}) را ببینید.
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "training" %}
+{% if section_guides.size > 0 %}
+
 ## راهنماهای تمرین
 
 {% include views/guides-by-section.html section="training" %}
+{% endif %}

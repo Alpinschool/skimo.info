@@ -48,10 +48,15 @@ published: false
   </article>
 </div>
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "learn" %}
+{% if section_guides.size > 0 %}
+
 ## چند راهنما برای شروع
 
 - **شروع کار:** [اسکی تورینگ برای تازه‌کارها]({{ '/fa/guides/ski-touring-for-beginners/' | relative_url }}) · [انتخاب دورهٔ تورینگ و بهمن]({{ '/fa/guides/choosing-ski-touring-avalanche-courses/' | relative_url }}) · [صعود با اسکی در پیست]({{ '/fa/guides/uphill-skiing-at-resorts/' | relative_url }})
 - **تجهیزات ضروری:** [چک‌لیست کامل تجهیزات]({{ '/fa/guides/ski-touring-equipment-checklist/' | relative_url }}) · [سازگاری تجهیزات اسکی تورینگ]({{ '/fa/guides/ski-touring-setup-and-compatibility/' | relative_url }}) · [اجاره یا خرید تجهیزات]({{ '/fa/guides/renting-vs-buying-ski-touring-gear/' | relative_url }})
+
+{% endif %}
 
 ## برای شروع چقدر باید اسکی بلد باشیم؟
 
@@ -61,6 +66,10 @@ published: false
 
 در [مسیرهای صعود]({{ '/fa/guides/uphill-skiing-at-resorts/' | relative_url }}) که خود پیست تعیین کرده است، می‌توانید صعود با پوست، کیک‌ترن و تغییر وضعیت را دور از زمین بهمن‌خیز تمرین کنید؛ البته باید قوانین پیست و ساعت تعطیلی آن را رعایت کنید.
 
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "learn" %}
+{% if section_guides.size > 0 %}
+
 ## راهنماهای آموزشی
 
 {% include views/guides-by-section.html section="learn" %}
+{% endif %}

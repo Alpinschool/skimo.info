@@ -48,10 +48,18 @@ published: false
   </article>
 </div>
 
+{% assign lang_reports = site.trip_reports | where: "lang", page.lang %}
+{% if lang_reports.size > 0 %}
+
 ## التقارير الميدانية وتقارير الرحلات
 
 {% include views/trip-reports-directory.html %}
+{% endif %}
+
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "travel" %}
+{% if section_guides.size > 0 %}
 
 ## أدلة تساعدك على التخطيط
 
 {% include views/guides-by-section.html section="travel" %}
+{% endif %}

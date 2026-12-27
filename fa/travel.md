@@ -31,7 +31,7 @@ published: false
   <article class="card">
     <div class="card__body">
       <h3>انتخاب راهنمای دارای گواهینامه</h3>
-      <p>برای رشته‌کوهی ناآشنا با یخچال‌های طبیعی، اسکی کوهستان در شیب تند یا سفر خارجی به ارتفاع بالا، مطمئن شوید راهنمایتان گواهی معتبر بین‌المللی دارد (مثل IFMGA / UIAGM / IVBV). پیش از سفر هم روشن کنید چه کسی اختیار برگرداندن گروه را دارد و بیمه امداد را پوشش می‌دهد یا نه.</p>
+      <p>برای رشته‌کوهی ناآشنا با یخچال‌های طبیعی، اسکی کوهستان در شیب تند یا سفر خارجی به ارتفاع بالا، مطمئن شوید راهنمایتان گواهی معتبر بین‌المللی دارد (مثل IFMGA/UIAGM/IVBV). پیش از سفر هم روشن کنید چه کسی اختیار برگرداندن گروه را دارد و بیمه‌تان امداد را پوشش می‌دهد یا نه.</p>
     </div>
   </article>
   <article class="card">
@@ -48,10 +48,18 @@ published: false
   </article>
 </div>
 
+{% assign lang_reports = site.trip_reports | where: "lang", page.lang %}
+{% if lang_reports.size > 0 %}
+
 ## گزارش میدانی و گزارش برنامهٔ کوهستان
 
 {% include views/trip-reports-directory.html %}
+{% endif %}
+
+{% assign section_guides = site.guides | where: "lang", page.lang | where: "guide_section", "travel" %}
+{% if section_guides.size > 0 %}
 
 ## راهنماهایی برای برنامه‌ریزی
 
 {% include views/guides-by-section.html section="travel" %}
+{% endif %}
