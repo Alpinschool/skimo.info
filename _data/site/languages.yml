@@ -11,6 +11,8 @@
 #   page_review_notice  true shows the "pending expert review" notice on hub pages and
 #                guides that carry expert_review_status: pending_external_review.
 #                Articles and glossary entries show it in every language.
+#   hide_module_code_labels  true leaves the schema type and collection name off the
+#                module cards on the community page.
 #   companions   data file listing off-site companion articles for this language.
 #   digits       digits 0-9 for dates and counters, when not 0123456789.
 #   calendar     "solar-hijri" converts displayed dates; <time datetime> stays ISO.
@@ -78,6 +80,7 @@
   has_journal: false
   page_by_page: true
   page_review_notice: true
+  hide_module_code_labels: true
   prefix: "/fa"
   home_url: "/fa/"
   search_url: "/fa/search/"
@@ -100,6 +103,7 @@
   has_journal: false
   page_by_page: true
   page_review_notice: true
+  hide_module_code_labels: true
   prefix: "/ar"
   home_url: "/ar/"
   search_url: "/ar/search/"
