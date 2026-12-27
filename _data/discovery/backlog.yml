@@ -97,9 +97,9 @@ candidates:
     stage: source_verification
     local_languages_needed: [ro, en]
     research_notes:
-      en: Active Romanian ski mountaineering and Salvamont snow-bulletin reporting around Bâlea Lac; verifying multi-season access and refuge constraints.
-      de: Aktive rumänische Skibergsteiger-Szene und Salvamont-Lawinenberichte rund um Bâlea Lac; Prüfung der Winterzugänge und Hütten.
-      fr: Pratique roumaine documentée et bulletins avalanche Salvamont autour de Bâlea Lac ; vérification des accès hivernaux.
+      en: Active Romanian ski mountaineering around Bâlea Lac, with Salvamont mountain rescue in the area and a snow and avalanche bulletin from the national weather service (ANM); verifying multi-season access and refuge constraints.
+      de: Aktive rumänische Skibergsteiger-Szene rund um Bâlea Lac, mit der Bergrettung Salvamont vor Ort und dem Schnee- und Lawinenbulletin des nationalen Wetterdienstes (ANM); Prüfung der Winterzugänge und Hütten.
+      fr: Pratique roumaine documentée autour de Bâlea Lac, avec les secours en montagne Salvamont sur place et le bulletin neige et avalanches du service météorologique national (ANM) ; vérification des accès hivernaux.
       fa: "اسکی کوهستان در رومانی فعال است و سازمان Salvamont پیرامون دریاچهٔ بلئا گزارش برف منتشر می‌کند؛ دسترسی در فصل‌های مختلف و محدودیت پناهگاه‌ها در دست راستی‌آزمایی است."
       ar: "نشاط روماني في تسلق الجبال بالزلاجات وتقارير ثلجية من Salvamont حول بحيرة باليا؛ ويجري التحقق من الوصول في المواسم المختلفة وقيود الملاجئ."
 

@@ -16,7 +16,7 @@ hub_destination_tids:
   - dest-lyngen-alps
 hub_country_match: "Norwegen"
 hub_answer_title: "Wann ist die beste Zeit für Skitouren in den Lyngenalpen?"
-hub_answer_body: "Spätwinter bis Frühjahr (oft März–Mai) gilt als klassisches Fenster für arktisches Tageslicht und gesetzten Seeklima-Schnee. Tagesentscheidungen gehören zu Varsom.no und lokalen Guides — nicht auf eine statische Website."
+hub_answer_body: "Spätwinter bis Frühjahr (oft März–Mai) gilt als klassisches Fenster: Die arktischen Tage werden länger, und in den Bergen liegt meist genug Schnee. Tagesentscheidungen gehören zu Varsom.no und lokalen Guides — nicht auf eine statische Website."
 hub_destinations_heading: "Reiseziele in Norwegen"
 hub_routes_heading: "Referenzrouten in Norwegen"
 ---
