@@ -389,4 +389,20 @@
       }
     });
   });
+
+  // 10. Footer chat button. The destination is kept encoded so scrapers cannot read it
+  // as plain text; this is obfuscation only, since any client that runs the script can decode it.
+  document.querySelectorAll("[data-chat-open]").forEach(function (btn) {
+    var encoded = [
+      59, 4, 121, 90, 52, 94, 46, 49, 76, 57, 91, 127, 74,
+      99, 80, 62, 26, 113, 111, 77, 33, 1, 97, 91, 57, 28
+    ];
+    btn.hidden = false;
+    btn.addEventListener("click", function () {
+      var target = encoded.map(function (code, i) {
+        return String.fromCharCode(code ^ ((i * 29 + 83) & 127));
+      }).join("");
+      window.open(target, "_blank", "noopener,noreferrer");
+    });
+  });
 })();

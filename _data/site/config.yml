@@ -14,6 +14,7 @@ contact:
 
 social:
   instagram: "https://www.instagram.com/imkavehrs"
+  facebook: "https://www.facebook.com/imkavehrs"
   youtube: ""
   mastodon: ""
   github: "https://github.com/kavehrs"
@@ -22,7 +23,6 @@ social:
     - "https://www.kavehrs.com/"
     - "https://orcid.org/0000-0001-9591-7724"
     - "https://twitter.com/kavehrs"
-    - "https://www.facebook.com/imkavehrs"
 
 # Search engine verification meta tag placeholders (leave empty until verified;
 # rendered by _includes/seo.html only when non-empty. For Google Search Console
