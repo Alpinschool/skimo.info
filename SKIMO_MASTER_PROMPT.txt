@@ -1683,7 +1683,9 @@ Status Vocabulary:
             `page_review_notice: true` in `_data/site/languages.yml`: fa and
             ar have it (their safety pages are not public yet). It is off in EN,
             DE, and FR, where /safety/ and the glacier, rope-systems, and
-            winter ice/mixed guides carry the flag without showing it.
+            winter ice/mixed guides carry the flag without showing it. The
+            owner decided on 2026-12-27 to leave this as it is until the
+            review of those three languages starts.
 
 14. Training & Performance
     Status: Partially implemented
