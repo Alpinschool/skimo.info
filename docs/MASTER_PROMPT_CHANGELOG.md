@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Persian and Arabic photo texts reviewed
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1, item 3b
+- **Summary:** The Persian and Arabic alt texts, captions, and locations of 63 photos have passed the six reviews. The media and photo credits pages had shown them since the hub release, when only the home page photo had been reviewed. Photographer, licence, and source now keep their order in right-to-left credit lines.
+- **Reason for change:** Closing a gap in the review gate of Section 6.5.
+- **Related implementation paths / commits:** `_data/images.yml`, `{fa,ar}/media.md`, `_includes/views/photo-credits-list.html`, `_includes/hero-figure.html`, `_layouts/home.html`, `_layouts/destination.html`
+
 ## 2026-12-27 — Persian and Arabic hub pages published
 
 - **Change type:** Implementation status update

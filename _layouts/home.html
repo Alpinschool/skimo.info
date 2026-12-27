@@ -52,7 +52,7 @@ layout: default
     </div>
     <p class="hero-credit">
       {% assign cap_key = "caption_" | append: current_lang %}{{ hero_img[cap_key] | default: hero_img.caption_en }}
-      &middot; {{ t.photo_by }} {{ hero_img.photographer }} ({{ hero_img.license }})
+      &middot; {{ t.photo_by }} <bdi>{{ hero_img.photographer }}</bdi> (<bdi>{{ hero_img.license }}</bdi>)
     </p>
   </div>
   {% else %}
