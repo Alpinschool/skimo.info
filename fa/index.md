@@ -25,7 +25,7 @@ published: false
 <section aria-labelledby="start-here-heading">
   <p class="eyebrow">از اینجا شروع کنید</p>
   <h2 id="start-here-heading">اسکی کوهستان چیست؟</h2>
-  <p>اسکی کوهستان یعنی با اسکی و پوست، بدون بالابر، از کوه برفی بالا رفتن و از همان برف دست‌نخورده با اسکی پایین آمدن. هر جا شیب تند شود یا مسیر از یخچال بگذرد، اسکی‌ها را روی کوله می‌بندند و با کرامپون، کلنگ و طناب پیش می‌روند. مسابقه هم دارد و در انگلیسی به آن skimo می‌گویند.</p>
+  <p>در اسکی کوهستان خبری از بالابر نیست. زیر اسکی نواری به نام «پوست» می‌چسبانید که نمی‌گذارد به عقب سُر بخورید، با پای خودتان از کوه برفی بالا می‌روید و بعد روی برف طبیعی و کوبیده‌نشده پایین می‌آیید. هر جا شیب تند شود یا مسیر از یخچال بگذرد، نوبت کرامپون، کلنگ و طناب است. این ورزش مسابقه هم دارد و در انگلیسی کوتاه‌شدهٔ نامش skimo است.</p>
   {% if live_pages contains "/fa/discover/" %}<p>برای شروع، صفحهٔ <a href="{{ '/fa/discover/' | relative_url }}">آشنایی با اسکی تورینگ و اسکی کوهستان</a> را بخوانید.</p>{% endif %}
 </section>
 
@@ -34,7 +34,7 @@ published: false
   <h2 id="pillars-heading">در SKIMO چه چیزهایی پیدا می‌کنید؟</h2>
   {% assign all_sections = site.data.navigation.fa.primary | concat: site.data.navigation.fa.secondary %}
   {% include live-nav.html items=all_sections %}
-  {% if nav_items.size < all_sections.size %}<p>نسخهٔ فارسی تازه راه افتاده است و صفحه‌هایش یکی‌یکی منتشر می‌شوند. تا آن زمان می‌توانید همهٔ این بخش‌ها را به <a href="{{ '/' | relative_url }}" hreflang="en">انگلیسی</a>، <a href="{{ '/de/' | relative_url }}" hreflang="de">آلمانی</a> یا <a href="{{ '/fr/' | relative_url }}" hreflang="fr">فرانسوی</a> بخوانید.</p>{% endif %}
+  {% if nav_items.size < all_sections.size %}<p>نسخهٔ فارسی تازه راه افتاده است و صفحه‌هایش یکی‌یکی منتشر می‌شوند. تا کامل شود، همهٔ این بخش‌ها را می‌توانید به <a href="{{ '/' | relative_url }}" hreflang="en">انگلیسی</a>، <a href="{{ '/de/' | relative_url }}" hreflang="de">آلمانی</a> یا <a href="{{ '/fr/' | relative_url }}" hreflang="fr">فرانسوی</a> بخوانید.</p>{% endif %}
   <div class="grid grid--3">
   <article class="card">
     <div class="card__body">
