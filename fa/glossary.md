@@ -4,7 +4,7 @@ lang: fa
 section: glossary
 translation_id: glossary
 title: "واژه‌نامهٔ اسکی کوهستان"
-eyebrow: "بخش L · اصطلاحات با برابرهای EN · DE · FR"
+eyebrow: "اصطلاحات با برابرهای EN · DE · FR"
 lede: "تعریف‌های فنی اصطلاحات اصلی اسکی کوهستان، برف‌شناسی، بهمن و تجهیزات کوهستان، همراه با برابرهای انگلیسی، آلمانی و فرانسوی."
 permalink: /fa/glossary/
 is_collection_page: true

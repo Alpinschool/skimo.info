@@ -4,7 +4,7 @@ lang: fa
 section: routes
 translation_id: routes
 title: "بانک مسیرهای اسکی کوهستان"
-eyebrow: "بخش F · مرجع تاریخی مسیرها"
+eyebrow: "مرجع تاریخی مسیرها"
 lede: "معرفی منظم مسیرهای کلاسیک اسکی کوهستان با ارتفاع، اختلاف ارتفاع، جهت شیب، فصل، تجهیزات لازم، نکته‌های ایمنی و منابع راستی‌آزمایی‌شده."
 permalink: /fa/routes/
 is_collection_page: true

@@ -15,7 +15,7 @@ expert_review_notes: Fachprüfung auf exakte EAWS/SLF-Begrifflichkeit zum Altsch
 term_en: Persistent weak layer
 term_de: Altschneeproblem / Persistente Schwachschicht
 term_fr: Couche fragile persistante / Neige ancienne
-term_fa: لایهٔ ضعیف پایدار
+term_fa: لایهٔ ضعیف ماندگار
 term_ar: طبقة ضعيفة مستديمة
 alternate_names:
 - Altschnee

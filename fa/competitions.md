@@ -4,7 +4,7 @@ lang: fa
 section: competitions
 translation_id: competitions
 title: "اسکی کوهستان رقابتی"
-eyebrow: "بخش I · قالب‌ها، قوانین و المپیک"
+eyebrow: "قالب‌ها، قوانین و المپیک"
 lede: "مروری بر قالب‌های بین‌المللی مسابقهٔ اسکی کوهستان، چارچوب مقررات ISMF، مسابقه‌های تیمی کلاسیک آلپ و نخستین حضور این رشته در المپیک میلان–کورتینا ۲۰۲۶."
 permalink: /fa/competitions/
 is_collection_page: true

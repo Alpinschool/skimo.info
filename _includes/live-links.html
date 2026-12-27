@@ -2,7 +2,7 @@
   Prints include.html without the links to pages of this edition that are not live.
   A dead link in running text or a heading keeps its words. A dead call to action
   (button, card image, data-cta, arrow label, or a list item that is only a link)
-  disappears. scripts/validate-site-seo.py fails if a dead link gets through.
+  disappears, with the " · " between it and the next link. scripts/validate-site-seo.py fails if a dead link gets through.
 {%- endcomment -%}
 {%- capture live_pages -%}{%- include_cached live-pages.html -%}{%- endcapture -%}
 {%- assign link_lang = site.data.site.languages | where: "code", page.lang | first -%}
@@ -28,10 +28,12 @@
       {%- assign after_link = link_rest | slice: 0, 5 -%}
       {%- assign before_link = previous_part | slice: -4, 4 -%}
       {%- if before_link == "<li>" and after_link == "</li>" -%}{%- assign is_cta = true -%}{%- endif -%}
+      {%- assign link_separator = link_rest | slice: 0, 3 -%}
+      {%- if is_cta and link_separator == " · " -%}{%- assign link_rest = link_rest | remove_first: " · " -%}{%- endif -%}
       {%- unless is_cta -%}{{ link_text }}{%- endunless -%}{{ link_rest }}
     {%- endif -%}
   {%- endif -%}
   {%- assign previous_part = part -%}
 {%- endfor -%}
 {%- endcapture -%}
-{{ linked_html | replace: "<li></li>", "" | replace: '<div class="card__footer"></div>', "" | replace: '<p style="margin-top: 0.9rem;"></p>', "" }}
+{{ linked_html | replace: " · </p>", "</p>" | replace: "<li></li>", "" | replace: '<div class="card__footer"></div>', "" | replace: '<p style="margin-top: 0.9rem;"></p>', "" | replace: '<p style="margin-top:0.65rem;"></p>', "" }}
