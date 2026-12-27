@@ -10,7 +10,7 @@ permalink: /de/safety/
 show_safety_notice: true
 description: "Lawinenkunde und Bergsicherheit für Skitouren: Bulletin lesen, Warnstufen, typische Probleme und Kameradenrettung — ohne Live-Bedingungen."
 hero_image_id: avalanche-rescue-training
-last_modified_at: 2026-12-10
+last_modified_at: 2026-12-27
 last_reviewed: 2026-12-10
 expert_review_status: pending_external_review
 
@@ -56,7 +56,7 @@ Vor jeder Tour den aktuellen regionalen Bericht und die Wetterprognose lesen: Ge
 
 ## Was bedeutet Warnstufe 3?
 
-Stufe **3 (erheblich)** bedeutet nach EAWS: An vielen Steilhängen ist die Schneedecke nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, und spontane Lawinen sind möglich. Die Stufe filtert die Geländewahl — sie ist kein Freibrief. Die ausführliche Vertiefung zu Stufen 1–5, Unfallstatistik und Fehldeutungen steht unter [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
+Stufe **3 (erheblich)** bedeutet nach EAWS: An vielen Steilhängen ist die Schneedecke nur mäßig bis schwach verfestigt; schon eine einzelne Person kann auslösen, und fallweise sind spontan einige große, vereinzelt aber auch sehr große Lawinen möglich. Die Stufe filtert die Geländewahl — sie ist kein Freibrief. Die ausführliche Vertiefung zu Stufen 1–5, Unfallstatistik und Fehldeutungen steht unter [Lawinenwarnstufen erklärt]({{ '/de/blog/lawinenwarnstufen-erklaert/' | relative_url }}).
 
 ## Welche Lawinenprobleme gibt es?
 

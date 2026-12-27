@@ -30,6 +30,14 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-27 — Photo needs list no longer promised on public pages
+
+- **Change type:** Implementation status update
+- **Sections affected:** Part B Section 28.1 (19. Media, Photography & Community Architecture)
+- **Summary:** The media and photo credits pages no longer promise a list of photos SKIMO still needs, in any language. Part B now says that `_data/wanted_photos.yml` is an internal working list that no page shows; it had been recorded as live and verified.
+- **Reason for change:** Owner decision. The pages announced a list that was never shown.
+- **Related implementation paths / commits:** `{en,de,fr,fa,ar}/media.md`, `{en,de,fr,fa,ar}/photo-credits.md`, `README.md`
+
 ## 2026-12-27 — Persian and Arabic home pages published
 
 - **Change type:** Implementation status update
