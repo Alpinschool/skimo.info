@@ -27,7 +27,7 @@ secondary:
 - title: حيث تلتقي الرياضات
   url: /ar/where-disciplines-meet/
   section: where-disciplines-meet
-- title: الخريطة التفاعلية
+- title: الخريطة العالمية
   url: /ar/map/
   section: map
 - title: التدريب
@@ -64,7 +64,7 @@ footer:
       url: /ar/learn/
     - title: السلامة الجبلية
       url: /ar/safety/
-    - title: مرجع المعدات
+    - title: المعدات
       url: /ar/equipment/
     - title: التدريب والأداء
       url: /ar/training/
@@ -79,7 +79,7 @@ footer:
     links:
     - title: ما وراء القمم الشهيرة
       url: /ar/beyond-the-peaks/
-    - title: الخريطة التفاعلية
+    - title: الخريطة العالمية
       url: /ar/map/
     - title: الوجهات
       url: /ar/destinations/
@@ -89,7 +89,7 @@ footer:
       url: /ar/competitions/
     - title: السفر والبعثات الجبلية
       url: /ar/travel/
-    - title: الصور والمعارض
+    - title: الصور
       url: /ar/media/
     - title: مسرد المصطلحات
       url: /ar/glossary/

@@ -32,8 +32,8 @@ featured_article: مادة مختارة
 editor_picks: اختيارات المحررين
 latest_articles: أحدث المواد
 all_articles: كل المواد
-categories: التصنيفات
-all_categories: كل التصنيفات
+categories: الفئات
+all_categories: كل الفئات
 tags: الوسوم
 authors: الكتّاب
 archives: الأرشيف
@@ -46,7 +46,7 @@ published_on: تاريخ النشر
 updated_on: آخر تحديث
 written_by: الكاتب
 reviewed_by: المراجعة التقنية
-category_label: التصنيف
+category_label: الفئة
 tags_label: الوسوم
 toc_heading: المحتويات
 key_takeaway: الإجابة باختصار
@@ -127,11 +127,11 @@ discover_beyond_eyebrow: ما وراء القمم الشهيرة
 discover_beyond_heading: مناطق جبلية ناشئة وإقليمية وأقل شهرة
 discover_beyond_lede: تعريف متوازن بوجهات من أنحاء العالم، من مراكز الألب المعروفة إلى مناطق ناشئة أو إقليمية أو قليلة التوثيق.
 where_disciplines_meet: حيث تلتقي الرياضات
-where_disciplines_meet_lede: كثيرًا ما تجمع الرحلة الجبلية الواحدة أكثر من رياضة، بين الاقتراب والصعود التقني وحافة القمة والنزول. نوضح فيما يلي أي رياضة تحكم كل مرحلة.
-discipline_cat_backcountry: جوهر تسلق الجبال بالزلاجات
+where_disciplines_meet_lede: كثيرًا ما تجمع الرحلة الجبلية الواحدة أكثر من رياضة، بين الاقتراب والصعود التقني وعبور الحافة المؤدية إلى القمة ثم النزول. نوضح فيما يلي أي رياضة تحكم كل مرحلة.
+discipline_cat_backcountry: تسلق الجبال بالزلاجات خارج المنحدرات المجهزة
 discipline_cat_competition: تسلق الجبال بالزلاجات التنافسي
 discipline_cat_closely_related: رياضات جبلية وشتوية وثيقة الصلة
-discipline_cat_wider_related: رياضات جبلية أوسع
+discipline_cat_wider_related: رياضات جبلية أخرى
 
 # Destination, equipment & event metadata labels
 dest_elevation: الارتفاع
@@ -165,7 +165,7 @@ route_country: البلد
 route_range: السلسلة الجبلية
 route_start: نقطة الانطلاق
 route_elevation: القمة / أعلى نقطة
-route_vertical: فرق الارتفاع صعودًا
+route_vertical: إجمالي الصعود
 route_distance: المسافة
 route_difficulty: الصعوبة
 route_grade: الدرجة التقنية
@@ -178,7 +178,7 @@ route_sources: المصادر
 route_gpx: ملف GPX
 
 # Contact & newsletter
-contact_heading: تواصل مع SKIMO
+contact_heading: اتصل بـ SKIMO
 contact_email_label: بريد التحرير
 contact_form_unconfigured: نموذج المراسلة غير مفعّل بعد، فالموقع لا يستقبل الرسائل المكتوبة فيه ولا يخزنها. لمراسلة التحرير، اكتب إلى البريد الإلكتروني المنشور أعلاه.
 newsletter_heading: نشرة SKIMO البريدية
@@ -216,7 +216,7 @@ not_found_title: الصفحة غير موجودة
 not_found_body: لا توجد صفحة بهذا العنوان على skimo.info. يمكنك البدء من الصفحة الرئيسية للنسخة العربية.
 
 # Interactive Global Map
-section_map: الخريطة التفاعلية
+section_map: الخريطة العالمية
 map_title: الخريطة العالمية للوجهات والمسارات
 map_subtitle: "استكشف وجهات تحققنا منها ومسارات موثقة لتسلق الجبال بالزلاجات في أنحاء العالم: أوروبا والقوقاز، وغرب آسيا ووسطها وجنوبها وشرقها، والأمريكتين، وأفريقيا وأوقيانوسيا."
 map_filter_type: الطبقة
@@ -232,7 +232,7 @@ map_legend_destination: وجهة
 map_legend_route: مسار مرجعي
 map_coordinates: إحداثيات متحقق منها (WGS84)
 map_coordinates_source: مصدر الإحداثيات
-map_view_on_map: عرض على الخريطة التفاعلية
+map_view_on_map: عرض على الخريطة العالمية
 map_open_detail: عرض التفاصيل كاملة
 map_showing_count: موقع معروض
 map_no_results: لا توجد وجهات أو مسارات تطابق عوامل التصفية المختارة.
