@@ -122,11 +122,7 @@
   </div>
 </section>
 
-<hr>
-
-<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tagged-content">
-  <h2 id="alpine-tagged-content">{{ t.alpine_tagged_content_heading }}</h2>
-  <div class="grid grid--3">
+{% capture tagged_cards %}
     {% for doc in all_tagged %}
       {% if doc.interdisciplinary == true or doc.primary_activity == "mixed-climbing" or doc.primary_activity == "alpine-mountaineering" %}
       <article class="card">
@@ -147,5 +143,14 @@
       </article>
       {% endif %}
     {% endfor %}
-  </div>
+{% endcapture %}
+{% assign tagged_cards_text = tagged_cards | strip %}
+{% if tagged_cards_text != "" %}
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tagged-content">
+  <h2 id="alpine-tagged-content">{{ t.alpine_tagged_content_heading }}</h2>
+  <div class="grid grid--3">
+{{ tagged_cards }}  </div>
 </section>
+{% endif %}
