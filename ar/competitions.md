@@ -4,7 +4,7 @@ lang: ar
 section: competitions
 translation_id: competitions
 title: "تسلق الجبال بالزلاجات التنافسي"
-eyebrow: "القسم I · صيغ السباقات والقواعد والسياق الأولمبي"
+eyebrow: "صيغ السباقات والقواعد والسياق الأولمبي"
 lede: "نظرة عامة على صيغ المنافسة الدولية وإطار ISMF التنظيمي وسباقات الفرق الألبية الكلاسيكية والظهور الأولمبي الأول للرياضة في ميلانو كورتينا 2026."
 permalink: /ar/competitions/
 is_collection_page: true

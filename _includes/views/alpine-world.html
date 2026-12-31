@@ -61,9 +61,7 @@
             </div>
             <h3 class="card__title">{{ disc.name[current_lang] | default: disc.name.en }}</h3>
             <p class="card__excerpt">{{ disc.summary[current_lang] | default: disc.summary.en }}</p>
-            <div class="card__footer">
-              <a href="{{ lang_prefix | append: '/search/?q=' | append: disc.name[current_lang] | uri_escape | relative_url }}">{{ t.search }} &rarr;</a>
-            </div>
+            <div class="card__footer"><a href="{{ lang_prefix | append: '/search/?q=' | append: disc.name[current_lang] | uri_escape | relative_url }}">{{ t.search }} &rarr;</a></div>
           </div>
         </article>
       {% endfor %}
@@ -113,20 +111,14 @@
       <div class="card__body">
         <h3 class="card__title"><a href="{{ lang_prefix | append: p_path | relative_url }}">{{ pillar.title[current_lang] | default: pillar.title.en }}</a></h3>
         <p class="card__excerpt">{{ pillar.summary[current_lang] | default: pillar.summary.en }}</p>
-        <div class="card__footer">
-          <a href="{{ lang_prefix | append: p_path | relative_url }}">{{ t.view_profile }} &rarr;</a>
-        </div>
+        <div class="card__footer"><a href="{{ lang_prefix | append: p_path | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
       </div>
     </article>
     {% endfor %}
   </div>
 </section>
 
-<hr>
-
-<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tagged-content">
-  <h2 id="alpine-tagged-content">{{ t.alpine_tagged_content_heading }}</h2>
-  <div class="grid grid--3">
+{% capture tagged_cards %}
     {% for doc in all_tagged %}
       {% if doc.interdisciplinary == true or doc.primary_activity == "mixed-climbing" or doc.primary_activity == "alpine-mountaineering" %}
       <article class="card">
@@ -140,12 +132,19 @@
           </div>
           <h3 class="card__title"><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a></h3>
           <p class="card__excerpt">{{ doc.summary | default: doc.lede | default: doc.description | strip_html | truncate: 135 }}</p>
-          <div class="card__footer">
-            <a href="{{ doc.url | relative_url }}">{{ t.view_profile }} &rarr;</a>
-          </div>
+          <div class="card__footer"><a href="{{ doc.url | relative_url }}">{{ t.view_profile }} &rarr;</a></div>
         </div>
       </article>
       {% endif %}
     {% endfor %}
-  </div>
+{% endcapture %}
+{% assign tagged_cards_text = tagged_cards | strip %}
+{% if tagged_cards_text != "" %}
+<hr>
+
+<section class="section" style="padding-top:1rem;" aria-labelledby="alpine-tagged-content">
+  <h2 id="alpine-tagged-content">{{ t.alpine_tagged_content_heading }}</h2>
+  <div class="grid grid--3">
+{{ tagged_cards }}  </div>
 </section>
+{% endif %}

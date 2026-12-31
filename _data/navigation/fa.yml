@@ -1,5 +1,5 @@
 primary:
-- title: آشنایی با این رشته
+- title: آشنایی با اسکی کوهستان
   url: /fa/discover/
   section: discover
 - title: آموزش
@@ -27,7 +27,7 @@ secondary:
 - title: دنیای گسترده‌تر کوهستان
   url: /fa/alpine-world/
   section: alpine-world
-- title: جایی که رشته‌ها به هم می‌رسند
+- title: جایی که ورزش‌های کوهستان به هم می‌رسند
   url: /fa/where-disciplines-meet/
   section: where-disciplines-meet
 - title: نقشهٔ تعاملی
@@ -45,7 +45,7 @@ secondary:
 - title: سفر و اکسپدیشن
   url: /fa/travel/
   section: travel
-- title: رسانه
+- title: عکس‌ها
   url: /fa/media/
   section: media
 - title: واژه‌نامه
@@ -75,7 +75,7 @@ footer:
       url: /fa/research/
     - title: دنیای گسترده‌تر کوهستان
       url: /fa/alpine-world/
-    - title: جایی که رشته‌ها به هم می‌رسند
+    - title: جایی که ورزش‌های کوهستان به هم می‌رسند
       url: /fa/where-disciplines-meet/
   explore:
     heading: گشت‌وگذار
@@ -92,7 +92,7 @@ footer:
       url: /fa/competitions/
     - title: سفر و اکسپدیشن
       url: /fa/travel/
-    - title: رسانه و نگارخانه
+    - title: عکس‌ها
       url: /fa/media/
     - title: واژه‌نامهٔ فنی
       url: /fa/glossary/

@@ -4,7 +4,7 @@ lang: ar
 section: routes
 translation_id: routes
 title: "قاعدة مسارات تسلق الجبال بالزلاجات"
-eyebrow: "القسم F · مرجع تاريخي للمسارات"
+eyebrow: "مرجع تاريخي للمسارات"
 lede: "ملفات منظمة لمسارات كلاسيكية تشمل الارتفاع وفرق الارتفاع واتجاه المنحدر والموسم والعتاد المطلوب وملاحظات السلامة ومصادر متحققًا منها."
 permalink: /ar/routes/
 is_collection_page: true

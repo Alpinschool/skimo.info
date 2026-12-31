@@ -10,7 +10,11 @@ Languages:         English (unprefixed /), German (/de/), French (/fr/);
                    Persian (/fa/) and Arabic (/ar/), published page by page
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
+<<<<<<< HEAD
 Last Reviewed: 2026-12-27 (Persian journal added at /fa/blog/; other Persian and Arabic pages follow after six reviews)
+=======
+Last Reviewed: 2026-12-27 (Persian and Arabic home and hub pages published; other pages follow after six reviews)
+>>>>>>> origin/main
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -1372,11 +1376,16 @@ Status Vocabulary:
            _includes/tag-labels.html, fa/ar keys in the shared _data files,
            fa/ and ar/ folders of all eight reference collections
    Notes:  Both editions are switched on (enabled: true). Published in both:
-           the home page, with the navigation, UI strings, and hero photo text
-           it uses, after all six reviews (Section 6.5).
-           Drafted, not public until their six reviews are done: the shared
-           data strings (disciplines, map regions, federations, other photo
-           captions and alt text), the other hub pages, and all 131 reference
+           the home page and 15 hub pages (safety, learn, discover, training,
+           travel, community, media, alpine-world, where-disciplines-meet,
+           about, editorial-policy, privacy, terms, contact, photo-credits),
+           with the navigation, UI strings, and shared data they use, after
+           all six reviews (Section 6.5).
+           Drafted, not public until their six reviews are done: the database
+           and search pages (destinations, routes, equipment, glossary,
+           research, competitions, map, beyond-the-peaks, search), the shared
+           data only they use (map regions, federations, other photo captions
+           and alt text), and all 131 reference
            items per language (41 destinations, 41 glossary terms, 21 routes,
            14 guides, 7 equipment pages, 3 research summaries, 3 events,
            1 trip report).
@@ -1406,8 +1415,12 @@ Status Vocabulary:
            not live. The validators fail on a published page without a review
            date, an unreviewed page in the build, or a mention of a page that
            is not live.
+           Hub pages leave out the heading of a guide or trip report list
+           that has no live items. hide_module_code_labels: true leaves schema
+           and collection names off the community page cards.
            Still missing: the six-pass review (Section 6.5) of the drafted
-           hub pages, reference items, and shared data, in both languages.
+           database and search pages, reference items, and remaining shared
+           data, in both languages.
 
 4. Homepage & Visual Identity
    Status: Implemented and verified
