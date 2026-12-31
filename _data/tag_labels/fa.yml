@@ -1,5 +1,9 @@
 # Reader-facing names of tag slugs. Front matter keeps the slugs, which key the
 # Wikidata links in _data/entities/wikidata.yml.
+GPX: GPX
+Harscheisen: Harscheisen
+SAC: SAC
+Toponeige: Toponeige
 advanced: پیشرفته
 africa: آفریقا
 alborz: البرز
@@ -93,6 +97,7 @@ lesser-caucasus: قفقاز کوچک
 lesser-known-routes: مسیرهای کمترشناخته‌شده
 levant: شام
 locomotion: سامانهٔ حرکت
+masters: masters
 mera-peak: قلهٔ مرا
 mongolia: مغولستان
 morocco: مراکش

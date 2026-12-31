@@ -30,6 +30,16 @@ Each entry must include:
 
 ## Changelog Entries
 
+## 2026-12-31 — Persian journal added; scheduled translations moved from kavehrs.com
+
+- **Change type:** Both
+- **Sections affected:** Header; Part A Sections 6.1, 6.2, 6.3, 6.5, 7, 20, 23.1; Part B Section 28.1 (3, 3b, 23)
+- **Summary:** The Persian edition has a journal at `/fa/blog/`. The 334 Persian translations that were scheduled on kavehrs.com for 2027-01-01 to 2027-11-30 moved to `_posts/fa/` with their text, titles, descriptions, and publication dates unchanged. New Persian translations are published here. The 282 notes kavehrs.com had already published stay there. Journal articles keep their links to those notes, so the rule against linking to kavehrs.com articles no longer covers `/fa/blog/`. The Arabic edition still has no journal.
+- **Reason for change:** Owner decision: kavehrs.com becomes a personal and general knowledge site, and SKIMO holds the ski mountaineering articles in every language.
+- **Related implementation paths / commits:** `_posts/fa/`, `fa/blog/`, `_data/categories/fa.yml`, `_data/site/languages.yml`, `_data/persian_companions.yml`, `_config.yml`, `_layouts/article.html`, `_includes/views/blog-{archive,tags,categories}.html`, `scripts/editions.py`, `scripts/validate-editorial.py`, `scripts/validate-site-seo.py`, `scripts/search_pings.py`
+
+---
+
 ## 2026-12-27 — Photo needs list no longer promised on public pages
 
 - **Change type:** Implementation status update
@@ -37,6 +47,8 @@ Each entry must include:
 - **Summary:** The media and photo credits pages no longer promise a list of photos SKIMO still needs, in any language. Part B now says that `_data/wanted_photos.yml` is an internal working list that no page shows; it had been recorded as live and verified.
 - **Reason for change:** Owner decision. The pages announced a list that was never shown.
 - **Related implementation paths / commits:** `{en,de,fr,fa,ar}/media.md`, `{en,de,fr,fa,ar}/photo-credits.md`, `README.md`
+
+---
 
 ## 2026-12-27 — Persian and Arabic home pages published
 

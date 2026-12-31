@@ -33,6 +33,7 @@
 - English Blog: https://skimo.info/blog/ — Independent EN editorial journal (Feed: https://skimo.info/blog/feed.xml; legacy https://skimo.info/en/blog/feed.xml)
 - German Blog: https://skimo.info/de/blog/ — Unabhängiges DE-Journal für Skitouren & Skibergsteigen (Feed: https://skimo.info/de/blog/feed.xml)
 - French Blog: https://skimo.info/fr/blog/ — Journal FR indépendant ski de randonnée & ski-alpinisme (Feed: https://skimo.info/fr/blog/feed.xml)
+- Persian Journal: https://skimo.info/fa/blog/ — مقاله‌های فارسی اسکی کوهستان و اسکی تورینگ (Feed: https://skimo.info/fa/blog/feed.xml)
 
 ## Core Knowledge Sections (one-line summaries; available in /, /de/, /fr/)
 - Beyond the Famous Peaks: /beyond-the-peaks/, /de/jenseits-der-bekannten-gipfel/, /fr/au-dela-des-sommets-celebres/ — Global discovery of lesser-known ski-touring ranges with verified geography

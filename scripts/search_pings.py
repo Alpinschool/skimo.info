@@ -80,6 +80,7 @@ FEED_PATHS = (
     "/blog/feed.xml",
     "/de/blog/feed.xml",
     "/fr/blog/feed.xml",
+    "/fa/blog/feed.xml",
 )
 
 # Public IndexNow key already hosted on kavehrs.com (keys are public by design).

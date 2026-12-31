@@ -320,7 +320,8 @@
       "identifier": {{ page.content_id | jsonify }}{% endif %}{% if page.date %},
       "datePublished": {{ page.date | date_to_xmlschema | jsonify }}{% endif %}{% if sd_mod_date %},
       "dateModified": {{ sd_mod_date | date_to_xmlschema | jsonify }}{% endif %},
-      "author": {% include schema/contributor.json id=author_id lang=current_lang %},
+      "author": {% include schema/contributor.json id=author_id lang=current_lang %},{% if page.translator %}
+      "translator": {% include schema/contributor.json id=page.translator lang=current_lang %},{% endif %}
       "publisher": { "@id": "{{ site.url }}/#organization" }{% if page_about_json != "" %},
       "about": {{ page_about_json }}{% endif %}{% if page_cite_json != "" %},
       "citation": {{ page_cite_json }}{% endif %}{% if page.tags and page.tags.size > 0 %},

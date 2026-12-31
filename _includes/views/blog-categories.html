@@ -22,7 +22,7 @@
       {% assign pcat = p.category_slug | default: p.category %}
       {% if pcat == cat.slug %}{% assign count_c = count_c | plus: 1 %}{% endif %}
     {% endfor %}
-    <li><a class="tag-pill" href="#{{ cat.slug }}">{{ cat.name }} ({{ count_c }})</a></li>
+    <li><a class="tag-pill" href="#{{ cat.slug }}">{{ cat.name }} ({% include localize-digits.html value=count_c lang=current_lang %})</a></li>
   {% endfor %}
 </ul>
 

@@ -69,6 +69,7 @@ VALID_CLASSIFICATIONS = {
     "remote_expedition",
     "research_area",
 }
+ARABIC_SCRIPT_RE = re.compile(r"[\u0600-\u06ff]")
 FORBIDDEN_DOMAINS = ["skibergsteigen.ir", "ski-mo.info"]
 
 
@@ -297,7 +298,7 @@ def main() -> int:
             if coll == "_posts" and lang in VALID_LANGS and lang not in JOURNAL_LANGS:
                 errors.append(f"{rel}: edition '{lang}' has no journal, so it cannot have posts")
 
-            if lang == "fa" and is_companion_article_linked(raw):
+            if lang == "fa" and coll != "_posts" and is_companion_article_linked(raw):
                 errors.append(f"{rel}: the Persian edition must not link to kavehrs.com articles")
 
             if coll == "_posts" and lang in JOURNAL_LANGS:
@@ -313,6 +314,10 @@ def main() -> int:
 
             if author not in valid_authors:
                 errors.append(f"{rel}: unknown author '{author}'")
+
+            translator = fm.get("translator")
+            if translator and translator not in valid_authors:
+                errors.append(f"{rel}: unknown translator '{translator}'")
 
             if reviewer and reviewer not in valid_authors:
                 errors.append(f"{rel}: unknown reviewer '{reviewer}'")
@@ -403,7 +408,8 @@ def main() -> int:
         labels = tag_labels.get(fm.get("lang"))
         if labels is not None:
             for tag in fm.get("tags") or []:
-                if tag not in labels:
+                # A tag written in the edition's own script is its own name
+                if tag not in labels and not ARABIC_SCRIPT_RE.search(str(tag)):
                     errors.append(f"{rel}: tag '{tag}' has no name in _data/tag_labels/{fm.get('lang')}.yml")
         if rel.startswith("_destinations/"):
             for kr in fm.get("known_routes") or []:
@@ -475,6 +481,7 @@ def main() -> int:
             for rel, fm in records
             if rel.startswith("_posts/") and isinstance(fm, dict) and fm.get("translation_id")
         }
+        persian_post_tids = {fm.get("translation_id") for rel, fm in records if rel.startswith("_posts/fa/")}
         seen_urls: dict[str, str] = {}
         note_url_re = re.compile(r"^https://www\.kavehrs\.com/blog/[a-z0-9][a-z0-9\-]+/$")
         date_re = re.compile(
@@ -485,6 +492,8 @@ def main() -> int:
             if not isinstance(tid, str) or not tid.strip():
                 errors.append("_data/persian_companions.yml: empty translation_id key")
                 continue
+            if tid in persian_post_tids:
+                errors.append(f"{label}: remove it, the Persian journal has this article")
             if tid not in post_tids:
                 errors.append(f"{label}: translation_id is not used by any blog post")
             if not isinstance(entry, dict):

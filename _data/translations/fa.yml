@@ -27,7 +27,7 @@ search_loading: در حال بارگذاری فهرست جست‌وجو...
 
 # Editorial metadata
 blog_title: مجلهٔ SKIMO
-blog_subtitle: نسخهٔ فارسی مجله ندارد.
+blog_subtitle: "مقاله‌های فارسی SKIMO دربارهٔ اسکی کوهستان و اسکی تورینگ: تکنیک، ایمنی، تجهیزات، مقصدها، تمرین و برف‌شناسی."
 featured_article: مطلب برگزیده
 editor_picks: انتخاب تحریریه
 latest_articles: تازه‌ترین مطالب
@@ -45,6 +45,9 @@ min_read: دقیقه مطالعه
 published_on: انتشار
 updated_on: به‌روزرسانی
 written_by: نویسنده
+translated_by: ترجمه
+translation_note: "نسخهٔ انگلیسی این مقاله در SKIMO:"
+further_reading_heading: یادداشت‌های مرتبط در KavehRS.com
 reviewed_by: بازبینی فنی
 category_label: دسته
 tags_label: برچسب‌ها

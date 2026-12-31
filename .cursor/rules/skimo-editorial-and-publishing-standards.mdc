@@ -12,10 +12,11 @@ These standing rules were established by the SKIMO owner (`2026-12-04`) and appl
 - **German (`de`):** Use **Skitour** / **Skitouren** as the primary terms in page titles, SEO meta descriptions, and general touring copy. Keep **Skibergsteigen** as a secondary term used on pages specifically about the alpine mountaineering / ski-mountaineering discipline itself.
 - **French (`fr`):** Use **ski de randonnée** as the primary term in page titles, SEO meta descriptions, and general touring copy. Keep **ski-alpinisme** as a secondary term used on pages specifically about the alpine mountaineering / ski-mountaineering discipline itself.
 
-## 2. Companion Persian Translation on `kavehrs.com/notes`
+## 2. Persian Translation in the Persian Journal
 
-- Every editorial article published on `https://skimo.info` must also receive a **Persian (`fa`) translation** published as a note on `https://www.kavehrs.com/notes/`.
-- Every companion Persian note must include:
+- Every editorial article published on `https://skimo.info` must also receive a **Persian (`fa`) translation** in `_posts/fa/`, published at `https://skimo.info/fa/blog/` (owner decision, `2026-12-27`). Front matter: `docs/CONTENT-AUTHORING.md` §4.
+- Publish a translation on one site only. The notes already live on `https://www.kavehrs.com/notes/` on that date stay there and are not copied here.
+- Every companion Persian note that stayed on kavehrs.com must include:
   - A **self-referencing canonical URL** pointing to the note's own `https://www.kavehrs.com/notes/...` URL.
   - **Reciprocal `hreflang` links** connecting `fa` with the published `en`, `de`, and/or `fr` versions on `skimo.info`.
   - A **visible translation statement** identifying the note as a Persian translation.

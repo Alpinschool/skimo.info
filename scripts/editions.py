@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from datetime import date, datetime, timezone
 from pathlib import Path
 import re
 
@@ -13,7 +14,9 @@ except ImportError:  # pragma: no cover - PyYAML is installed in CI
 ROOT = Path(__file__).resolve().parent.parent
 LANGUAGES_FILE = "_data/site/languages.yml"
 # Kaveh's rule: the Persian edition does not link to the articles on kavehrs.com.
-# The Persian companions stay hreflang alternates of the EN/DE/FR posts only.
+# The exception is the Persian journal (his decision of 2026-12-27): its articles moved
+# here from kavehrs.com and keep their links to the notes that stayed there.
+COMPANION_LINK_EXEMPT_PREFIX = "/fa/blog/"
 COMPANION_ARTICLE_PREFIXES = ("kavehrs.com/blog", "kavehrs.com/notes")
 
 
@@ -63,8 +66,29 @@ def edition_sources(lang: str, root: Path = ROOT) -> list[tuple[Path, str, dict]
         collection = folder.parent.name.lstrip("_").replace("_", "-")
         for path in sorted(folder.glob("*.md")):
             data = front_matter(path)
-            found.append((path, data.get("permalink") or f"/{lang}/{collection}/{path.stem}/", data))
+            url = f"/{lang}/blog/{path.stem[11:]}/" if collection == "posts" else f"/{lang}/{collection}/{path.stem}/"
+            found.append((path, data.get("permalink") or url, data))
     return found
+
+
+def _as_utc(value: object) -> datetime | None:
+    if isinstance(value, str):
+        # YAML reads "2026-12-28 06:00:00 +0000" as text
+        try:
+            value = datetime.strptime(value.strip(), "%Y-%m-%d %H:%M:%S %z")
+        except ValueError:
+            return None
+    if isinstance(value, datetime):
+        return value if value.tzinfo else value.replace(tzinfo=timezone.utc)
+    if isinstance(value, date):
+        return datetime(value.year, value.month, value.day, tzinfo=timezone.utc)
+    return None
+
+
+def is_scheduled(data: dict, build_time: datetime) -> bool:
+    """Jekyll leaves out documents dated after the build (future: false)."""
+    published_at = _as_utc(data.get("date"))
+    return published_at is not None and published_at > build_time
 
 
 def is_live(data: dict) -> bool:
