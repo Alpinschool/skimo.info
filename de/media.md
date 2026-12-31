@@ -12,7 +12,7 @@ description: Redaktionelle Gebirgsfotografie, geprüfte Bildlizenzen und transpa
 
 <div class="callout">
   <p class="callout__title">Bildredaktioneller Grundsatz</p>
-  <p>Jedes Foto auf SKIMO enthält Ortsangabe, Aufnahmekontext, Urheber und Lizenzlink. Sommer- oder Talaufnahmen werden niemals als aktuelle Winterschneelage dargestellt. Die vollständige Übersicht findet sich unter <a href="{{ '/de/photo-credits/' | relative_url }}">Bildnachweise &amp; Lizenzen</a>.</p>
+  <p>Jedes Foto auf SKIMO nennt Ort und Datum, soweit bekannt, sowie Urheber und Lizenzlink. Sommer- oder Talaufnahmen werden niemals als aktuelle Winterschneelage dargestellt. Die vollständige Übersicht findet sich unter <a href="{{ '/de/photo-credits/' | relative_url }}">Bildnachweise &amp; Lizenzen</a>.</p>
 </div>
 
 ## Gebirgsgalerie &amp; Bildnachweise

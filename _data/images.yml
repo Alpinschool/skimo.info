@@ -91,14 +91,14 @@
   src_small: /assets/images/destinations/lyngen/lyngen-alps-fjord-960.webp
   width: 1800
   height: 1192
-  alt_en: "Steep snow-covered peaks of the Lyngen Alps rising directly above dark Arctic fjord waters in northern Norway."
-  alt_de: "Steile, schneebedeckte Gipfel der Lyngenalpen direkt über dem dunklen arktischen Fjord in Nordnorwegen."
-  alt_fr: "Sommets enneigés escarpés des Alpes de Lyngen s'élevant directement au-dessus des eaux sombres d'un fjord arctique en Norvège."
+  alt_en: "Rocky peaks of the Lyngen Alps in northern Norway with patches of snow, seen across the water from a shore with a large boulder."
+  alt_de: "Felsgipfel der Lyngenalpen in Nordnorwegen mit einzelnen Schneeflecken, über das Wasser hinweg gesehen von einem Ufer mit einem großen Felsblock."
+  alt_fr: "Sommets rocheux des Alpes de Lyngen, en Norvège du Nord, avec des plaques de neige, vus de l'autre côté de l'eau depuis un rivage où repose un gros rocher."
   alt_fa: "قله‌های تند و پوشیده از برف آلپ لینگن که در شمال نروژ یکراست از آب‌های تیرهٔ آبدره‌ای قطبی سر برآورده‌اند."
   alt_ar: "قمم شديدة الانحدار مكسوة بالثلج في جبال لينغن ترتفع مباشرة فوق مياه مضيق بحري قطبي داكنة في شمال النرويج."
   caption_en: "The Lyngen Alps rising from sea level in northern Norway."
   caption_de: "Die Lyngenalpen unmittelbar über dem Meeresspiegel in Nordnorwegen."
-  caption_fr: "Les Alpes de Lyngen dominant directement le fjord en Norvège du Nord."
+  caption_fr: "Les Alpes de Lyngen s'élevant depuis le niveau de la mer en Norvège du Nord."
   caption_fa: "آلپ لینگن که در شمال نروژ از تراز دریا سر برآورده است."
   caption_ar: "جبال لينغن وهي ترتفع من مستوى البحر في شمال النرويج."
   rights_type: open_license
@@ -118,9 +118,9 @@
   src_small: /assets/images/destinations/rogers-pass/mt-tupper-selkirks-960.webp
   width: 1800
   height: 1200
-  alt_en: "Rime-covered slopes and rocky ridge of Mount Tupper rising above snow-laden conifers near Rogers Pass in the Selkirk Mountains, British Columbia."
-  alt_de: "Raureifbedeckte Flanken und Felsgrat des Mount Tupper über verschneiten Nadelbäumen am Rogers Pass in den Selkirk Mountains, British Columbia."
-  alt_fr: "Versants givrés et arête rocheuse du mont Tupper dominant les conifères enneigés près du col Rogers dans la chaîne Selkirk, Colombie-Britannique."
+  alt_en: "Rime-covered rocky ridge of Mount Tupper above a snow slope near Rogers Pass in the Selkirk Mountains, British Columbia."
+  alt_de: "Raureifbedeckter Felsgrat des Mount Tupper über einem Schneehang am Rogers Pass in den Selkirk Mountains, British Columbia."
+  alt_fr: "Arête rocheuse givrée du mont Tupper au-dessus d'une pente de neige près du col Rogers dans la chaîne Selkirk, Colombie-Britannique."
   alt_fa: "شیب‌های برفک‌زده و خط‌الرأس سنگی کوه تاپر بالای کاج‌های پربرف نزدیک گردنهٔ راجرز در کوه‌های سلکرک، بریتیش کلمبیا."
   alt_ar: "منحدرات مكسوة بالصقيع وحافة صخرية لجبل تابر فوق أشجار صنوبرية مثقلة بالثلج قرب ممر روجرز في جبال سيلكيرك، كولومبيا البريطانية."
   caption_en: "Mount Tupper near Rogers Pass in the Selkirk Mountains, British Columbia."
@@ -172,14 +172,14 @@
   src_small: /assets/images/destinations/bariloche/cerro-catedral-andes-960.webp
   width: 1800
   height: 1200
-  alt_en: "Granite spires and snow-filled gullies of Torre Principal in the Cerro Catedral range above San Carlos de Bariloche in the Patagonian Andes."
-  alt_de: "Granittürme und schneegefüllte Rinnen der Torre Principal im Cerro-Catedral-Massiv über San Carlos de Bariloche in den patagonischen Anden."
-  alt_fr: "Aiguilles granitiques et couloirs enneigés de la Torre Principal dans le massif du Cerro Catedral au-dessus de Bariloche, Andes patagoniennes."
+  alt_en: "Rock spires of Cerro Catedral, among them Torre Principal, above a small lake near San Carlos de Bariloche in the Patagonian Andes. Snow-free ground with boulders and a stone building are in the foreground."
+  alt_de: "Felstürme des Cerro Catedral, darunter die Torre Principal, über einem kleinen See bei San Carlos de Bariloche in den patagonischen Anden. Im Vordergrund liegen schneefreier Boden mit Felsblöcken und ein Steingebäude."
+  alt_fr: "Aiguilles rocheuses du Cerro Catedral, dont la Torre Principal, au-dessus d'un petit lac près de San Carlos de Bariloche, dans les Andes patagoniennes. Au premier plan, un sol sans neige parsemé de blocs et un bâtiment en pierre."
   alt_fa: "برج‌های گرانیتی و ناودان‌های پربرف توره پرینسیپال در رشتهٔ سرو کاتدرال، بالای سن کارلوس د باریلوچه در آند پاتاگونیا."
   alt_ar: "أبراج غرانيتية ومجارٍ مملوءة بالثلج في توري برينسيبال ضمن سلسلة سيرو كاتيدرال فوق سان كارلوس دي باريلوتشي في أنديز باتاغونيا."
-  caption_en: "Granite spires and snow gullies of Cerro Catedral near Bariloche, Argentina."
-  caption_de: "Granittürme und Schneerinnen am Cerro Catedral bei Bariloche, Argentinien."
-  caption_fr: "Aiguilles de granite et couloirs enneigés du Cerro Catedral près de Bariloche, Argentine."
+  caption_en: "Rock spires of Cerro Catedral near Bariloche, Argentina."
+  caption_de: "Felstürme am Cerro Catedral bei Bariloche, Argentinien."
+  caption_fr: "Aiguilles rocheuses du Cerro Catedral près de Bariloche, Argentine."
   caption_fa: "برج‌های گرانیتی و ناودان‌های برفی سرو کاتدرال نزدیک باریلوچه، آرژانتین."
   caption_ar: "أبراج غرانيتية ومجارٍ ثلجية في سيرو كاتيدرال قرب باريلوتشي، الأرجنتين."
   rights_type: open_license
@@ -226,9 +226,9 @@
   src_small: /assets/images/destinations/southern-alps-nz/aoraki-lake-pukaki-960.webp
   width: 1800
   height: 1092
-  alt_en: "The snow-covered Southern Alps and Aoraki / Mount Cook rising behind the turquoise glacial waters of Lake Pukaki in New Zealand."
-  alt_de: "Die schneebedeckten Neuseeländischen Alpen und der Aoraki / Mount Cook hinter dem türkisfarbenen Gletschersee Lake Pukaki."
-  alt_fr: "Les Alpes du Sud enneigées et l'Aoraki / Mont Cook s'élevant au-delà des eaux turquoise du lac glaciaire Pukaki en Nouvelle-Zélande."
+  alt_en: "The snow-covered Southern Alps and Aoraki / Mount Cook rising behind the glacial waters of Lake Pukaki in New Zealand."
+  alt_de: "Die schneebedeckten Neuseeländischen Alpen und der Aoraki / Mount Cook hinter dem Gletschersee Lake Pukaki."
+  alt_fr: "Les Alpes du Sud enneigées et l'Aoraki / Mont Cook s'élevant au-delà des eaux du lac glaciaire Pukaki en Nouvelle-Zélande."
   alt_fa: "آلپ جنوبی پوشیده از برف و آئوراکی / مانت کوک پشت آب فیروزه‌ای و یخچالی دریاچهٔ پوکاکی در نیوزیلند."
   alt_ar: "جبال الألب الجنوبية المكسوة بالثلج وجبل أوراكي / كوك خلف المياه الجليدية الفيروزية لبحيرة بوكاكي في نيوزيلندا."
   caption_en: "Aoraki / Mount Cook and the Southern Alps seen across Lake Pukaki, New Zealand."
@@ -253,14 +253,14 @@
   src_small: /assets/images/destinations/tian-shan-karakol/terskey-alatau-960.webp
   width: 1800
   height: 1010
-  alt_en: "A wide snow-covered skyline of the Terskey Alatau range in the Tian Shan rising behind Lake Issyk-Kul in Kyrgyzstan."
-  alt_de: "Weite schneebedeckte Gipfelkette des Terskej-Alatau im Tian Shan hinter dem See Yssyk-Köl in Kirgisistan."
-  alt_fr: "Vaste ligne de sommets enneigés du Terskey Alatau dans le Tian Shan dominant le lac Yssyk Koul au Kirghizistan."
+  alt_en: "Snow-covered peaks of the Terskey Alatau range in the Tian Shan, Kyrgyzstan, in pink light, with dark shrubs and sandy ground in the foreground."
+  alt_de: "Schneebedeckte Gipfel des Terskej-Alatau im Tian Shan in Kirgisistan in rosafarbenem Licht, im Vordergrund dunkles Gebüsch und sandiger Boden."
+  alt_fr: "Sommets enneigés du Terskey Alatau dans le Tian Shan, au Kirghizistan, dans une lumière rose, avec des buissons sombres et un sol sablonneux au premier plan."
   alt_fa: "خط افق گسترده و برف‌پوش رشتهٔ ترسکی آلاتو در تیان‌شان، پشت دریاچهٔ ایسیک‌کول در قرقیزستان."
   alt_ar: "أفق واسع مكسو بالثلج لسلسلة تيرسكي ألاتو في تيان شان خلف بحيرة إيسيك كول في قيرغيزستان."
-  caption_en: "Terskey Alatau range of the Tian Shan seen across Lake Issyk-Kul, Kyrgyzstan."
-  caption_de: "Terskej-Alatau im Tian Shan über dem Yssyk-Köl, Kirgisistan."
-  caption_fr: "Chaîne du Terskey Alatau dans le Tian Shan vue depuis le lac Yssyk Koul, Kirghizistan."
+  caption_en: "Terskey Alatau range of the Tian Shan seen from the shore of Lake Issyk-Kul, Kyrgyzstan."
+  caption_de: "Terskej-Alatau im Tian Shan, vom Ufer des Yssyk-Köl gesehen, Kirgisistan."
+  caption_fr: "Chaîne du Terskey Alatau dans le Tian Shan vue depuis la rive du lac Yssyk Koul, Kirghizistan."
   caption_fa: "رشتهٔ ترسکی آلاتو در تیان‌شان از آن سوی دریاچهٔ ایسیک‌کول، قرقیزستان."
   caption_ar: "سلسلة تيرسكي ألاتو في تيان شان عبر بحيرة إيسيك كول، قيرغيزستان."
   rights_type: open_license
@@ -280,9 +280,9 @@
   src_small: /assets/images/destinations/hokkaido-daisetsuzan/asahidake-winter-960.webp
   width: 1800
   height: 1200
-  alt_en: "Snow-laden volcanic slopes of Mount Asahi (Asahidake) in Hokkaido's Daisetsuzan range framed by winter plains and distant forests."
-  alt_de: "Tief verschneite Vulkanhänge des Asahidake im Daisetsuzan-Gebirge auf Hokkaido hinter winterlichen Ebenen und Wäldern."
-  alt_fr: "Versants volcaniques profondément enneigés du mont Asahi (Asahidake) dans le massif de Daisetsuzan à Hokkaido."
+  alt_en: "Snow patches on the mostly bare volcanic slopes of Mount Asahi (Asahidake) in Hokkaido's Daisetsuzan range, with a snowfield, green shrubs, and an information board in front."
+  alt_de: "Schneeflecken auf den größtenteils schneefreien Vulkanhängen des Asahidake im Daisetsuzan-Gebirge auf Hokkaido, davor ein Schneefeld mit grünen Sträuchern und einer Infotafel."
+  alt_fr: "Plaques de neige sur les versants volcaniques en grande partie déneigés du mont Asahi (Asahidake) dans le massif de Daisetsuzan à Hokkaido, avec un champ de neige, des arbustes verts et un panneau d'information au premier plan."
   alt_fa: "شیب‌های آتشفشانی پربرف کوه آساهی (آساهی‌داکه) در رشتهٔ دایستسوزان هوکایدو، میان دشت‌های زمستانی و جنگل‌های دور."
   alt_ar: "منحدرات بركانية مثقلة بالثلج لجبل أساهي (أساهيداكه) في سلسلة دايسيتسوزان بهوكايدو تحيط بها سهول شتوية وغابات بعيدة."
   caption_en: "Mount Asahi (Asahidake) in the Daisetsuzan range, Hokkaido, Japan."
@@ -307,9 +307,9 @@
   src_small: /assets/images/destinations/damavand/south-face-2010-960.webp
   width: 1800
   height: 1101
-  alt_en: "The south side of Mount Damavand in winter, a broad snow-covered volcanic cone under a blue sky, with wind-blown snow near the summit."
-  alt_de: "Die Südseite des Damavand im Winter: ein breiter, schneebedeckter Vulkankegel unter blauem Himmel, mit verwehtem Schnee nahe dem Gipfel."
-  alt_fr: "Le versant sud du mont Damavand en hiver, large cône volcanique enneigé sous un ciel bleu, avec de la neige soufflée près du sommet."
+  alt_en: "The south side of Mount Damavand in winter, a broad snow-covered volcanic cone under a blue sky, with thin cloud or wind-blown snow near the summit."
+  alt_de: "Die Südseite des Damavand im Winter: ein breiter, schneebedeckter Vulkankegel unter blauem Himmel, mit dünnen Wolken oder verwehtem Schnee nahe dem Gipfel."
+  alt_fr: "Le versant sud du mont Damavand en hiver, large cône volcanique enneigé sous un ciel bleu, avec de fins nuages ou de la neige soufflée près du sommet."
   alt_fa: "جبههٔ جنوبی دماوند در زمستان؛ مخروط آتشفشانی پهن و پوشیده از برف زیر آسمان آبی، با برفِ بادآورده نزدیک قله."
   alt_ar: "الجانب الجنوبي لجبل دماوند في الشتاء: مخروط بركاني عريض مكسو بالثلج تحت سماء زرقاء، وثلج تذروه الرياح قرب القمة."
   caption_en: "South side of Mount Damavand in winter."
@@ -334,14 +334,14 @@
   src_small: /assets/images/destinations/damavand/south-face-polour-960.webp
   width: 1800
   height: 900
-  alt_en: "Mount Damavand from the Polour area on 6 December 2024, snow on the upper cone and a settlement in the shadowed foreground."
-  alt_de: "Der Damavand aus dem Gebiet von Polur am 6. Dezember 2024, Schnee am oberen Kegel und eine Siedlung im Schatten des Vordergrunds."
-  alt_fr: "Le mont Damavand vu depuis le secteur de Polour le 6 décembre 2024, neige sur le cône supérieur et village dans l'ombre au premier plan."
+  alt_en: "Mount Damavand from the Polour area in December 2024, snow on the upper cone and a settlement below, behind a shadowed foreground."
+  alt_de: "Der Damavand aus dem Gebiet von Polur im Dezember 2024, Schnee am oberen Kegel und darunter eine Siedlung hinter einem Vordergrund im Schatten."
+  alt_fr: "Le mont Damavand vu depuis le secteur de Polour en décembre 2024, neige sur le cône supérieur et village en contrebas, derrière un premier plan dans l'ombre."
   alt_fa: "دماوند از محدودهٔ پلور در ۶ دسامبر ۲۰۲۴؛ برف روی بخش بالایی مخروط و آبادی در پیش‌زمینهٔ سایه‌گرفته."
   alt_ar: "جبل دماوند من منطقة بولور في 6 ديسمبر 2024، وعلى أعلى المخروط ثلج وفي المقدمة الظليلة بلدة صغيرة."
-  caption_en: "Damavand from the Polour area, 6 December 2024."
-  caption_de: "Damavand aus dem Gebiet von Polur, 6. Dezember 2024."
-  caption_fr: "Le Damavand depuis le secteur de Polour, 6 décembre 2024."
+  caption_en: "Damavand from the Polour area, December 2024."
+  caption_de: "Damavand aus dem Gebiet von Polur, Dezember 2024."
+  caption_fr: "Le Damavand depuis le secteur de Polour, décembre 2024."
   caption_fa: "دماوند از محدودهٔ پلور، ۶ دسامبر ۲۰۲۴."
   caption_ar: "دماوند من منطقة بولور، 6 ديسمبر 2024."
   rights_type: open_license
@@ -388,9 +388,9 @@
   src_small: /assets/images/destinations/alam-kuh/glacial-lake-960.webp
   width: 1800
   height: 1366
-  alt_en: "A glacial lake with turquoise water and broken ice below the steep rock walls of Alam Kuh, snow still covering the upper slopes."
-  alt_de: "Ein Gletschersee mit türkisfarbenem Wasser und gebrochenem Eis unter den steilen Felswänden des Alam Kuh, Schnee noch an den oberen Hängen."
-  alt_fr: "Lac glaciaire aux eaux turquoise et glace brisée sous les parois rocheuses escarpées de l'Alam Kuh, pentes supérieures encore enneigées."
+  alt_en: "A glacial lake with green water and broken ice below the steep rock walls of Alam Kuh, snow still covering the upper slopes."
+  alt_de: "Ein Gletschersee mit grünem Wasser und gebrochenem Eis unter den steilen Felswänden des Alam Kuh, Schnee noch an den oberen Hängen."
+  alt_fr: "Lac glaciaire aux eaux vertes et glace brisée sous les parois rocheuses escarpées de l'Alam Kuh, pentes supérieures encore enneigées."
   alt_fa: "دریاچه‌ای یخچالی با آب فیروزه‌ای و یخ شکسته پای دیواره‌های تند علم‌کوه؛ شیب‌های بالاتر هنوز پوشیده از برف است."
   alt_ar: "بحيرة جليدية بمياه فيروزية وجليد متكسر أسفل جدران علم كوه الصخرية الشديدة، ولا يزال الثلج يغطي المنحدرات العليا."
   caption_en: "Glacial lake below the Alam Kuh wall."
@@ -415,9 +415,9 @@
   src_small: /assets/images/destinations/alam-kuh/north-wall-960.webp
   width: 1600
   height: 1200
-  alt_en: "The rock wall of Alam Kuh in spring, pale granite with a climbing rope in the foreground. This photograph does not show a ski descent."
-  alt_de: "Die Felswand des Alam Kuh im Frühling, heller Granit, im Vordergrund ein Kletterseil. Die Aufnahme zeigt keine Skiabfahrt."
-  alt_fr: "La paroi rocheuse de l'Alam Kuh au printemps, granite clair et corde d'escalade au premier plan. Cette photographie ne montre pas une descente à ski."
+  alt_en: "The grey rock wall of Alam Kuh in spring, with boulders and a climbing rope in the foreground. This photograph does not show a ski descent."
+  alt_de: "Die graue Felswand des Alam Kuh im Frühling, im Vordergrund Felsblöcke und ein Kletterseil. Die Aufnahme zeigt keine Skiabfahrt."
+  alt_fr: "La paroi rocheuse grise de l'Alam Kuh au printemps, avec des blocs et une corde d'escalade au premier plan. Cette photographie ne montre pas une descente à ski."
   alt_fa: "دیوارهٔ علم‌کوه در بهار؛ گرانیت روشن با طناب صعود در پیش‌زمینه. این عکس فرود با اسکی را نشان نمی‌دهد."
   alt_ar: "الجدار الصخري لعلم كوه في الربيع: غرانيت فاتح اللون وحبل تسلق في المقدمة. لا تُظهر هذه الصورة نزولًا بالزلاجات."
   caption_en: "Alam Kuh wall in spring. A climbing rope is in the foreground; this is not a ski photograph."
@@ -442,14 +442,14 @@
   src_small: /assets/images/destinations/alam-kuh/alamchal-moraines-960.webp
   width: 1800
   height: 1350
-  alt_en: "Large boulders and moraine in Alam Chal, with snow patches on the peaks behind. A person beside a boulder shows the scale."
-  alt_de: "Große Blöcke und Moräne im Alamtschal, dahinter Schneefelder an den Gipfeln. Eine Person neben einem Block zeigt den Maßstab."
-  alt_fr: "Gros blocs et moraine à Alam Chal, avec des névés sur les sommets en arrière-plan. Une personne près d'un bloc donne l'échelle."
+  alt_en: "Large boulders and moraine in Alam Chal, with snow patches on the peaks behind. A person between the boulders shows the scale."
+  alt_de: "Große Blöcke und Moräne im Alamtschal, dahinter Schneefelder an den Gipfeln. Eine Person zwischen den Blöcken zeigt den Maßstab."
+  alt_fr: "Gros blocs et moraine à Alam Chal, avec des névés sur les sommets en arrière-plan. Une personne entre les blocs donne l'échelle."
   alt_fa: "تخته‌سنگ‌های بزرگ و مورن در علم‌چال، با لکه‌های برف روی قله‌های پشت سر. فردی کنار یک تخته‌سنگ مقیاس را نشان می‌دهد."
   alt_ar: "صخور كبيرة وركام جليدي في علم تشال، وبقع ثلج على القمم في الخلف. يبيّن شخص بجانب صخرة حجم المشهد."
-  caption_en: "Moraines in Alam Chal. A person beside a boulder shows the scale."
-  caption_de: "Moränen im Alamtschal. Eine Person neben einem Block zeigt den Maßstab."
-  caption_fr: "Moraines à Alam Chal. Une personne près d'un bloc indique l'échelle."
+  caption_en: "Moraines in Alam Chal. A person between the boulders shows the scale."
+  caption_de: "Moränen im Alamtschal. Eine Person zwischen den Blöcken zeigt den Maßstab."
+  caption_fr: "Moraines à Alam Chal. Une personne entre les blocs indique l'échelle."
   caption_fa: "مورن‌ها در علم‌چال. فردی کنار یک تخته‌سنگ مقیاس را نشان می‌دهد."
   caption_ar: "ركام جليدي في علم تشال. يبيّن شخص بجانب صخرة حجم المشهد."
   rights_type: open_license
@@ -469,9 +469,9 @@
   src_small: /assets/images/destinations/zard-kuh/range-from-bazoft-960.webp
   width: 1800
   height: 1196
-  alt_en: "The snow-streaked limestone crest of Zard Kuh above the Bazoft valley, with cloud in the gorge and scrub on the lower slopes."
-  alt_de: "Der schneegestreifte Kalkgrat des Zard Kuh über dem Bazoft-Tal, Wolken in der Schlucht, Buschwerk an den unteren Hängen."
-  alt_fr: "La crête calcaire striée de neige du Zard Kuh au-dessus de la vallée de Bazoft, nuages dans la gorge et végétation basse sur les pentes inférieures."
+  alt_en: "The snow-streaked crest of Zard Kuh above the Bazoft valley, with cloud in the gorge and scrub on the lower slopes."
+  alt_de: "Der schneegestreifte Grat des Zard Kuh über dem Bazoft-Tal, Wolken in der Schlucht, Buschwerk an den unteren Hängen."
+  alt_fr: "La crête striée de neige du Zard Kuh au-dessus de la vallée de Bazoft, nuages dans la gorge et végétation basse sur les pentes inférieures."
   alt_fa: "خط‌الرأس آهکی و رگه‌رگه از برف زردکوه بالای درهٔ بازفت، با ابر در تنگه و بوته‌زار در شیب‌های پایین."
   alt_ar: "الحافة الجيرية لزرد كوه المخططة بالثلج فوق وادي بازفت، وفي المضيق غيوم وعلى المنحدرات السفلى شجيرات."
   caption_en: "Zard Kuh from the Bazoft side."
@@ -523,14 +523,14 @@
   src_small: /assets/images/destinations/zard-kuh/kolunjin-960.webp
   width: 1408
   height: 1056
-  alt_en: "The Kolunjin crest in the Zard Kuh, rock ridges with snow remaining in the gullies."
-  alt_de: "Der Kolunjin-Grat im Zard Kuh, Felsrippen mit Schnee in den Rinnen."
-  alt_fr: "La crête du Kolunjin dans le Zard Kuh, arêtes rocheuses avec de la neige persistant dans les couloirs."
+  alt_en: "The Kolunjin summit in the Zard Kuh, rock ridges with snow remaining in the gullies."
+  alt_de: "Der Kolunjin-Gipfel im Zard Kuh, Felsrippen mit Schnee in den Rinnen."
+  alt_fr: "Le sommet du Kolunjin dans le Zard Kuh, arêtes rocheuses avec de la neige persistant dans les couloirs."
   alt_fa: "خط‌الرأس کلونچین در زردکوه؛ یال‌های سنگی با برفِ مانده در ناودان‌ها."
   alt_ar: "حافة كلونتشين في زرد كوه: حواف صخرية بقي الثلج في مجاريها."
-  caption_en: "Kolunjin crest, Zard Kuh, with snow in the gullies."
-  caption_de: "Kolunjin-Grat, Zard Kuh, mit Schnee in den Rinnen."
-  caption_fr: "Crête du Kolunjin, Zard Kuh, neige dans les couloirs."
+  caption_en: "Kolunjin summit, Zard Kuh, with snow in the gullies."
+  caption_de: "Kolunjin-Gipfel, Zard Kuh, mit Schnee in den Rinnen."
+  caption_fr: "Sommet du Kolunjin, Zard Kuh, neige dans les couloirs."
   caption_fa: "خط‌الرأس کلونچین، زردکوه، با برف در ناودان‌ها."
   caption_ar: "حافة كلونتشين، زرد كوه، والثلج في المجاري."
   rights_type: open_license
@@ -631,9 +631,9 @@
   src_small: /assets/images/destinations/julian-alps/triglav-winter-960.webp
   width: 1800
   height: 1205
-  alt_en: "Snow-covered limestone massif of Mount Triglav rising under a clear winter sky in the Julian Alps of Slovenia."
-  alt_de: "Schneebedecktes Kalkmassiv des Triglav unter klarem Winterhimmel in den Julischen Alpen in Slowenien."
-  alt_fr: "Massif calcaire enneigé du mont Triglav sous un ciel d'hiver dégagé dans les Alpes juliennes en Slovénie."
+  alt_en: "Snow-covered massif of Mount Triglav rising under a clear winter sky in the Julian Alps of Slovenia."
+  alt_de: "Schneebedecktes Massiv des Triglav unter klarem Winterhimmel in den Julischen Alpen in Slowenien."
+  alt_fr: "Massif enneigé du mont Triglav sous un ciel d'hiver dégagé dans les Alpes juliennes en Slovénie."
   alt_fa: "توده‌کوه آهکی و برف‌پوش تریگلاو زیر آسمان صاف زمستان در آلپ ژولین اسلوونی."
   alt_ar: "كتلة جبل تريغلاف الجيرية المكسوة بالثلج تحت سماء شتوية صافية في جبال الألب الجوليانية بسلوفينيا."
   caption_en: "Mount Triglav in winter, Julian Alps, Slovenia."
@@ -685,9 +685,9 @@
   src_small: /assets/images/destinations/pirin/vihren-kutelo-winter-960.webp
   width: 1800
   height: 1200
-  alt_en: "Snow-covered marble pyramids of Vihren and Kutelo rising above alpine bowls in Bulgaria's Pirin Mountains."
-  alt_de: "Schneebedeckte Marmorpyramiden von Wichren und Kutelo über alpinen Karen im Piringebirge in Bulgarien."
-  alt_fr: "Pyramides de marbre enneigées du Vihren et du Kutelo dominant les combes alpines du massif du Pirin en Bulgarie."
+  alt_en: "Snow-covered pyramids of Vihren and Kutelo rising above alpine bowls in Bulgaria's Pirin Mountains."
+  alt_de: "Schneebedeckte Pyramiden von Wichren und Kutelo über alpinen Karen im Piringebirge in Bulgarien."
+  alt_fr: "Pyramides enneigées du Vihren et du Kutelo dominant les combes alpines du massif du Pirin en Bulgarie."
   alt_fa: "هرم‌های مرمری و برف‌پوش ویخرن و کوتلو بالای کاسه‌های کوهستانی پیرین در بلغارستان."
   alt_ar: "هرما فيهرين وكوتيلو الرخاميان المكسوان بالثلج فوق أحواض جبلية في جبال بيرين ببلغاريا."
   caption_en: "Vihren and Kutelo in winter, Pirin Mountains, Bulgaria."
@@ -739,9 +739,9 @@
   src_small: /assets/images/routes/mont-buet-winter-960.webp
   width: 1800
   height: 1350
-  alt_en: "Broad snow-covered flanks and upper ridge of Mont Buet under winter sunlight in Haute-Savoie, France."
-  alt_de: "Weite, schneebedeckte Flanken und Gipfelgrat des Mont Buet im Winterlicht in der Haute-Savoie, Frankreich."
-  alt_fr: "Larges pentes enneigées et arête sommitale du mont Buet sous la lumière hivernale en Haute-Savoie, France."
+  alt_en: "Broad snow-covered flanks and upper ridge of Mont Buet under a cloudy winter sky in Haute-Savoie, France."
+  alt_de: "Weite, schneebedeckte Flanken und Gipfelgrat des Mont Buet unter bewölktem Winterhimmel in der Haute-Savoie, Frankreich."
+  alt_fr: "Larges pentes enneigées et arête sommitale du mont Buet sous un ciel d'hiver nuageux en Haute-Savoie, France."
   alt_fa: "دامنه‌های پهن و برف‌پوش و خط‌الرأس بالایی مون بوئه زیر آفتاب زمستان در اوت‌ساووا، فرانسه."
   alt_ar: "سفوح عريضة مكسوة بالثلج والحافة العليا لجبل بويه تحت شمس الشتاء في أوت سافوا، فرنسا."
   caption_en: "Mont Buet in winter, Haute-Savoie, France."
@@ -766,9 +766,9 @@
   src_small: /assets/images/routes/haute-route-vignettes-960.webp
   width: 1800
   height: 1013
-  alt_en: "Cabane des Vignettes perched on a rocky spur above the snow-covered glacier along the Chamonix–Zermatt Haute Route in Valais, Switzerland."
-  alt_de: "Die Cabane des Vignettes auf einem Felssporn über dem verschneiten Gletscher entlang der Haute Route Chamonix–Zermatt im Wallis."
-  alt_fr: "La cabane des Vignettes perchée sur un éperon rocheux au-dessus du glacier enneigé sur la Haute Route Chamonix–Zermatt en Valais."
+  alt_en: "Cabane des Vignettes perched on a snow-free rocky spur along the Chamonix–Zermatt Haute Route in Valais, Switzerland."
+  alt_de: "Die Cabane des Vignettes auf einem schneefreien Felssporn entlang der Haute Route Chamonix–Zermatt im Wallis, Schweiz."
+  alt_fr: "La cabane des Vignettes perchée sur un éperon rocheux sans neige, le long de la Haute Route Chamonix–Zermatt en Valais, Suisse."
   alt_fa: "پناهگاه وینیت (Cabane des Vignettes) روی زبانه‌ای سنگی بالای یخچال برف‌پوش، در مسیر اوت‌روت شامونی–تسرمات در واله، سوئیس."
   alt_ar: "ملجأ فينييت (Cabane des Vignettes) على نتوء صخري فوق نهر جليدي مكسو بالثلج على طريق شاموني–زيرمات العالي في فاليه، سويسرا."
   caption_en: "Cabane des Vignettes along the Chamonix–Zermatt Haute Route, Valais."
@@ -793,14 +793,14 @@
   src_small: /assets/images/routes/asulkan-hut-selkirks-960.webp
   width: 1600
   height: 1200
-  alt_en: "Asulkan Cabin sitting in deep alpine snow beneath steep glaciated peaks of the Selkirk Mountains near Rogers Pass, British Columbia."
-  alt_de: "Die Asulkan Cabin im tiefen Hochgebirgsschnee unter steilen vergletscherten Gipfeln der Selkirk Mountains nahe Rogers Pass."
-  alt_fr: "Le refuge Asulkan dans la neige profonde au pied des sommets glaciaires des monts Selkirk près de Rogers Pass, Colombie-Britannique."
+  alt_en: "Boulder slope with a thin layer of snow and small conifers under a grey sky in the Asulkan Valley, Selkirk Mountains, near Rogers Pass, British Columbia."
+  alt_de: "Blockhang mit dünner Schneeschicht und kleinen Nadelbäumen unter grauem Himmel im Asulkan Valley in den Selkirk Mountains nahe Rogers Pass, British Columbia."
+  alt_fr: "Pente de blocs couverte d'une mince couche de neige, avec de petits conifères, sous un ciel gris dans la vallée d'Asulkan, monts Selkirk, près de Rogers Pass, Colombie-Britannique."
   alt_fa: "کلبهٔ آسولکان در برف عمیق، زیر قله‌های تند و یخچالی کوه‌های سلکرک نزدیک گردنهٔ راجرز، بریتیش کلمبیا."
   alt_ar: "كوخ أسولكان وسط ثلج عميق أسفل قمم جليدية شديدة الانحدار في جبال سيلكيرك قرب ممر روجرز، كولومبيا البريطانية."
-  caption_en: "Asulkan Cabin in the Selkirk Mountains near Rogers Pass, Canada."
-  caption_de: "Asulkan Cabin in den Selkirk Mountains nahe Rogers Pass, Kanada."
-  caption_fr: "Refuge Asulkan dans les monts Selkirk près de Rogers Pass, Canada."
+  caption_en: "Asulkan Valley in the Selkirk Mountains near Rogers Pass, Canada."
+  caption_de: "Asulkan Valley in den Selkirk Mountains nahe Rogers Pass, Kanada."
+  caption_fr: "Vallée d'Asulkan dans les monts Selkirk près de Rogers Pass, Canada."
   caption_fa: "کلبهٔ آسولکان در کوه‌های سلکرک نزدیک گردنهٔ راجرز، کانادا."
   caption_ar: "كوخ أسولكان في جبال سيلكيرك قرب ممر روجرز، كندا."
   rights_type: open_license
@@ -847,14 +847,14 @@
   src_small: /assets/images/events/patrouille-des-glaciers-960.webp
   width: 1800
   height: 1350
-  alt_en: "Roped ski mountaineering teams advancing across high alpine snow terrain during the Patrouille des Glaciers in Valais, Switzerland."
-  alt_de: "Angeseilte Skibergsteiger-Teams im hochalpinen Schneegelände während der Patrouille des Glaciers im Wallis, Schweiz."
-  alt_fr: "Patrouilles encordées de ski-alpinistes progressant en haute montagne lors de la Patrouille des Glaciers en Valais, Suisse."
+  alt_en: "Dozens of racers, most in matching suits, set off on skis at the start of the Patrouille des Glaciers in Valais, Switzerland, with a START banner behind them."
+  alt_de: "Dutzende Teilnehmende, die meisten in gleicher Kleidung, laufen beim Start der Patrouille des Glaciers im Wallis, Schweiz, auf Ski los, hinter ihnen ein START-Banner."
+  alt_fr: "Des dizaines de concurrents, la plupart en tenue identique, s'élancent à skis au départ de la Patrouille des Glaciers en Valais, Suisse, avec une banderole START derrière eux."
   alt_fa: "تیم‌های هم‌طناب اسکی کوهستان در حال پیشروی روی برف ارتفاعات در مسابقهٔ پاتروی د گلاسیه، واله، سوئیس."
   alt_ar: "فرق مترابطة بالحبال من متسلقي الجبال بالزلاجات تتقدم على ثلوج عالية خلال سباق باتروي دي غلاسييه في فاليه، سويسرا."
-  caption_en: "Roped teams racing in the Patrouille des Glaciers, Valais, Switzerland."
-  caption_de: "Angeseilte Teams bei der Patrouille des Glaciers, Wallis, Schweiz."
-  caption_fr: "Équipes encordées en course lors de la Patrouille des Glaciers, Valais, Suisse."
+  caption_en: "Start of the Patrouille des Glaciers, Valais, Switzerland."
+  caption_de: "Start der Patrouille des Glaciers, Wallis, Schweiz."
+  caption_fr: "Départ de la Patrouille des Glaciers, Valais, Suisse."
   caption_fa: "تیم‌های هم‌طناب در مسابقهٔ پاتروی د گلاسیه، واله، سوئیس."
   caption_ar: "فرق مترابطة بالحبال في سباق باتروي دي غلاسييه (Patrouille des Glaciers)، فاليه، سويسرا."
   rights_type: open_license
@@ -874,9 +874,9 @@
   src_small: /assets/images/events/skimo-world-cup-race-960.webp
   width: 1800
   height: 1200
-  alt_en: "Competitive ski mountaineers climbing a steep skin track during the ISMF Ski Mountaineering World Cup at Font Blanca in Andorra."
-  alt_de: "Wettkampf-Skibergsteiger beim steilen Aufstieg auf Fellen beim ISMF-Weltcup Font Blanca in Andorra."
-  alt_fr: "Coureurs de ski-alpinisme gravissant une montée raide en peaux de phoque lors de la Coupe du monde ISMF de Font Blanca en Andorre."
+  alt_en: "A racer with skis on the pack climbs a rocky, lightly snow-covered ridge on foot during the ISMF Ski Mountaineering World Cup at Font Blanca in Andorra. Two people in red jackets stand alongside."
+  alt_de: "Ein Wettkämpfer mit Ski am Rucksack steigt beim ISMF-Weltcup im Skibergsteigen in Font Blanca, Andorra, zu Fuß über einen felsigen, leicht verschneiten Grat auf. Daneben stehen zwei Personen in roten Jacken."
+  alt_fr: "Un coureur, skis sur le sac, gravit à pied une arête rocheuse légèrement enneigée lors de la Coupe du monde ISMF de ski-alpinisme de Font Blanca en Andorre. Deux personnes en veste rouge se tiennent à côté."
   alt_fa: "ورزشکاران اسکی کوهستان در حال صعود از مسیر پوست در شیبی تند، جام جهانی اسکی کوهستان ISMF در فون بلانکا، آندورا."
   alt_ar: "متنافسون يصعدون مسار جلود شديد الانحدار خلال كأس العالم ISMF لتسلق الجبال بالزلاجات في فونت بلانكا بأندورا."
   caption_en: "Uphill climb at the Ski Mountaineering World Cup, Font Blanca, Andorra."
@@ -901,9 +901,9 @@
   src_small: /assets/images/events/tre-cime-winter-960.webp
   width: 1800
   height: 1201
-  alt_en: "The three limestone towers of Tre Cime di Lavaredo rising above snow-covered alpine slopes under a clear blue sky in the Sexten Dolomites."
+  alt_en: "The three rock towers of Tre Cime di Lavaredo rising above snow-covered alpine slopes under a clear blue sky in the Sexten Dolomites."
   alt_de: "Die Drei Zinnen (Tre Cime di Lavaredo) über verschneiten Hochgebirgshängen unter klarem blauem Himmel in den Sextner Dolomiten."
-  alt_fr: "Les trois tours calcaires des Tre Cime di Lavaredo dominant des pentes enneigées sous un ciel bleu dans les Dolomites de Sesto."
+  alt_fr: "Les trois tours rocheuses des Tre Cime di Lavaredo dominant des pentes enneigées sous un ciel bleu dans les Dolomites de Sesto."
   alt_fa: "سه برج آهکی تره چیمه دی لاواردو بالای شیب‌های برفی زیر آسمان صاف در دولومیت سکستن."
   alt_ar: "الأبراج الجيرية الثلاثة تري تشيمه دي لافاريدو فوق منحدرات مكسوة بالثلج تحت سماء زرقاء صافية في دولوميت سيكستن."
   caption_en: "Tre Cime di Lavaredo (Drei Zinnen) in winter, Dolomites, Italy."
@@ -928,14 +928,14 @@
   src_small: /assets/images/events/ortler-group-winter-960.webp
   width: 1800
   height: 1123
-  alt_en: "Winter panorama of the glaciated Ortler Alps near Bormio and the Stelvio Pass, seen across Val Müstair under a clear sky."
-  alt_de: "Winterpanorama der vergletscherten Ortler-Alpen nahe Bormio und dem Stilfser Joch, aufgenommen über das Val Müstair."
-  alt_fr: "Panorama hivernal des Alpes de l'Ortles près de Bormio et du col du Stelvio, vu depuis le Val Müstair sous un ciel dégagé."
+  alt_en: "Snow-covered mountains of the Ortler Alps under a blue sky, seen from the Ofenpass across Val Müstair in November 2012, with forest in autumn foliage below."
+  alt_de: "Schneebedeckte Berge der Ortler-Alpen unter blauem Himmel, im November 2012 vom Ofenpass über das Val Müstair aufgenommen, darunter herbstlich gefärbter Wald."
+  alt_fr: "Montagnes enneigées des Alpes de l'Ortles sous un ciel bleu, vues de l'Ofenpass par-dessus le Val Müstair en novembre 2012, avec une forêt aux couleurs d'automne en contrebas."
   alt_fa: "چشم‌انداز زمستانی آلپ یخچالی اورتلر نزدیک بورمیو و گردنهٔ استلویو، از آن سوی وال موستایر زیر آسمان صاف."
   alt_ar: "منظر شتوي لجبال أورتلر الجليدية قرب بورميو وممر ستيلفيو عبر وادي موستاير تحت سماء صافية."
-  caption_en: "The Ortler Alps above Bormio and Val Müstair in winter."
-  caption_de: "Die Ortler-Alpen über Bormio und dem Val Müstair im Winter."
-  caption_fr: "Les Alpes de l'Ortles au-dessus de Bormio et du Val Müstair en hiver."
+  caption_en: "The Ortler Alps and Val Müstair from the Ofenpass, November 2012."
+  caption_de: "Die Ortler-Alpen und das Val Müstair vom Ofenpass aus, November 2012."
+  caption_fr: "Les Alpes de l'Ortles et le Val Müstair depuis l'Ofenpass, novembre 2012."
   caption_fa: "آلپ اورتلر بالای بورمیو و وال موستایر در زمستان."
   caption_ar: "جبال أورتلر فوق بورميو ووادي موستاير في الشتاء."
   rights_type: open_license
@@ -944,9 +944,9 @@
   license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Val_M%C3%BCstair_and_Ortler_group.jpg"
-  location_en: "Ortler Alps (near Bormio / Stelvio), Italy–Switzerland"
-  location_de: "Ortler-Alpen (bei Bormio / Stilfser Joch), Italien–Schweiz"
-  location_fr: "Alpes de l'Ortles (près de Bormio / Stelvio), Italie–Suisse"
+  location_en: "Ortler Alps and Val Müstair, Italy–Switzerland"
+  location_de: "Ortler-Alpen und Val Müstair, Italien–Schweiz"
+  location_fr: "Alpes de l'Ortles et Val Müstair, Italie–Suisse"
   location_fa: "آلپ اورتلر (نزدیک بورمیو / استلویو)، ایتالیا–سوئیس"
   location_ar: "جبال أورتلر (قرب بورميو / ستيلفيو)، إيطاليا–سويسرا"
 
@@ -955,14 +955,14 @@
   src_small: /assets/images/editorial/pollux-glacier-skimo-960.webp
   width: 1800
   height: 1012
-  alt_en: "Ski mountaineers ascending a glaciated snow slope toward Pollux in the Monte Rosa massif under clear high-alpine light."
-  alt_de: "Skibergsteiger beim Aufstieg über einen vergletscherten Schneehang Richtung Pollux im Monte-Rosa-Massiv."
-  alt_fr: "Ski-alpinistes remontant une pente glaciaire enneigée vers le Pollux dans le massif du Mont-Rose."
+  alt_en: "A climber with skis on the pack ascends a steep snow gully between rock walls beside a thick rope, on the way up Pollux in the Monte Rosa massif."
+  alt_de: "Ein Bergsteiger mit Ski am Rucksack steigt neben einem dicken Seil in einer steilen Schneerinne zwischen Felswänden auf, unterwegs zum Pollux im Monte-Rosa-Massiv."
+  alt_fr: "Un alpiniste, skis sur le sac, gravit un couloir de neige raide entre des parois rocheuses, le long d'une grosse corde, en montant au Pollux dans le massif du Mont-Rose."
   alt_fa: "کوهنوردان با اسکی روی شیب برفی یخچال به سوی پولوکس در توده‌کوه مونته روزا بالا می‌روند، زیر نور صاف ارتفاعات."
   alt_ar: "متسلقو جبال بالزلاجات يصعدون منحدرًا ثلجيًا جليديًا نحو بولوكس في كتلة مونتي روزا تحت ضوء جبلي صافٍ."
-  caption_en: "Glaciated ski mountaineering ascent toward Pollux, Monte Rosa massif."
-  caption_de: "Vergletscherter Skihochtouren-Aufstieg zum Pollux, Monte-Rosa-Massiv."
-  caption_fr: "Ascension glaciaire en ski-alpinisme vers le Pollux, massif du Mont-Rose."
+  caption_en: "Ski mountaineering ascent toward Pollux, Monte Rosa massif."
+  caption_de: "Aufstieg zum Pollux auf einer Skihochtour, Monte-Rosa-Massiv."
+  caption_fr: "Ascension en ski-alpinisme vers le Pollux, massif du Mont-Rose."
   caption_fa: "صعود با اسکی از روی یخچال به سوی پولوکس، توده‌کوه مونته روزا."
   caption_ar: "صعود بالزلاجات على نهر جليدي نحو بولوكس، كتلة مونتي روزا."
   rights_type: open_license
@@ -982,14 +982,14 @@
   src_small: /assets/images/editorial/lahngangkogel-skitour-960.webp
   width: 1800
   height: 1200
-  alt_en: "Ski tourers skinning up a sunlit snow slope in the Austrian Alps on Lahngangkogel with rolling winter ridges behind."
-  alt_de: "Skitourengeher beim Aufstieg über einen sonnigen Schneehang am Lahngangkogel in den österreichischen Alpen."
-  alt_fr: "Skieurs de randonnée montant en peaux sur une pente ensoleillée au Lahngangkogel dans les Alpes autrichiennes."
+  alt_en: "Information board for Lahngangkogel in Styria, Austria, showing ski ascent and descent routes and a wildlife protection area on a winter picture of the mountain."
+  alt_de: "Infotafel zum Lahngangkogel in der Steiermark, Österreich, mit Aufstiegs- und Abfahrtsrouten für Ski und einem Wildschutzgebiet auf einem Winterbild des Berges."
+  alt_fr: "Panneau d'information sur le Lahngangkogel en Styrie, Autriche, montrant des itinéraires de montée et de descente à ski et une zone de protection de la faune sur une vue hivernale de la montagne."
   alt_fa: "اسکی‌بازان تورینگ با پوست اسکی از شیب برفی آفتابی لانگانگ‌کوگل در آلپ اتریش بالا می‌روند؛ پشت سرشان یال‌های نرم زمستانی."
   alt_ar: "متجولون بالزلاجات يصعدون بجلود التسلق منحدرًا ثلجيًا مشمسًا على لانغانغكوغل في جبال الألب النمساوية، وخلفهم حواف شتوية متموجة."
-  caption_en: "Ski touring ascent on Lahngangkogel, Styria, Austria."
-  caption_de: "Skitouren-Aufstieg am Lahngangkogel, Steiermark, Österreich."
-  caption_fr: "Ascension en ski de randonnée au Lahngangkogel, Styrie, Autriche."
+  caption_en: "Ski touring information board for Lahngangkogel, Styria, Austria."
+  caption_de: "Infotafel für Skitouren am Lahngangkogel, Steiermark, Österreich."
+  caption_fr: "Panneau d'information pour le ski de randonnée au Lahngangkogel, Styrie, Autriche."
   caption_fa: "صعود اسکی تورینگ در لانگانگ‌کوگل، اشتایرمارک، اتریش."
   caption_ar: "صعود في جولة بالزلاجات على لانغانغكوغل، ستيريا، النمسا."
   rights_type: open_license
@@ -1009,14 +1009,14 @@
   src_small: /assets/images/editorial/silverton-skimo-960.webp
   width: 1800
   height: 1200
-  alt_en: "A ski mountaineer climbing a steep alpine snow slope near Silverton in Colorado's San Juan Mountains beneath jagged winter peaks."
-  alt_de: "Ein Skibergsteiger beim Aufstieg über einen steilen alpinen Schneehang nahe Silverton in den San Juan Mountains, Colorado."
-  alt_fr: "Un ski-alpiniste gravissant une pente enneigée raide près de Silverton dans les monts San Juan, Colorado."
+  alt_en: "A skier descends a steep slope in deep powder, throwing up a cloud of snow, near Silverton in Colorado's San Juan Mountains."
+  alt_de: "Ein Skifahrer fährt nahe Silverton in den San Juan Mountains, Colorado, einen steilen Hang im tiefen Pulverschnee hinab und wirbelt eine Schneewolke auf."
+  alt_fr: "Un skieur descend une pente raide dans une poudreuse profonde en soulevant un nuage de neige, près de Silverton dans les monts San Juan, Colorado."
   alt_fa: "کوهنورد با اسکی در حال صعود از شیب برفی تند نزدیک سیلورتن در کوه‌های سن‌خوان کلرادو، زیر قله‌های دندانه‌دار زمستانی."
   alt_ar: "متسلق جبال بالزلاجات يصعد منحدرًا ثلجيًا شديدًا قرب سيلفرتون في جبال سان خوان بكولورادو أسفل قمم شتوية مسننة."
-  caption_en: "Alpine ski mountaineering ascent near Silverton, San Juan Mountains, Colorado."
-  caption_de: "Alpiner Aufstieg beim Skibergsteigen nahe Silverton, San Juan Mountains, Colorado."
-  caption_fr: "Ascension en ski-alpinisme près de Silverton, monts San Juan, Colorado."
+  caption_en: "Powder descent near Silverton, San Juan Mountains, Colorado."
+  caption_de: "Abfahrt im Pulverschnee nahe Silverton, San Juan Mountains, Colorado."
+  caption_fr: "Descente en poudreuse près de Silverton, monts San Juan, Colorado."
   caption_fa: "صعود با اسکی نزدیک سیلورتن، کوه‌های سن‌خوان، کلرادو."
   caption_ar: "صعود جبلي بالزلاجات قرب سيلفرتون، جبال سان خوان، كولورادو."
   rights_type: open_license
@@ -1063,9 +1063,9 @@
   src_small: /assets/images/editorial/storebjorn-transition-960.webp
   width: 1800
   height: 1200
-  alt_en: "Two ski mountaineers transitioning from ascent to descent on the snow ridge of Storebjørn in Jotunheimen, Norway."
-  alt_de: "Zwei Skibergsteiger beim Umrüsten vom Aufstieg auf die Abfahrt am Schneerücken des Storebjørn in Jotunheimen, Norwegen."
-  alt_fr: "Deux ski-alpinistes effectuant la transition montée-descente sur la crête enneigée du Storebjørn dans le Jotunheimen, Norvège."
+  alt_en: "A group of skiers getting ready for the descent on Storebjørn in Jotunheimen, Norway, with skis standing in the snow and snow-covered peaks behind."
+  alt_de: "Eine Gruppe von Skifahrern macht sich am Storebjørn in Jotunheimen, Norwegen, für die Abfahrt bereit. Einige Ski stecken im Schnee, dahinter stehen verschneite Gipfel."
+  alt_fr: "Un groupe de skieurs se prépare à la descente sur le Storebjørn dans le Jotunheimen, Norvège, avec des skis plantés dans la neige et des sommets enneigés à l'arrière-plan."
   alt_fa: "دو کوهنورد با اسکی روی خط‌الرأس برفی استوربیورن در یوتونهایمن نروژ از حالت صعود به فرود تغییر وضعیت می‌دهند."
   alt_ar: "متسلقان بالزلاجات ينتقلان من وضع الصعود إلى وضع النزول على الحافة الثلجية لستوربيورن في يوتنهايمن بالنرويج."
   caption_en: "Transitioning for descent on Storebjørn, Jotunheimen, Norway."
@@ -1090,14 +1090,14 @@
   src_small: /assets/images/editorial/colchuck-spring-tour-960.webp
   width: 1800
   height: 1352
-  alt_en: "Ski tracks winding up the spring snowfield of Colchuck Glacier beneath granite peaks in Washington's North Cascades in late May."
-  alt_de: "Aufstiegsspuren im Frühjahrsschnee auf dem Colchuck Glacier unter Granitgipfeln in den North Cascades, Washington, im späten Mai."
-  alt_fr: "Traces de ski sur la neige de printemps du glacier Colchuck sous les sommets granitiques des North Cascades, Washington, fin mai."
+  alt_en: "A dark lake below a rocky, partly wooded slope, with boulders and spring snow in the foreground, in Washington's Cascade Range in late May."
+  alt_de: "Ein dunkler See unter einem felsigen, teils bewaldeten Hang, im Vordergrund Felsblöcke und Frühjahrsschnee, in der Kaskadenkette, Washington, Ende Mai."
+  alt_fr: "Un lac sombre au pied d'une pente rocheuse en partie boisée, avec des blocs et de la neige de printemps au premier plan, dans la chaîne des Cascades, Washington, fin mai."
   alt_fa: "رد اسکی که در اواخر مه از برفچال بهاری یخچال کولچاک، زیر قله‌های گرانیتی نورت کسکیدز در ایالت واشینگتن، بالا می‌رود."
   alt_ar: "آثار زلاجات تتلوى صعودًا على الحقل الثلجي الربيعي لنهر كولتشاك الجليدي أسفل قمم غرانيتية في شمال كاسكيد بواشنطن أواخر مايو."
-  caption_en: "Spring ski touring on Colchuck Glacier (May 2025), North Cascades."
-  caption_de: "Frühjahrsskitour am Colchuck Glacier (Mai 2025), North Cascades."
-  caption_fr: "Ski de printemps sur le glacier Colchuck (mai 2025), North Cascades."
+  caption_en: "Spring ski tour to Colchuck Glacier (May 2025), Cascade Range."
+  caption_de: "Frühjahrsskitour zum Colchuck Glacier (Mai 2025), Kaskadenkette."
+  caption_fr: "Sortie de printemps en ski de randonnée au glacier Colchuck (mai 2025), chaîne des Cascades."
   caption_fa: "اسکی تورینگ بهاری روی یخچال کولچاک (مهٔ ۲۰۲۵)، نورت کسکیدز."
   caption_ar: "تجوال ربيعي بالزلاجات على نهر كولتشاك الجليدي (مايو 2025)، شمال كاسكيد."
   rights_type: open_license
@@ -1106,9 +1106,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Colchuck_Glacier_ski_tour_(24_May_2025)_(14582).jpg"
-  location_en: "Colchuck Glacier, North Cascades, Washington, USA"
-  location_de: "Colchuck Glacier, North Cascades, Washington, USA"
-  location_fr: "Glacier Colchuck, North Cascades, Washington, États-Unis"
+  location_en: "Colchuck Glacier area, Cascade Range, Washington, USA"
+  location_de: "Gebiet des Colchuck Glacier, Kaskadenkette, Washington, USA"
+  location_fr: "Secteur du glacier Colchuck, chaîne des Cascades, Washington, États-Unis"
   location_fa: "یخچال کولچاک، نورت کسکیدز، واشینگتن، آمریکا"
   location_ar: "نهر كولتشاك الجليدي، شمال كاسكيد، واشنطن، الولايات المتحدة"
 
@@ -1144,14 +1144,14 @@
   src_small: /assets/images/editorial/alpine-ibex-winter-960.webp
   width: 1800
   height: 1200
-  alt_en: "A wild Alpine ibex standing on a snow-dusted cliff edge above winter clouds in the Swiss Alps."
-  alt_de: "Ein wilder Alpensteinbock an einer schneebedeckten Felskante über winterlichen Wolken in den Schweizer Alpen."
-  alt_fr: "Un bouquetin des Alpes sauvage sur un escarpement enneigé au-dessus des nuages d'hiver dans les Alpes suisses."
+  alt_en: "A wild Alpine ibex with long curved horns walks across a snowy slope at Creux du Van, Switzerland, with cliffs behind it and the Swiss Alps on the horizon."
+  alt_de: "Ein wilder Alpensteinbock mit langen, gebogenen Hörnern geht am Creux du Van in der Schweiz über einen verschneiten Hang, dahinter Felswände und am Horizont die Schweizer Alpen."
+  alt_fr: "Un bouquetin des Alpes sauvage aux longues cornes recourbées marche sur une pente enneigée au Creux du Van, en Suisse, avec des falaises derrière lui et les Alpes suisses à l'horizon."
   alt_fa: "بز کوهی وحشی آلپ بر لبهٔ پرتگاهی با برف پراکنده، بالای ابرهای زمستانی در آلپ سوئیس."
   alt_ar: "وعل ألبي بري واقف على حافة جرف مغطى برذاذ من الثلج فوق غيوم شتوية في جبال الألب السويسرية."
-  caption_en: "Wild Alpine ibex in winter habitat, Swiss Alps."
-  caption_de: "Alpensteinbock im winterlichen Lebensraum, Schweizer Alpen."
-  caption_fr: "Bouquetin des Alpes sauvage en habitat hivernal, Alpes suisses."
+  caption_en: "Wild Alpine ibex in winter habitat, Creux du Van, Swiss Jura."
+  caption_de: "Wilder Alpensteinbock im winterlichen Lebensraum, Creux du Van, Schweizer Jura."
+  caption_fr: "Bouquetin des Alpes sauvage en habitat hivernal, Creux du Van, Jura suisse."
   caption_fa: "بز کوهی وحشی آلپ در زیستگاه زمستانی، آلپ سوئیس."
   caption_ar: "وعل ألبي بري في موطنه الشتوي، جبال الألب السويسرية."
   rights_type: open_license
@@ -1160,9 +1160,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:002_Wild_Alpine_Ibex_Swiss_Alps_and_Creux_du_Van_Photo_by_Giles_Laurent.jpg"
-  location_en: "Swiss Alps / Creux du Van, Switzerland"
-  location_de: "Schweizer Alpen / Creux du Van, Schweiz"
-  location_fr: "Alpes suisses / Creux du Van, Suisse"
+  location_en: "Creux du Van, Jura Mountains, Switzerland"
+  location_de: "Creux du Van, Juragebirge, Schweiz"
+  location_fr: "Creux du Van, massif du Jura, Suisse"
   location_fa: "آلپ سوئیس / کرو دو وان، سوئیس"
   location_ar: "جبال الألب السويسرية / كرو دو فان، سويسرا"
 
@@ -1225,14 +1225,14 @@
   src_small: /assets/images/safety/avalanche-rescue-training-960.webp
   width: 1800
   height: 1200
-  alt_en: "Ski mountaineers practicing companion avalanche transceiver search techniques on a snowy alpine slope."
-  alt_de: "Skibergsteiger beim Üben der Kameradenrettung und LVS-Suche auf einem verschneiten Alpenhang."
-  alt_fr: "Ski-alpinistes s'entraînant à la recherche DVA et au secours par les compagnons sur une pente enneigée."
+  alt_en: "Four people stand in a pit dug in the snow during avalanche victim search training. One holds a long probe, and backpacks lie beside them."
+  alt_de: "Vier Personen stehen bei einer Ausbildung zur Suche nach Lawinenverschütteten in einer Grube im Schnee. Eine hält eine lange Sonde, neben ihnen liegen Rucksäcke."
+  alt_fr: "Quatre personnes se tiennent dans une fosse creusée dans la neige lors d'une formation à la recherche de victimes d'avalanche. L'une tient une longue sonde, et des sacs à dos sont posés à côté."
   alt_fa: "کوهنوردان با اسکی روی شیبی برفی، جست‌وجوی همراه با ترنسیور بهمن را تمرین می‌کنند."
   alt_ar: "متسلقو جبال بالزلاجات يتدربون على البحث عن الرفاق بجهاز البحث عن المطمورين على منحدر ثلجي."
-  caption_en: "Avalanche transceiver companion-rescue training in the Alps."
-  caption_de: "LVS- und Kameradenrettungs-Ausbildung in den Alpen."
-  caption_fr: "Entraînement à la recherche DVA et au secours par les compagnons dans les Alpes."
+  caption_en: "Avalanche victim search training, Swiss Alps."
+  caption_de: "Ausbildung zur Suche nach Lawinenverschütteten, Schweizer Alpen."
+  caption_fr: "Formation à la recherche de victimes d'avalanche, Alpes suisses."
   caption_fa: "تمرین امداد و نجات همراهان با ترنسیور بهمن در آلپ."
   caption_ar: "تدريب على إنقاذ الرفاق بجهاز البحث عن المطمورين في جبال الألب."
   rights_type: open_license
@@ -1252,14 +1252,14 @@
   src_small: /assets/images/safety/avalanche-probe-training-960.webp
   width: 1800
   height: 1012
-  alt_en: "Two rescuers kneeling in deep snow inserting a bright orange avalanche probe vertically during avalanche rescue training."
-  alt_de: "Zwei Retter im tiefen Schnee beim senkrechten Sondieren mit einer orangefarbenen Lawinensonde während einer Rettungsübung."
-  alt_fr: "Deux secouristes à genoux dans la neige profonde enfonçant verticalement une sonde d'avalanche orange lors d'un exercice de secours."
+  alt_en: "Two people in camouflage uniforms look at the avalanche transceivers in their hands in snowy weather during avalanche rescue training."
+  alt_de: "Zwei Personen in Tarnuniform betrachten bei einer Lawinenrettungsübung im Schneefall die LVS-Geräte in ihren Händen."
+  alt_fr: "Deux personnes en tenue de camouflage regardent les DVA qu'elles tiennent dans leurs mains, par temps de neige, lors d'un exercice de secours en avalanche."
   alt_fa: "دو امدادگر که در برف عمیق زانو زده‌اند، در تمرین امداد بهمن میل سونداژ نارنجی را عمودی در برف فرو می‌برند."
   alt_ar: "منقذان راكعان في ثلج عميق يغرزان مسبارًا برتقاليًا عموديًا أثناء تدريب على الإنقاذ من الانهيارات الثلجية."
-  caption_en: "Systematic snow probing during avalanche rescue training (USMC public domain)."
-  caption_de: "Systematisches Sondieren bei einer Lawinenrettungsübung (USMC, gemeinfrei)."
-  caption_fr: "Sondage systématique lors d'un exercice de secours en avalanche (USMC, domaine public)."
+  caption_en: "Using avalanche transceivers during avalanche rescue training (USMC public domain)."
+  caption_de: "Umgang mit LVS-Geräten bei einer Lawinenrettungsübung (USMC, gemeinfrei)."
+  caption_fr: "Utilisation de DVA lors d'un exercice de secours en avalanche (USMC, domaine public)."
   caption_fa: "سونداژ منظم برف در تمرین امداد بهمن (مالکیت عمومی، USMC)."
   caption_ar: "سبر منهجي للثلج أثناء تدريب على الإنقاذ من الانهيارات (ملكية عامة، USMC)."
   rights_type: open_license
@@ -1268,9 +1268,9 @@
   license_url: "https://creativecommons.org/publicdomain/mark/1.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_Rescue_Training_(7079878).jpg"
-  location_en: "Mountain Warfare Training Center, California, USA"
-  location_de: "Mountain Warfare Training Center, Kalifornien, USA"
-  location_fr: "Mountain Warfare Training Center, Californie, États-Unis"
+  location_en: "Setermoen, Norway"
+  location_de: "Setermoen, Norwegen"
+  location_fr: "Setermoen, Norvège"
   location_fa: "مرکز آموزش رزم کوهستان، کالیفرنیا، آمریکا"
   location_ar: "مركز تدريب الحرب الجبلية، كاليفورنيا، الولايات المتحدة"
 
@@ -1333,14 +1333,14 @@
   src_small: /assets/images/safety/snow-cornice-ridge-960.webp
   width: 1800
   height: 1192
-  alt_en: "A wind-sculpted overhanging snow cornice jutting out above a steep rocky ridge edge in winter."
-  alt_de: "Eine vom Wind geformte, überhängende Schneewechte über einer steilen felsigen Gratkante im Winter."
-  alt_fr: "Une corniche de neige surplombante façonnée par le vent au bord d'une crête rocheuse escarpée en hiver."
+  alt_en: "A wind-sculpted overhanging snow cornice on the edge of a grassy ridge above a steep rocky slope, with snow-free hills and lakes in the distance."
+  alt_de: "Eine vom Wind geformte, überhängende Schneewechte am Rand eines grasbewachsenen Grats über einem steilen Felshang, in der Ferne schneefreie Hügel und Seen."
+  alt_fr: "Une corniche de neige surplombante façonnée par le vent au bord d'une crête herbeuse, au-dessus d'un versant rocheux escarpé, avec des collines sans neige et des lacs au loin."
   alt_fa: "نقاب برفی شکل‌گرفته با باد که در زمستان از لبهٔ خط‌الرأس سنگی و تندی بیرون زده است."
   alt_ar: "إفريز ثلجي نحتته الرياح بارز فوق حافة صخرية شديدة الانحدار في الشتاء."
-  caption_en: "Overhanging wind-built snow cornice along a winter ridge."
-  caption_de: "Überhängende Schneewechte entlang einer winterlichen Gratkante."
-  caption_fr: "Corniche de neige surplombante formée par le vent sur une arête hivernale."
+  caption_en: "Overhanging wind-built snow cornice along a ridge, April 2021."
+  caption_de: "Überhängende, vom Wind gebildete Schneewechte entlang einer Gratkante, April 2021."
+  caption_fr: "Corniche de neige surplombante formée par le vent sur une arête, avril 2021."
   caption_fa: "نقاب برفی آویخته که باد روی خط‌الرأس زمستانی ساخته است."
   caption_ar: "إفريز ثلجي معلق بنته الرياح على امتداد حافة شتوية."
   rights_type: open_license
@@ -1414,9 +1414,9 @@
   src_small: /assets/images/safety/crevasse-rescue-pulley-960.webp
   width: 1800
   height: 1350
-  alt_en: "Field team practicing a rope hauling and pulley system anchored in snow during crevasse rescue training."
-  alt_de: "Ausbildungsteam beim Aufbau eines Flaschenzugsystems mit Schneeverankerung während einer Spaltenbergungsübung."
-  alt_fr: "Équipe sur le terrain pratiquant un mouflage sur corde ancré dans la neige lors d'un exercice de secours en crevasse."
+  alt_en: "Crevasse rescue training on a snowfield: one person sits working a rope and pulley hauling system, another stands, and only the head and arms of a third show at snow level."
+  alt_de: "Spaltenbergungsübung auf einem Schneefeld: Eine Person sitzt und bedient einen Flaschenzug aus Seilen und Rollen, eine zweite steht, von einer dritten sind nur Kopf und Arme auf Höhe der Schneeoberfläche zu sehen."
+  alt_fr: "Exercice de secours en crevasse sur un champ de neige : une personne assise manœuvre un mouflage avec cordes et poulies, une autre est debout, et d'une troisième on ne voit que la tête et les bras au ras de la neige."
   alt_fa: "گروهی در آموزش نجات از شکاف، سیستم بالاکشی با طناب و قرقره را با کارگاه برفی تمرین می‌کند."
   alt_ar: "فريق ميداني يتدرب على نظام سحب بالحبال والبكرات مثبت في الثلج أثناء تدريب على الإنقاذ من الشقوق."
   caption_en: "Pulley hauling system setup during crevasse rescue training."
@@ -1430,9 +1430,9 @@
   license_url: "https://creativecommons.org/licenses/by/2.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Crevasse_rescue_training_03.jpg"
-  location_en: "Alpine snowfield training site"
-  location_de: "Alpines Übungsgelände im Schnee"
-  location_fr: "Site d'entraînement alpin sur neige"
+  location_en: "Location not given at the source"
+  location_de: "Ort in der Quelle nicht angegeben"
+  location_fr: "Lieu non indiqué dans la source"
   location_fa: "محل آموزش روی برفچال کوهستانی"
   location_ar: "موقع تدريب على حقل ثلجي جبلي"
 
@@ -1441,9 +1441,9 @@
   src_small: /assets/images/research/snow-pit-profile-960.webp
   width: 1800
   height: 1350
-  alt_en: "An observer excavating and inspecting a vertical snowpack test pit to examine stratigraphy and weak layers in alpine terrain."
-  alt_de: "Schneeprofil-Grube zur Untersuchung von Schichtenaufbau, Korngrößen und Schwachschichten in der winterlichen Schneedecke."
-  alt_fr: "Coupe verticale d'un profil de neige réalisée pour observer la stratigraphie et les couches fragiles du manteau neigeux."
+  alt_en: "A person kneeling in a snow pit cuts a sample from its vertical wall, with a shovel standing in the snow beside the pit."
+  alt_de: "Eine Person kniet in einer Schneeprofil-Grube und schneidet eine Probe aus der senkrechten Schneewand, neben der Grube steckt eine Schaufel im Schnee."
+  alt_fr: "Une personne agenouillée dans une fosse creusée dans la neige découpe un échantillon dans la paroi verticale, avec une pelle plantée dans la neige à côté."
   alt_fa: "فردی در زمین کوهستانی چالهٔ آزمون عمودی در تودهٔ برف می‌کند و لایه‌بندی و لایه‌های ضعیف را بررسی می‌کند."
   alt_ar: "مراقب يحفر حفرة اختبار عمودية في الغطاء الثلجي ويفحص الطبقات والطبقات الضعيفة في تضاريس جبلية."
   caption_en: "Snow-pit excavation for stratigraphy and stability assessment."
@@ -1457,9 +1457,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/3.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Avalanche_testing_snow_pit.JPG"
-  location_en: "Coast Mountains, British Columbia, Canada"
-  location_de: "Coast Mountains, British Columbia, Kanada"
-  location_fr: "Chaîne Côtière, Colombie-Britannique, Canada"
+  location_en: "Location not given at the source"
+  location_de: "Ort in der Quelle nicht angegeben"
+  location_fr: "Lieu non indiqué dans la source"
   location_fa: "کوه‌های ساحلی، بریتیش کلمبیا، کانادا"
   location_ar: "جبال الساحل، كولومبيا البريطانية، كندا"
 
@@ -1495,9 +1495,9 @@
   src_small: /assets/images/equipment/avalanche-transceiver-960.webp
   width: 1800
   height: 1350
-  alt_en: "Close-up of a three-antenna digital avalanche transceiver showing directional arrows and distance display."
-  alt_de: "Nahaufnahme eines digitalen Drei-Antennen-Lawinenverschüttetensuchgeräts (LVS) mit Richtungs- und Entfernungsanzeige."
-  alt_fr: "Gros plan d'un détecteur de victimes d'avalanche (DVA) numérique trois antennes avec écran directionnel et distance."
+  alt_en: "Close-up of a grey and green digital avalanche transceiver in its box, with its display off and a green cord."
+  alt_de: "Nahaufnahme eines grau-grünen digitalen Lawinenverschüttetensuchgeräts (LVS) in seiner Schachtel, mit ausgeschaltetem Display und grüner Kordel."
+  alt_fr: "Gros plan d'un détecteur de victimes d'avalanche (DVA) numérique gris et vert dans sa boîte, avec l'écran éteint et un cordon vert."
   alt_fa: "نمای نزدیک ترنسیور دیجیتال سه‌آنتنهٔ بهمن با فلش‌های جهت و نمایش فاصله."
   alt_ar: "لقطة قريبة لجهاز رقمي ثلاثي الهوائيات للبحث عن المطمورين تظهر فيه أسهم الاتجاه وعرض المسافة."
   caption_en: "Digital three-antenna avalanche transceiver (457 kHz standard)."
@@ -1522,14 +1522,14 @@
   src_small: /assets/images/equipment/avalanche-shovel-960.webp
   width: 1800
   height: 1044
-  alt_en: "Close-up of a metal-blade avalanche rescue shovel with telescopic aluminum shaft and ergonomic grip."
-  alt_de: "Nahaufnahme einer Lawinenschaufel mit Metallblatt, Teleskopstiel aus Aluminium und T-Griff."
-  alt_fr: "Gros plan d'une pelle à neige d'avalanche à godet métallique et manche télescopique en aluminium."
+  alt_en: "Avalanche rescue shovel taken apart, with its black T-grip shaft lying across the silvery metal blade."
+  alt_de: "Zerlegte Lawinenschaufel, deren schwarzer Stiel mit T-Griff quer über dem silberfarbenen Metallblatt liegt."
+  alt_fr: "Pelle à neige d'avalanche démontée, avec son manche noir à poignée en T posé en travers du godet métallique argenté."
   alt_fa: "نمای نزدیک بیل امداد بهمن با تیغهٔ فلزی، دستهٔ آلومینیومی تلسکوپی و دستگیرهٔ ارگونومیک."
   alt_ar: "لقطة قريبة لمجرفة إنقاذ بشفرة معدنية وعمود ألومنيوم متداخل ومقبض مريح."
-  caption_en: "Metal-blade telescopic avalanche rescue shovel."
-  caption_de: "Lawinenschaufel mit Metallblatt und Teleskopstiel."
-  caption_fr: "Pelle d'avalanche à godet métallique et manche télescopique."
+  caption_en: "Metal-blade avalanche rescue shovel with detachable shaft."
+  caption_de: "Lawinenschaufel mit Metallblatt und abnehmbarem Stiel."
+  caption_fr: "Pelle d'avalanche à godet métallique et manche démontable."
   caption_fa: "بیل امداد بهمن با تیغهٔ فلزی و دستهٔ تلسکوپی."
   caption_ar: "مجرفة إنقاذ من الانهيارات بشفرة معدنية وعمود متداخل."
   rights_type: open_license
@@ -1549,9 +1549,9 @@
   src_small: /assets/images/equipment/pin-binding-closeup-960.webp
   width: 1800
   height: 1350
-  alt_en: "Close-up of a lightweight pin (tech) ski touring binding mounted on a ski in winter snow, showing the toe pins and heel unit."
-  alt_de: "Nahaufnahme einer leichten Pin-Bindung (Tech-Bindung) auf einem Tourenski im Schnee mit Vorderbacken-Pins und Fersenautomat."
-  alt_fr: "Gros plan d'une fixation légère à inserts (Low-Tech) montée sur un ski de randonnée dans la neige."
+  alt_en: "Close-up of a ski touring boot held at the toe by a pin (tech) binding, its heel raised above the heel unit, on a touring ski in snow."
+  alt_de: "Nahaufnahme eines Skitourenschuhs, der vorne in einer Pin-Bindung (Tech-Bindung) auf einem Tourenski im Schnee steckt, die Ferse über der Ferseneinheit angehoben."
+  alt_fr: "Gros plan d'une chaussure de ski de randonnée tenue à l'avant par une fixation à inserts (Low-Tech), le talon levé au-dessus de la talonnière, sur un ski de randonnée dans la neige."
   alt_fa: "نمای نزدیک فیکس پین سبک اسکی تورینگ روی اسکی در برف زمستان، با پین‌های پنجه و بخش پاشنه."
   alt_ar: "لقطة قريبة لمثبت دبوسي خفيف للتجوال مركب على زلاجة في ثلج الشتاء، تظهر فيها دبابيس المقدمة ووحدة الكعب."
   caption_en: "Pin (tech) ski touring binding mounted on a ski in snow."
@@ -1565,9 +1565,9 @@
   license_url: "https://creativecommons.org/licenses/by/4.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Tourenski_Pin_Bindung_20250201a.jpg"
-  location_en: "Austrian Alps"
-  location_de: "Österreichische Alpen"
-  location_fr: "Alpes autrichiennes"
+  location_en: "Location not given at the source"
+  location_de: "Ort in der Quelle nicht angegeben"
+  location_fr: "Lieu non indiqué dans la source"
   location_fa: "آلپ اتریش"
   location_ar: "جبال الألب النمساوية"
 
@@ -1576,14 +1576,14 @@
   src_small: /assets/images/equipment/ski-crampons-harscheisen-960.webp
   width: 1800
   height: 1088
-  alt_en: "A pair of anodized aluminum ski crampons (Harscheisen) showing side teeth designed to grip firm snow during traverses."
-  alt_de: "Ein Paar eloxierte Aluminium-Harscheisen mit seitlichen Zacken für sicheren Halt auf hartem Schnee beim Aufstieg."
-  alt_fr: "Paire de couteaux à ski en aluminium anodisé montrant les dents latérales destinées à l'accroche sur neige dure."
+  alt_en: "A pair of silvery metal ski crampons (Harscheisen) with black mounting parts on a white background."
+  alt_de: "Ein Paar silberfarbene Harscheisen aus Metall mit schwarzen Befestigungsteilen auf weißem Hintergrund."
+  alt_fr: "Paire de couteaux à ski en métal argenté avec des pièces de fixation noires, sur fond blanc."
   alt_fa: "یک جفت کرامپون اسکی آلومینیومی آنودایز (Harscheisen) با دندانه‌های کناری برای گرفتن برف سفت در تراورس."
   alt_ar: "زوج من كرامبون الزلاجات من الألومنيوم المؤكسد (Harscheisen) بأسنان جانبية تتشبث بالثلج القاسي أثناء العبور العرضي."
-  caption_en: "Aluminum ski crampons (Harscheisen / couteaux à ski)."
-  caption_de: "Aluminium-Harscheisen für den Aufstieg auf hartem Schnee."
-  caption_fr: "Couteaux à ski en aluminium pour la progression sur neige dure."
+  caption_en: "Ski crampons (Harscheisen / couteaux à ski)."
+  caption_de: "Harscheisen für den Aufstieg auf hartem Schnee."
+  caption_fr: "Couteaux à ski pour la progression sur neige dure."
   caption_fa: "کرامپون اسکی آلومینیومی (Harscheisen / couteaux à ski)."
   caption_ar: "كرامبون زلاجات من الألومنيوم (Harscheisen / couteaux à ski)."
   rights_type: open_license
@@ -1603,9 +1603,9 @@
   src_small: /assets/images/equipment/touring-boot-inserts-960.webp
   width: 1800
   height: 1000
-  alt_en: "Close-up of an alpine touring ski boot standing on snow, showing its rockered rubber sole, buckle shell, and metal pin-binding toe inserts."
-  alt_de: "Nahaufnahme eines Skitourenschuhs im Schnee mit Profilsohle, Schnallen-Schale und Metall-Inserts für Pin-Bindungen."
-  alt_fr: "Gros plan d'une chaussure de ski de randonnée sur la neige, montrant sa semelle crantée et ses inserts métalliques Low-Tech."
+  alt_en: "Close-up of the orange toe of an alpine touring ski boot on a shelf, showing its rubber sole and a metal pin-binding insert."
+  alt_de: "Nahaufnahme der orangefarbenen Spitze eines Skitourenschuhs auf einem Regal, mit Gummisohle und Metall-Insert für Pin-Bindungen."
+  alt_fr: "Gros plan de l'avant orange d'une chaussure de ski de randonnée sur une étagère, montrant sa semelle en caoutchouc et un insert métallique Low-Tech."
   alt_fa: "نمای نزدیک کفش اسکی تورینگ روی برف، با زیرهٔ لاستیکی گهواره‌ای، پوستهٔ سگک‌دار و حفره‌های فلزی پنجه برای فیکس پین."
   alt_ar: "لقطة قريبة لحذاء تجوال بالزلاجات على الثلج يظهر فيها نعله المطاطي المقوس وغلافه ذو المشابك والفتحات المعدنية الأمامية للمثبتات الدبوسية."
   caption_en: "Alpine touring boot with rubber touring sole and pin-binding inserts."
@@ -1619,9 +1619,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:20230117_135817_Ski_de_randonn%C3%A9e.jpg"
-  location_en: "French Alps"
-  location_de: "Französische Alpen"
-  location_fr: "Alpes françaises"
+  location_en: "Location not given at the source"
+  location_de: "Ort in der Quelle nicht angegeben"
+  location_fr: "Lieu non indiqué dans la source"
   location_fa: "آلپ فرانسه"
   location_ar: "جبال الألب الفرنسية"
 
@@ -1630,9 +1630,9 @@
   src_small: /assets/images/equipment/touring-boot-crampons-960.webp
   width: 1800
   height: 1350
-  alt_en: "An alpine touring ski boot fitted securely with step-in mountaineering crampons on rocky alpine terrain."
-  alt_de: "Ein Skitourenschuh mit fest montierten Steigeisen auf alpinem Fels- und Schneegelände."
-  alt_fr: "Chaussure de ski de randonnée équipée de crampons d'alpinisme automatiques en terrain alpin."
+  alt_en: "A black alpine touring ski boot fitted with a mountaineering crampon on a red patterned carpet."
+  alt_de: "Ein schwarzer Skitourenschuh mit montiertem Steigeisen auf einem rot gemusterten Teppich."
+  alt_fr: "Chaussure de ski de randonnée noire équipée d'un crampon d'alpinisme sur un tapis rouge à motifs."
   alt_fa: "کفش اسکی تورینگ با کرامپون کوهنوردی خودکار که محکم بسته شده، روی زمین سنگی کوهستان."
   alt_ar: "حذاء تجوال بالزلاجات مثبت عليه بإحكام كرامبون آلي لتسلق الجبال على أرض جبلية صخرية."
   caption_en: "Alpine touring ski boot fitted with mountaineering crampons."
@@ -1646,9 +1646,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/4.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Alpine_touring_ski_boot_with_crampons.jpg"
-  location_en: "Cascade Range, USA"
-  location_de: "Kaskadenkette, USA"
-  location_fr: "Chaîne des Cascades, États-Unis"
+  location_en: "Location not given at the source"
+  location_de: "Ort in der Quelle nicht angegeben"
+  location_fr: "Lieu non indiqué dans la source"
   location_fa: "رشته‌کوه کسکید، آمریکا"
   location_ar: "سلسلة كاسكيد، الولايات المتحدة"
 
@@ -1657,14 +1657,14 @@
   src_small: /assets/images/equipment/touring-skis-pack-960.webp
   width: 1800
   height: 1350
-  alt_en: "A pair of touring skis with pin bindings, ski poles, and a touring backpack resting in alpine snow with mountains behind."
-  alt_de: "Tourenski mit Pin-Bindung, Skistöcke und Tourenrucksack im alpinen Schnee vor winterlicher Bergkulisse."
-  alt_fr: "Paire de skis de randonnée à inserts, bâtons et sac à dos posés dans la neige alpine devant les sommets."
+  alt_en: "A pair of upturned touring skis with red climbing skins and a red and grey backpack in deep snow in front of a wooden hut with a snow-covered roof."
+  alt_de: "Ein Paar umgedrehte Tourenski mit roten Steigfellen und ein rot-grauer Rucksack im tiefen Schnee vor einer Holzhütte mit verschneitem Dach."
+  alt_fr: "Paire de skis de randonnée retournés, avec des peaux de phoque rouges, et sac à dos rouge et gris dans la neige profonde devant une cabane en bois au toit enneigé."
   alt_fa: "یک جفت اسکی تورینگ با فیکس پین، باتوم و کولهٔ تورینگ در برف، با کوه‌ها در پس‌زمینه."
   alt_ar: "زوج من زلاجات التجوال بمثبتات دبوسية وعصي وحقيبة تجوال على الثلج وخلفها الجبال."
-  caption_en: "Touring skis, poles, and alpine pack on a winter tour, Austrian Alps."
-  caption_de: "Tourenski, Stöcke und Rucksack auf Wintertour, Österreichische Alpen."
-  caption_fr: "Skis de randonnée, bâtons et sac lors d'une sortie hivernale, Alpes autrichiennes."
+  caption_en: "Touring skis with skins and a backpack on a winter tour, Austrian Alps."
+  caption_de: "Tourenski mit Steigfellen und Rucksack auf Wintertour, Österreichische Alpen."
+  caption_fr: "Skis de randonnée avec peaux de phoque et sac à dos lors d'une sortie hivernale, Alpes autrichiennes."
   caption_fa: "اسکی تورینگ، باتوم و کولهٔ کوهستان در تور زمستانی، آلپ اتریش."
   caption_ar: "زلاجات تجوال وعصي وحقيبة جبلية في جولة شتوية، جبال الألب النمساوية."
   rights_type: open_license
@@ -1684,14 +1684,14 @@
   src_small: /assets/images/equipment/crampons-glacier-960.webp
   width: 1800
   height: 1200
-  alt_en: "Close-up of steel twelve-point mountaineering crampons gripping bare glacier ice."
-  alt_de: "Nahaufnahme von zwölfzackigen Stahl-Steigeisen mit sicherem Halt auf blankem Gletschereis."
-  alt_fr: "Gros plan de crampons d'alpinisme en acier à douze pointes mordant la glace vive d'un glacier."
+  alt_en: "Close-up of two people's hiking boots fitted with crampons above stony ground."
+  alt_de: "Nahaufnahme der Wanderschuhe zweier Personen mit angelegten Steigeisen über steinigem Boden."
+  alt_fr: "Gros plan des chaussures de randonnée de deux personnes, équipées de crampons, au-dessus d'un sol pierreux."
   alt_fa: "نمای نزدیک کرامپون فولادی دوازده‌شاخهٔ کوهنوردی که در یخ لخت یخچال نشسته است."
   alt_ar: "لقطة قريبة لكرامبون فولاذي من اثنتي عشرة شوكة متشبث بجليد نهر جليدي مكشوف."
-  caption_en: "Steel mountaineering crampons gripping bare glacier ice."
-  caption_de: "Stahl-Steigeisen im Einsatz auf blankem Gletschereis."
-  caption_fr: "Crampons d'alpinisme en acier sur glace glaciaire."
+  caption_en: "Crampons for walking on a glacier."
+  caption_de: "Steigeisen für das Gehen auf einem Gletscher."
+  caption_fr: "Crampons pour marcher sur un glacier."
   caption_fa: "کرامپون فولادی کوهنوردی روی یخ لخت یخچال."
   caption_ar: "كرامبون فولاذي لتسلق الجبال متشبث بجليد نهر جليدي مكشوف."
   rights_type: open_license
@@ -1700,9 +1700,9 @@
   license_url: "https://creativecommons.org/licenses/by-sa/2.0/"
   source_name: "Wikimedia Commons"
   source_url: "https://commons.wikimedia.org/wiki/File:Crampons_for_walking_on_the_glacier_(5465231467).jpg"
-  location_en: "Glacier terrain, Canada"
-  location_de: "Gletschergelände, Kanada"
-  location_fr: "Terrain glaciaire, Canada"
+  location_en: "Patagonia, South America"
+  location_de: "Patagonien, Südamerika"
+  location_fr: "Patagonie, Amérique du Sud"
   location_fa: "زمین یخچالی، کانادا"
   location_ar: "أرض جليدية، كندا"
 
@@ -1711,14 +1711,14 @@
   src_small: /assets/images/safety/pralognan-avalanche-level3-960.webp
   width: 1800
   height: 1380
-  alt_en: "Winter avalanche warning board showing danger level 3 of 5 (considerable) above snowy slopes near Pralognan-la-Vanoise, Savoie, France."
-  alt_de: "Winterliche Lawinenwarntafel mit Gefahrenstufe 3 von 5 (erheblich) über verschneiten Hängen bei Pralognan-la-Vanoise, Savoie, Frankreich."
-  alt_fr: "Panneau d'avalanche en hiver indiquant le niveau de risque 3 sur 5 (marqué) au-dessus de pentes enneigées près de Pralognan-la-Vanoise, Savoie, France."
+  alt_en: "Avalanche warning board beside a wooden building showing danger level 3 of 5 (considerable), with snowy slopes behind, near Pralognan-la-Vanoise, Savoie, France."
+  alt_de: "Lawinenwarntafel neben einem Holzgebäude mit Gefahrenstufe 3 von 5 (erheblich), dahinter verschneite Hänge, bei Pralognan-la-Vanoise, Savoie, Frankreich."
+  alt_fr: "Panneau d'avalanche à côté d'un bâtiment en bois indiquant le niveau de risque 3 sur 5 (marqué), avec des pentes enneigées à l'arrière-plan, près de Pralognan-la-Vanoise, Savoie, France."
   alt_fa: "تابلوی زمستانی هشدار بهمن با درجهٔ خطر ۳ از ۵ (قابل توجه) بالای شیب‌های برفی نزدیک پرالونیان لا وانواز، ساووا، فرانسه."
   alt_ar: "لوحة تحذير شتوية من الانهيارات الثلجية تظهر درجة الخطر 3 من 5 (خطر ملحوظ) فوق منحدرات ثلجية قرب برالونيان لا فانواز، سافوا، فرنسا."
-  caption_en: "Avalanche danger level 3 (considerable) posted above Pralognan-la-Vanoise after heavy snowfall."
-  caption_de: "Lawinenwarnstufe 3 (erheblich) oberhalb von Pralognan-la-Vanoise nach starkem Schneefall."
-  caption_fr: "Niveau de risque d'avalanche 3 (marqué) au-dessus de Pralognan-la-Vanoise après de fortes chutes de neige."
+  caption_en: "Avalanche danger level 3 (considerable) posted above Pralognan-la-Vanoise after several days of snowfall."
+  caption_de: "Lawinenwarnstufe 3 (erheblich) oberhalb von Pralognan-la-Vanoise nach mehreren Tagen mit Schneefall."
+  caption_fr: "Niveau de risque d'avalanche 3 (marqué) au-dessus de Pralognan-la-Vanoise après plusieurs jours de chutes de neige."
   caption_fa: "درجهٔ خطر بهمن ۳ (قابل توجه) بالای پرالونیان لا وانواز پس از بارش سنگین برف."
   caption_ar: "درجة خطر الانهيارات 3 (خطر ملحوظ) معلنة فوق برالونيان لا فانواز بعد تساقط كثيف للثلج."
   rights_type: open_license

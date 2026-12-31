@@ -14,7 +14,7 @@ redirect_from:
 
 <div class="callout">
   <p class="callout__title">Visual Integrity Standard</p>
-  <p>Every photograph published on SKIMO carries explicit location context, date where known, photographer credit, and open license link. Summer or valley views are never presented as winter ski conditions. View the full attribution manifest on our <a href="{{ '/photo-credits/' | relative_url }}">Photo Credits &amp; Licenses</a> page.</p>
+  <p>Every photograph published on SKIMO carries its location and date where known, photographer credit, and open license link. Summer or valley views are never presented as winter ski conditions. View the full attribution manifest on our <a href="{{ '/photo-credits/' | relative_url }}">Photo Credits &amp; Licenses</a> page.</p>
 </div>
 
 ## Editorial Mountain Gallery
