@@ -16,6 +16,7 @@ guide_section: learn
 order: 2
 level: Débutant
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - ski-de-rando-sur-piste
   - station

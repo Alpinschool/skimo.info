@@ -16,6 +16,7 @@ guide_section: learn
 order: 2
 level: Einsteiger
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
 - pistentour
 - pistentouren

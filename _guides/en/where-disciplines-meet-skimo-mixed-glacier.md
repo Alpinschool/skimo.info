@@ -25,6 +25,7 @@ summary: Stage-by-stage guide to interdisciplinary alpine objectives combining S
 description: "Stage-by-stage guide to interdisciplinary alpine objectives combining ski mountaineering, glacier travel, technical snow, mixed climbing, and alpine rock."
 direct_answer: An interdisciplinary mountain objective does not turn mixed climbing or glacier travel into Ski Mountaineering. Instead, each stage applies its own technical discipline, safety margins, and certified equipment standards.
 safety_notice: true
+expert_review_status: pending_external_review
 permalink: /guides/where-disciplines-meet-skimo-mixed-glacier/
 references:
 - title: IFMGA / UIAGM International Mountain Guide Standards

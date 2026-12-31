@@ -16,6 +16,7 @@ guide_section: discover
 order: 2
 level: Débutant à Intermédiaire
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - formation
   - ski-de-randonnee

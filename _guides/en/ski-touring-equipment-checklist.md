@@ -16,6 +16,7 @@ guide_section: equipment
 order: 1
 level: All Levels
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - equipment-checklist
   - packing-list

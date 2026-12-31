@@ -16,6 +16,7 @@ guide_section: discover
 order: 1
 level: Beginner
 safety_notice: true
+expert_review_status: pending_external_review
 tags:
   - beginners
   - ski-touring
