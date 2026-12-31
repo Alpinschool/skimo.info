@@ -8,7 +8,7 @@ eyebrow: Moteur mondial de découverte · Ski de randonnée & ski-alpinisme
 lede: >-
   SKIMO recherche, vérifie et documente en continu des destinations de ski de
   randonnée et de ski-alpinisme au-delà des grands classiques alpins — à travers
-  l'Europe, le Caucase, l'Asie occidentale et centrale, les Amériques, l'Afrique
+  l'Europe, le Caucase, l'Asie occidentale, centrale, méridionale et orientale, les Amériques, l'Afrique
   du Nord et l'Océanie.
 permalink: /fr/au-dela-des-sommets-celebres/
 description: "Découvrez des massifs établis, régionaux, émergents et méconnus de ski de randonnée et ski-alpinisme sur six continents avec le moteur SKIMO."

@@ -4,7 +4,7 @@ lang: en
 section: destinations
 translation_id: hub-destinations-georgia
 title: "Ski Touring in Georgia — Caucasus Hub"
-eyebrow: "Country hub · Greater Caucasus"
+eyebrow: "Country hub · Caucasus"
 lede: "Verified ski touring corridors around Svaneti, Kazbegi/Kazbek, and the Lesser Caucasus—anchored by GMGA guiding context, not live bulletins."
 permalink: /destinations/georgia/
 is_collection_page: true

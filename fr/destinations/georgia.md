@@ -4,7 +4,7 @@ lang: fr
 section: destinations
 translation_id: hub-destinations-georgia
 title: "Ski de randonnée en Géorgie — Hub Caucase"
-eyebrow: "Hub pays · Grand Caucase"
+eyebrow: "Hub pays · Caucase"
 lede: "Corridors vérifiés de ski de randonnée autour de la Svanétie, de Kazbegi/Kazbek et du Petit Caucase — cadre GMGA, sans bulletins en direct."
 permalink: /fr/destinations/georgia/
 is_collection_page: true

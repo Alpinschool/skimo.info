@@ -26,7 +26,7 @@ Ja. Bei Milano Cortina 2026 gab es Sprint- und Mixed-Relay-Entscheidungen. Die F
 
 ## Welche Wettkampfformen gibt es?
 
-Üblich sind Sprint, Individual, Vertical, Relay und Mixed Relay sowie Mehrtages-Klassiker wie [Pierra Menta]({{ '/de/events/pierra-menta/' | relative_url }}) und die [Patrouille des Glaciers]({{ '/de/events/patrouille-des-glaciers/' | relative_url }}). Mehr im Beitrag zu den [Wettkampfformen]({{ '/de/blog/wettkampfformen-im-skibergsteigen/' | relative_url }}).
+Üblich sind Sprint, Individual, Vertical, Relay und Mixed Relay sowie alpine Klassiker wie die viertägige [Pierra Menta]({{ '/de/events/pierra-menta/' | relative_url }}) und die in einer einzigen Etappe ausgetragene [Patrouille des Glaciers]({{ '/de/events/patrouille-des-glaciers/' | relative_url }}). Mehr im Beitrag zu den [Wettkampfformen]({{ '/de/blog/wettkampfformen-im-skibergsteigen/' | relative_url }}).
 
 ## Internationale Wettkampfformate
 
@@ -34,11 +34,11 @@ Ja. Bei Milano Cortina 2026 gab es Sprint- und Mixed-Relay-Entscheidungen. Die F
 
 ## Olympisches Debüt — Milano Cortina 2026
 
-Bei den Olympischen Winterspielen **Milano Cortina 2026** (Austragungsort Stelvio in Bormio) feierte Skibergsteigen mit drei Entscheidungen — Sprint Frauen, Sprint Männer und Mixed Relay — seine olympische Premiere. Im Gegensatz zu mehrstündigen Klassikern wie der Pierra Menta oder der Patrouille des Glaciers stehen kompakte, dynamische Kurse mit Aufstieg auf Fellen, Spitzkehren, Tragepassage zu Fuß, blitzschnellen Wechseln und Torabfahrt im Vordergrund.
+Bei den Olympischen Winterspielen **Milano Cortina 2026** (Austragungsort Stelvio in Bormio) feierte Skibergsteigen mit drei Entscheidungen — Sprint Frauen, Sprint Männer und Mixed Relay — seine olympische Premiere. Im Gegensatz zu hochalpinen Klassikern wie der Pierra Menta oder der Patrouille des Glaciers, bei denen die Teams stundenlang unterwegs sind, stehen kompakte, dynamische Kurse mit Aufstieg auf Fellen, Spitzkehren, Tragepassage zu Fuß, blitzschnellen Wechseln und Torabfahrt im Vordergrund.
 
 ## Grundzüge des Reglements
 
-Internationale Wettkampfregeln (ISMF-Standard) schreiben formatabhängige Pflichtausrüstung vor (insbesondere Helm, Rettungsdecke, Windschutz sowie bei hochalpinen Individual- und Teamrennen LVS, Schaufel und Sonde), regeln definierte Wechselzonen und legen Mindestmaße sowie Mindestgewichte für Skier und Ausrüstung fest.
+Internationale Wettkampfregeln (ISMF-Standard) schreiben formatabhängige Pflichtausrüstung vor (insbesondere Helm, Rettungsdecke, Windschutz sowie bei hochalpinen Individual- und Teamrennen LVS, Schaufel und Sonde), regeln definierte Wechselzonen und legen Mindestmaße für Ski sowie Mindestgewichte für Ski mit Bindung und für Schuhe fest.
 
 ## Referenzprofile zu Rennen &amp; Ereignissen
 
