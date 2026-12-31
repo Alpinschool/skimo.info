@@ -16,7 +16,7 @@ hub_destination_tids:
   - dest-lyngen-alps
 hub_country_match: "Norvège"
 hub_answer_title: "Quelle est la meilleure période pour les Alpes de Lyngen ?"
-hub_answer_body: "La fin d’hiver et le printemps (souvent mars–mai) forment la fenêtre classique pour la lumière arctique et une neige maritime consolidée. Les décisions quotidiennes relèvent de Varsom.no et des guides locaux — pas d’une page web statique."
+hub_answer_body: "La fin d’hiver et le printemps (souvent mars–mai) forment la fenêtre classique : les journées arctiques rallongent et la neige est généralement suffisante en montagne. Les décisions quotidiennes relèvent de Varsom.no et des guides locaux — pas d’une page web statique."
 hub_destinations_heading: "Destinations en Norvège"
 hub_routes_heading: "Itinéraires de référence en Norvège"
 ---
