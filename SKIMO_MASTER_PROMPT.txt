@@ -10,11 +10,7 @@ Languages:         English (unprefixed /), German (/de/), French (/fr/);
                    Persian (/fa/) and Arabic (/ar/), published page by page
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-<<<<<<< HEAD
-Last Reviewed: 2026-12-27 (Persian journal added at /fa/blog/; other Persian and Arabic pages follow after six reviews)
-=======
-Last Reviewed: 2026-12-27 (Persian and Arabic home and hub pages published; other pages follow after six reviews)
->>>>>>> origin/main
+Last Reviewed: 2026-12-31 (Persian journal added at /fa/blog/; Persian and Arabic home and hub pages published; other pages follow after six reviews)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
