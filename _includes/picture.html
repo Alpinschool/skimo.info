@@ -2,7 +2,7 @@
 {% assign image = site.data.images | where: "id", include.id | first %}
 {% if image %}
   {% assign alt_key = "alt_" | append: current_lang %}
-  {% assign alt = image[alt_key] | default: image.alt_en %}
+  {% assign alt = include.alt | default: image[alt_key] | default: image.alt_en %}
   {% assign loading = include.loading | default: "lazy" %}
   {% assign sizes = include.sizes | default: "(min-width: 900px) 50vw, 100vw" %}
   <img

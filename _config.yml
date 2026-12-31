@@ -112,6 +112,16 @@ defaults:
       content_type: article
       status: published
       permalink: /fr/blog/:title/
+  - scope:
+      path: "_posts/fa"
+      type: posts
+    values:
+      lang: fa
+      layout: article
+      section: blog
+      content_type: article
+      status: published
+      permalink: /fa/blog/:title/
 
   # Educational guides
   - scope:

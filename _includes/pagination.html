@@ -9,7 +9,7 @@
 
 {% if total_pages > 1 %}
 <nav class="pagination" aria-label="{{ t.pagination_label }}">
-  <span class="pagination__status tabular">{{ t.pagination_page }} {{ cur_page }} {{ t.pagination_of }} {{ total_pages }}</span>
+  <span class="pagination__status tabular">{{ t.pagination_page }} {% include localize-digits.html value=cur_page lang=current_lang %} {{ t.pagination_of }} {% include localize-digits.html value=total_pages lang=current_lang %}</span>
   <div class="pagination__links">
     {% if cur_page > 1 %}
       {% if cur_page == 2 %}

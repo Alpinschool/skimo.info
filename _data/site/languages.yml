@@ -77,12 +77,14 @@
   label: فارسی
   short: FA
   enabled: true
-  has_journal: false
+  has_journal: true
   page_by_page: true
   page_review_notice: true
   hide_module_code_labels: true
   prefix: "/fa"
   home_url: "/fa/"
+  blog_url: "/fa/blog/"
+  feed_url: "/fa/blog/feed.xml"
   search_url: "/fa/search/"
   search_index_url: "/fa/search.json"
   map_data_url: "/fa/map-data.json"

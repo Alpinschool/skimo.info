@@ -21,15 +21,27 @@ Audits the generated `_site/` directory for:
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
 import sys
+import time
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
 
-from editions import codes, edition_sources, is_companion_article, is_live, load_editions, load_strings, published
+from editions import (
+    COMPANION_LINK_EXEMPT_PREFIX,
+    codes,
+    edition_sources,
+    is_companion_article,
+    is_live,
+    is_scheduled,
+    load_editions,
+    load_strings,
+    published,
+)
 
 SITE_ORIGIN = "https://skimo.info"
 KAVEHRS_ORIGIN = "https://www.kavehrs.com"
@@ -246,7 +258,8 @@ def validate_edition_page(
         errors.append(f"{rel}: <html dir='{hp.html_dir}'> does not match edition '{hp.html_lang}'")
 
     for tag, href in hp.links:
-        if hp.html_lang == "fa" and is_companion_article(href):
+        exempt = f"/{rel}".startswith(COMPANION_LINK_EXEMPT_PREFIX)
+        if hp.html_lang == "fa" and not exempt and is_companion_article(href):
             errors.append(f"{rel}: Persian page links to a kavehrs.com article: {href}")
         parsed = urlparse(href)
         if parsed.netloc and f"{parsed.scheme}://{parsed.netloc}" != SITE_ORIGIN:
@@ -265,20 +278,24 @@ def validate_edition_page(
                 errors.append(f"{rel}: edition '{hp.html_lang}' has no journal but <{tag}> links to {href}")
 
 
-def validate_live_pages(site_dir: Path, editions: list[dict], active_codes: list[str], preview: bool, errors: list[str]) -> None:
+def validate_live_pages(site_dir: Path, editions: list[dict], active_codes: list[str], preview: bool, build_time: datetime, errors: list[str]) -> None:
     gated = [entry["code"] for entry in editions if entry.get("page_by_page")]
     if not gated:
         return
     for code in gated:
         if code not in active_codes:
             continue
-        allowed = {url for _, url, data in edition_sources(code) if preview or is_live(data)}
+        allowed = {
+            url
+            for _, url, data in edition_sources(code)
+            if (preview or is_live(data)) and not is_scheduled(data, build_time)
+        }
         built = set()
         for path in (site_dir / code).rglob("*"):
             if path.is_file():
                 built.add("/" + path.relative_to(site_dir).as_posix().removesuffix("index.html"))
         for url in sorted(built - allowed):
-            errors.append(f"{url}: built, but its source is not marked 'published: true'")
+            errors.append(f"{url}: built, but its source is not marked 'published: true' or is scheduled for later")
         for url in sorted(allowed - built):
             errors.append(f"{url}: marked 'published: true' but missing from the build")
 
@@ -422,6 +439,7 @@ def main() -> int:
         action="store_true",
         help="The site was built with _config_preview.yml, so switched-off editions are expected",
     )
+    parser.add_argument("--build-time", help="ISO time the site was built at (default: from the built files)")
     args = parser.parse_args()
 
     site_dir = Path(args.site_dir).resolve()
@@ -429,13 +447,21 @@ def main() -> int:
         print(f"ERROR: Site directory not found: {site_dir}", file=sys.stderr)
         return 1
 
+    if args.build_time:
+        build_time = datetime.fromisoformat(args.build_time)
+    else:
+        built_file = site_dir / "index.html"
+        build_time = datetime.fromtimestamp(built_file.stat().st_mtime if built_file.is_file() else time.time(), timezone.utc)
+    if build_time.tzinfo is None:
+        build_time = build_time.replace(tzinfo=timezone.utc)
+
     errors: list[str] = []
     editions = load_editions()
     active_codes = codes(published(editions, args.preview_editions))
     for code in codes(editions):
         if code not in active_codes and (site_dir / code).exists():
             errors.append(f"{code}/: edition is switched off in languages.yml but was built")
-    validate_live_pages(site_dir, editions, active_codes, args.preview_editions, errors)
+    validate_live_pages(site_dir, editions, active_codes, args.preview_editions, build_time, errors)
     validate_review_notices(site_dir, editions, active_codes, errors)
 
     html_files = sorted(site_dir.rglob("*.html"))

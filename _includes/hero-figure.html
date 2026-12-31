@@ -6,11 +6,16 @@
   {% if fig_img %}
     {% assign fig_sizes = include.sizes | default: "(min-width: 980px) 780px, 100vw" %}
     <figure class="editorial-figure{% if include.class %} {{ include.class }}{% endif %}">
-      {% include picture.html id=fig_id loading="eager" fetchpriority="high" sizes=fig_sizes %}
+      {% include picture.html id=fig_id alt=page.image_alt loading="eager" fetchpriority="high" sizes=fig_sizes %}
+      {% if page.image_caption %}
+      {% comment %} An article's own caption already names the photographer, license, and source {% endcomment %}
+      <figcaption><span>{{ page.image_caption }}</span></figcaption>
+      {% else %}
       <figcaption>
         <span>{% assign cap_key = "caption_" | append: current_lang %}{{ fig_img[cap_key] | default: fig_img.caption_en }}</span>
         <span>{{ t.photo_by }} {{ fig_img.photographer }}{% if fig_img.license_url and fig_img.license_url != "" %} (<a href="{{ fig_img.license_url }}" rel="noopener">{{ fig_img.license }}</a>){% elsif fig_img.license and fig_img.license != "" %} ({{ fig_img.license }}){% endif %}</span>
       </figcaption>
+      {% endif %}
     </figure>
   {% endif %}
 {% endif %}

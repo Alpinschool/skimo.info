@@ -37,7 +37,12 @@ layout: default
 </header>
 
 <div class="wrap section" data-filter-root>
-  {% include search.html %}
+  {% assign show_search = true %}
+  {% if lang_obj.page_by_page %}
+    {% capture live_pages %}{% include_cached live-pages.html %}{% endcapture %}
+    {% unless live_pages contains lang_obj.search_url %}{% assign show_search = false %}{% endunless %}
+  {% endif %}
+  {% if show_search %}{% include search.html %}{% endif %}
 
   {% if cur_page == 1 and featured_post %}
     {% assign f_img = featured_post.card_image | default: featured_post.hero_image_id %}
@@ -75,7 +80,7 @@ layout: default
     </div>
   {% endif %}
 
-  <h2>{{ t.latest_articles }}{% if cur_page > 1 %} — {{ t.pagination_page }} {{ cur_page }}{% endif %}</h2>
+  <h2>{{ t.latest_articles }}{% if cur_page > 1 %} — {{ t.pagination_page }} {% include localize-digits.html value=cur_page lang=current_lang %}{% endif %}</h2>
 
   {% if total_posts > 0 %}
     <div class="grid grid--3">

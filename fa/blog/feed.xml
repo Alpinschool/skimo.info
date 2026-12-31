@@ -1,0 +1,7 @@
+---
+layout: null
+sitemap: false
+published: true
+language_reviewed: 2026-12-27
+---
+{% include atom-feed.xml lang="fa" %}

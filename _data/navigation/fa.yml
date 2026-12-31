@@ -20,6 +20,9 @@ primary:
 - title: مسیرها
   url: /fa/routes/
   section: routes
+- title: مجله
+  url: /fa/blog/
+  section: blog
 secondary:
 - title: دنیای گسترده‌تر کوهستان
   url: /fa/alpine-world/
@@ -96,8 +99,10 @@ footer:
     - title: مشارکت و منابع
       url: /fa/community/
   editorial:
-    heading: جست‌وجو و خبر
+    heading: مجله، جست‌وجو و خبر
     links:
+    - title: مجلهٔ SKIMO
+      url: /fa/blog/
     - title: جست‌وجو در SKIMO
       url: /fa/search/
     - title: خبرهای فدراسیون‌ها (به انگلیسی)

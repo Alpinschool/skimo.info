@@ -53,7 +53,7 @@ SAMPLE_ATOM = """<?xml version="1.0" encoding="UTF-8"?>
 
 
 class FeedUrlTests(unittest.TestCase):
-    def test_three_language_feeds(self):
+    def test_journal_feeds(self):
         urls = sp.feed_urls()
         self.assertEqual(
             urls,
@@ -61,6 +61,7 @@ class FeedUrlTests(unittest.TestCase):
                 "https://skimo.info/blog/feed.xml",
                 "https://skimo.info/de/blog/feed.xml",
                 "https://skimo.info/fr/blog/feed.xml",
+                "https://skimo.info/fa/blog/feed.xml",
             ],
         )
 
@@ -257,6 +258,9 @@ class PingActionTests(unittest.TestCase):
             "https://skimo.info/fr/blog/feed.xml": SAMPLE_ATOM.replace(
                 "https://skimo.info/blog/", "https://skimo.info/fr/blog/"
             ).replace('xml:lang="en"', 'xml:lang="fr"').encode(),
+            "https://skimo.info/fa/blog/feed.xml": SAMPLE_ATOM.replace(
+                "https://skimo.info/blog/", "https://skimo.info/fa/blog/"
+            ).replace('xml:lang="en"', 'xml:lang="fa"').encode(),
         }
         env = {k: v for k, v in os.environ.items() if k != "INDEXNOW_KEY"}
         with mock.patch.dict(os.environ, env, clear=True):

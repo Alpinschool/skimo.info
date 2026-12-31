@@ -15,6 +15,10 @@ layout: default
 {% if page.reviewer %}
   {% assign reviewer_obj = site.data.authors.authors | where: "id", page.reviewer | first %}
 {% endif %}
+{% assign translator_obj = nil %}
+{% if page.translator %}
+  {% assign translator_obj = site.data.authors.authors | where: "id", page.translator | first %}
+{% endif %}
 {% assign base_blog = lang_prefix | append: "/blog/" %}
 {% assign img_id = page.card_image | default: page.hero_image_id %}
 {% assign img_obj = nil %}
@@ -66,6 +70,9 @@ layout: default
         {% if author_obj %}
           <span><strong>{{ t.written_by }}:</strong> {% if lang_obj.has_journal %}<a href="{{ base_blog | append: 'author/#' | append: author_obj.id | relative_url }}">{{ author_obj.name }}</a>{% else %}{{ author_obj.name }}{% endif %}</span>
         {% endif %}
+        {% if translator_obj %}
+          <span><strong>{{ t.translated_by }}:</strong> <a href="{{ translator_obj.url }}" rel="author noopener">{{ translator_obj.alternate_name | default: translator_obj.name }}</a></span>
+        {% endif %}
         {% if reviewer_obj %}
           <span><strong>{{ t.reviewed_by }}:</strong> {{ reviewer_obj.name }}</span>
         {% endif %}
@@ -88,6 +95,9 @@ layout: default
 
   <div class="wrap article-layout">
     <div class="article-prose" data-toc-content>
+      {% if page.translation_of %}
+      <p class="translation-note">{{ t.translation_note }} «<a href="{{ page.translation_of.url }}" hreflang="{{ page.translation_of.lang }}"><bdi lang="{{ page.translation_of.lang }}">{{ page.translation_of.title }}</bdi></a>»</p>
+      {% endif %}
       {% include hero-figure.html %}
 
       {% if page.direct_answer %}
@@ -120,16 +130,27 @@ layout: default
       </section>
       {% endif %}
 
+      {% if page.related_links %}
+      {% capture further_links %}{% for link in page.related_links %}{% unless content contains link.url %}<li><a href="{{ link.url }}" rel="noopener">{{ link.title }}</a></li>{% endunless %}{% endfor %}{% endcapture %}
+      {% if further_links != "" %}
+      <section class="references-box" aria-labelledby="further-reading-heading">
+        <h2 id="further-reading-heading">{{ t.further_reading_heading }}</h2>
+        <ul>{{ further_links }}</ul>
+      </section>
+      {% endif %}
+      {% endif %}
+
       {% if page.tags and page.tags.size > 0 %}
       <div style="margin-top: 1.75rem;">
         <p class="eyebrow">{{ t.tags_label }}</p>
         <ul class="tag-list">
           {% for tag in page.tags %}
+            {% assign tag_name = site.data.tag_labels[current_lang][tag] | default: tag %}
             {% if page.collection == "posts" %}
               {% assign tag_slug = tag | slugify %}
-              <li><a class="tag-pill" href="{{ base_blog | append: 'tag/#' | append: tag_slug | relative_url }}">{{ tag }}</a></li>
+              <li><a class="tag-pill" href="{{ base_blog | append: 'tag/#' | append: tag_slug | relative_url }}">{{ tag_name }}</a></li>
             {% else %}
-              <li><span class="tag-pill">{{ tag }}</span></li>
+              <li><span class="tag-pill">{{ tag_name }}</span></li>
             {% endif %}
           {% endfor %}
         </ul>

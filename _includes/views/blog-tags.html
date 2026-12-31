@@ -5,6 +5,7 @@
 {% assign t = site.data.translations[current_lang] %}
 {% assign lang_posts = site.posts | where: "lang", current_lang %}
 {% assign lang_trip_reports = site.trip_reports | where: "lang", current_lang %}
+{% assign tag_names = site.data.tag_labels[current_lang] %}
 {% assign base_blog = lang_prefix | append: "/blog/" %}
 
 <nav class="blog-subnav" style="margin-bottom: 2rem;" aria-label="{{ t.blog_title }}">
@@ -39,13 +40,13 @@
 
 <ul class="tag-list" style="margin-bottom: 2rem;">
   {% for tag in sorted_tags %}
-    <li><a class="tag-pill" href="#{{ tag | slugify }}">{{ tag }}</a></li>
+    <li><a class="tag-pill" href="#{{ tag | slugify }}">{{ tag_names[tag] | default: tag }}</a></li>
   {% endfor %}
 </ul>
 
 {% for tag in sorted_tags %}
   <section id="{{ tag | slugify }}" style="margin-bottom: 2.25rem;">
-    <h2>{{ tag }}</h2>
+    <h2>{{ tag_names[tag] | default: tag }}</h2>
     <div class="grid grid--3">
       {% for post in lang_posts %}
         {% if post.tags contains tag %}

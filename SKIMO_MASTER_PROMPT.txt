@@ -10,7 +10,7 @@ Languages:         English (unprefixed /), German (/de/), French (/fr/);
                    Persian (/fa/) and Arabic (/ar/), published page by page
 Document Role:     Single authoritative strategic specification and live
                    implementation-status reference for SKIMO.
-Last Reviewed: 2026-12-27 (Persian and Arabic home and hub pages published; other pages follow after six reviews)
+Last Reviewed: 2026-12-31 (Persian journal added at /fa/blog/; Persian and Arabic home and hub pages published; other pages follow after six reviews)
 
 --------------------------------------------------------------------------------
 HOW TO USE THIS DOCUMENT
@@ -377,15 +377,15 @@ contexts rather than serving as the default global hero image.
 --------------------------------------------------------------------------------
 
 6.1 First-Class Multilingual Architecture
-SKIMO publishes three independent, first-class language editions with a journal:
+SKIMO publishes three independent, first-class language editions:
 - English: unprefixed root URLs (/, /blog/, /guides/, /destinations/, …)
 - German:  /de/
 - French:  /fr/
 
-Two further editions without a journal are owner-approved (2026-12-27):
+Two further editions are owner-approved (2026-12-27):
 - Persian: /fa/ (right-to-left, Solar Hijri dates and Persian digits, matching
-  https://www.kavehrs.com)
-- Arabic:  /ar/ (right-to-left, Gregorian dates with the month names يناير,
+  https://www.kavehrs.com), with a journal at /fa/blog/
+- Arabic:  /ar/ (without a journal; right-to-left, Gregorian dates with the month names يناير,
   فبراير and so on, and Western digits 0-9)
 They are published page by page (owner decision, 2026-12-27): each home page
 first, then every hub page and reference item (destinations, routes, equipment,
@@ -406,9 +406,9 @@ Language switching never uses forced Accept-Language redirects that harm
 crawlability or user choice.
 
 6.2 Per-Edition Capabilities
-The Persian and Arabic editions have no journal: no posts, blog, category, tag,
-author, or archive pages, pagination, or Atom feed, and no links or empty
-sections that point to them. Every other capability below applies to them too.
+The Arabic edition has no journal: no posts, blog, category, tag, author, or
+archive pages, pagination, or Atom feed, and no links or empty sections that
+point to them. Every other capability below applies to it too.
 Every language edition independently supports:
 - Dedicated localized homepage
 - Localized primary, secondary, and footer navigation
@@ -435,7 +435,9 @@ Every language edition independently supports:
 - Every page emits a self-referencing canonical URL and accurate hreflang
   annotations for existing translations across en, de, fr, and x-default, plus
   fa and ar where that page is published.
-- The Persian edition never links to the articles on https://www.kavehrs.com.
+- Persian pages do not link to the articles on https://www.kavehrs.com, except
+  the journal articles under /fa/blog/: those moved here from kavehrs.com
+  (2026-12-27) and keep their links to the notes that stayed there.
   The fa hreflang alternates that EN/DE/FR posts carry for their published
   companion notes (Section 6.5) are not affected.
 - Text direction, digits, and calendar follow the edition's language data.
@@ -461,9 +463,14 @@ Every language edition independently supports:
   items (destinations, ski routes) may use front-matter seo_title to keep card
   and map labels concise while surfacing primary localized terms in <title>.
 
-6.5 Companion Persian Translation Publication & Six-Pass Review Gate
-- Every editorial article published on https://skimo.info receives a companion
-  Persian (fa) translation published as a note on https://www.kavehrs.com/notes/.
+6.5 Persian Translation Publication & Six-Pass Review Gate
+- Every editorial article published on https://skimo.info receives a Persian
+  (fa) translation, published in the Persian journal at /fa/blog/ (owner
+  decision, 2026-12-27). It shares the translation_id of its source, names the
+  translator, and shows a visible link to the source article.
+- A translation is published on one site only. The translations that
+  https://www.kavehrs.com/notes/ had already published by the day of the move
+  stay there as companion notes and are not copied to skimo.info.
 - Each companion Persian note carries:
   - a self-referencing canonical URL pointing to its kavehrs.com/notes URL,
   - reciprocal hreflang annotations connecting fa with published en/de/fr
@@ -489,7 +496,8 @@ Every language edition independently supports:
 --------------------------------------------------------------------------------
 
 English, German, and French each operate an independent editorial journal
-(/blog/, /de/blog/, /fr/blog/); the Persian and Arabic editions have none
+(/blog/, /de/blog/, /fr/blog/). The Persian journal (/fa/blog/) publishes the
+translations described in Section 6.5; the Arabic edition has no journal
 (Section 6.2). Each journal supports:
 - Featured articles
 - Latest articles
@@ -514,8 +522,7 @@ All published editorial articles are written natively or professionally
 localized; unfinished machine translations are never published as final
 editorial content. German and French titles and descriptions follow Section 6.4
 terminology standards, and every published skimo.info article receives a
-six-pass-reviewed Persian companion note on https://www.kavehrs.com/notes/ per
-Section 6.5.
+six-pass-reviewed Persian translation per Section 6.5.
 
 
 --------------------------------------------------------------------------------
@@ -867,7 +874,7 @@ Content operations support:
   credentialed human expert reviewer (Section 12)
 - Formal approval prior to publication
 - Mandatory six-pass review by six different agents prior to publishing
-  companion Persian translations on https://www.kavehrs.com/notes/ (Section 6.5)
+  Persian translations (Section 6.5)
 - Publication workflow
 - Scheduled publication where technically supported by the build pipeline
 - Versioned Git-based editorial management
@@ -1345,13 +1352,13 @@ Status Vocabulary:
            ski-alpinisme retained as secondary or as primary on competition,
            Cosmiques mixed, and discipline pages), plus EN safety/map/travel
            dual ski-touring wording and DE/FR discover answer-box anchors.
-           Companion Persian (fa) article translations on
-           https://www.kavehrs.com/notes/ are published as notes on
-           kavehrs.com. Reciprocal hreflang=fa on the matching EN/DE/FR
-           skimo.info articles is implemented via `_data/persian_companions.yml`
+           Persian (fa) translations that stayed on
+           https://www.kavehrs.com/notes/ (22 share a translation_id with an
+           article here) keep reciprocal hreflang=fa on the matching EN/DE/FR
+           skimo.info articles via `_data/persian_companions.yml`
            and emitted only after each note's `published_at` (site.time gate).
 
-   3b. Persian (/fa/) and Arabic (/ar/) Editions Without a Journal
+   3b. Persian (/fa/) and Arabic (/ar/) Editions
    Status: Partially implemented
    Paths:  _data/site/languages.yml, _config.yml, _config_preview.yml,
            _includes/active-languages.html, _includes/translation-index.html,
@@ -1378,7 +1385,14 @@ Status Vocabulary:
            items per language (41 destinations, 41 glossary terms, 21 routes,
            14 guides, 7 equipment pages, 3 research summaries, 3 events,
            1 trip report).
-           Links to journal articles in the English source point to reference
+           Persian journal (/fa/blog/): _posts/fa/ holds 334 translations moved
+           from the publishing queue of kavehrs.com on 2026-12-31, dated
+           2027-01-01 to 2027-11-30, one a day. Their text passed the six
+           reviews there. The journal has category, tag, author, archive, and
+           pagination pages and an Atom feed. An article appears at the first
+           hourly build after its date; live-links.html shows links to later
+           articles as plain text until then.
+           In reference items, links to journal articles in the English source point to reference
            items or hubs here. Reference items keep the source's safety notices
            and pending external review flags.
            languages.yml now drives the switcher, footer, hreflang, sitemaps,
@@ -1387,8 +1401,9 @@ Status Vocabulary:
            sections. Right-to-left styles, self-hosted Vazirmatn (OFL 1.1),
            Persian digits, and Solar Hijri dates are in place. The validators
            fail if a switched-off edition is built or referenced, if an
-           edition without a journal links to a blog or feed, or if a Persian
-           page links to a kavehrs.com article.
+           edition without a journal links to a blog or feed, if a Persian page
+           outside the journal links to a kavehrs.com article, or if an article
+           is built before its date.
            Publishing gate: with page_by_page: true, a page is built only when
            it carries published: true and language_reviewed (the date the
            sixth review was applied). _includes/live-links.html,

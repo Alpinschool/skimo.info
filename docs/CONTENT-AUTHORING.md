@@ -58,7 +58,8 @@ Each language blog displays 5 posts per page (`blog_posts_per_page: 5` in `_conf
 
 `_data/site/languages.yml` lists every edition. Templates, hreflang, sitemaps, the search page, and the validators read it, so there are no language lists to edit elsewhere.
 
-- `has_journal: false` (Persian, Arabic): no posts, blog pages, or feed. Do not add `_posts/fa/` or `_posts/ar/`, or link to a blog from their pages. Persian pages must not link to articles on kavehrs.com.
+- `has_journal: false` (Arabic): no posts, blog pages, or feed. Do not add `_posts/ar/`, or link to a blog from its pages.
+- Persian pages must not link to articles on kavehrs.com. The journal articles in `_posts/fa/` are the exception: they moved here from kavehrs.com and keep their links to the notes that stayed there.
 - `enabled: false`: the edition is not built or referenced in production. Preview it with `_config_preview.yml` (see `docs/LOCAL-DEVELOPMENT.md`).
 
 - `page_by_page: true` (Persian, Arabic): every page and item carries `published: false` until all six language reviews are finished and applied. A page that is not published is not built, and menus, links, language switchers, hreflang, sitemaps, and search skip it. Do not add it to `llms.txt`.
@@ -105,13 +106,27 @@ See `docs/EDITORIAL-WORKFLOW.md` for the full metadata schema across collections
 
 ---
 
-## 4. Companion Persian Translation & Six-Pass Review Gate
+## 4. Persian Translation & Six-Pass Review Gate
 
-Every editorial article published on `https://skimo.info` also gets a **Persian (`fa`) translation** published as a note on `https://www.kavehrs.com/notes/`.
+Every editorial article published on `https://skimo.info` also gets a **Persian (`fa`) translation** in the Persian journal, `_posts/fa/` (`https://skimo.info/fa/blog/`). Until 2026-12-27 these translations were published as notes on `https://www.kavehrs.com/notes/`. The notes already live there stay there; everything that was still scheduled moved here. A translation lives on **one site only**.
 
-### Required Metadata and Attribution on the Persian Note
+### Front Matter of a Persian Article
 
-Each Persian note on `https://www.kavehrs.com/notes/` must include:
+Use the fields of the source article, and:
+
+- `lang: fa-IR`, `published: true`, and `language_reviewed: YYYY-MM-DD` (the day the sixth review was applied). A future `date` schedules the article.
+- The **same `translation_id`** as the source. `hreflang` and the language switcher follow from it. Do not add an entry to `_data/persian_companions.yml`.
+- `translator` (an id from `_data/authors/authors.yml`) and `translation_of` (`url`, `lang`, `title`), which show the translator and a link to the source article.
+- `tags`: use a slug from `_data/tag_labels/fa.yml` if there is one, otherwise write the tag in Persian.
+- `related_ids` for related articles here, and `related_links` (`title`, `url`) for related notes on kavehrs.com.
+- `image_alt` and `image_caption` (optional) replace the shared text of the hero image. The caption must then include the credit and license.
+- Keep `expert_review_status` as in the source.
+
+Links in the text may point to articles that are scheduled for later: they show as plain text until the target is live. When the number of posts exceeds `5 × N`, add `fa/blog/page/<N+1>/index.md`.
+
+### Notes That Stayed on kavehrs.com
+
+Each Persian companion note on `https://www.kavehrs.com/notes/` must include:
 
 - A **self-referencing canonical URL** pointing to the Persian note's URL on `kavehrs.com`.
 - **Reciprocal `hreflang` annotations** (`fa` ↔ `en`/`de`/`fr`) linking the Persian note and the published `skimo.info` edition(s). On `skimo.info`, add or update the matching `translation_id` entry in `_data/persian_companions.yml` (`url` + `published_at`). The EN/DE/FR article pages emit `hreflang="fa"` only after `published_at`, so future-dated notes stay gated until their publication day. Do not put the Persian URL into article body text.
