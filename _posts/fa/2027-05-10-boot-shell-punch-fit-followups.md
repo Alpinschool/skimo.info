@@ -1,0 +1,84 @@
+---
+content_id: article-fa-boot-shell-punch-fit
+lang: fa
+content_type: article
+status: published
+published: true
+language_reviewed: 2026-12-15
+translation_id: article-boot-shell-punch-fit
+title: "گشادکردن پوسته و پیگیری اندازهٔ کفش"
+description: "گشادکردن پوسته و پیگیری اندازهٔ کفش: درد نقطه‌ای را زود بگویید، کار تخصصی اندازه، ثبت بعد از تغییر و اندازه به‌عنوان بخشی از ایمنی."
+date: 2027-05-10 06:00:00 +0000
+last_modified_at: '2027-05-10'
+author: skimo-editorial
+translator: kaveh-rezaei-shiraz
+translation_of:
+  url: "https://skimo.info/blog/boot-shell-punch-fit-followups/"
+  lang: en
+  title: "Boot Shell Punch and Fit Follow-ups"
+category: equipment
+tags:
+- mountaineering
+- equipment
+- "کفش تورینگ"
+- "فیت"
+- "کوهنورد با اسکی"
+- learn
+related_ids:
+- article-fa-binding-maintenance-winter
+- article-fa-skin-glue-edge-tune
+related_links:
+- title: "چک‌لیست برنامه‌ریزی یک روز تور اسکی امن"
+  url: https://www.kavehrs.com/blog/2026-12-22-ski-tour-day-trip-planning-checklist/
+- title: "امداد و نجات همراهان برای کوهنورد با اسکی"
+  url: https://www.kavehrs.com/blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/
+hero_image_id: touring-boot-inserts
+image_alt: "کفش اسکی تورینگ با اینسرت پین روی برف."
+image_caption: "کفش تورینگ با اینسرت پین. عکس از <span dir=\"ltr\" lang=\"en\">Indigo&fushia</span> (<a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" rel=\"noopener\"><span dir=\"ltr\">CC BY-SA 4.0</span></a>) — <a href=\"https://commons.wikimedia.org/wiki/File:20230117_135817_Ski_de_randonn%C3%A9e.jpg\" rel=\"noopener\"><span dir=\"ltr\">Wikimedia Commons</span></a>"
+---
+
+**پاسخ کوتاه:** **گشادکردن پوسته و پیگیری اندازه** وقتی کار می‌کند که درد نقطه‌ای را زود به متخصص اندازهٔ کفش ببرید و کفش دردناک را عادی ندانید.
+
+**اندازهٔ کفش** برای کوهنورد با اسکی مهم است چون کفش بد فصل را کوتاه می‌کند و قضاوت را خسته می‌کند.
+
+با [کفش تورینگ](/fa/blog/ski-touring-boots-fit-flex-walk-mode/) بخوانید.
+
+## درد نقطه‌ای را زود بگویید
+
+نقطهٔ فشار را با توضیح به متخصص اندازهٔ کفش ببرید. مه زمان اصلاح است.
+
+## گشادکردن کار تخصصی است
+
+گشادکردن پوسته (باز کردن نقطهٔ فشار پوستهٔ سخت کفش با حرارت کنترل‌شده نزد متخصص) کار تخصصی است. پوسته را خودسرانه گرم و تغییر ندهید مگر آموزش دیده باشید.
+
+## پیگیری بعد از تغییر
+
+بعد از گشادکردن یا کفی نو یک راهپیمایی کوتاه ثبت کنید.
+
+## اندازه بخشی از ایمنی است
+
+کفش دردناک ریتم، توجه و حق رد را خراب می‌کند.
+
+## بازرسی پیش از برف نرم
+
+قفل‌ها، کفی و حالت راه رفتن را چک کنید.
+
+## شکست هدف را کوچک می‌کند
+
+کفش مشکوک دلیل خروج محافظه‌کارانه یا تعویض است — نه بهانهٔ فشار بیشتر تا روز ارزش آسیب را داشته باشد.
+
+## نکات کلیدی
+
+- درد نقطه‌ای را زود بگویید.
+- گشادکردن را به متخصص بسپارید.
+- بعد از تغییر پیگیری کنید.
+- کفش دردناک را عادی ندانید.
+
+اندازهٔ بهاری به نفع کسانی تمام می‌شود که فصل بعد را بدون درد نقطه‌ای شروع می‌کنند.
+
+## یادداشت‌های مرتبط :
+
+- [نگهداری فیکس پیش از زمستان بعد](/fa/blog/binding-maintenance-before-next-winter/)
+- [تازه‌سازی چسب پوست و زمان‌بندی تیزکاری لبه](/fa/blog/skin-glue-refresh-edge-tune-timing/)
+- [چک‌لیست برنامه‌ریزی یک روز تور اسکی امن](https://www.kavehrs.com/blog/2026-12-22-ski-tour-day-trip-planning-checklist/)
+- [امداد و نجات همراهان برای کوهنورد با اسکی](https://www.kavehrs.com/blog/2026-12-09-avalanche-companion-rescue-for-ski-tourers/)
